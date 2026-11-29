@@ -22,4 +22,8 @@ Relevé du 29 novembre 2026. Usage prévu : redessiner **le lieu** (charte, exce
 
 **Non retenu :** la photographie de l'abattage de 1942 publiée par le blog est signée Claude Vanotti. Elle est récente et protégée.
 
-Autre document repéré, non téléchargé : « À Salins-les-Bains (Jura). Transport des grands sapins de la forêt de la Joux », librairie David-Mauvas, fin XIXe ou début XXe siècle, collection particulière. La reproduction de l'Inventaire Bourgogne-Franche-Comté demande une autorisation. Le sujet concerne la page 48.
+**Inventaire du patrimoine, Région Bourgogne-Franche-Comté (pages 29 et 48).** Deux ensembles repérés, en attente :
+- « À Salins-les-Bains (Jura). Transport des grands sapins de la forêt de la Joux » : carte postale de la librairie David-Mauvas, fin XIXe ou début XXe siècle, collection particulière. Illustration IVR43_20243900351NUC4A du dossier IA39002123 (maison Lepin, Salins).
+- Le dossier IA39000156, « Usine de sélection de semences dite Sécherie de la Joux », photos d'Yves Sancey de 1997, et le dossier IM39001463 sur la ligne d'extraction des graines (1997).
+
+Ces images portent la mention « Reproduction soumise à autorisation du titulaire des droits d'exploitation ». L'auteur, membre du conseil régional, a donné son accord le 29 novembre 2026. Il reste à obtenir l'autorisation écrite du service de l'Inventaire (docinvpat@bourgognefranchecomte.fr), avec les fichiers en haute définition. La seule copie disponible en ligne est la fiche PDF, et le proxy de l'atelier ne permet pas de la télécharger.
