@@ -80,7 +80,7 @@ Le reste est partout : parquets, traverses de chemin de fer, piquets de vigne, m
 
 **[Encadré — Chez le sessile]** Pour le merrain, les tonneliers préfèrent le sessile : fût droit, croissance lente, grain fin, bois plus riche en arômes et plus pauvre en tanins durs. Le pédonculé, à grain plus grossier, va au cognac et à l'armagnac, qui aiment ses tanins ; et à la charpente, qui ne lui demande que d'être droit.
 
-**[Légende]** Quatre images : une ferme de charpente ancienne ; le mérandier, qui fend une bille de chêne au coutre et au maillet, le fil visible ; le tonnelier, qui cintre les douelles autour d'un feu de copeaux avant de poser les cercles ; la barrique finie. Le mérandier et le tonnelier d'après des cartes postales de vers 1905 [références à fixer : éditeur, date, dépôt].
+**[Légende]** Quatre images. En haut, le fendeur de merrain, qui ouvre au coutre et au maillet une bille de chêne debout, à côté des merrains empilés ; le tonnelier, qui chasse les cercles de fer au marteau et au chasse-cercle pour serrer les douelles. En bas, une ferme de charpente ancienne ; devant l'atelier, un fût « en rose », douelles réunies en haut par les cercles et encore ouvertes en bas, avant d'être cintrées. Les trois scènes de métier d'après des cartes postales anciennes : « Types bordelais — Tonnelier » (n° 12), un fendeur en forêt et un atelier de tonnellerie [éditeurs, dates et dépôts à relever].
 
 **[Citation]** « Le bois sous le coutre éclate. / Voici pour nos toits la latte, / Pour nos ceps les échalas / Et le merrain pour la Tonne. » — Achille Millien, vers pour la carte postale *Printemps VIII — Fendeurs au travail*, série *La Forêt en Nivernais* (vers 1905)
 

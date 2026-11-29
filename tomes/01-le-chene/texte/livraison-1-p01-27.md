@@ -67,6 +67,8 @@ Je suis un geai des chênes. Ici, en Lorraine, on met l'article devant les prén
 
 *Parole du Jacques.*
 
+**[Citation]** « Je sais déjà regarder les nuages qui passent. / Je sais aussi rester en place. / Et je sais presque me taire. » — Jules Renard, « Une famille d'arbres », *Histoires naturelles* (1896)
+
 **[Légende]** Le geai des chênes, *Garrulus glandarius* — « le bavard aux glands ». Il transporte plusieurs glands à la fois dans son gosier, plus un dans le bec. On l'a longtemps appelé Jacques, ou Jacquot, comme les autres oiseaux bavards (2).
 
 **(1)** Bossema I., 1979, *Jays and oaks: an eco-ethological study of a symbiosis*, Behaviour 70 : plusieurs milliers de glands cachés par geai et par saison.
@@ -121,7 +123,11 @@ Quatre gestes d'accord : vous savez. Trois sur quatre : lisez l'encadré. Et l'h
 
 **[Légende]** Chaque ligne de la planche a son échelle ; la pièce de un euro donne la mesure, et la loupe grossit le bourgeon et la fleur femelle une dizaine de fois. Silhouettes : arbres adultes, un homme au pied.
 
+**[Citation]** « Sous un chêne aussitôt il va prendre son somme. / Un gland tombe : le nez du dormeur en pâtit. » — Jean de La Fontaine, *Le Gland et la Citrouille*, Fables, livre IX, 4 (1679)
+
 **[Bulle]** « L'un met son pied au gland, l'autre à la feuille. C'est tout ce qu'il faut retenir. »
+
+**[Bulle]** « Un métis sur plusieurs, dans une haie. Moi, je plante les glands des deux sans demander les papiers. »
 
 **(1)** CNPF Bretagne – Pays de la Loire, *Distinguer les chênes sessile et pédonculé*, 2018 ; CNPF Bourgogne-Franche-Comté, *Chêne sessile, chêne pédonculé : comment les reconnaître ?* — pétiole, oreillettes, nervures intercalaires, pilosité.
 

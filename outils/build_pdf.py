@@ -334,34 +334,41 @@ note_image = ParagraphStyle("note_image", parent=legende, textColor=OCHRE, fontN
 _VIGNETTES = {}
 
 
-def vignette_reader(pose, max_h_px=420):
+def vignette_reader(pose, max_h_px=420, miroir=False):
     """Un seul ImageReader par attitude (copie réduite, PNG à transparence), réutilisé pour toutes les bulles :
     une image dans le PDF par attitude au lieu d'une par bulle."""
-    if pose not in _VIGNETTES:
+    cle = (pose, miroir)
+    if cle not in _VIGNETTES:
         fichier, _ = JACQUES_POSES[pose]
         src = os.path.join(JACQUES_DIR, fichier)
         try:
             from PIL import Image as PILImage
             os.makedirs(_CACHE, exist_ok=True)
-            out = os.path.join(_CACHE, fichier[:-4] + "_%dpx.png" % max_h_px)
+            out = os.path.join(_CACHE, fichier[:-4] + "_%dpx%s.png" % (max_h_px, "_miroir" if miroir else ""))
             if not os.path.exists(out):
                 im = PILImage.open(src).convert("RGBA")
                 im.thumbnail((max_h_px * 2, max_h_px), PILImage.LANCZOS)
+                if miroir:
+                    im = im.transpose(PILImage.FLIP_LEFT_RIGHT)
                 im.save(out, "PNG", optimize=True)
-            _VIGNETTES[pose] = ImageReader(out)
+            _VIGNETTES[cle] = ImageReader(out)
         except Exception:
-            _VIGNETTES[pose] = ImageReader(src)
-    return _VIGNETTES[pose]
+            _VIGNETTES[cle] = ImageReader(src)
+    return _VIGNETTES[cle]
 
 
 class JacquesBulle(Flowable):
     """Le Jacques détouré et sa bulle vectorielle (Patrick Hand), côte à côte sur la largeur du texte.
     La bulle n'est jamais générée dans l'image : elle est dessinée ici, à la mise en page."""
 
-    def __init__(self, text, pose, W, kind="Bulle"):
+    def __init__(self, text, pose, W, kind="Bulle", cote_voulu=None):
         Flowable.__init__(self)
         fichier, cote = JACQUES_POSES[pose]
-        self.img = vignette_reader(pose)
+        # cote_voulu : 'd' = oiseau à gauche (bec vers la droite), 'g' = oiseau à droite ; image retournée au besoin
+        miroir = cote_voulu is not None and cote_voulu != cote
+        if miroir:
+            cote = cote_voulu
+        self.img = vignette_reader(pose, miroir=miroir)
         self.cote = cote  # bec à droite ('d') : oiseau à gauche, bulle à droite ; 'g' : l'inverse
         self.W = W
         self.kind = kind
@@ -408,20 +415,24 @@ class JacquesBulle(Flowable):
         self.para.drawOn(c, xb + self.pad, yb + self.pad)
 
 
-def jacques_illustre(text, W, kind, page_key, counter):
-    """Choisit l'attitude (poses.json, sinon cycle) et renvoie le flowable composite."""
-    spec = POSES.get(page_key)
-    pose = None
-    if isinstance(spec, dict):
-        pose = spec.get("P" if kind == "Parole" else "B")
-    elif isinstance(spec, str):
-        pose = spec
+def jacques_illustre(text, W, kind, page_key, counter, pose_force=None, cote_voulu=None, rendre_pose=False):
+    """Choisit l'attitude (poses.json, sinon cycle) et renvoie le flowable composite.
+    Deux bulles sur une page : la première a l'oiseau à gauche, la seconde reprend la même attitude
+    en miroir, l'oiseau à droite (décision de l'auteur, 29 novembre 2026)."""
+    pose = pose_force
+    if pose not in JACQUES_POSES:
+        spec = POSES.get(page_key)
+        if isinstance(spec, dict):
+            pose = spec.get("P" if kind == "Parole" else "B")
+        elif isinstance(spec, str):
+            pose = spec
     if pose not in JACQUES_POSES:
         pose = POSE_CYCLE[counter % len(POSE_CYCLE)]
     lab = Paragraph("PAROLE DU JACQUES", label_ochre) if kind == "Parole" else None
     out = [lab] if lab else []
-    out += [JacquesBulle(text, pose, W, kind), Spacer(1, 7)]
-    return [KeepTogether(out)]
+    out += [JacquesBulle(text, pose, W, kind, cote_voulu), Spacer(1, 7)]
+    res = [KeepTogether(out)]
+    return (res, pose) if rendre_pose else res
 
 
 _CACHE = os.path.join(tempfile.gettempdir(), "legeai_maquette_cache")
@@ -747,6 +758,7 @@ def build():
     pending_season = None
     intro_skipped = 0
     cur_page = None       # clé de page courante ('28', '4-5') pour la maquette illustrée
+    bulles_page = []
     jacques_count = 0     # compteur pour le cycle d'attitudes par défaut
     zone_idx = 0          # rang de l'emplacement d'image dans la page courante
     in_annexe = False
@@ -819,6 +831,7 @@ def build():
             cur_page = m.group(1).split(" ", 1)[1] if (m and m.group(1) != "Annexe") else None
             LIENS["page"] = cur_page
             zone_idx = 0
+            bulles_page = []
             if ARGS.kdp and m:
                 story.append(MarquePage(m.group(1).split(" ", 1)[1]))
             elif m:
@@ -857,7 +870,14 @@ def build():
                     story += citation_block(rest, W) if "Citation" in mk else jacques_box(rest, W, "Bulle")
             elif mk == "Bulle":
                 if illustre:
-                    story += jacques_illustre(rest, W, "Bulle", cur_page, jacques_count); jacques_count += 1
+                    if not bulles_page:
+                        fl, pose = jacques_illustre(rest, W, "Bulle", cur_page, jacques_count,
+                                                    cote_voulu="d", rendre_pose=True)
+                    else:
+                        fl, pose = jacques_illustre(rest, W, "Bulle", cur_page, jacques_count,
+                                                    pose_force=bulles_page[0], cote_voulu="g", rendre_pose=True)
+                    bulles_page.append(pose)
+                    story += fl; jacques_count += 1
                 else:
                     story += jacques_box(rest, W, "Bulle")
             elif mk == "Parole du Jacques":
