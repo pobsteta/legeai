@@ -2,7 +2,7 @@
  "_doc": "Images de la maquette du tome 2, par page (même format que le tome 1). Pages absentes : cadre « image à produire ».",
  "37": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p37-vieux-sapin-cime-plate_cp7rn7p0eP.jpg"
+   "tomes/02-le-sapin/images/p37-vieux-sapin-cime-plate-v2_cp7LaVo0eP.jpg"
   ],
   "hauteur_mm": 110
  },
@@ -23,5 +23,25 @@
    "tomes/02-le-sapin/images/p58-sapin-president-printemps_bxenFdl5Y2.jpg"
   ],
   "hauteur_mm": 125
+ },
+ "23": {
+  "zones": [
+   {
+    "fichiers": []
+   },
+   {
+    "fichiers": [
+     "tomes/02-le-sapin/images/p23-visiteurs-president-vers-1900_yiHacVGPW9.jpg"
+    ],
+    "hauteur_mm": 130
+   }
+  ]
+ },
+ "39": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p39-ancien-president-52m_79umn0wJAL.jpg",
+   "tomes/02-le-sapin/images/p39-abattage-ancien-president_s7hXRnml8e.jpg"
+  ],
+  "hauteur_mm": 100
  }
 }
