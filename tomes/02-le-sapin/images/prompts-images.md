@@ -29,3 +29,9 @@ Autres photos de l'auteur (confirmé le 29 novembre 2026), date inconnue : `phot
 | 50 (v2, remplace `cp7xFSS0eP`) | `YMUxmblWeC` | photo de l'auteur, grumes au rocher de Dabo (`MBPl5lnDCm`) | 3:2 | Grumes de sapin, marques forestières simples en bleu, rocher et chapelle Saint-Léon. | Marques simplifiées (point, trait, croix). La grume du premier plan est un peu informe. |
 
 **Non produit, faute de photographie de l'auteur.** Les dessins de l'espèce : la planche des pages 4-5, les aiguilles, les cônes, l'écorce, les saisons de l'arbre suivi, la plantule. La charte interdit de dessiner une espèce d'après un document ancien ou de l'inventer. Ces dessins attendent les prises de vue de la fiche de terrain.
+
+## Planche des pages 4-5 (style « Gravure » du tome 1)
+
+| Page | Identifiant | Source (Magnific) | Format | Sujet | Contrôle et réserves |
+|---|---|---|---|---|---|
+| 4-5 | `bxec6Rn5Y2` (retenu ; variante `5jd0iZoKxe`) | `photos/ABI-ALB_date-inconnue_rameau-face-superieure.jpg` (`rg8D2Ztxtc`), photo de l'auteur reçue le 29 novembre 2026 | 3:2 | Rameau de sapin pectiné, face supérieure : aiguilles plates en deux rangs, en peigne, sommet échancré, sillon médian. | Fidèle à la photo : disposition en peigne, échancrure du sommet bien visible. À contrôler sur la *Flore forestière française* (longueur relative des aiguilles). Premier des neuf éléments de la planche ; la face inférieure (deux bandes blanches) attend une photo du dessous du rameau. |
