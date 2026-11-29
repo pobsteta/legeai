@@ -49,7 +49,7 @@
    "tomes/02-le-sapin/images/p04-05-planche-en-cours.jpg"
   ],
   "hauteur_mm": 130,
-  "note": "Planche en cours : rameau dessus et dessous, cônes dressés et axes nus, écorce du vieux sapin. Manquent la cicatrice, le bourgeon, la graine ailée, l'écorce jeune, la silhouette et l'encart de l'épicéa."
+  "note": "Planche en cours : rameau dessus et dessous, cônes dressés et axes nus, écorce du vieux sapin, graine et aile. Manquent la cicatrice, le bourgeon, l'écorce jeune, la silhouette et l'encart de l'épicéa."
  },
  "18": {
   "zones": [
@@ -63,5 +63,12 @@
     "hauteur_mm": 110
    }
   ]
+ },
+ "19": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p04-05-p19-graine-et-aile_p897kqDehw.jpg"
+  ],
+  "hauteur_mm": 70,
+  "note": "Manquent l'écaille avec sa bractée, et le gland du tome 1 pour l'échelle."
  }
 }
