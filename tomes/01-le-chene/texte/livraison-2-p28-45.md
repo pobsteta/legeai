@@ -22,7 +22,7 @@ Tout le pari du chêne tient dans ce paquet : donner à l'embryon assez de rése
 
 **[Bulle]** « Deux à huit grammes. Je les pèse au bec, je sais de quoi je parle. »
 
-**[Bulle]** « Quelques grammes de réserve et un embryon grand comme un grain de riz. On me demande encore pourquoi je les choisis lourds ? »
+**[Bulle]** « Un fruit, pas une graine. Ça fait des années que je dis "graine". Je ne vais pas changer maintenant. »
 
 **(1)** Dimensions et poids des glands : *Flore forestière française*, t. 1. Composition — amidon autour de la moitié du poids sec, protéines et lipides de quelques pour cent chacun chez les chênes blancs, tanins variables selon l'espèce et la maturité : Vinha A.F., Barreira J.C.M., Costa A.S.G., Oliveira M.B.P.P., 2016, *A new age for Quercus spp. fruits: review on nutritional and phytochemical composition and related biological activities of acorns*, Comprehensive Reviews in Food Science and Food Safety 15 : 947-981 ; Suszka B., Muller C., Bonnet-Masimbert M., 1994, *Graines des feuillus forestiers : de la récolte au semis*, INRA Éditions.
 
