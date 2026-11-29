@@ -84,7 +84,7 @@ Tout le monde dit « sapin » pour tout ce qui est vert et pointu à Noël. Dans
 
 **[Bulle]** « Un sapin qui pique, c'est un épicéa. Un cône par terre aussi. J'ai appris ça le premier jour. »
 
-**[Bulle — page de droite]** « Si vous trouvez un cône de sapin entier au sol, regardez au-dessus : un écureuil l'a coupé avant qu'il se défasse. » [Bulle à garder seulement si la page 19 confirme, sources à l'appui, que l'écureuil détache des cônes verts.]
+**[Bulle — page de droite]** « Un cône entier par terre, sous un “sapin” ? Levez les yeux : c'est un épicéa. »
 
 **(1)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24].
 **(2)** Mastweb (WSL), fiche *Abies alba* [28].
@@ -124,6 +124,5 @@ Dans le Jura et en Savoie, le pays a donné son nom à la forêt. En francoprove
 
 - La planche (p. 4-5) passe la liste de contrôle botanique sur la Flore t. 2 : bourgeons, couleur des cônes, écorce du vieil arbre, caractères de l'épicéa.
 - L'épigraphe de Thomas de Cantimpré : vérifier le texte et le numéro du livre sur l'édition imprimée.
-- La bulle de l'écureuil (p. 4-5) : à garder seulement si une source confirme le geste.
 - Jougne : vérifier que le nom se rattache bien à *joux* avant de le citer ; sinon, le retirer.
 - Le nom allemand et l'article de la WSL (note 1, p. 6) : vérifier la référence exacte.
