@@ -59,12 +59,161 @@ GREY, GREY_L, DARK, RED, BLUE, ICE = "#6A6A66", "#D9DBD4", "#222222", "#A3392B",
 NOTE = dict(fontsize=8, color=GREY, style="italic")
 
 
-def save(fig, name):
+# ---- style ancien (décidé par l'auteur le 29 novembre 2026) : les cartes à la manière de Cassini,
+# les graphiques comme dessinés sur une peau de chèvre, les tableaux comme écrits à la plume sur un vieux registre.
+# Les données ne changent pas : seul l'habillage change (encre sépia, papier, cadre, polices anciennes).
+POL = os.path.join(REPO, "collection", "polices")
+for f in ("IMFeENrm28P.ttf", "IMFeENit28P.ttf", "IMFeENsc28P.ttf", "PetitFormalScript-Regular.ttf"):
+    if os.path.exists(os.path.join(POL, f)):
+        font_manager.fontManager.addfont(os.path.join(POL, f))
+ANCIEN = "IM FELL English"
+PLUME = "Petit Formal Script"
+plt.rcParams["font.family"] = [ANCIEN, "Caladea", "DejaVu Serif"]
+INK = "#2b2418"
+GREEN, GREEN_L, OCHRE, OCHRE_L = "#3f5a33", "#b7c49d", "#8a5a1c", "#e2cd94"
+GREY, GREY_L, DARK, RED, BLUE, ICE = "#6e5f49", "#cdbd98", INK, "#9b2d1f", "#4e6378", "#dde3dc"
+PAPER, PAPER_D = "#efe3c6", "#e6d7b2"
+NOTE = dict(fontsize=8, color=GREY, style="italic")
+plt.rcParams["text.color"] = INK
+plt.rcParams["axes.edgecolor"] = INK
+plt.rcParams["xtick.color"] = INK
+plt.rcParams["ytick.color"] = INK
+plt.rcParams["hatch.color"] = GREY
+
+GENRES = {}  # nom de figure -> 'carte' | 'graphique' | 'tableau'
+
+
+def _bruit(h, w, echelle, graine):
+    import numpy as np
+    from PIL import Image, ImageFilter
+    rng = np.random.default_rng(graine)
+    petit = rng.random((max(2, h // echelle), max(2, w // echelle)))
+    im = Image.fromarray((petit * 255).astype("uint8")).resize((w, h), Image.BICUBIC)
+    im = im.filter(ImageFilter.GaussianBlur(echelle / 3))
+    return np.asarray(im).astype(float) / 255.0
+
+
+def _texture(genre, w, h, graine=7):
+    """Papier de Cassini, peau de chèvre ou registre : une texture tirée au sort mais reproductible."""
+    import numpy as np
+    from PIL import Image
+    base = {"carte": (239, 227, 198), "graphique": (233, 212, 166), "tableau": (242, 233, 210)}[genre]
+    taches = _bruit(h, w, 60, graine)
+    grain = np.random.default_rng(graine + 1).normal(0, 1, (h, w))
+    fort = {"carte": 10, "graphique": 26, "tableau": 8}[genre]
+    lum = (taches - 0.5) * fort + grain * 3.0
+    if genre == "graphique":  # la peau fonce vers les bords
+        yy, xx = np.mgrid[0:h, 0:w]
+        d = np.maximum(np.abs(xx / w - 0.5), np.abs(yy / h - 0.5)) * 2
+        lum -= np.clip(d - 0.55, 0, 1) ** 1.6 * 70
+    arr = np.clip(np.array(base, float)[None, None, :] + lum[..., None] * np.array([1.0, 0.95, 0.8]), 0, 255)
+    return Image.fromarray(arr.astype("uint8"), "RGB")
+
+
+def _habiller(png, genre):
+    """Pose la figure (fond transparent) sur son papier et dessine le cadre du genre."""
+    import numpy as np
+    from PIL import Image, ImageDraw
+    fig_im = Image.open(png).convert("RGBA")
+    m = {"carte": 70, "graphique": 80, "tableau": 70}[genre]
+    W, H = fig_im.width + 2 * m, fig_im.height + 2 * m
+    fond = _texture(genre, W, H, graine=W * 7 + H).convert("RGBA")
+    d = ImageDraw.Draw(fond)
+    ink = (43, 36, 24, 255)
+    if genre == "carte":  # double filet et bordure graduée, comme les feuilles de Cassini
+        o, i2 = 18, 34
+        d.rectangle([o, o, W - o, H - o], outline=ink, width=5)
+        d.rectangle([i2, i2, W - i2, H - i2], outline=ink, width=2)
+        pas, k = 46, 0
+        for x in range(i2, W - i2, pas):
+            if k % 2 == 0:
+                d.rectangle([x, o + 3, min(x + pas, W - i2), i2 - 3], fill=ink)
+                d.rectangle([x, H - i2 + 3, min(x + pas, W - i2), H - o - 3], fill=ink)
+            k += 1
+        k = 0
+        for y in range(i2, H - i2, pas):
+            if k % 2 == 0:
+                d.rectangle([o + 3, y, i2 - 3, min(y + pas, H - i2)], fill=ink)
+                d.rectangle([W - i2 + 3, y, W - o - 3, min(y + pas, H - i2)], fill=ink)
+            k += 1
+    elif genre == "tableau":  # registre : lignes réglées, marge rouge, double filet à la plume
+        for y in list(range(40, m - 8, 22)) + list(range(H - m + 14, H - 36, 22)):  # réglure dans les marges haute et basse
+            d.line([(40, y), (W - 40, y)], fill=(120, 140, 160, 60), width=2)
+        for x in (m - 22, m - 14):
+            d.line([(x, 30), (x, H - 30)], fill=(160, 50, 40, 150), width=2)
+        d.rectangle([22, 22, W - 22, H - 22], outline=ink, width=3)
+        d.rectangle([30, 30, W - 30, H - 30], outline=ink, width=1)
+    fond.alpha_composite(fig_im, (m, m))
+    out = fond.convert("RGB")
+    if genre == "graphique":  # bord irrégulier d'une peau, sur page blanche
+        h, w = out.height, out.width
+        yy, xx = np.mgrid[0:h, 0:w]
+        r = _bruit(h, w, 90, 3) * 26 + _bruit(h, w, 18, 4) * 8
+        dist = np.minimum.reduce([xx, w - 1 - xx, yy, h - 1 - yy]).astype(float)
+        masque = (dist > 10 + r).astype("uint8") * 255
+        blanc = Image.new("RGB", out.size, "white")
+        out = Image.composite(out, blanc, Image.fromarray(masque, "L"))
+    out.save(png, optimize=True)
+
+
+def save(fig, name, genre=None):
+    genre = genre or GENRES.get(name, "carte")
     for ext in ("png", "pdf"):
-        fig.savefig(os.path.join(OUT, name + "." + ext), dpi=150 if ext == "png" else None,
-                    bbox_inches="tight", facecolor="white")
+        path = os.path.join(OUT, name + "." + ext)
+        if ext == "png":
+            fig.savefig(path, dpi=150, bbox_inches="tight", transparent=True)
+            _habiller(path, genre)
+        else:
+            fig.savefig(path, bbox_inches="tight", facecolor=PAPER)
     plt.close(fig)
-    print("OK", name)
+    print("OK", name, "(%s)" % genre)
+
+
+_TERRES = {}
+
+
+def _terres():
+    if not _TERRES:
+        from shapely.ops import unary_union
+        pays = geoms(os.path.join(GEO, "ne_50m_admin_0_countries.geojson"))
+        win = box(-25, 30, 45, 72)
+        parts = []
+        for g in pays.values():
+            try:
+                c = g.buffer(0).intersection(win)
+            except Exception:
+                continue
+            if not c.is_empty:
+                parts.append(c)
+        _TERRES["europe"] = unary_union(parts)
+    return _TERRES["europe"]
+
+
+def lignes_d_eau(ax, xlim, ylim, n=4, pas=0.09, couleur=BLUE):
+    """Les lignes d'eau parallèles aux côtes, comme sur les cartes gravées du XVIIIe siècle."""
+    terre = _terres().intersection(box(xlim[0] - 1, ylim[0] - 1, xlim[1] + 1, ylim[1] + 1))
+    for k in range(1, n + 1):
+        anneau = terre.buffer(pas * k, resolution=4).boundary.difference(terre.buffer(pas * (k - 0.5)))
+        lignes = getattr(anneau, "geoms", [anneau])
+        for li in lignes:
+            if li.is_empty or li.length < 0.05:
+                continue
+            xs, ys = li.xy
+            ax.plot(xs, ys, color=couleur, lw=0.55 - 0.08 * k, alpha=0.75 - 0.12 * k, zorder=0.5)
+
+
+def rose_des_vents(ax, x, y, r=0.42):
+    from matplotlib.patches import Polygon as P
+    ax.add_patch(Circle((x, y), r, facecolor="none", edgecolor=INK, lw=0.7, zorder=5))
+    ax.add_patch(Circle((x, y), r * 0.82, facecolor="none", edgecolor=INK, lw=0.35, zorder=5))
+    for ang, lon_ in ((90, 1.45), (270, 1.0), (0, 1.0), (180, 1.0)):
+        a = math.radians(ang)
+        tip = (x + math.cos(a) * r * lon_, y + math.sin(a) * r * lon_ / math.cos(math.radians(46.5)) * math.cos(math.radians(46.5)))
+        b1 = (x + math.cos(a + 1.57) * r * 0.16, y + math.sin(a + 1.57) * r * 0.16)
+        b2 = (x + math.cos(a - 1.57) * r * 0.16, y + math.sin(a - 1.57) * r * 0.16)
+        ax.add_patch(P([b1, tip, (x, y)], closed=True, facecolor=INK, edgecolor=INK, lw=0.4, zorder=6))
+        ax.add_patch(P([b2, tip, (x, y)], closed=True, facecolor=PAPER, edgecolor=INK, lw=0.4, zorder=6))
+    ax.text(x, y + r * 1.75, "N", ha="center", va="center", fontsize=10, color=INK, zorder=6)
 
 
 def geoms(path, keyname=None):
@@ -85,10 +234,13 @@ def draw_geom(ax, geom, **kw):
             ax.add_patch(MplPolygon(list(ring.coords), closed=True, facecolor="white", edgecolor="none"))
 
 
-def france_axes(ax):
+def france_axes(ax, rose=True):
     ax.set_xlim(-5.4, 9.8); ax.set_ylim(41.2, 51.4)
     ax.set_aspect(1 / math.cos(math.radians(46.5)))
     ax.axis("off")
+    lignes_d_eau(ax, (-5.4, 9.8), (41.2, 51.4))
+    if rose:
+        rose_des_vents(ax, 9.05, 50.3)
 
 
 # ---- présence par département (schéma indicatif, à vérifier sur les cartes IGN / fiches MFR)
@@ -111,19 +263,19 @@ def fig_carte_deux_chenes():
         ped = code not in PEDONCULE_ABSENT
         ses = code not in SESSILE_ABSENT
         if ped and ses:
-            draw_geom(ax, g, facecolor=GREEN, edgecolor="white", linewidth=0.4, alpha=0.85)
+            draw_geom(ax, g, facecolor=GREEN, edgecolor=PAPER, linewidth=0.4, alpha=0.6)
         elif ped:
-            draw_geom(ax, g, facecolor=GREEN_L, edgecolor="white", linewidth=0.4)
+            draw_geom(ax, g, facecolor=GREEN_L, edgecolor=PAPER, linewidth=0.4)
         elif ses:
-            draw_geom(ax, g, facecolor=GREEN, edgecolor="white", linewidth=0.4, alpha=0.5)
+            draw_geom(ax, g, facecolor=GREEN, edgecolor=PAPER, linewidth=0.4, alpha=0.5)
         else:
-            draw_geom(ax, g, facecolor="#F1F1EC", edgecolor="white", linewidth=0.4)
-    ax.plot([LIEU[0]], [LIEU[1]], marker="o", ms=7, color=RED, mec="white", mew=1.2)
+            draw_geom(ax, g, facecolor=PAPER_D, edgecolor=PAPER, linewidth=0.4)
+    ax.plot([LIEU[0]], [LIEU[1]], marker="o", ms=7, color=RED, mec=PAPER, mew=1.2)
     ax.text(LIEU[0], LIEU[1] - 0.3, "Pange (Moselle), l'individu suivi", fontsize=8.5, color=RED, ha="center", va="top",
-            bbox=dict(boxstyle="round,pad=0.2", facecolor="white", edgecolor="none", alpha=0.9))
+            bbox=dict(boxstyle="round,pad=0.2", facecolor=PAPER, edgecolor="none", alpha=0.9))
     ax.add_patch(plt.Rectangle((-5.1, 42.0), 0.45, 0.32, facecolor=GREEN_L)); ax.text(-4.5, 42.16, "pédonculé seul", fontsize=9, va="center")
     ax.add_patch(plt.Rectangle((-5.1, 41.55), 0.45, 0.32, facecolor=GREEN, alpha=0.85)); ax.text(-4.5, 41.71, "pédonculé et sessile", fontsize=9, va="center")
-    ax.add_patch(plt.Rectangle((-1.9, 42.0), 0.45, 0.32, facecolor="#F1F1EC", edgecolor=GREY_L)); ax.text(-1.3, 42.16, "ni l'un ni l'autre (ou rares)", fontsize=9, va="center")
+    ax.add_patch(plt.Rectangle((-1.9, 42.0), 0.45, 0.32, facecolor=PAPER_D, edgecolor=GREY_L)); ax.text(-1.3, 42.16, "ni l'un ni l'autre (ou rares)", fontsize=9, va="center")
     ax.text(-5.3, 51.25, "Schéma indicatif par département, d'après les cartes de l'inventaire forestier — à vérifier avant maquette finale. " + FOND, **NOTE)
     save(fig, "p06-07-carte-deux-chenes")
 
@@ -181,13 +333,15 @@ def fig_europe():
         if c.is_empty:
             continue
         land = c if land is None else land.union(c)
+    lignes_d_eau(ax, (-12, 36), (34, 66), n=4, pas=0.22)
+    rose_des_vents(ax, 33.0, 37.2, r=1.1)
     # steppe froide : toute la terre émergée en ocre très pâle
-    draw_geom(ax, land, facecolor="#F3EAD6", edgecolor="#B8AD93", linewidth=0.5)
+    draw_geom(ax, land, facecolor=PAPER_D, edgecolor=INK, linewidth=0.5)
     # calotte glaciaire du dernier maximum (tracé schématique)
     ice = Polygon([(-12, 51.5), (-5.5, 51.3), (0.5, 52.8), (8, 53.4), (13, 52.4), (20, 51.8), (28, 52.5), (36, 56), (36, 66), (-12, 66)])
     draw_geom(ax, ice.intersection(box(-12, 34, 36, 66)), facecolor=ICE, edgecolor=BLUE, linewidth=0.9, alpha=0.95)
     ax.text(10, 60, "glace", fontsize=11, color=BLUE, ha="center", style="italic")
-    ax.text(2, 46.2, "steppe froide", fontsize=10, color="#8A7A55", ha="center", style="italic")
+    ax.text(2, 46.2, "steppe froide", fontsize=10, color=GREY, ha="center", style="italic")
     # refuges
     for (x, y, lab, dx, ha) in [(-3.5, 37.3, "refuge ibérique", 2.2, "left"), (16.2, 39.6, "refuge italien", -2.2, "right"),
                                 (21.5, 39.8, "refuge balkanique", 2.2, "left")]:
@@ -200,7 +354,7 @@ def fig_europe():
         ax.add_patch(a)
         if txt:
             ax.text(tpos[0], tpos[1], txt, fontsize=8, color=GREEN, ha="center",
-                    bbox=dict(boxstyle="round,pad=0.15", facecolor="white", edgecolor="none", alpha=0.8))
+                    bbox=dict(boxstyle="round,pad=0.15", facecolor=PAPER, edgecolor="none", alpha=0.8))
     arrow((-3.2, 39), (-1, 46), 0.25, "il y a 13 000 à 11 000 ans", (-6.5, 43.2))
     arrow((16, 41.2), (12, 47), -0.2)
     arrow((21.5, 41.4), (22, 47.5), 0.1)
@@ -221,11 +375,11 @@ def fig_france_trois_chenes():
              ("Chêne sessile", lambda c: c not in SESSILE_ABSENT, GREEN),
              ("Chêne pubescent", lambda c: c in PUBESCENT_PRESENT, OCHRE_L)]
     for ax, (titre, test, col) in zip(axes, specs):
-        france_axes(ax)
+        france_axes(ax, rose=(titre == "Chêne pubescent"))
         for code, g in deps.items():
             if code.startswith("97"):
                 continue
-            draw_geom(ax, g, facecolor=col if test(code) else "#F4F4F0", edgecolor="white", linewidth=0.35,
+            draw_geom(ax, g, facecolor=col if test(code) else PAPER_D, edgecolor=PAPER, linewidth=0.35,
                       alpha=0.9 if test(code) else 1)
         ax.set_title(titre, fontsize=12, color=DARK, pad=4)
     # flèches du déplacement attendu (pubescent vers le nord ; pédonculé qui recule au sud-ouest)
@@ -236,16 +390,16 @@ def fig_france_trois_chenes():
     forets = {f["nom"]: f for f in donnees("ign-geocodage.json")["forets_page_47"]}
     for nom in ("Verdun", "Tronçais"):
         f = forets[nom]
-        ax.plot([f["lon"]], [f["lat"]], marker="o", ms=6, color=GREEN, mec="white", mew=1)
+        ax.plot([f["lon"]], [f["lat"]], marker="o", ms=6, color=GREEN, mec=PAPER, mew=1)
         ax.text(f["lon"] + 0.25, f["lat"], nom, fontsize=8.5, color=GREEN, va="center")
     ax.text(-5.2, 41.5, "points : essais de migration assistée (ONF)", fontsize=8.5, color=GREEN)
     # panneau du sessile : les trois forêts où l'INRAE a lu l'évolution des chênes depuis 1680 (Saleh et al. 2022)
     ax = axes[1]
     for nom, dx, dy in (("Tronçais", 0.3, 0), ("Bercé", -0.3, -0.3), ("Réno-Valdieu", 0.3, 0.1)):
         f = forets[nom]
-        ax.plot([f["lon"]], [f["lat"]], marker="s", ms=6.5, color=OCHRE, mec="white", mew=1)
+        ax.plot([f["lon"]], [f["lat"]], marker="s", ms=6.5, color=OCHRE, mec=PAPER, mew=1)
         ax.text(f["lon"] + dx, f["lat"] + dy, nom, fontsize=8.5, color=OCHRE, va="center", ha="left" if dx > 0 else "right",
-                bbox=dict(boxstyle="round,pad=0.15", facecolor="white", edgecolor="none", alpha=0.85))
+                bbox=dict(boxstyle="round,pad=0.15", facecolor=PAPER, edgecolor="none", alpha=0.85))
     ax.text(-5.2, 41.5, "carrés : les trois forêts où l'on a lu\nl'évolution du sessile depuis 1680 (INRAE)", fontsize=8.5, color=OCHRE, va="bottom")
     ax = axes[0]
     ax.add_patch(FancyArrowPatch((0.5, 44.0), (-0.5, 46.5), arrowstyle="-|>,head_length=7,head_width=3.5", color=RED, lw=1.6))
@@ -262,20 +416,20 @@ def fig_toponymes():
     for code, g in regs.items():
         if code in ("01", "02", "03", "04", "06"):
             continue
-        draw_geom(ax, g, facecolor="#F6F6F2", edgecolor="#C9CCC3", linewidth=0.5)
+        draw_geom(ax, g, facecolor=PAPER_D, edgecolor=GREY, linewidth=0.5)
     # positions relevées par le géocodeur IGN (tomes/01-le-chene/donnees/ign-geocodage.json)
     villes = [(v["nom"], v["lon"], v["lat"], v["racine"]) for v in donnees("ign-geocodage.json")["toponymes_page_50"]]
-    col = {"cassanos": GREEN, "robur": "#6B4A1E", "garric": OCHRE}
+    col = {"cassanos": GREEN, "robur": "#6b4a1e", "garric": OCHRE}
     decal = {("Rouvray", "robur"): (-0.14, -0.3), ("Rouvres-en-Plaine", "robur"): (0.14, 0.14), ("Chenay", "cassanos"): (0.14, 0.12),
              ("Chassagne-Montrachet", "cassanos"): (-0.14, -0.3), ("Rouvres", "robur"): (-0.14, 0.05), ("Garrigues", "garric"): (0.14, -0.22),
              ("Saint-Étienne-du-Rouvray", "robur"): (-0.14, 0.05)}
     for nom, x, y, r in villes:
-        ax.plot([x], [y], marker="o", ms=6.5, color=col[r], mec="white", mew=0.8)
+        ax.plot([x], [y], marker="o", ms=6.5, color=col[r], mec=PAPER, mew=0.8)
         dx, dy = decal.get((nom, r), (0.14, 0.05))
         ax.text(x + dx, y + dy, nom, fontsize=7.8, color=col[r], ha="right" if dx < 0 else "left")
     ax.text(3.5, 43.97, "la garrigue", fontsize=8.5, color=OCHRE, style="italic", ha="center")
     for i, (r, lab) in enumerate([("cassanos", "cassanos, le gaulois → chêne, chesne, casse"), ("robur", "robur, le latin → rouvre"), ("garric", "garric, le mot du Midi → garrigue")]):
-        ax.plot([-5.0], [42.3 - 0.42 * i], marker="o", ms=7, color=col[r], mec="white")
+        ax.plot([-5.0], [42.3 - 0.42 * i], marker="o", ms=7, color=col[r], mec=PAPER)
         ax.text(-4.7, 42.3 - 0.42 * i, lab, fontsize=9, va="center", color=col[r])
     ax.text(6.0, 48.7, "[noms lorrains : à fournir]", fontsize=8.5, color=RED)
     ax.text(-5.3, 51.25, "Quelques exemples parmi des centaines (Dauzat & Rostaing ; Nègre) — carte d'illustration, à compléter avec les noms de la région.\n"
@@ -312,7 +466,7 @@ def fig_graphique_ign():
     periods = ["2005-2013", "2013-2021", "2015-2024"]
     vals = [7.4, 13.1, None]
     ax.bar([0, 1], vals[:2], width=0.58, color=GREEN, edgecolor="none")
-    ax.bar([2], [7.4 * 2.25], width=0.58, color="white", edgecolor=GREEN, hatch="////", linewidth=1.2)
+    ax.bar([2], [7.4 * 2.25], width=0.58, color=PAPER, edgecolor=GREEN, hatch="////", linewidth=1.2)
     for i, v in enumerate(vals[:2]):
         ax.text(i, v + 0.35, "%s millions de m³ par an" % str(v).replace(".", ","), ha="center", fontsize=9.5, color=DARK)
     ax.text(2, 7.4 * 2.25 + 0.35, "+ 125 % en dix ans\n(IGN, octobre 2025 ; hauteur indicative)", ha="center", fontsize=9, color=GREEN)
@@ -348,7 +502,7 @@ def fig_petits_bois():
                surface_km2=sum(recs[c]["surface_km2"] for c in pc), complet=True, cartographie=True)
     fus["densite_100km2"] = fus["feuillus"] / fus["surface_km2"] * 100
     bornes = [0, 100, 140, 180, 230, 10_000]
-    palette = ["#EEF2EA", "#C9D8C2", "#9DB894", "#5F8A5F", GREEN]
+    palette = ["#efe3c6", "#d6d4ad", "#b2bb8b", "#7f9466", GREEN]
     labels = ["moins de 100", "100 à 140", "140 à 180", "180 à 230", "plus de 230"]
 
     def classe(d):
@@ -365,12 +519,12 @@ def fig_petits_bois():
             continue
         r = fus if code in pc else recs[code]
         if not r.get("cartographie"):
-            draw_geom(ax, g, facecolor="white", edgecolor=GREY, linewidth=0.5, hatch="////")
+            draw_geom(ax, g, facecolor=PAPER, edgecolor=GREY, linewidth=0.5, hatch="////")
             continue
         k = classe(r["densite_100km2"])
         if code not in pc or code == "75":
             effectifs[k] += 1
-        draw_geom(ax, g, facecolor=palette[k], edgecolor="white", linewidth=0.45)
+        draw_geom(ax, g, facecolor=palette[k], edgecolor=PAPER, linewidth=0.45)
         if not r.get("complet"):
             draw_geom(ax, g, facecolor="none", edgecolor=GREY, linewidth=0.5, hatch="\\\\\\\\\\\\", alpha=0.6)
     # légende, à l'est (hors de l'hexagone, au-dessus de la Corse)
@@ -382,7 +536,7 @@ def fig_petits_bois():
     ax.text(x0, y0 + 0.55, "bois et forêts fermés de feuillus\npour 100 km²", fontsize=9, color=DARK, va="bottom")
     ax.add_patch(plt.Rectangle((x0, y0 - 0.38 * 5 - 0.1), 0.5, 0.3, facecolor="none", edgecolor=GREY, linewidth=0.5, hatch="\\\\\\\\\\\\"))
     ax.text(x0 + 0.65, y0 - 0.38 * 5 + 0.05, "compte incomplet (Finistère, Var)", fontsize=8, va="center", color=GREY)
-    ax.add_patch(plt.Rectangle((x0, y0 - 0.38 * 6 - 0.1), 0.5, 0.3, facecolor="white", edgecolor=GREY, linewidth=0.5, hatch="////"))
+    ax.add_patch(plt.Rectangle((x0, y0 - 0.38 * 6 - 0.1), 0.5, 0.3, facecolor=PAPER, edgecolor=GREY, linewidth=0.5, hatch="////"))
     ax.text(x0 + 0.65, y0 - 0.38 * 6 + 0.05, "non calculé (Corse-du-Sud)", fontsize=8, va="center", color=GREY)
     # le lieu
     ax.plot([LIEU[0]], [LIEU[1]], marker="o", ms=8, mfc="none", mec=RED, mew=1.8)
@@ -397,7 +551,7 @@ def fig_petits_bois():
 # ---- pages de fin (livraison 4)
 
 def _case(ax, x, y, s=0.32):
-    ax.add_patch(plt.Rectangle((x, y - s / 2), s, s, facecolor="white", edgecolor=DARK, linewidth=0.9))
+    ax.add_patch(plt.Rectangle((x, y - s / 2), s, s, facecolor=PAPER, edgecolor=DARK, linewidth=0.9))
 
 
 def _ligne(ax, x0, x1, y):
@@ -408,17 +562,17 @@ def fig_fiche_mon_chene():
     """La fiche d'observation de la page 54, au gabarit de la collection : cases à cocher, lignes de mesure, cadre à croquis."""
     fig, ax = plt.subplots(figsize=(7.4, 10.9))
     ax.set_xlim(0, 100); ax.set_ylim(0, 147); ax.axis("off")
-    ax.add_patch(plt.Rectangle((1, 1), 98, 145, facecolor="white", edgecolor=GREEN, linewidth=1.6))
-    ax.add_patch(plt.Rectangle((1, 136), 98, 10, facecolor=GREEN, edgecolor="none"))
-    ax.text(4, 141, "MON CHÊNE", fontsize=20, color="white", fontweight="bold", va="center")
-    ax.text(96, 141, "fiche d'observation · Le Geai, tome 1 · page 54", fontsize=8.5, color="white", va="center", ha="right", style="italic")
+    ax.add_patch(plt.Rectangle((1, 1), 98, 145, facecolor="none", edgecolor=INK, linewidth=1.2))
+    ax.plot([1, 99], [136, 136], color=INK, lw=0.8); ax.plot([1, 99], [135.2, 135.2], color=INK, lw=0.4)
+    ax.text(4, 141, "Mon chêne", fontsize=22, color=INK, fontweight="bold", va="center")
+    ax.text(96, 141, "fiche d'observation · Le Geai, tome 1 · page 54", fontsize=7, color=GREY, va="center", ha="right", style="italic")
     y = 131
     def titre(txt):
         nonlocal y
-        ax.text(4, y, txt, fontsize=11, color=GREEN, fontweight="bold", va="center"); y -= 5
+        ax.text(4, y, txt, fontsize=10, color=GREEN, fontweight="bold", va="center"); y -= 5
     def champ(label, x0=4, x1=96):
         nonlocal y
-        ax.text(x0, y, label, fontsize=9, color=DARK, va="center")
+        ax.text(x0, y, label, fontsize=7.4, color=DARK, va="center")
         _ligne(ax, x0 + len(label) * 1.05 + 1.5, x1, y - 1.2); y -= 5
     def cases(items, cols=2, x0=4, w=46):
         nonlocal y
@@ -427,10 +581,10 @@ def fig_fiche_mon_chene():
             if i and i % cols == 0:
                 y -= 4.6
             _case(ax, cx, y, 2.6)
-            ax.text(cx + 3.8, y, it, fontsize=9, color=DARK, va="center")
+            ax.text(cx + 3.8, y, it, fontsize=7.4, color=DARK, va="center")
         y -= 5.5
     titre("Où et quand")
-    champ("Lieu (commune, lieu-dit, repère) :"); champ("Date :", 4, 48); ax.text(52, y + 5, "Météo :", fontsize=9, color=DARK, va="center"); _ligne(ax, 60, 96, y + 3.8)
+    champ("Lieu (commune, lieu-dit, repère) :"); champ("Date :", 4, 48); ax.text(52, y + 5, "Météo :", fontsize=7.4, color=DARK, va="center"); _ligne(ax, 60, 96, y + 3.8)
     titre("Qui est-il ? — les quatre gestes (pages 4-5)")
     cases(["pétiole court comme un ongle (pédonculé)", "pétiole long comme une allumette (sessile)",
            "gland au bout d'une queue (pédonculé)", "gland assis sur le rameau (sessile)",
@@ -440,10 +594,10 @@ def fig_fiche_mon_chene():
     titre("Comment vit-il ? (page 44)")
     cases(["seul (haie, pré, parc, rue)", "accompagné (forêt mélangée)", "en peuplement pur (futaie)"], cols=3, w=31)
     titre("Ses mesures")
-    champ("Hauteur, méthode du bâton (pas d'un mètre) :", 4, 70); ax.text(71, y + 5, "m", fontsize=9, color=DARK, va="center")
-    champ("Tour du tronc à 1,30 m du sol :", 4, 60); ax.text(61, y + 5, "cm", fontsize=9, color=DARK, va="center")
-    ax.text(4, y, "Âge, à peu près : tour ÷ 2,5 s'il a poussé seul · tour ÷ 1,5 en forêt  →", fontsize=9, color=DARK, va="center")
-    _ligne(ax, 78, 92, y - 1.2); ax.text(93, y, "ans", fontsize=9, color=DARK, va="center"); y -= 6
+    champ("Hauteur, méthode du bâton (pas d'un mètre) :", 4, 70); ax.text(71, y + 5, "m", fontsize=7.4, color=DARK, va="center")
+    champ("Tour du tronc à 1,30 m du sol :", 4, 60); ax.text(61, y + 5, "cm", fontsize=7.4, color=DARK, va="center")
+    ax.text(4, y, "Âge, à peu près : tour ÷ 2,5 s'il a poussé seul · tour ÷ 1,5 en forêt  →", fontsize=7.4, color=DARK, va="center")
+    _ligne(ax, 78, 92, y - 1.2); ax.text(93, y, "ans", fontsize=7.4, color=DARK, va="center"); y -= 6
     titre("Qui habite là ?")
     cases(["galles sur les feuilles", "chenilles, feuilles trouées", "lichens sur l'écorce",
            "champignons au pied", "une cavité", "du bois mort dans la cime",
@@ -453,8 +607,8 @@ def fig_fiche_mon_chene():
     cases(["bourgeons fermés", "feuilles qui sortent", "feuilles d'été", "glands", "feuilles brunes", "branches nues, feuilles accrochées"], cols=3, w=31)
     # cadre à croquis
     hc = y - 6
-    ax.add_patch(plt.Rectangle((4, 7), 92, hc, facecolor="#FBFBF8", edgecolor=GREY, linewidth=0.8))
-    ax.text(6, 7 + hc - 2.5, "Croquis : la silhouette, une feuille, un gland — et ce que vous ne savez pas nommer.", fontsize=8.5, color=GREY, style="italic", va="center")
+    ax.add_patch(plt.Rectangle((4, 7), 92, hc, facecolor=PAPER, edgecolor=GREY, linewidth=0.8))
+    ax.text(6, 7 + hc - 2.5, "Croquis : la silhouette, une feuille, un gland — et ce que vous ne savez pas nommer.", fontsize=7, color=GREY, style="italic", va="center")
     ax.text(50, 3.5, "Photocopiez-moi.", fontsize=10, color=GREEN, ha="center", va="center", style="italic")
     save(fig, "p54-fiche-mon-chene")
 
@@ -467,7 +621,7 @@ def fig_grille_enigme():
     for i in range(12):
         cx = 7 + i * 10
         # corps du gland
-        ax.add_patch(Ellipse((cx, 13), 7.2, 11, facecolor="white", edgecolor=DARK, linewidth=1.3))
+        ax.add_patch(Ellipse((cx, 13), 7.2, 11, facecolor=PAPER, edgecolor=DARK, linewidth=1.3))
         ax.plot([cx], [7.4], marker="v", ms=4, color=DARK)
         # cupule : demi-ellipse écailleuse
         ax.add_patch(Wedge((cx, 16.5), 4.2, 0, 180, facecolor=OCHRE_L, edgecolor=DARK, linewidth=1.2))
@@ -490,15 +644,15 @@ def fig_chenes_a_visiter():
     for code, g in deps.items():
         if code.startswith("97"):
             continue
-        draw_geom(ax, g, facecolor="#F6F6F2", edgecolor="#D3D6CE", linewidth=0.45)
+        draw_geom(ax, g, facecolor=PAPER_D, edgecolor=GREY, linewidth=0.45)
     decal = {1: (0.3, 0.3), 2: (0.3, -0.1), 3: (0.3, 0.2), 4: (-0.3, -0.05), 5: (0.3, -0.3), 6: (0.3, 0.3)}
     for c in pts:
         x, y = c["lon"], c["lat"]
-        ax.plot([x], [y], marker="o", ms=11, color=GREEN, mec="white", mew=1.4)
-        ax.text(x, y, str(c["n"]), ha="center", va="center", fontsize=7.5, color="white", fontweight="bold")
+        ax.plot([x], [y], marker="o", ms=11, color=GREEN, mec=PAPER, mew=1.4)
+        ax.text(x, y, str(c["n"]), ha="center", va="center", fontsize=7.5, color=PAPER, fontweight="bold")
         dx, dy = decal[c["n"]]
         ax.text(x + dx, y + dy, c["nom"], fontsize=9, color=GREEN, va="center", ha="left" if dx > 0 else "right",
-                bbox=dict(boxstyle="round,pad=0.15", facecolor="white", edgecolor="none", alpha=0.85))
+                bbox=dict(boxstyle="round,pad=0.15", facecolor=PAPER, edgecolor="none", alpha=0.85))
     ax.plot([LIEU[0]], [LIEU[1]], marker="o", ms=9, mfc="none", mec=RED, mew=1.8)
     ax.text(LIEU[0] + 0.35, LIEU[1], "Pange", fontsize=8.5, color=RED, va="center")
     lignes = ["1  Allouville-Bellefosse (76) — le chêne aux deux chapelles",
@@ -519,20 +673,19 @@ def fig_collection_dos():
              "Le Hêtre", "Le Frêne", "Le Châtaignier", "Le Chêne vert", "Le Pin maritime",
              "Le Fusain", "Le Houx", "Le Cornouiller sanguin", "Le Noisetier", "Le Buis", "Le Prunellier", "L'Aubépine",
              "Le Genêt à balais", "Le Troène", "La Bourdaine", "L'Églantier", "Le Sureau", "La Ronce & le Lierre"]
-    mois = ["oct.", "nov.", "déc.", "janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept."] * 2 + ["oct."]
+    mois = [""] * 25  # pas de date de sortie : chaque tome paraît quand il est prêt
     fig, ax = plt.subplots(figsize=(12.6, 4.6))
     ax.set_xlim(0, 25 * 1.3 + 0.6); ax.set_ylim(0, 10.6); ax.axis("off")
     ax.plot([0, 25 * 1.3 + 0.6], [0.5, 0.5], color=OCHRE, lw=3)  # l'étagère
-    teintes = ["#DADFD6", "#E2E4DC", "#D4DAD0", "#E7E6DE"]
+    teintes = ["#e3d3ab", "#dccb9f", "#e8dab6", "#d8c59a"]
     for i, (t, m) in enumerate(zip(tomes, mois)):
         x = 0.3 + i * 1.3
         y0 = 0.5 + (0.45 if i == 0 else 0)
         col = GREEN if i == 0 else (OCHRE_L if i == 24 else teintes[i % 4])
-        txt = "white" if i == 0 else DARK
+        txt = PAPER if i == 0 else DARK
         ax.add_patch(plt.Rectangle((x, y0), 1.1, 8.6, facecolor=col, edgecolor=GREY if i else GREEN, linewidth=0.7))
         ax.text(x + 0.55, y0 + 8.1, "HS" if i == 24 else str(i + 1), ha="center", va="center", fontsize=9, color=txt, fontweight="bold")
         ax.text(x + 0.55, y0 + 4.3, t, ha="center", va="center", fontsize=8.6, color=txt, rotation=90)
-        ax.text(x + 0.55, y0 + 0.55, m, ha="center", va="center", fontsize=6.8, color=txt)
         if i in (0, 12):
             ax.text(x, 9.9 + (0.45 if i == 0 else 0), "série 1 — les arbres" if i == 0 else "série 2 — les arbustes", fontsize=9, color=GREEN if i == 0 else GREY, va="bottom")
     ax.text(0.3 + 24 * 1.3, 9.9, "hors-série", fontsize=9, color=OCHRE, va="bottom")
@@ -540,16 +693,29 @@ def fig_collection_dos():
     save(fig, "p64-les-25-dos")
 
 
+GENRES.update({"p36-echelle-des-vies": "graphique", "p51-chromosomes": "graphique", "p52-graphique-ign": "graphique",
+               "p64-les-25-dos": "graphique", "p54-fiche-mon-chene": "tableau", "p57-grille-douze-glands": "tableau"})
+TRAIT_MAIN = {"path.sketch": (0.9, 70, 1.6)}           # le trait tremble un peu, comme tiré à la main
+PLUME_RC = {"font.family": [PLUME, ANCIEN, "DejaVu Serif"]}
+
+
 if __name__ == "__main__":
-    fig_carte_deux_chenes()
-    fig_echelle_des_vies()
-    fig_europe()
-    fig_france_trois_chenes()
-    fig_toponymes()
-    fig_chromosomes()
-    fig_graphique_ign()
-    fig_petits_bois()
-    fig_fiche_mon_chene()
-    fig_grille_enigme()
-    fig_chenes_a_visiter()
-    fig_collection_dos()
+    import sys
+    seul = set(sys.argv[1:])
+    def faire(f, rc=None):
+        if seul and f.__name__ not in seul:
+            return
+        with plt.rc_context(rc or {}):
+            f()
+    faire(fig_carte_deux_chenes)
+    faire(fig_echelle_des_vies, TRAIT_MAIN)
+    faire(fig_europe)
+    faire(fig_france_trois_chenes)
+    faire(fig_toponymes)
+    faire(fig_chromosomes, TRAIT_MAIN)
+    faire(fig_graphique_ign, TRAIT_MAIN)
+    faire(fig_petits_bois)
+    faire(fig_fiche_mon_chene, PLUME_RC)
+    faire(fig_grille_enigme, PLUME_RC)
+    faire(fig_chenes_a_visiter)
+    faire(fig_collection_dos, TRAIT_MAIN)
