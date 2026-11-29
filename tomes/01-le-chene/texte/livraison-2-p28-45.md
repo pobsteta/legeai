@@ -22,6 +22,8 @@ Tout le pari du chêne tient dans ce paquet : donner à l'embryon assez de rése
 
 **[Bulle]** « Deux à huit grammes. Je les pèse au bec, je sais de quoi je parle. »
 
+**[Bulle]** « Quelques grammes de réserve et un embryon grand comme un grain de riz. On me demande encore pourquoi je les choisis lourds ? »
+
 **(1)** Dimensions et poids des glands : *Flore forestière française*, t. 1. Composition — amidon autour de la moitié du poids sec, protéines et lipides de quelques pour cent chacun chez les chênes blancs, tanins variables selon l'espèce et la maturité : Vinha A.F., Barreira J.C.M., Costa A.S.G., Oliveira M.B.P.P., 2016, *A new age for Quercus spp. fruits: review on nutritional and phytochemical composition and related biological activities of acorns*, Comprehensive Reviews in Food Science and Food Safety 15 : 947-981 ; Suszka B., Muller C., Bonnet-Masimbert M., 1994, *Graines des feuillus forestiers : de la récolte au semis*, INRA Éditions.
 
 ---
@@ -147,6 +149,8 @@ Un adulte, pour un chêne, c'est un arbre qui fructifie, qui tient sa place dans
 
 **[Bulle]** « Un chêne de cent ans, c'est un jeune adulte. Moi, à dix ans, je suis un ancêtre. »
 
+**[Bulle]** « Vingt-cinq mètres. J'y monte en trois coups d'aile. Lui a mis un siècle. »
+
 **(1)** Dimensions des chênes adultes : *Flore forestière française*, t. 1 ; Ducousso & Bordács, EUFORGEN (30-40 m).
 **(2)** Forêt de Tronçais : réformation et mise en réserve pour la marine sous Colbert (1670), futaie dite « Colbert », chênes de 200 à 300 ans destinés aujourd'hui à la tonnellerie — ordonnance de Colbert sur le fait des eaux et forêts (août 1669) et réformation de la forêt de Tronçais (1670) pour la marine ; ONF, forêt domaniale de Tronçais, Forêt d'Exception® (2018) ; Corvol A., 1987, *L'Homme aux bois. Histoire des relations de l'homme et de la forêt, XVIIe-XXe siècle*, Fayard.
 
@@ -184,6 +188,8 @@ Ce que la frise ne dit pas : la vie d'un chêne ne s'arrête pas à sa mort. Un 
 **[Légende]** « L'échelle des vies », gabarit de la collection : en abscisse, les années, de un à mille ; chaque espèce est une barre, de sa première graine à sa fin de vie courante, avec un trait pointillé jusqu'au record. Le chêne en couleur du tome ; les autres en gris, colorées au fil des parutions.
 
 **[Bulle]** « Je vis dix-huit ans au mieux. Lui en a pour cinq cents. Je plante pour quelqu'un d'autre. »
+
+**[Bulle]** « Je ne suis pas sur la frise. Trop court, paraît-il. »
 
 **(1)** Longévités et âges de première fructification : *Flore forestière française*, t. 1 et 2 ; valeurs indicatives de l'annexe A du chemin de fer, à confirmer avant maquette ; longévité du geai : jusqu'à 18 ans (oiseaux.net, fiche *Garrulus glandarius*).
 

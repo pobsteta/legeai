@@ -34,7 +34,7 @@ def construire(renvois=None):
     src = tmp / f"tome-{SUFFIXE}.md"
     src.write_text("\n\n".join(parties), encoding="utf-8")
     out = tmp / f"tome-{SUFFIXE}.pdf"
-    page = 2 if A.double else 1  # page 1 : titre
+    page = 1  # en mode double, la page 1 (blanche ou épigraphe) est produite par build_pdf
     nf = tmp / "notes-vides.json"; nf.write_text("[]", encoding="utf-8")
     cmd = [sys.executable, str(RACINE / "outils/build_pdf.py"), str(src), str(out), "--illustre", "--kdp",
            "--format", FMT, "--sans-couverture", "--premiere-page", str(page), "--notes-fin", str(nf)]
@@ -61,12 +61,6 @@ for _ in range(3):
         break
 print("renvois stables" if stable else "renvois NON stabilisés")
 total = page - 1
-blanche = None
-if A.double:  # page de titre provisoire, blanche, en page 1
-    from reportlab.pdfgen import canvas
-    blanche = tmp / "blanche.pdf"; r = PdfReader(str(fichiers[0])).pages[0].mediabox
-    c = canvas.Canvas(str(blanche), pagesize=(float(r.width), float(r.height))); c.showPage(); c.save()
-    fichiers.insert(0, blanche)
 
 w = PdfWriter()
 for f in fichiers:

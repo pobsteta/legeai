@@ -163,6 +163,8 @@ Un arbre que l'on étudie depuis Pline n'a pas fini de surprendre. Cinq découve
 
 **[Bulle]** « Mille ans sans médecin. Et moi qui me plains d'un hiver. »
 
+**[Bulle]** « Ils ont lu son génome. Le mien, personne ne l'a demandé. »
+
 **Statuts** : *démontré* — publié et confirmé ; *à l'étude* — publié, travaux en cours ; *en essai* — projet en cours sur le terrain ou en usine. Rien ici n'est un conseil de santé.
 
 **(1)** Plomion C. et al., 2018, *Oak genome reveals facets of long lifespan*, Nature Plants 4 : 440-452.

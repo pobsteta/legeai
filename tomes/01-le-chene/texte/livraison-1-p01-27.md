@@ -8,6 +8,8 @@
 
 ## Page 1 — Titre
 
+**[Épigraphe]** « Celui de qui la tête au ciel était voisine, / Et dont les pieds touchaient à l'empire des morts. » — Jean de La Fontaine, *Le Chêne et le Roseau*, Fables, livre I, 22 (1668)
+
 **LE CHÊNE**
 La vie secrète du roi de nos forêts
 *le reconnaître, le planter, l'observer*
@@ -35,9 +37,15 @@ Les codes QR renvoient au cri du geai, au débourrement en accéléré et aux ph
 
 **[Bulle]** « Je commente, je ne remplace pas. Si vous m'enlevez, le livre tient debout. Vexant, mais vrai. »
 
+**[Bulle]** « Lisez dans l'ordre ou dans le désordre. Moi, je range mes glands n'importe où, et ça finit en forêt. »
+
+**[Page libre — Citation]** « Maintes fois il advint qu'en été il allait s'asseoir au bois de Vincennes après sa messe, s'adossait à un chêne et nous faisait asseoir autour de lui. » — Jean de Joinville, *Vie de saint Louis*, § 59 (vers 1309), orthographe modernisée
+
 ---
 
 ## Page 3 — Ouverture par le Jacques
+
+**[Citation]** « Les grands fleuves naissent de petites sources, et les grands chênes de petits glands. » — David Everett, *The Columbian Orator* (1797), traduit de l'anglais
 
 ### Octobre, sept heures
 
@@ -69,6 +77,8 @@ Je suis un geai des chênes. Ici, en Lorraine, on met l'article devant les prén
 ## Pages 4-5 — Reconnaître les deux chênes
 
 *Revu le 9 novembre 2026 d'après les planches comparatives (fiches CNPF, formation ONF 2008 de F. Lebourgeois, planche du CDAF-Chimay, Flore forestière française).*
+
+**[Page libre — Citation]** « Le Chêne un jour dit au Roseau : / Vous avez bien sujet d'accuser la Nature ; / Un Roitelet pour vous est un pesant fardeau. » — Jean de La Fontaine, *Le Chêne et le Roseau*, Fables, livre I, 22 (1668)
 
 ### Pédonculé (page de gauche)
 
@@ -122,6 +132,8 @@ Quatre gestes d'accord : vous savez. Trois sur quatre : lisez l'encadré. Et l'h
 ---
 
 ## Pages 6-7 — Qui êtes-vous ?
+
+**[Page libre — Citation]** « Sur les collines de Phrygie, un chêne voisine avec un tilleul, dans l'enceinte d'un petit mur. » — Ovide, *Métamorphoses*, VIII, 620-621 (vers l'an 8) : Philémon et Baucis, changés en arbres côte à côte ; traduction de l'auteur
 
 ### Carte d'identité
 
@@ -216,6 +228,8 @@ Un même arbre porte les deux sortes de fleurs : il est monoïque, « une seule 
 
 **[Bulle]** « Les fleurs du chêne, personne ne les regarde. Moi non plus, je l'avoue. Je les attends en octobre. »
 
+**[Bulle]** « Six mois entre la fleur et le gland. Six mois ! Moi, je n'attends pas six minutes. »
+
 **(1)** Biologie florale des chênes : Bonnet-Masimbert M., 1984, cité dans ONF, *Rendez-vous techniques* n° 13, 2006 ; hybridation : *Flore forestière française*, t. 1.
 
 ---
@@ -253,6 +267,8 @@ Il a perdu une bataille, pas la guerre.
 Mais l'été qui vient a d'autres projets pour lui.
 
 **[Parole du Jacques]** « Au printemps, je mange des chenilles, et mes petits aussi ; les glands, c'est pour l'automne (1). Je ne suis donc pas que planteur : je suis aussi, en mai, une partie de la police du chêne. Une petite partie. Il y a dix mille bouches en face. »
+
+**[Bulle]** « Mangé en mai, vert en juillet. Je commence à le trouver têtu. »
 
 **[Légende]** La pousse de la Saint-Jean : des feuilles rouges en plein été, sur un rameau dont les premières feuilles ont été mangées.
 
@@ -337,6 +353,8 @@ Et dans les bois du domaine, pas loin — Gonvaux, la Bouclière —, les sangli
 
 **[Bulle]** « Un museau plus long que le corps. Le mien est très bien comme il est. »
 
+**[Bulle]** « Le balanin passe avant moi. Il passe toujours avant moi. »
+
 **(1)** Biologie du balanin des glands : *Flore forestière française*, t. 1 ; Espelta J.M., Bonal R., Sánchez-Humanes B., 2009, *Pre-dispersal acorn predation in mixed oak forests*, Journal of Ecology 97 : 1416-1423 (*Curculio glandium* et *C. elephas* : ponte dans le gland vert, phénologie, taille minimale du gland) ; Bonal R., Muñoz A., 2009, *Seed weevils living on the edge*, Ecological Entomology 34 : 304-309 (la larve accomplit tout son développement dans un seul gland, aux dépens des cotylédons) ; Bonal R., Muñoz A., Díaz M., 2007, *Satiation of predispersal seed predators*, Evolutionary Ecology 21 : 367-380 (la part prélevée est plus forte les années de petite récolte).
 
 ---
@@ -352,6 +370,8 @@ Dans le parc, un oiseau criard commence à faire des réserves.
 **[Légende]** Le rameau de la page 9, fin août : feuilles fatiguées, glands verts prêts à brunir.
 
 **[Bulle]** « Criard, criard… Sentinelle, on dit. »
+
+**[Bulle]** « Fin août, je compte déjà. Un, deux, trois… Je perds le fil vers quatre mille. »
 
 ---
 
@@ -435,6 +455,8 @@ En novembre, les feuilles du chêne brunissent — pas de rouge, pas d'or : un b
 
 **[Bulle]** « Il germe avant que j'aie fini de le cacher. C'est vexant, pour un planteur. »
 
+**[Bulle]** « La racine avant l'hiver, la tige au printemps. Il fait les choses à l'envers. Moi aussi : je cache avant de manger. »
+
 **(1)** Graines récalcitrantes (sans dormance, sensibles à la dessiccation) : *Flore forestière française*, t. 1 ; ONF, *Rendez-vous techniques* n° 13, 2006, sur la conservation des glands.
 **(2)** Marcescence : trois hypothèses discutées, aucune tranchée. Protection contre les dents : Svendsen C.R., 2001, *Effects of marcescent leaves on winter browsing by large herbivores in northern temperate deciduous forests*, Alces 37 : 475-482 — en février, les cerfs ont moins brouté le hêtre et le charme feuillés que défeuillés, mais le chêne autant dans les deux cas. Recyclage des éléments minéraux au printemps : Otto C., Nilsson L.M., 1981, *Why do beech and oak trees retain leaves until spring?*, Oikos 37 : 387-390 — non confirmé chez un chêne espagnol par Abadía A. et al., 1996, *Marcescence and senescence in a submediterranean oak*, Plant, Cell & Environment 19 : 685-694, qui y voient plutôt une photosynthèse prolongée en arrière-saison. La marcescence est plus fréquente sur les jeunes arbres et les branches basses.
 
@@ -451,6 +473,8 @@ L'hiver peut venir : le chêne a déjà commencé.
 **[Légende]** La friche aux ronces, fin novembre. Rien à voir. Tout est dessous.
 
 **[Bulle]** « Quatre mille. J'arrondis. »
+
+**[Bulle]** « Rien à voir, dit la légende. Moi, je sais ce qu'il y a dessous. Enfin, presque. »
 
 ---
 
@@ -488,6 +512,8 @@ Rien de tout cela ne dérange le chêne. L'écorce est morte en surface ; ce qui
 **[Légende]** Trente centimètres d'écorce grandeur nature, côté nord, en janvier. Numérotés : lichens (quatre espèces courantes), mousse, araignée, chrysalide, œufs de tordeuse, trou de sortie d'insecte.
 
 **[Bulle]** « La hulotte a sa revue. Moi aussi, maintenant. »
+
+**[Bulle]** « Lichens, mousses, araignées, une chouette, et maintenant des lecteurs. Ce tronc est trop fréquenté. »
 
 **(1)** Lichens corticoles comme indicateurs de la qualité de l'air : LeBlanc F., De Sloover J., 1970, *Relation between industrialization and the distribution and growth of epiphytic lichens and mosses in Montreal*, Canadian Journal of Botany 48 : 1485-1496 (indice de pureté atmosphérique) ; Van Haluwyn C., Lerond M., 1993, *Guide des lichens*, Lechevalier ; AFNOR, norme NF X43-903 (2008), *Biosurveillance de l'environnement — détermination d'un indice biologique de lichens épiphytes*.
 
@@ -543,6 +569,8 @@ Comment un gland devient un chêne, et combien de temps cela prend : c'est tout 
 **[Légende]** La friche, fin mars. Au premier plan, une tige rouge de dix centimètres sort de la mousse.
 
 **[Bulle]** « Celui-là ? Jamais vu. »
+
+**[Bulle]** « Un chevreuil, un mulot et moi, on regarde tous la même tige rouge. Elle ne le sait pas. »
 
 ---
 

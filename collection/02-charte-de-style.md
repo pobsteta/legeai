@@ -68,7 +68,9 @@ Le texte d'un tome est écrit dans trois registres, qui ne se mélangent jamais 
 |---|---|---|---|
 | **Le regard** | Un paragraphe en exergue, en italique, posé sur l'image pleine page qui ouvre chaque chapitre de l'année ; l'invitation au bain de la page « Seul ou en forêt » ; s'il y a lieu, la page « D'où il vient, où il va ». | Un paragraphe par chapitre, 5 à 8 % du texte. | Le temps long, le paysage, les sens : la haie, le chemin, le village, les générations, la lumière sous les feuilles. Il **ne porte jamais un chiffre de mesure** ; il porte des noms de documents et d'époques (la carte de Cassini, le vieux cadastre, « sous Louis XV ») et des mots des sens, et chaque affirmation qu'il avance sur le lieu est **vérifiée sur ces documents** — carte de Cassini, cadastre napoléonien, archives, photographies anciennes. La phrase peut s'allonger ; elle ne s'attendrit pas, elle ne regrette rien, elle ne prêche pas. |
 | **L'enquête** | Le corps du texte, en romain, en colonne ; l'encadré « Ce que la science a mesuré » ; la ligne « Aujourd'hui » du grimoire ; la page « Ce qu'on découvre aujourd'hui ». | Environ 85 % du texte. | Les faits, les mécanismes, les sources en note. Phrases courtes, présent de narration, lecteur vouvoyé. **Aucun adjectif de sentiment** (l'arbre n'est ni prudent, ni courageux, ni patient), aucune intention prêtée à la plante ; les images et métaphores sont permises si elles décrivent, pas si elles jugent. |
-| **Le Jacques** | Bulles de marge, encadrés « Parole du Jacques », légendes qu'il signe. | Une bulle par page, un encadré par chapitre. | Il commente, doute, se vante, se trompe. **Il ne porte jamais un fait seul** : tout fait qu'il énonce figure aussi dans l'enquête ou dans une note sourcée. L'anthropomorphisme vit ici et nulle part ailleurs. |
+| **Le Jacques** | Bulles de marge, encadrés « Parole du Jacques », légendes qu'il signe. | Une bulle par page, deux au plus quand la page le demande (décidé le 29 novembre 2026) ; un encadré par chapitre. | Il commente, doute, se vante, se trompe. **Il ne porte jamais un fait seul** : tout fait qu'il énonce figure aussi dans l'enquête ou dans une note sourcée. L'anthropomorphisme vit ici et nulle part ailleurs. |
+
+**Les citations d'auteurs** (décidé le 29 novembre 2026) : une page de texte trop courte ou une page restée blanche peut recevoir une citation d'un auteur du domaine public (La Fontaine, Ronsard, Joinville, Ovide…), vérifiée sur une édition de référence, avec l'auteur, l'œuvre et la date ; texte ancien en orthographe modernisée ou traduit, et dit tel. Elle est inscrite à la bibliographie. Une citation n'apporte jamais un fait que l'enquête ne porte pas. La page 1 reçoit l'épigraphe du tome.
 
 Le **grimoire** d'Hildegarde est une citation, pas un quatrième registre : la voix est la sienne, datée, entre guillemets, dans son cadre de parchemin ; autour d'elle, l'enquête reprend la parole pour dire « Aujourd'hui ».
 
@@ -102,13 +104,13 @@ Les trois voix se répondent sur la même double page : le regard dit que la hai
 - **Le grimoire** : l'encadré d'Hildegarde a son gabarit propre — fond parchemin discret, lettrine, une plante dessinée « à la manière d'un herbier », et la mention fixe en pied.
 - **La page des découvertes** : un gabarit fixe — trois à cinq blocs numérotés, chacun avec son année en grand, son statut en pastille (démontré / à l'étude / en essai) et un schéma redessiné.
 - **Scènes de feuilleton** (pleine page ou double) : l'arbre dans son milieu, avec ses habitants, à la saison du chapitre ; les quatre âges dessinés à la même échelle humaine (un enfant, un adulte) pour que le lecteur mesure. L'image pleine page qui ouvre chaque chapitre est prise depuis le point de vue fixe de l'individu suivi et laisse, en haut ou en bas, la place du paragraphe de regard.
-- **Vignettes du Jacques** (dans les marges) : une expression, une bulle, un gag ; jamais plus de deux par double page.
+- **Vignettes du Jacques** (dans les marges) : une expression, une bulle, un gag ; jamais plus de deux par page.
 - **Droits et transparence** : le colophon indique que les images sont réalisées avec des outils d'intelligence artificielle à partir des photographies de l'auteur et vérifiées contre la *Flore forestière française* ; la déclaration « images générées par IA » est faite à KDP à chaque publication. Le logo et le cartouche « Le Geai » sont finalisés et déposés (INPI) pour protéger la marque, puisque la protection d'une image générée est incertaine ; le nom « le Jacques » et son dessin sont déposés avec.
 
 ## 7. La maquette
 
 - **Format** : 17,8 × 25,4 cm, intérieur couleur.
-- **Pagination** : 144 pages imprimées (décidé par l'auteur le 10 novembre 2026, sur le calibrage du tome 1) : chaque page du chemin de fer devient une double page, qui commence sur une page paire (à gauche) ; les notes de source sont regroupées en fin de volume, page par page ; la page 1 est la page de titre. Une page de droite laissée libre reçoit une image pleine page, jamais du remplissage. Les recueils reliés (trois tomes, une saison) sont à repenser.
+- **Pagination** : 144 pages imprimées (décidé par l'auteur le 10 novembre 2026, sur le calibrage du tome 1) : chaque page du chemin de fer devient une double page, qui commence sur une page paire (à gauche) ; les notes de source sont regroupées en fin de volume, page par page ; la page 1 est la page de titre. Une page laissée libre reçoit une image pleine page (dont une vue ancienne d'après une carte postale du domaine public), une citation d'auteur ou une « Parole du Jacques » ; aucune page ne reste blanche. Les recueils reliés (trois tomes, une saison) sont à repenser.
 - **Grille** : une colonne de texte large, une marge extérieure généreuse pour les vignettes et les notes du Jacques.
 - **Typographie** : titres de chapitres lettrés ; paragraphe de regard en italique, corps 12 points, sur l'image d'ouverture ; texte courant dans une seule police lisible, 11 points minimum ; notes en 9 points ; bulles du Jacques dans une police manuscrite, toujours la même ; grimoire dans une police à empattements distincte, sur fond parchemin ; page des découvertes avec ses années en grand et ses pastilles de statut.
 - **Pages fixes, dans l'ordre** (budget indicatif pour 58 pages) :
@@ -154,7 +156,8 @@ Les trois voix se répondent sur la même double page : le regard dit que la hai
 - [ ] Page « L'énigme du Jacques » : la règle désigne une seule lettre possible, vérifiée.
 - [ ] Aucun fait porté par une phrase humoristique ; aucun « il faut ».
 - [ ] Les bulles du Jacques retirées, le tome reste complet.
-- [ ] Pas plus de deux vignettes du Jacques par double page.
+- [ ] Pas plus de deux vignettes du Jacques par page.
+- [ ] Aucune page blanche ; chaque citation d'auteur vérifiée sur son édition et inscrite à la bibliographie.
 - [ ] Couverture lisible en miniature sur un téléphone.
 - [ ] Colophon : mention des outils d'IA et des photos de l'auteur ; déclaration faite à KDP.
 - [ ] QR codes testés.

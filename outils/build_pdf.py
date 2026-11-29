@@ -145,6 +145,38 @@ label_ochre = ParagraphStyle("label_ochre", parent=label, textColor=OCHRE)
 label_green = ParagraphStyle("label_green", parent=label, textColor=GREEN)
 h_pagenum = ParagraphStyle("h_pagenum", fontName="Carlito", fontSize=9, leading=11, textColor=GREY, spaceAfter=1)
 h_page = ParagraphStyle("h_page", fontName="Carlito-Bold", fontSize=16, leading=19, textColor=GREEN, spaceAfter=8)
+cit_style = ParagraphStyle("citation", parent=body, fontName="Caladea-Italic", fontSize=12.5, leading=18,
+                           alignment=1, textColor=colors.HexColor("#2F3A31"))
+cit_auteur = ParagraphStyle("citation_auteur", parent=body, fontName="Carlito", fontSize=9.5, leading=12,
+                            alignment=1, textColor=colors.HexColor("#5A6B5D"))
+
+
+cit_grand = ParagraphStyle("citation_grande", parent=cit_style, fontSize=17, leading=25)
+
+
+def citation_block(text, W, grand=False):
+    """« Citation » — Auteur, œuvre : la citation centrée, l'attribution dessous ; « / » marque la fin d'un vers."""
+    m = re.match(r"^(.*?»)\s*—\s*(.+)$", text.strip())
+    corps, auteur = (m.group(1), m.group(2)) if m else (text, "")
+    corps = inline(corps, superscript_refs=False).replace(" / ", "<br/>")
+    out = [Spacer(1, 8), Paragraph(corps, cit_grand if grand else cit_style)]
+    if auteur:
+        out += [Spacer(1, 5), Paragraph("— " + inline(auteur, superscript_refs=False), cit_auteur)]
+    return [KeepTogether(out + [Spacer(1, 8)])]
+
+
+def cadre_centre(flowables, W, H):
+    """Un bloc centré verticalement sur toute la hauteur utile de la page."""
+    plat = []
+    for f in flowables:
+        plat.extend(f._content if isinstance(f, KeepTogether) else [f])
+    t = Table([[KeepInFrame(W, H - 4, plat, mode="shrink")]], colWidths=[W], rowHeights=[H - 4])
+    t.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("LEFTPADDING", (0, 0), (-1, -1), 0),
+                           ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("TOPPADDING", (0, 0), (-1, -1), 0),
+                           ("BOTTOMPADDING", (0, 0), (-1, -1), 0)]))
+    return t
+
+
 h_sub = ParagraphStyle("h_sub", fontName="Caladea-Bold", fontSize=12, leading=15, textColor=DARK,
                        spaceBefore=8, spaceAfter=4)
 season = ParagraphStyle("season", fontName="Carlito-Bold", fontSize=9.5, leading=12, textColor=colors.white)
@@ -629,6 +661,8 @@ def build():
     md = open(SRC, encoding="utf-8").read()
     blocks = parse(md)
     _p = None
+    EPIGRAPHE = next((d[1] for k, d in blocks if k == "marker" and d[0] == "Épigraphe"), None)
+    libre = []  # « Page libre » de l'unité courante : remplit la page blanche qui la suit, s'il y en a une
     for _k, _d in blocks:  # notes existantes, pour ne lier que les appels qui ont leur note
         if _k == "page":
             _m = re.match(r"^Pages? ([\d\-]+) — ", _d)
@@ -762,10 +796,19 @@ def build():
             if SPREAD:
                 poser_droite()
             if ARGS.double and ARGS.kdp:
+                H_utile = PAGE_H - TM - BM
+                # la page blanche qui suivrait l'unité précédente reçoit sa « page libre »
+                if libre:
+                    story.append(DocIf("(doc.page + %d) %% 2 == 0" % (ARGS.premiere_page - 1),
+                                       [PageBreak(), cadre_centre(list(libre), W, H_utile)]))
+                    libre.clear()
                 # commencer sur une page paire : saut de page, puis un second si l'on tombe sur une impaire
                 if first_page_done:
                     story.append(PageBreak())
-                story.append(DocIf("(doc.page + %d) %% 2 == 1" % (ARGS.premiere_page - 1), [PageBreak()]))
+                blanc = [PageBreak()]
+                if not first_page_done and EPIGRAPHE:
+                    blanc = [cadre_centre(citation_block(EPIGRAPHE, W, grand=True), W, H_utile), PageBreak()]
+                story.append(DocIf("(doc.page + %d) %% 2 == 1" % (ARGS.premiere_page - 1), blanc))
             elif first_page_done:
                 story.append(PageBreak())
             first_page_done = True
@@ -799,7 +842,20 @@ def build():
         if kind == "marker":
             mk, rest = data
             illustre = ARGS.illustre and cur_page is not None
-            if mk == "Bulle":
+            if mk == "Épigraphe":
+                if not (ARGS.kdp and ARGS.double):
+                    story += citation_block(rest, W)
+            elif mk == "Citation":
+                story += citation_block(rest, W)
+            elif mk.startswith("Page libre"):
+                if ARGS.kdp and ARGS.double:
+                    libre.extend(citation_block(rest, W, grand=True) if "Citation" in mk else
+                                 (jacques_illustre(rest, W, "Parole", cur_page, jacques_count) if illustre
+                                  else jacques_box(rest, W, "Parole")))
+                    jacques_count += 0 if "Citation" in mk else 1
+                else:
+                    story += citation_block(rest, W) if "Citation" in mk else jacques_box(rest, W, "Bulle")
+            elif mk == "Bulle":
                 if illustre:
                     story += jacques_illustre(rest, W, "Bulle", cur_page, jacques_count); jacques_count += 1
                 else:
