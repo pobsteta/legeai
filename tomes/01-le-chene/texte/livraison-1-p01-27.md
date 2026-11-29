@@ -173,6 +173,14 @@ Le **chêne pubescent** (feuille 1), du Sud et des coteaux calcaires, au duvet s
 
 **[Bulle]** « Un quart du bois de France. Devinez qui l'a planté. »
 
+**[Bulle]** « Les deux presque partout, sauf autour de la Méditerranée. Là-bas, ce sont les cousins qui gardent la maison. »
+
+**[Bulle]** « Pange, c'est le point rouge. Moi, je ne figure pas sur la carte : trop petit. »
+
+**[Bulle — page de droite]** « Sept cousins, du petit kermès des garrigues au chêne rouge d'Amérique. Je les connais tous, mais je plante d'abord les nôtres. »
+
+**[Bulle — page de droite]** « Une pièce d'un euro pour l'échelle. Je n'en ai jamais trouvé sous un chêne. Des glands, si. »
+
 **(1)** Patois messin : Zéliqzon L., *Dictionnaire des patois romans de la Moselle*, 1924, art. « Chḗne », « Chḗnat ».
 **(2)** IGN, *Mémento de l'inventaire forestier*, édition 2024, tableaux « Principaux chiffres sur les essences » — volumes de bois vivant et surfaces de présence par essence ; volume total 2 827 millions de m³.
 **(3)** Les espèces liées au chêne pédonculé sont bien plus nombreuses qu'au chêne rouge, essence introduite — ONF, *Rendez-vous techniques*, hors-série n° 1, 2004 ; voir aussi p. 13.
@@ -198,6 +206,8 @@ Et puis un matin, sans prévenir, les écailles des bourgeons s'écartent.
 
 **[Bulle]** « Moi, à cette date, j'ai déjà un nid et des œufs. Lui, pas une feuille. Chacun son rythme. »
 
+**[Bulle]** « Débourrer parmi les derniers du parc, c'est de la prudence. Moi, j'appelle ça traîner au lit. »
+
 ---
 
 ### Page 9 — Quinze jours pour verdir
@@ -213,6 +223,14 @@ Le vrai danger est ailleurs. Une gelée tardive, début mai, et les jeunes feuil
 **[Légende]** Le même rameau les [28 avril], [3 mai], [8 mai] et [15 mai]. Rouge, cuivre, vert tendre, vert.
 
 **[Bulle]** « Les feuilles rouges, c'est de la crème solaire. Moi, j'ai des plumes. Chacun ses solutions. »
+
+**[Bulle]** « Rouges en avril, rouges en novembre : ce sont les mêmes pigments. Il recycle ses couleurs. »
+
+**[Bulle — page de droite]** « Une semaine pour s'étaler, deux pour verdir, trois pour prendre sa forme. Je compte les jours avec lui. »
+
+**[Bulle — page de droite]** « Les insectes mangent moins les feuilles rouges que les vertes. Moi, je ne mange pas de feuilles du tout. »
+
+**[Bulle — page de droite]** « Gelé une nuit de mai, refait en six semaines. Il ne se plaint même pas. »
 
 **(1)** Rôle des anthocyanes dans les jeunes feuilles : Lee D.W., Gould K.S., 2002, *Anthocyanins in leaves and other vegetative organs: an introduction*, Advances in Botanical Research 37 : 1-16 ; sur un chêne, le kermès (*Quercus coccifera*) : Karageorgou P., Manetas Y., 2006, *The importance of being red when young: anthocyanins and the protection of young leaves of Quercus coccifera from insect herbivory and excess light*, Tree Physiology 26 : 613-621 — l'effet parasol n'est que faiblement mesuré sur le terrain ; les feuilles rouges sont surtout moins attaquées par les insectes que les vertes.
 
@@ -236,6 +254,14 @@ Un même arbre porte les deux sortes de fleurs : il est monoïque, « une seule 
 
 **[Bulle]** « Six mois entre la fleur et le gland. Six mois ! Moi, je n'attends pas six minutes. »
 
+**[Bulle]** « Le vent fait tout le travail, dit le texte. Moi, je fais celui d'après. »
+
+**[Bulle — page de droite]** « Des chatons par dizaines de milliers, un nuage jaune en mai… et personne ne regarde. »
+
+**[Bulle — page de droite]** « Le pédonculé met déjà un petit pied à sa fleur. La planche de la page 4 l'avait dit. »
+
+**[Bulle — page de droite]** « Le pollen vient du voisin, et le voisin est souvent un sessile. Je ne juge pas. »
+
 **(1)** Biologie florale des chênes : Bonnet-Masimbert M., 1984, cité dans ONF, *Rendez-vous techniques* n° 13, 2006 ; hybridation : *Flore forestière française*, t. 1.
 
 ---
@@ -256,6 +282,8 @@ Cet accord entre le bourgeon, la chenille et l'oiseau tient depuis des millénai
 
 **[Bulle]** « Elles descendent au bout d'un fil quand on les dérange. Je n'ai qu'à ouvrir le bec. »
 
+**[Bulle]** « Neuf cents becquées par jour pour un couple de mésanges. Et c'est moi qu'on traite de gourmand. »
+
 **(1)** Jusqu'à 900 becquées par jour : maximum pour une grande nichée, chiffre repris par le Muséum national d'histoire naturelle et la LPO. Mesures de la fréquence de nourrissage de la mésange charbonnière, au nichoir et par caméra : Gibb J.A., 1955, *Feeding rates of great tits*, British Birds 48 : 49-58 ; Royama T., 1966, *Factors governing feeding rate, food requirement and brood size of nestling great tits*, Ibis 108 : 313-347 ; Barba E. et al., 2009, *Patterns of nestling provisioning by a single-prey loader bird, great tit Parus major*, Bird Study 56 : 187-197 — la fréquence croît avec la taille de la nichée et l'âge des poussins ; plusieurs centaines de visites par jour est l'ordre de grandeur courant.
 **(2)** Reed T.E., Grøtan V., Jenouvrier S., Sæther B.-E., Visser M.E., 2013, *Population growth in a wild bird is buffered against phenological mismatch*, Science 340 — population de mésanges du parc national de la Hoge Veluwe, suivie depuis 1955.
 **(3)** Visser M.E. et al., 2021, *Recent natural variability in global warming weakened phenological mismatch and selection on seasonal timing in great tits*, Proceedings of the Royal Society B.
@@ -275,6 +303,14 @@ Mais l'été qui vient a d'autres projets pour lui.
 **[Parole du Jacques]** « Au printemps, je mange des chenilles, et mes petits aussi ; les glands, c'est pour l'automne (1). Je ne suis donc pas que planteur : je suis aussi, en mai, une partie de la police du chêne. Une petite partie. Il y a dix mille bouches en face. »
 
 **[Bulle]** « Mangé en mai, vert en juillet. Je commence à le trouver têtu. »
+
+**[Bulle]** « La pousse de la Saint-Jean : des feuilles neuves, rouges d'abord. Il recommence le printemps en juin. »
+
+**[Bulle — page de droite]** « Les chenilles deviennent des papillons grands comme un ongle. Je les préférais en chenilles. »
+
+**[Bulle — page de droite]** « Fin juin, une deuxième pousse. Il a un plan de secours. Moi aussi : mes caches. »
+
+**[Bulle — page de droite]** « Les papillons pondent dans l'écorce les œufs de l'an prochain. La police du chêne a du travail assuré. »
 
 **[Légende]** La pousse de la Saint-Jean : des feuilles rouges en plein été, sur un rameau dont les premières feuilles ont été mangées.
 
@@ -299,6 +335,8 @@ Que font-ils là ? Ils mangent les feuilles, le bois, les glands, les champignon
 
 **[Bulle]** « Deux mille trois cents espèces et personne ne m'a demandé mon avis pour les loyers. »
 
+**[Bulle]** « Trois cent vingt-six espèces qui ne vivent que sur un chêne. Sans lui, elles n'ont plus d'adresse. »
+
 **(1)** Mitchell R.J., Bellamy P.E., Ellis C.J. et al., 2019, *OakEcol: a database of oak-associated biodiversity within the UK*, Data in Brief 25 — 2 300 espèces, dont 326 obligatoires et 229 fortement associées.
 
 ---
@@ -316,6 +354,16 @@ La noix de galle a écrit l'Europe. Écrasée dans l'eau, mêlée de sulfate de 
 **[Légende]** Cinq galles grandeur nature ; en coupe, la chambre et sa larve. Page 55 : fabriquer son encre.
 
 **[Bulle]** « Un insecte qui oblige l'arbre à lui construire une maison. Et on dit que je suis vantard. »
+
+**[Bulle]** « Galle en cerise, pomme de chêne, artichaut, noix : tout un verger sur un arbre qui ne fait pas de fruits sucrés. »
+
+**[Bulle]** « Il a fallu un siècle pour comprendre que deux galles étaient le même insecte. Les naturalistes non plus ne sont pas rapides. »
+
+**[Bulle — page de droite]** « La noix de galle reste sur l'arbre après la chute des feuilles. Je l'ai prise pour un gland, une fois. Une seule. »
+
+**[Bulle — page de droite]** « Plus de mille ans d'encre de chêne. Ce livre en a presque la couleur. »
+
+**[Bulle — page de droite]** « Une guêpe qui ne pique personne. Ça existe donc. »
 
 **(1)** Cycle hétérogonique des cynips du chêne (alternance d'une génération sexuée et d'une génération de femelles seules, chacune avec sa galle) : Stone G.N., Schönrogge K., Atkinson R.J., Bellido D., Pujade-Villar J., 2002, *The population biology of oak gall wasps (Hymenoptera: Cynipidae)*, Annual Review of Entomology 47 : 633-668 ; *Flore forestière française*, t. 1.
 **(2)** Encre ferro-gallique — composition (tanins de noix de galle, sulfate de fer, gomme arabique), usage du haut Moyen Âge au XXe siècle, altération des manuscrits : Rouchon V. et al., 2011, *Les encres ferro-galliques*, CeROArt ; Université de Liège, atelier *Encres anciennes : l'encre ferro-gallique*, 2012 ; la recette est page 55.
@@ -337,6 +385,8 @@ Quand le sol se vide, en août, le chêne doit choisir. Fermer ses stomates pour
 **[Légende]** Un cerne agrandi : à gauche le bois initial et ses gros vaisseaux, à droite le bois final. En haut, la pousse de la Saint-Jean sur un rameau.
 
 **[Bulle]** « Deux cents litres par jour. Et moi qui trouve lourd un gland de cinq grammes. »
+
+**[Bulle]** « Un cerne large, une bonne année. Mes bonnes années à moi ne laissent aucune trace. »
 
 **(1)** Anatomie du bois de chêne (bois à zone poreuse) : *Flore forestière française*, t. 1 ; dendrochronologie, voir p. 25.
 **(2)** « Un arbre, c'est une colonne d'eau, qui peut prélever jusqu'à 200 litres par jour » — Manuel Nicolas, ONF, réseau Renecofor, forêt de Fontainebleau, 2019 ; études de flux de sève sur chênaies pédonculées : Vincke C. et al., 2001, Annals of Forest Science.
@@ -361,6 +411,14 @@ Et dans les bois du domaine, pas loin — Gonvaux, la Bouclière —, les sangli
 
 **[Bulle]** « Le balanin passe avant moi. Il passe toujours avant moi. »
 
+**[Bulle]** « Un trou rond de deux millimètres : c'est la porte de sortie du balanin. Ceux-là, je les laisse. »
+
+**[Bulle — page de droite]** « Un gland sur dix, un sur trois les mauvaises années. Il se sert avant tout le monde, et sans trier. »
+
+**[Bulle — page de droite]** « La larve passe un an ou deux sous terre. Elle aussi enterre des choses, à sa façon. »
+
+**[Bulle — page de droite]** « Un charançon de huit millimètres qui fore un puits. Sans pelle. Respect. »
+
 **(1)** Biologie du balanin des glands : *Flore forestière française*, t. 1 ; Espelta J.M., Bonal R., Sánchez-Humanes B., 2009, *Pre-dispersal acorn predation in mixed oak forests*, Journal of Ecology 97 : 1416-1423 (*Curculio glandium* et *C. elephas* : ponte dans le gland vert, phénologie, taille minimale du gland) ; Bonal R., Muñoz A., 2009, *Seed weevils living on the edge*, Ecological Entomology 34 : 304-309 (la larve accomplit tout son développement dans un seul gland, aux dépens des cotylédons) ; Bonal R., Muñoz A., Díaz M., 2007, *Satiation of predispersal seed predators*, Evolutionary Ecology 21 : 367-380 (la part prélevée est plus forte les années de petite récolte).
 
 ---
@@ -378,6 +436,14 @@ Dans le parc, un oiseau criard commence à faire des réserves.
 **[Bulle]** « Criard, criard… Sentinelle, on dit. »
 
 **[Bulle]** « Fin août, je compte déjà. Un, deux, trois… Je perds le fil vers quatre mille. »
+
+**[Parole du Jacques]** « Fin août, je fais le tour du parc. Les glands sont pleins, encore verts, et la cupule ne les tient plus qu'à peine : une nuit fraîche, et les premiers tombent sur l'allée. Je ne les ramasse pas encore. Je regarde lesquels sont lourds, lesquels portent déjà le petit trou du balanin, sous quel arbre ils seront les plus nombreux. Les galles en cerise rougissent, les pommes de chêne ont séché, les chatons de mai sont loin. On m'appelle criard ; je préfère sentinelle. Dans quelques semaines, je serai trop occupé pour crier. »
+
+**[Bulle — page de droite]** « Les galles en cerise rougissent, les pommes de chêne sèchent. Fin août, tout le monde range. »
+
+**[Bulle — page de droite]** « Encore verts, mais lourds. Je les pèse déjà du regard. »
+
+**[Bulle — page de droite]** « Les premières nuits fraîches arrivent. C'est mon signal. »
 
 ---
 
@@ -397,6 +463,8 @@ Ce qui déclenche la glandée se décide dix-huit mois plus tôt : un printemps 
 **[Légende]** L'individu suivi en octobre, depuis le point de vue fixe. Au sol, les glands ; à l'orée, une laie et ses marcassins.
 
 **[Bulle]** « Cent mille glands. Je ne peux pas tout prendre. Je fais ce que je peux. »
+
+**[Bulle]** « L'année qui suit une grande glandée, deux fois plus de sangliers. Je préfère les années creuses. Non : je préfère les glands. »
 
 **(1)** Production de glands d'un chêne adulte : ONF, *Rendez-vous techniques* n° 13, 2006 (fructification des chênes) ; Crawley M.J., Long C.R., 1995, *Alternate bearing, predator satiation and seedling recruitment in Quercus robur L.*, Journal of Ecology 83 : 683-696 — quinze ans de comptages sur trente pédonculés du sud de l'Angleterre, récoltes variant de plus de cent fois d'une année à l'autre, avec une synchronie marquée entre arbres ; les « dizaines de milliers » et le « presque rien » sont des ordres de grandeur, l'arbre, l'année et la station faisant tout varier.
 **(2)** Synchronisation de la fructification et hypothèse de la satiété des prédateurs : Kelly D., Sork V.L., 2002, *Mast seeding in perennial plants: why, how, where?*, Annual Review of Ecology and Systematics 33 : 427-447 ; Crawley & Long 1995 (ci-dessus) : chez le pédonculé, les petites récoltes perdent aux insectes une part plus forte de leurs glands que les grandes, ce qui va dans le sens de la satiété, sans permettre de trancher entre stratégie évoluée et simple contrainte de ressources ; *Flore forestière française*, t. 1.
@@ -426,6 +494,16 @@ Et nous. Pendant des siècles, les villages ont mené leurs porcs sous les chên
 
 **[Bulle]** « Le mulot plante à trente mètres. Moi, à trois cents. On ne joue pas dans la même cour. »
 
+**[Bulle]** « Le pigeon ramier avale tout, des dizaines par jabot. Aucun goût, aucune méthode. »
+
+**[Bulle]** « L'écureuil enterre lui aussi, mais surtout des noisettes. Chacun son arbre. »
+
+**[Bulle — page de droite]** « Le mulot entaille par le côté, l'écureuil décortique en spirale, le sanglier ne laisse rien. Moi, je signe en emportant. »
+
+**[Bulle — page de droite]** « Le cochon de l'hiver se faisait sur le gland de l'automne. Les cochons ne m'ont jamais dit merci. »
+
+**[Bulle — page de droite]** « La corneille trie comme moi, au poids. Je n'aime pas le dire. »
+
 ---
 
 ### Page 20 — Le Jacques au travail
@@ -443,6 +521,16 @@ Aucun autre animal ne fait cela à cette échelle. C'est pour cela que ce livre 
 **[Légende]** À gauche, le Jacques enfonce un gland dans la mousse. À droite, la carte des caches autour d'un chêne isolé : la plupart entre cent et cinq cents mètres, quelques-unes au-delà du kilomètre.
 
 **[Bulle]** « Je retrouve presque tout. Presque. »
+
+**[Bulle]** « Plusieurs centaines de mètres par voyage, parfois un kilomètre. Essayez, avec un gosier plein. »
+
+**[Bulle]** « Un gland par cache, rarement deux. Je ne mets pas tous mes glands dans le même trou. »
+
+**[Bulle — page de droite]** « Octobre, huit heures du matin, sans un cri. Je travaille, je ne bavarde pas. »
+
+**[Bulle — page de droite]** « J'en rejette un sur deux : trop petits, trop légers, troués. Je suis exigeant. »
+
+**[Bulle — page de droite]** « Des centaines de millions de glands déplacés chaque année. Pas tous par moi. Presque. »
 
 **(1)** Bossema I., 1979, *Jays and oaks*, Behaviour 70 : sélection des glands, transport dans l'œsophage, nombre de glands cachés par saison, mémoire des caches.
 **(2)** Gómez J.M., 2003, *Spatial patterns in long-distance dispersal of Quercus ilex acorns by jays in a heterogeneous landscape*, Ecography 26 : dispersion au-delà de 250 m, jusqu'à 1 km ; Pons J., Pausas J.G., 2007, Oecologia 153 : suivi radio de glands transportés par des geais.
@@ -463,6 +551,10 @@ En novembre, les feuilles du chêne brunissent — pas de rouge, pas d'or : un b
 
 **[Bulle]** « La racine avant l'hiver, la tige au printemps. Il fait les choses à l'envers. Moi aussi : je cache avant de manger. »
 
+**[Bulle]** « Marcescentes : des feuilles mortes qui refusent de tomber. Je connais des oiseaux comme ça. »
+
+**[Bulle — page de droite]** « Qu'il perde un cinquième de son eau, et il meurt. Je l'enterre vite : c'est un service. »
+
 **(1)** Graines récalcitrantes (sans dormance, sensibles à la dessiccation) : *Flore forestière française*, t. 1 ; ONF, *Rendez-vous techniques* n° 13, 2006, sur la conservation des glands.
 **(2)** Marcescence : trois hypothèses discutées, aucune tranchée. Protection contre les dents : Svendsen C.R., 2001, *Effects of marcescent leaves on winter browsing by large herbivores in northern temperate deciduous forests*, Alces 37 : 475-482 — en février, les cerfs ont moins brouté le hêtre et le charme feuillés que défeuillés, mais le chêne autant dans les deux cas. Recyclage des éléments minéraux au printemps : Otto C., Nilsson L.M., 1981, *Why do beech and oak trees retain leaves until spring?*, Oikos 37 : 387-390 — non confirmé chez un chêne espagnol par Abadía A. et al., 1996, *Marcescence and senescence in a submediterranean oak*, Plant, Cell & Environment 19 : 685-694, qui y voient plutôt une photosynthèse prolongée en arrière-saison. La marcescence est plus fréquente sur les jeunes arbres et les branches basses.
 
@@ -482,6 +574,14 @@ L'hiver peut venir : le chêne a déjà commencé.
 
 **[Bulle]** « Rien à voir, dit la légende. Moi, je sais ce qu'il y a dessous. Enfin, presque. »
 
+**[Parole du Jacques]** « Fin novembre, je repasse par l'allée. Cupules vides, glands troués, coques entaillées : le balanin, le mulot, les sangliers, tout le monde a signé. Sous les arbres du fond, le sol est retourné comme un champ ; on croirait qu'il ne reste rien. Mais sous les feuilles mortes, dans la friche, dans la mousse de la berge, au pied de la clôture, il y a mes caches. Une partie, je la mangerai cet hiver. L'autre a déjà une racine. Le chêne a l'air de ne plus rien faire ; il a déjà commencé. »
+
+**[Bulle — page de droite]** « Cupules vides, glands troués, coques entaillées : l'allée tient le registre de tous les passages. »
+
+**[Bulle — page de droite]** « Quatre mille racines descendent dans le noir. Personne ne les voit. Moi non plus. »
+
+**[Bulle — page de droite]** « L'hiver peut venir. Mes cachettes sont faites. Presque toutes. »
+
 ---
 
 ## HIVER
@@ -500,6 +600,8 @@ Ce que l'arbre fait en hiver se voit peu. Il ne dort pas tout à fait : les raci
 **[Légende]** L'individu suivi en janvier, même point de vue. En médaillon : le bouquet de bourgeons au bout d'un rameau, grandeur ×3. En regard : le même lieu vers 1900, dessiné d'après la carte postale « Pange, Château » — le chêne est le grand arbre de gauche, au bord de la Nied.
 
 **[Bulle]** « Sur la carte, il était déjà vieux. Moi, j'ai changé de plumes dix-huit fois. »
+
+**[Bulle]** « Trois à cinq bourgeons serrés en bouquet au bout du rameau : aucun autre arbre du parc ne fait ça. Même moi, je le reconnais. »
 
 **(1)** Caractères hivernaux des chênes : *Flore forestière française*, t. 1 ; longévité du geai, jusqu'à 18 ans — oiseaux.net, fiche *Garrulus glandarius*.
 
@@ -521,6 +623,8 @@ Rien de tout cela ne dérange le chêne. L'écorce est morte en surface ; ce qui
 
 **[Bulle]** « Lichens, mousses, araignées, une chouette, et maintenant des lecteurs. Ce tronc est trop fréquenté. »
 
+**[Bulle]** « Le grimpereau monte en spirale, la sittelle descend la tête en bas. Moi, je reste sur la branche, comme tout le monde. »
+
 **(1)** Lichens corticoles comme indicateurs de la qualité de l'air : LeBlanc F., De Sloover J., 1970, *Relation between industrialization and the distribution and growth of epiphytic lichens and mosses in Montreal*, Canadian Journal of Botany 48 : 1485-1496 (indice de pureté atmosphérique) ; Van Haluwyn C., Lerond M., 1993, *Guide des lichens*, Lechevalier ; AFNOR, norme NF X43-903 (2008), *Biosurveillance de l'environnement — détermination d'un indice biologique de lichens épiphytes*.
 
 ---
@@ -538,6 +642,10 @@ Et le gui ? Vous en voyez sur les pommiers, les peupliers, les aubépines — pr
 **[Légende]** Une rondelle de chêne de quatre-vingts ans, cernes légendés : [année] sécheresse, [année] défoliation, [année] bonne année. En bas : la tarière et sa carotte.
 
 **[Bulle]** « Quatre-vingts cernes, et pas un pour dire qui a planté le gland. »
+
+**[Bulle]** « La tarière prend une carotte de cinq millimètres, et le trou se referme. Plus discret que moi avec un gland. »
+
+**[Bulle]** « Presque jamais de gui sur le chêne, et c'est pour ça qu'il était sacré. Rare, donc précieux : comme un gland que j'ai oublié. »
 
 **(1)** Epaud F., 2019, *Charpente de Notre-Dame : stop aux idées reçues !*, CNRS Le journal — environ 1 000 chênes, 97 % de 25-30 cm de diamètre et 12 m de long au plus, issus de hautes futaies denses ; Lambert G.-N., Hoffsummer P., Bernard V., Chevrier V., *Note sur l'étude dendrochronologique de la charpente de Notre-Dame de Paris* — charpente du chœur vers 1220.
 **(2)** Projet CASIMODO (ANR, 2020) et chantier scientifique de Notre-Dame : climat médiéval lu dans les cernes et les isotopes des bois.
@@ -559,6 +667,16 @@ Quand les cerfs et les chevreuils sont trop nombreux, une forêt de chênes ne s
 
 **[Bulle]** « Je plante, ils mangent. On n'a pas la même idée d'une forêt. »
 
+**[Bulle]** « Près de la moitié des jeunes sessiles portent des traces de dents. Le chevreuil passe toujours derrière moi. »
+
+**[Bulle]** « Je retrouve mes caches grâce à un arbre, une pierre. Ne déplacez rien, s'il vous plaît. »
+
+**[Bulle — page de droite]** « Trente centimètres de tige et un bouquet de bourgeons tendres. Pour le chevreuil, un repas ; pour moi, un enfant. »
+
+**[Bulle — page de droite]** « Coupé en biais, il repart de côté, plus bas, plus tordu. Il ne lâche pas. »
+
+**[Bulle — page de droite]** « Les pigeons sont partis vers le sud. Moi, je reste : il faut bien quelqu'un pour garder les caches. »
+
 **(1)** Mémoire spatiale et récupération des caches : Bossema I., 1979, Behaviour 70 (repères visuels, récupération plusieurs mois après) ; chez d'autres corvidés cacheurs : Balda R.P., Kamil A.C., 1992, *Long-term spatial memory in Clark's nutcracker*, Animal Behaviour 44 : 761-769 (caches retrouvées après neuf mois) ; Clayton N.S., Dickinson A., 1998, *Episodic-like memory during cache recovery by scrub jays*, Nature 395 : 272-274.
 **(2)** IGN, *Mémento de l'inventaire forestier*, édition 2024, « Signes de présence des grands ongulés » : près de la moitié des jeunes chênes sessiles présentent des traces d'abroutissement.
 
@@ -577,6 +695,8 @@ Comment un gland devient un chêne, et combien de temps cela prend : c'est tout 
 **[Bulle]** « Celui-là ? Jamais vu. »
 
 **[Bulle]** « Un chevreuil, un mulot et moi, on regarde tous la même tige rouge. Elle ne le sait pas. »
+
+**[Parole du Jacques]** « Mars. Les bourgeons ont gonflé, ils ne bougent pas encore. Dans la friche aux ronces, à trois cents mètres, il y a un gland que j'ai posé un matin d'octobre. Je ne m'en souviens pas. Lui a une racine de trente centimètres et pas encore une feuille. Au printemps, il lèvera : quatre à six feuilles, rouges d'abord, sur une tige de la taille d'un crayon. Le chevreuil s'en souviendra peut-être mieux que moi. Dans dix ans, si tout va bien, ce sera un arbre ; dans cent, il fera de l'ombre à la route. »
 
 ---
 

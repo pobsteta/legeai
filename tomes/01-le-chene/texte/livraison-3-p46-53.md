@@ -25,6 +25,10 @@ Reste la vitesse. Le pollen la mesure : cinq cents mètres par an en moyenne, ju
 
 **[Bulle]** « Cinq cents mètres par an. À mon rythme. »
 
+**[Bulle — page de droite]** « Un million d'années d'après le calcul de Reid, quelques milliers en vrai. La différence porte des plumes. »
+
+**[Bulle — page de droite]** « La Lorraine est à la couture des lignées. De quelle mère vient le chêne de Pange ? Un laboratoire le dira. »
+
 **(1)** Brewer S., Cheddadi R., de Beaulieu J.-L., Reille M., 2002, *The spread of deciduous Quercus throughout Europe since the last glacial period*, Forest Ecology and Management 156 : 27-48 — refuges du sud de l'Ibérie, de l'Italie et des Balkans, remontée en deux temps, aire maximale vers 6 000 ans BP, vitesse moyenne de 500 m/an, jusqu'à 1 000 ; Giesecke T. et al., 2017, Journal of Biogeography 44 : 1441-1456 — vitesses moyennes de 400 m/an pour le chêne, révisées sur la base de données pollinique européenne.
 **(2)** Petit R.J. et al., 2002, *Identification of refugia and post-glacial colonisation routes of European white oaks based on chloroplast DNA and fossil pollen evidence*, Forest Ecology and Management 156 : 49-74 ; Petit R.J., Pineau E., Demesure B., Bacilieri R., Ducousso A., Kremer A., 1997, *Chloroplast DNA footprints of postglacial recolonization by oaks*, PNAS 94 : 9996-10001 ; Petit R.J., Bodénès C., Ducousso A., Roussel G., Kremer A., 2004, *Hybridization as a mechanism of invasion in oaks*, New Phytologist 161 : 151-164 — le pédonculé, meilleur disperseur de glands, s'installe le premier ; le sessile l'envahit ensuite par le pollen (« pollen swamping »), d'où l'absence de différence entre les deux espèces dans l'ADN des chloroplastes. Pour la France : Petit R.J., Latouche-Hallé C., Pemonge M.-H., Kremer A., 2002, *Chloroplast DNA variation of oaks in France and the influence of forest fragmentation on genetic diversity*, Forest Ecology and Management 156 : 115-129 — haplotype 7 (lignée A) dominant à l'est d'une ligne Toulouse-Strasbourg, haplotypes 10 à 12 (lignée B) sur les deux tiers restants, populations fixées pour l'haplotype 1 (lignée C) le long des frontières belge et allemande ; origine des lignées (A, aire refuge des Balkans ; B, Espagne ; C, Italie) : Csaikl U.M. et al., 2002, et Fineschi S. et al., 2002, même volume. Travaux de l'unité Biodiversité, gènes et communautés (INRAE, Bordeaux).
 **(3)** Reid C., 1899, *The Origin of the British Flora*, Londres ; Clark J.S. et al., 1998, *Reid's paradox of rapid plant migration*, BioScience 48 : 13-24 ; Johnson W.C., Webb T., 1989, *The role of blue jays in the postglacial dispersal of fagaceous trees in eastern North America*, Journal of Biogeography 16 : 561-571 ; Kremer A., Hipp A.L., 2020, *Oaks: an evolutionary success story*, New Phytologist 225 : 1382-1393 — une fréquence d'un transport lointain sur dix mille suffit à expliquer la vitesse observée.
@@ -48,6 +52,8 @@ Les forestiers n'attendent pas. Depuis 2011, l'ONF plante des hêtres et des ch�
 **[Légende]** La France : aires actuelles des trois chênes (pédonculé, sessile, pubescent) et flèches du déplacement attendu ; les points : forêts où l'on essaie la migration assistée ; les carrés : les trois forêts où l'on a lu l'évolution du sessile depuis 1680. Sans date d'arrivée : personne ne la connaît.
 
 **[Bulle]** « Je ne peux pas aller plus vite. Vous, si. »
+
+**[Bulle — page de droite]** « Un degré de plus, c'est le climat de deux cents kilomètres plus au sud. Je ne déménage pas. »
 
 **(1)** Dupouey J.-L., Bodin J., 2007, *Déplacements déjà observés des espèces végétales : quelques cas emblématiques mais pas de migrations massives*, Rendez-vous techniques de l'ONF, hors-série n° 3 : 34-39 — déplacement des isothermes de température moyenne de 18 km par décennie vers le nord en plaine, 15 m par décennie en altitude, au XXe siècle ; gradient de 0,5 °C pour 100 km de latitude.
 **(2)** Lenoir J. et al., 2008, *A significant upward shift in plant species optimum elevation during the 20th century*, Science 320 : 1768-1771 ; Bertrand R. et al., 2011, *Changes in plant community composition lag behind climate warming in lowland forests*, Nature 479 : 517-520.
@@ -116,6 +122,8 @@ Rien de tendre en lui, dit-elle, et son fruit n'est pas fait pour l'homme : il e
 
 **[Bulle]** « Ce livre aurait pu être écrit à l'encre de chêne. Il l'est presque. »
 
+**[Bulle — page de droite]** « Au Moyen Âge, une forêt se comptait en cochons. Pas en geais. C'est injuste. »
+
 **(1)** *Dictionnaire historique de la Suisse*, art. « Glandage, glandée » (droit de récolter glands et faînes pour les porcs, distinct de la paisson ; cens en argent ou en avoine ; nombre de porcs proportionnel au domaine) ; Pastoureau M., *Symbolique médiévale et moderne*, Annuaire de l'EPHE 143, 2010-2011 (le porcher communal) ; Jones M., 2016, *La forêt dans les comptes ducaux bretons, vers 1260-vers 1360*, Mémoires de la Société d'histoire et d'archéologie de Bretagne 94 (panage des porcs étrangers, porcs enfermés la nuit) ; *Très Riches Heures du duc de Berry*, Novembre (Jean Colombe, v. 1485), musée Condé, Chantilly ; polyptyque d'Irminon, abbaye de Saint-Germain-des-Prés, vers 823-828 (éd. Guérard B., 1844) : « de silva, sicut aestimatur per totum in giro leuva I, ubi possunt saginari porci L » ; polyptyque de l'abbaye de Montier-en-Der, milieu du IXe siècle (éd. Droste C.-D., 1988) : « silvam, ubi possunt saginari porci mille ».
 **(2)** El Alaoui N., 2014, *Le chêne, le cheval, le bûcheron. Une collection d'écorçoirs des XIXe et XXe siècles au MuCEM*, Revue d'ethnoécologie 5 ; Bastard L., *Les tanneurs et corroyeurs*, Fragments d'histoire du compagnonnage 7, Musée du Compagnonnage, Tours, 2004 ; Perrin C., 2011, *De sale à durable ? Le tannage du XIXe au XXIe siècle* ; Agence régionale de la biodiversité Nouvelle-Aquitaine, fiche *Forêt de l'Adour*, 2022 (écorçage au printemps, moulins à tan, extraits de châtaignier au XIXe siècle, chrome après 1945).
 **(3)** Hildegarde de Bingen, *Physica* (*Liber subtilitatum diversarum naturarum creaturarum*), vers 1150-1158, livre III *De arboribus*, 63 chapitres. Texte latin : *Patrologia Latina* 197 (Migne, 1882) ; édition critique Hildebrandt R. & Gloning T., De Gruyter, 2010. Traductions françaises pour lecture : Monat P. (Millon) ; Verten B. (Éd. Grégoriennes, 2013) — consultées, non recopiées.
@@ -136,6 +144,8 @@ La République a repris l'arbre. Le premier **arbre de la liberté** fut planté
 **[Légende]** Une frise sobre d'images-symboles : le chêne de Dodone, la hache de Boniface, la faucille du druide, saint Louis assis, l'arbre de la liberté. Dessous, la carte de France des noms du chêne : en vert les *cassanos*, en brun les *robur*, en ocre les *garric*.
 
 **[Bulle]** « Zeus, Thor, saint Louis, la République. Et le premier à l'avoir planté, c'est moi. »
+
+**[Bulle]** « Plus de soixante mille arbres de la liberté, souvent des peupliers. J'aurais voté pour le chêne. »
 
 **(1)** Homère, *Odyssée*, XIV, 327-330 ; Hérodote, *Histoires*, II, 54-57.
 **(2)** Willibald, *Vita sancti Bonifatii*, chap. 6 (vers 760) : le *robur Iovis* de Geismar, abattu, sert à bâtir un oratoire dédié à saint Pierre à Fritzlar.
@@ -167,6 +177,10 @@ Un arbre que l'on étudie depuis Pline n'a pas fini de surprendre. Cinq découve
 
 **[Bulle]** « Ils ont lu son génome. Le mien, personne ne l'a demandé. »
 
+**[Bulle — page de droite]** « Une poudre blanche venue d'ailleurs, et des chênes qui lui résistent sans l'avoir jamais rencontrée. Bien prévu. »
+
+**[Bulle — page de droite]** « De l'ADN dans des bois de près de dix mille ans. Ils ont lu le voyage dans le bois lui-même. »
+
 **Statuts** : *démontré* — publié et confirmé ; *à l'étude* — publié, travaux en cours ; *en essai* — projet en cours sur le terrain ou en usine. Rien ici n'est un conseil de santé.
 
 **(1)** Plomion C. et al., 2018, *Oak genome reveals facets of long lifespan*, Nature Plants 4 : 440-452.
@@ -192,6 +206,14 @@ Les causes se superposent, et c'est leur accumulation qui tue : les étés secs 
 **[Légende]** Graphique au gabarit de la collection : volume annuel d'arbres morts en France, par période d'inventaire, 2005-2013, 2013-2021, 2015-2024 ; en encart, la part d'arbres avec symptômes par essence, campagne 2025. Chiffres IGN, cités avec leur année.
 
 **[Bulle]** « Dix sur cent. Dans mon parc, c'est le deuxième à gauche. »
+
+**[Bulle]** « Six millions et demi d'hectares de chênaies, plus du tiers de la forêt. J'ai du travail. »
+
+**[Bulle — page de droite]** « 670 000 hectares en dépérissement, un vingtième de la forêt. Cette fois, je n'arrondis pas. »
+
+**[Bulle — page de droite]** « Un chêne survit à une sécheresse. Trois années de suite, c'est autre chose. »
+
+**[Bulle — page de droite]** « Depuis 1958, des placettes tirées au sort. Mon chêne n'est jamais sorti. »
 
 **(1)** IGN, *Mémento de l'inventaire forestier*, édition 2023 : mortalité passée de 7,4 à 13,1 millions de m³ par an entre 2005-2013 et 2013-2021.
 **(2)** IGN, *Inventaire forestier national*, résultats 2025 et *Mémento* édition 2025 (14 octobre 2025) : mortalité en hausse de 125 % en dix ans ; 670 000 ha en dépérissement, 5 % de la surface forestière ; symptômes sur 26 % des frênes, 21 % des châtaigniers, 10 % des chênes pédonculés et des épicéas communs.

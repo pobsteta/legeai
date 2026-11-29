@@ -357,6 +357,19 @@ def vignette_reader(pose, max_h_px=420, miroir=False):
     return _VIGNETTES[cle]
 
 
+class Trace(Flowable):
+    """Trace de mise en page : note dans un fichier les pages du livre dont les images n'ont pas eu leur page."""
+    def __init__(self, cle):
+        Flowable.__init__(self); self.cle = cle
+    def wrap(self, aw, ah):
+        return (0, 0)
+    def draw(self):
+        fic = os.environ.get("LEGEAI_TRACE")
+        if fic:
+            with open(fic, "a") as fh:
+                fh.write("%s %d\n" % (self.cle, self.canv.getPageNumber()))
+
+
 class JacquesBulle(Flowable):
     """Le Jacques détouré et sa bulle vectorielle (Patrick Hand), côte à côte sur la largeur du texte.
     La bulle n'est jamais générée dans l'image : elle est dessinée ici, à la mise en page."""
@@ -759,15 +772,29 @@ def build():
     intro_skipped = 0
     cur_page = None       # clé de page courante ('28', '4-5') pour la maquette illustrée
     bulles_page = []
+    bulles_droite = []
     jacques_count = 0     # compteur pour le cycle d'attitudes par défaut
     zone_idx = 0          # rang de l'emplacement d'image dans la page courante
     in_annexe = False
     SPREAD = ARGS.double and ARGS.kdp and ARGS.illustre
     droite = []  # emplacements d'image de la page courante, posés en pleine page à droite (mode double)
 
+    def bulles_de_droite():
+        """Les bulles placées sous l'image, sur la page de droite : alternées gauche, droite (miroir), gauche."""
+        out, pose0 = [], None
+        for i, txt in enumerate(bulles_droite):
+            fl, pose = jacques_illustre(txt, W, "Bulle", "droite", jacques_count + 3 + i,
+                                        pose_force=pose0, cote_voulu="d" if i % 2 == 0 else "g", rendre_pose=True)
+            pose0 = pose0 or pose
+            out.extend(fl)
+        bulles_droite.clear()
+        return out
+
     def poser_droite():
         """Page de droite : les images de la page du livre, en pleine page, avec leurs légendes."""
         if not droite:
+            if bulles_droite:
+                story.extend(bulles_de_droite())
             return
         H = PAGE_H - TM - BM
         n = len(droite)
@@ -777,6 +804,10 @@ def build():
         for key, leg, z in droite:
             bloc.extend(image_zone(key, leg, W, max_h=h_zone, zone=z, pleine=True))
             courante.extend(image_zone(key, leg, W, zone=z))
+        if bulles_droite:
+            extra = bulles_de_droite()
+            bloc.extend([Spacer(1, 6)] + extra)
+            courante.extend(extra)
         # la page de droite : le bloc image + légende centré verticalement
         plat = []
         for f in bloc:  # KeepTogether ne se dessine pas dans une cellule : on l'ouvre
@@ -788,7 +819,7 @@ def build():
         pleine = [PageBreak(), cadre]
         # texte tenu sur la page de gauche (paire) : images en pleine page à droite ;
         # texte déjà passé à droite : images à leur taille courante, à la suite du texte
-        story.append(DocIf("(doc.page + %d) %% 2 == 0" % (ARGS.premiere_page - 1), pleine, courante))
+        story.append(DocIf("(doc.page + %d) %% 2 == 0" % (ARGS.premiere_page - 1), pleine, [Trace(cur_page)] + courante))
         droite.clear()
 
     for kind, data in blocks:
@@ -868,14 +899,17 @@ def build():
                     jacques_count += 0 if "Citation" in mk else 1
                 else:
                     story += citation_block(rest, W) if "Citation" in mk else jacques_box(rest, W, "Bulle")
-            elif mk == "Bulle":
+            elif mk == "Bulle — page de droite" and illustre and SPREAD:
+                bulles_droite.append(rest)
+            elif mk.startswith("Bulle"):
                 if illustre:
                     if not bulles_page:
                         fl, pose = jacques_illustre(rest, W, "Bulle", cur_page, jacques_count,
                                                     cote_voulu="d", rendre_pose=True)
-                    else:
+                    else:  # 2e à droite en miroir, 3e de nouveau à gauche (même attitude)
                         fl, pose = jacques_illustre(rest, W, "Bulle", cur_page, jacques_count,
-                                                    pose_force=bulles_page[0], cote_voulu="g", rendre_pose=True)
+                                                    pose_force=bulles_page[0],
+                                                    cote_voulu="g" if len(bulles_page) % 2 else "d", rendre_pose=True)
                     bulles_page.append(pose)
                     story += fl; jacques_count += 1
                 else:

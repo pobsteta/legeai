@@ -61,6 +61,10 @@ Choisissez un chêne — celui de la haie, du parc, du chemin de l'école — et
 
 **[Bulle]** « Si vous plantez votre gland, prévenez-moi. Je viendrai voir. Je ne promets pas de ne pas le déterrer. »
 
+**[Bulle — page de droite]** « Ceux qui flottent ont perdu. Moi, je fais le test sans seau : au poids, dans le bec. »
+
+**[Bulle — page de droite]** « Le sulfate de fer, et le brun tourne au noir. Pas sur la nappe, s'il vous plaît. »
+
 **(1)** *La Hulotte*, notice *Plantez un chêne*, 2024 — le « test de la piscine » (les glands qui flottent sont écartés), « un gland sec est un gland mort », pot d'au moins 15 cm, gland posé à l'horizontale, 20 à 40 cm de tige et près d'un mètre de racine la première année ; le test de flottaison est aussi l'usage des pépiniéristes pour éliminer les glands vides ou attaqués par les insectes.
 **(2)** Prévosto B., Ripert C., Amandier L., et al., *Semis de glands de chêne blanc et de chêne vert*, Forêt méditerranéenne (INRAE-Cemagref, Aix-en-Provence), 2008-2012 : glands triés par flottaison, trois glands par poquet à 3-4 cm de profondeur, recouverts de deux centimètres de terre sous un carré de grillage à mailles de 6 mm posé à plat — aucune prédation par les rongeurs avec ce dispositif ; levée de 60 à 78 % des glands.
 **(3)** Croissance de la plantule la première année : *Flore forestière française*, t. 1 ; *La Hulotte*, 2024 (voir page 31).
@@ -91,6 +95,14 @@ Trois sur quatre : un hybride est possible, et vous avez le droit d'hésiter (pa
 
 **[Bulle]** « Flashez mon cri. Ensuite, essayez de le faire. Personne n'y arrive. »
 
+**[Bulle]** « Quatre gestes, une poche. Pas besoin de livre dans le parc. Emportez-le quand même. »
+
+**[Bulle — page de droite]** « Le débourrement en accéléré : un mois en une minute. Lui ne s'est jamais vu faire. »
+
+**[Bulle — page de droite]** « Le cri d'alarme râpeux qui prévient toute la forêt, c'est le mien. »
+
+**[Bulle — page de droite]** « Chaque dessin a sa photo d'origine en ligne. Ici, on montre ses preuves. »
+
 ---
 
 ## L'ÉNIGME DU JACQUES
@@ -108,6 +120,14 @@ La grille ci-dessous est la vôtre : douze glands, un par tome. Le tome 2, *Le S
 **[Légende]** La grille des douze glands, dessinés grandeur nature en ligne, chacun avec sa cupule et son numéro de 1 à 12 ; le premier, légèrement ouvert, attend sa lettre. Le Jacques, plume à la patte, au bout de la ligne.
 
 **[Bulle]** « Une lettre par tome. À ce rythme, j'aurai fini avant le chêne. »
+
+**[Bulle]** « Douze tomes, douze lettres, une phrase. Gardez bien la grille. »
+
+**[Bulle — page de droite]** « Un tirage au sort parmi les bonnes réponses, et le tome 12 dédicacé. Avec ma patte. »
+
+**[Bulle — page de droite]** « Je tiens la plume, pas la réponse. Insistez, ça ne changera rien. »
+
+**[Bulle — page de droite]** « Le tome 2 apportera la deuxième lettre. Patience : moi, j'attends des glands chaque année. »
 
 ---
 
@@ -208,6 +228,14 @@ IGN, *Mémento de l'inventaire forestier*, éditions 2023, 2024 et 2025 ; *Inven
 
 **[Bulle]** « Je réponds à tout. Sauf aux lettres qui commencent par “Monsieur le Pigeon”. »
 
+**[Bulle]** « N'envoyez pas de glands. Je le répète, au cas où. »
+
+**[Bulle — page de droite]** « Votre fiche de la page 54, une photo d'hiver, vos questions. Et les erreurs : surtout les erreurs. »
+
+**[Bulle — page de droite]** « Le jour où les feuilles sortent, le jour où les glands tombent. Notez-les, je compare. »
+
+**[Bulle — page de droite]** « Un coup de patte, c'est une signature. Je m'entraîne. »
+
 ---
 
 ## LA SUITE
@@ -223,6 +251,8 @@ Le vrai sapin : celui dont on ne trouve jamais les cônes par terre, parce qu'il
 **[Légende]** Une branche de sapin pectiné : les aiguilles plates, à bout arrondi, rangées sur deux rangs, et, sur le rameau, les cicatrices rondes et lisses des aiguilles tombées. Sur la branche du haut, un cône dressé à demi défait, et l'axe nu d'un cône de l'an passé.
 
 **[Bulle]** « Un arbre qui ne laisse pas tomber ses cônes. Qu'est-ce que je vais planter, moi ? »
+
+**[Bulle]** « Des cônes debout qui se défont sur la branche, des graines après trente ans. Le sapin ne m'aide pas. »
 
 **(1)** *Flore forestière française*, t. 2, *Montagnes* : *Abies alba* Mill., cônes dressés se désarticulant à maturité sur l'arbre, aiguilles à deux bandes stomatiques blanches dessous, cicatrices foliaires circulaires et planes (l'épicéa laisse des coussinets saillants), écorce gris clair ; première fructification vers 30 à 50 ans ; longévité de 300 à 500 ans, plus rarement 600. Recolonisation post-glaciaire du sapin : Terhürne-Berson R. et al., 2004, et base de données pollinique européenne — à développer au tome 2.
 
@@ -245,6 +275,14 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 **[Bulle]** « Vingt-cinq tomes. Je suis dans tous. Lisez-les dans l'ordre, je vieillis. »
 
 **[Bulle]** « Vingt-cinq tomes et pas une date. Comme mes glands : ils sortent quand ils sont prêts. »
+
+**[Bulle]** « Douze arbres, douze arbustes, un hors-série. Je vais avoir du travail. »
+
+**[Bulle — page de droite]** « Trois tomes font une saison. Moi aussi, je compte en saisons. »
+
+**[Bulle — page de droite]** « Deux mal-aimés de la haie dans le hors-série. Je les connais bien, je m'y cache. »
+
+**[Bulle — page de droite]** « Vingt-cinq dos sur l'étagère, et le tome 1 sorti d'un cran. C'est le mien. »
 
 ---
 
