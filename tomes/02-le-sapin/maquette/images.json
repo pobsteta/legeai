@@ -27,7 +27,10 @@
  "23": {
   "zones": [
    {
-    "fichiers": []
+    "fichiers": [
+     "tomes/02-le-sapin/images/p23-arbre-suivi-janvier_tCA3FYVmZJ.jpg"
+    ],
+    "hauteur_mm": 130
    },
    {
     "fichiers": [
@@ -55,7 +58,10 @@
  "18": {
   "zones": [
    {
-    "fichiers": []
+    "fichiers": [
+     "tomes/02-le-sapin/images/p18-arbre-suivi-octobre_lJvI4Cygv9.jpg"
+    ],
+    "hauteur_mm": 130
    },
    {
     "fichiers": [
@@ -100,5 +106,269 @@
     "note": "image d'étude, dessinée d'après la légende seule (décision de l'auteur du 29 novembre 2026) ; à refaire d'après ses photos des rameaux avant parution"
    }
   ]
+ },
+ "8": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p08-arbre-suivi-fin-avril_1loewXBr4r.jpg"
+  ],
+  "hauteur_mm": 130
+ },
+ "13": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p13-arbre-suivi-juillet_cp7gB7W0eP.jpg"
+  ],
+  "hauteur_mm": 130
+ },
+ "34": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p34-adulte-ete-echelle_Bh39CzBoQR.jpg"
+  ],
+  "hauteur_mm": 135
+ },
+ "27": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p27-jacques-envol_MBP7tzlDCm.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "62": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p62-jacques-au-bureau_s7h8Pkzl8e.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "45": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p45-sous-les-sapins-hiver_lJvI4xygv9.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "22": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p22-semis-premieres-neiges_UPCh6lUwny.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "14": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p14-sapin-d-ombre-cernes_s7h8PsTl8e.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "9": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p09-rameau-quatre-stades_gOatN4RSXO.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "10": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p10-fleurs-et-pollen_Do4Jhmwpcl.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "11": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p11-abeille-miellat_Eb0nrxUuuO.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "15": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p15-ecorce-et-racines_YMUsX81WeC.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "16": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p16-gui-grive-chaudron_79uaRnPJAL.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "17": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p17-rameau-aout-cones_xSIXO3fjfW.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "21": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p21-plantule_s7h84G9l8e.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "24": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p24-arbre-de-noel-1600_eINyaKcdqL.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "25": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p25-rondelle-cernes_tCA3Hg7mZJ.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "26": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p26-abroutissement-cage_Eb0nr4ZuuO.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "29": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p29-secherie-generique_8aZ6Q7kIrU.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "31": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p31-quatre-ages_YMUsXlAWeC.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "32": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p32-dangers_79uaREdJAL.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "33": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p33-futaie-jardinee_TdOUIyuVNR.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "35": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p35-racines-sapin-epicea_eINya3QdqL.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "38": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p38-hotes-vieux-sapin_gOatNQXSXO.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "40-41": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p40-41-immeuble_jUtByuVLD0.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "42-43": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p42-43-cinq-portraits_If2iFVStvE.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "44": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p44-trois-silhouettes_dt6PfcLXSL.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "12": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p12-jacques-perplexe_6AkqcpuiJO.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "20": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p20-jacques-graine-echappe_6AkqcdFiJO.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "49": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p49-resine-miel-grimoire_If2iHJhtvE.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "51": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p51-adn-europe_dt6PCU8XSL.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "55": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p55-deux-pas-a-pas_dt6PC7tXSL.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "56": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p56-trois-gestes_ksBp7Mj16B.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "63": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p63-rameau-epicea_aFYAkAifSh.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "30": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p30-trois-cercles.png"
+  ],
+  "hauteur_mm": 95
+ },
+ "36": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p36-echelle-des-vies.png"
+  ],
+  "hauteur_mm": 125
+ },
+ "46": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p46-europe-refuges.png"
+  ],
+  "hauteur_mm": 110
+ },
+ "47": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p47-france-avenir.png"
+  ],
+  "hauteur_mm": 105
+ },
+ "52": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p52-graphique-ign.png"
+  ],
+  "hauteur_mm": 80
+ },
+ "54": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p54-fiche-mon-sapin.png"
+  ],
+  "hauteur_mm": 210
+ },
+ "57": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p57-grille-douze-glands.png"
+  ],
+  "hauteur_mm": 60
+ },
+ "64": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p64-les-25-dos.png"
+  ],
+  "hauteur_mm": 75
+ },
+ "53": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p53-carte-sapinieres.png"
+  ],
+  "hauteur_mm": 105
+ },
+ "28": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p28-graine-coupe-ecaille_3zr5Ds1REY.jpg"
+  ],
+  "hauteur_mm": 85
  }
 }

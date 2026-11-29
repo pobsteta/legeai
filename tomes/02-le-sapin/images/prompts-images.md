@@ -54,3 +54,49 @@ Composition provisoire de la planche : `images/p04-05-planche-en-cours.jpg` (ram
 | Page | Identifiant | Source | Format | Sujet | Contrôle et réserves |
 |---|---|---|---|---|---|
 | 6-7 | `TdOgYqhVNR` (retenu ; variante `lJvoxWQgv9`) | **aucune photo** : dessinée d'après la légende seule, sur décision de l'auteur du 29 novembre 2026, comme les images d'étude du tome 1 | 16:9, gravure | Cinq aiguilles vues dessous, de gauche à droite : sapin pectiné (sommet échancré, deux bandes blanches), Nordmann (plus longue, échancrée), Céphalonie (pointe piquante), sapin du Colorado (longue, arquée, pâle), douglas (sommet arrondi, court pétiole). | **Provisoire, ne paraît pas en l'état.** Les aiguilles sont dessinées trop larges pour leur longueur ; l'échelle n'est pas vérifiée. À refaire d'après les photos de l'auteur (un rameau de chaque cousin, dessus et dessous, avec une règle), puis contrôle sur la *Flore forestière française*. Le « sapin d'Amérique » de la légende est figuré par le sapin du Colorado (*Abies concolor*) : à confirmer avec l'espèce photographiée. |
+
+## Série du 29 novembre 2026 (fin d'après-midi) : toutes les images manquantes, d'après les légendes
+
+*Demande de l'auteur : « Réalise toutes les illustrations et images manquantes d'après la définition ». Les images ci-dessous sont faites d'après la légende de chaque page, avec le style « Scène » ou « Gravure » de la collection. Les scènes de l'arbre suivi (pages 8, 13, 18, 23, 34) partent de la photo de l'auteur du sapin Président au printemps (`0eJxYUcTfW`) ; les planches de l'espèce partent des photos de l'auteur quand il y en a (rameau `rg8D2Ztxtc`, cônes `w4EtVK27EI`) ; le Jacques part de sa planche modèle v0 (`JNhfAn4Oq4`). **Statut : images d'étude, comme au tome 1.** Les planches d'identification passent la liste de contrôle botanique avant parution ; les saisons de l'arbre suivi seront refaites d'après les photos datées de l'arbre choisi.*
+
+| Page | Identifiant | Réserves |
+|---|---|---|
+| 8 | `1loewXBr4r` | Plaques de neige et jeunes feuilles des hêtres : juste. Arbre suivi provisoire (le Président). |
+| 9 | `gOatN4RSXO` | Quatre stades lisibles. Aiguilles un peu larges ; bourgeon du stade 1 plus pointu que celui du sapin. |
+| 10 | `Do4Jhmwpcl` | Fleurs mâles sous le rameau, cône femelle dressé, pollen à deux sacs : conforme à la légende. Vérifier la forme du jeune cône sur la *Flore*. |
+| 11 | `Eb0nrxUuuO` | Puceron générique : espèce à préciser (légende). |
+| 12 | `6AkqcpuiJO` | Rameau en peigne correct ; arrière-plan de conifères au port d'épicéa. **Rejeté** : `1loewfCr4r` (gland et feuilles de chêne, rameau en frondes). |
+| 13 | `cp7gB7W0eP` | Cônes dressés en haut de la cime : juste. |
+| 14 | `s7h8PsTl8e` | Médaillon de cernes serrés : juste ; un cône d'épicéa (pendant, au sol) a été dessiné au pied : **à effacer**. |
+| 15 | `YMUsX81WeC` | Poches de résine et racines : conforme. |
+| 16 | `79uaRnPJAL` | Grive draine, gui à baies blanches, chaudron : conforme. |
+| 17 | `xSIXO3fjfW` | Cônes dressés vus aux jumelles : conforme. |
+| 18 | `lJvI4Cygv9` | Hêtres roux : juste. |
+| 20 | `6AkqcdFiJO` | Graine qui s'échappe : juste. Le feuillu roux du fond a un port de chêne : acceptable (hêtre demandé). **Rejeté** : `p89OhzRehw` (feuilles de chêne et glands). |
+| 21 | `s7h84G9l8e` | Plantule et graine germée : conforme ; nombre de cotylédons à vérifier (fiche « à vérifier »). |
+| 22 | `UPCh6lUwny` | Semis dans la mousse sous la première neige : conforme. |
+| 23 | `tCA3FYVmZJ` | Neige sur les branches : conforme. |
+| 24 | `eINyaKcdqL` | Arbre de Noël vers 1600, pommes, hosties, roses de papier : **scène imaginée d'après la description, pas d'après une gravure** ; la légende le dit déjà (« gravure du domaine public à trouver »). |
+| 25 | `tCA3Hg7mZJ` | Cernes serrés au cœur, larges dehors : conforme. |
+| 26 | `Eb0nr4ZuuO` | Conforme. |
+| 27 | `MBP7tzlDCm` | Le Jacques en vol : conforme ; les sapins du bas portent des cônes pendants : **à reprendre** (port d'épicéa). |
+| 28 | `3zr5Ds1REY` (modèle Nano Banana 2.1) | Coupe de graine et écaille avec deux graines et bractée : conforme. Deux essais précédents bloqués par le filtre du générateur. |
+| 29 | `8aZ6Q7kIrU` | **Sécherie imaginée**, pas la Joux : à remplacer par le dessin d'après la photo de la visite ou les photos de l'Inventaire (légende). |
+| 31 | `YMUsXlAWeC` | Quatre âges à la même échelle : conforme. |
+| 32 | `79uaREdJAL` | Conforme. |
+| 33 | `TdOUIyuVNR` | Futaie jardinée, souche, hêtre : conforme ; plusieurs sapins ont un port d'épicéa. |
+| 34 | `Bh39CzBoQR` | Adulte et randonneur pour l'échelle : conforme. |
+| 35 | `eINya3QdqL` | Pivot du sapin, galette de l'épicéa renversé : conforme. |
+| 38 | `gOatNQXSXO` | Pic noir, chouette de Tengmalm, grand tétras : conforme ; l'immeuble est un vieux sapin, mais les rameaux sont dessinés trop fins. |
+| 40-41 | `jUtByuVLD0` | Les dix-huit habitants sont là ; **à reprendre** : l'arbre a le port d'un épicéa (branches tombantes) et le bec-croisé est sur un cône pendant. Numéros à poser en vectoriel. |
+| 42-43 | `If2iFVStvE` | Les cinq portraits ; flèches à poser en vectoriel. Le scolyte est générique. |
+| 44 | `dt6PfcLXSL` | Trois silhouettes et personnage : conforme ; le sapin seul a des branches un peu tombantes. |
+| 45 | `lJvI4xygv9` | Conforme. |
+| 49 | `If2iHJhtvE` | Le rameau dessiné a le port d'un épicéa (aiguilles tout autour) : **à reprendre**. Grimoire sans écriture. |
+| 51 | `dt6PCU8XSL` | Schéma : l'hélice part de l'Italie du Sud et passe à l'ouest des Alpes ; **à reprendre** pour suivre l'Apennin du Nord vers le Jura. |
+| 55 | `dt6PC7tXSL` | Pas-à-pas des graines : conforme. Rameaux : le Nordmann et le sapin pectiné sont trop semblables ; l'épicéa est juste. |
+| 56 | `ksBp7Mj16B` | Aiguille, cicatrices sous la loupe, cône debout et cône pendant : conforme. |
+| 62 | `s7h8Pkzl8e` | Le Jacques à son bureau : conforme ; l'aiguille-plume est un petit rameau. |
+| 63 | `aFYAkAifSh` | Rameau d'épicéa et cône pendant : conforme. |
+
+**Figures vectorielles du tome 2** (`outils/figures_tome2.py`, habillage Cassini / peau de chèvre / registre) : `p30-trois-cercles`, `p36-echelle-des-vies` (sapin en bleu nuit), `p46-europe-refuges` (refuges et routes simplifiés d'après les sources de la page), `p47-france-avenir` (schéma ; zones de dépérissement du DSF à relever), `p52-graphique-ign` (chiffres IGN 2026 de la page), `p53-carte-sapinieres` (surfaces du registre national par massif), `p54-fiche-mon-sapin`, `p57-grille-douze-glands`, `p64-les-25-dos`.
