@@ -79,13 +79,13 @@ Les abeilles le récoltent comme du nectar. Le miel qu'elles en font ne vient do
 
 ### Page 12 — Fin de saison
 
-Fin juin, la pousse de l'année a durci. Le sapin a fait ce qu'il fait chaque printemps : un étage de rameaux de plus, quelques centimètres à la cime, dix ans d'aiguilles renouvelés d'un dixième.
+Fin juin, la pousse de l'année a durci. Le sapin a fait ce qu'il fait chaque printemps : une pousse de plus au bout de chaque rameau, et environ un dixième de ses aiguilles renouvelé.
 
 **[Parole du Jacques]** « Je suis venu chercher des glands. J'ai trouvé une forêt où il n'y en a pas, où les fleurs sont au plafond, et où le miel coule des aiguilles.
 
 Je ne suis pas perdu pour autant. Un geai mange de tout : des graines, des baies, des insectes, et ce que d'autres oublient (1). Dans les forêts de sapins, les geais restent près des clairières et des lisières, là où la lumière entre (2). C'est là que je me suis installé, au bord de la trouée, d'où je vois l'arbre de ce livre.
 
-On m'a raconté qu'au printemps, dans les Alpes, des forestiers posent des glands sur des tables de bois, en lisière, et laissent les geais les emporter : ils comptent sur nous pour faire monter les chênes plus haut que le climat d'aujourd'hui (3). Ici, personne ne m'a rien demandé. Je regarde. »
+On m'a raconté qu'en montagne, des forestiers posent des graines sur des tables de bois et laissent les geais les emporter, parfois plusieurs centaines de mètres plus haut : ils comptent sur nous pour aider les arbres à monter avec le climat (3). Ici, personne ne m'a rien demandé. Je regarde. »
 
 **[Image]** Vignette : le Jacques perché au bord d'une trouée, perplexe devant un rameau de sapin.
 
