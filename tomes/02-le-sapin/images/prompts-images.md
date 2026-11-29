@@ -100,3 +100,9 @@ Composition provisoire de la planche : `images/p04-05-planche-en-cours.jpg` (ram
 | 63 | `aFYAkAifSh` | Rameau d'épicéa et cône pendant : conforme. |
 
 **Figures vectorielles du tome 2** (`outils/figures_tome2.py`, habillage Cassini / peau de chèvre / registre) : `p30-trois-cercles`, `p36-echelle-des-vies` (sapin en bleu nuit), `p46-europe-refuges` (refuges et routes simplifiés d'après les sources de la page), `p47-france-avenir` (schéma ; zones de dépérissement du DSF à relever), `p52-graphique-ign` (chiffres IGN 2026 de la page), `p53-carte-sapinieres` (surfaces du registre national par massif), `p54-fiche-mon-sapin`, `p57-grille-douze-glands`, `p64-les-25-dos`.
+
+## Page 24 — le sapin suspendu, d'après Benjamin Zix (1806)
+
+| Page | Identifiant | Source | Réserves |
+|---|---|---|---|
+| 24 (remplace `eINyaKcdqL`, scène de 1600 imaginée) | `O6FCJFTynm`, mis au style de la collection depuis `1loekyGr4r` (variante `79uawA2JAL`) | Gravure de Benjamin Zix, 1806 (mort en 1811 : domaine public), Cabinet des Estampes et des Dessins, Musées de Strasbourg ; capture d'écran d'article envoyée par l'auteur le 29 novembre 2026, **gardée hors du dépôt public** (photographie du musée, M. Bertola). | L'envoi de la gravure à Magnific a été refusé par le réseau de l'atelier : le dessin est fait **d'après la description** de la gravure, pas avec elle en référence. Composition proche (sapin suspendu garni de jouets, mère qui fait silence, panier, lampe, pommes, enfant au lit à baldaquin), mais pas fidèle trait pour trait : à refaire avec la gravure en référence. |

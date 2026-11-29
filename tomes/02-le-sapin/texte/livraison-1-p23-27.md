@@ -31,7 +31,7 @@ Quel arbre était-ce ? Les comptes ne le disent pas. Dans les forêts autour de 
 
 Le sapin de vos salons est presque toujours un autre arbre. En 2023, le **sapin de Nordmann**, venu du Caucase, faisait 78 % des sapins de Noël vendus en France (5). Sa qualité : au chaud, il garde ses aiguilles bien plus longtemps que l'épicéa (6). Le sapin pectiné, lui, reste en forêt.
 
-**[Légende]** Un arbre de Noël d'autrefois, garni de pommes et d'hosties, d'après la description de 1600 [gravure du domaine public à trouver pour le dessin].
+**[Légende]** La nuit de Noël en Alsace : un petit sapin suspendu au plafond, garni de jouets de bois, au-dessus d'un enfant qui dort. D'après une gravure de Benjamin Zix (1806), présentée par les Musées de Strasbourg comme la plus ancienne représentation d'un sapin suspendu (7).
 
 **[Bulle]** « Le vôtre, dans le salon, est sans doute un Nordmann. Regardez dessous : deux bandes blanches aussi. C'est un cousin. » [À vérifier sur la Flore : bandes stomatiques sous l'aiguille du Nordmann.]
 
@@ -43,6 +43,7 @@ Le sapin de vos salons est presque toujours un autre arbre. En 2023, le **sapin 
 **(4)** Ville de Sélestat, podcast « Sélestat au fil des histoires », « Les origines de la tradition de l'arbre de Noël » : « sans doute un sapin », essence très présente dans la forêt voisine de Kintzheim [47].
 **(5)** Terre-net, « Pas de sapins de Noël sans logistique au cordeau » : en France, en 2023, le Nordmann représente 78 % du marché en volume et 83 % en valeur [48].
 **(6)** Futura-Sciences, fiche « Sapin de Nordmann » : « sapin du Caucase » ; contrairement à l'épicéa, il ne perd pas trop vite ses aiguilles au chaud [49]. [À remplacer par une source botanique ou professionnelle (AFSNN) avant parution.]
+**(7)** Benjamin Zix (1770-1811), gravure, 1806 ; Cabinet des Estampes et des Dessins, Musées de Strasbourg (photographie M. Bertola), d'après la légende d'un article de presse fourni par l'auteur [titre, journal et date de l'article à relever ; titre et numéro d'inventaire de la gravure à demander aux Musées de Strasbourg].
 
 ---
 
