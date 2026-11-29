@@ -113,15 +113,23 @@ Dans le Jura et en Savoie, le pays a donné son nom à la forêt. En francoprove
 
 **La famille.** Les Pinacées, avec les pins, l'épicéa, le mélèze et le douglas. Le sapin pectiné est le plus grand des sapins d'Europe : 500 à 600 ans dans de bonnes conditions, et près de 60 mètres, voire 65 (4). À la Joux, certains approchent cinquante mètres (5).
 
-**Où le trouver.** Dans tous les grands massifs : dans les Vosges, il est l'essence forestière par excellence ; dans le Jura, il domine une grande partie des forêts ; il est aussi dans les Alpes, le Massif central et les Pyrénées (6). Il est rare en plaine : il lui faut de l'eau, beaucoup, et un air humide toute l'année (7). En France, il est l'essence principale de plus d'un demi-million d'hectares de forêt (6).
+**Où le trouver.** Dans tous les grands massifs : dans les Vosges, il est l'essence forestière par excellence ; dans le Jura, il domine une grande partie des forêts ; il est aussi dans les Alpes, le Massif central et les Pyrénées (6). Il est rare en plaine : il lui faut de l'eau, beaucoup, et un air humide toute l'année (7). En France, il est l'essence principale de plus d'un demi-million d'hectares de forêt (6). Pour récolter ses graines, les forestiers ont choisi et inscrit au registre national 127 peuplements de sapin, sur près de 8 400 hectares, de la Normandie à la Corse ; plus de la moitié de cette surface est dans les Vosges (9).
+
+**[Carte]** France « à la Cassini » : les 127 peuplements de sapin pectiné choisis pour leurs graines, chacun à sa place, de la taille de sa surface ; en bleu, les départements qui en comptent au moins un. L'étoile rouge : le sapin Président de la forêt de la Joux.
 
 **Les cousins.** Le sapin que vous achetez à Noël est presque toujours un **sapin de Nordmann**, venu du Caucase, qui garde ses aiguilles au salon. Dans les parcs, vous croiserez le sapin de Céphalonie, venu de Grèce, ou des sapins d'Amérique aux aiguilles bleutées. Le **douglas** porte le nom de sapin sans en être un : ses cônes pendent, et il aura son tome, le quatrième. Les sapins d'Europe et de Méditerranée sont si proches qu'ils se croisent facilement entre eux (8).
 
-**[Légende]** À gauche, la carte de France « à la Cassini » : en bleu nuit, les massifs du sapin. À droite, une aiguille de chaque cousin, à la même échelle : sapin pectiné, Nordmann, Céphalonie, un sapin d'Amérique, et l'aiguille du douglas, pour finir.
+**[Légende]** Une aiguille de chaque cousin, à la même échelle : sapin pectiné, Nordmann, Céphalonie, un sapin d'Amérique, et l'aiguille du douglas, pour finir.
 
 **[Bulle]** « *Alba*, le blanc. Gardez-le pour la page 57. »
 
+**[Bulle]** « Cent vingt-sept forêts choisies pour leurs graines. Pour mes glands, personne n'a jamais tenu de registre. »
+
+**[Bulle]** « L'étoile rouge, c'est la Joux. C'est là que je passe l'hiver, cette année. »
+
 **[Bulle — page de droite]** « Un pays entier qui porte le nom d'une forêt. Moi, je porte celui d'un chêne. »
+
+**[Bulle — page de droite]** « Le douglas s'appelle sapin et n'en est pas un. Moi, je m'appelle geai des chênes, et je suis dans un sapin. »
 
 **(1)** Häne K., Kaennel Dobbertin M., « Mon beau sapin, roi des forêts », *La Forêt* 12/06, WSL.
 **(2)** Bessat H., Germi C., *Lieux en mémoire de l'Alpe : toponymie des alpages en Savoie et vallée d'Aoste* [26].
@@ -131,6 +139,7 @@ Dans le Jura et en Savoie, le pays a donné son nom à la forêt. En francoprove
 **(6)** Ministère de l'Agriculture, fiche de conseils d'utilisation des MFR, *Abies alba*, version du 7 février 2022 : essence principale sur 557 000 ha, environ 212 millions de m³ sur pied (IGN 2016-2020).
 **(7)** DSF Bourgogne-Franche-Comté, *Information technique sapin pectiné*, mars 2023 [5].
 **(8)** Ministère de l'Agriculture, fiche MFR *Abies pinsapo* : les *Abies* euro-méditerranéens, très proches génétiquement, s'hybrident facilement, y compris avec le sapin pectiné.
+**(9)** Ministère de l'Agriculture, registre national des matériels de base, annexe 2 de l'arrêté du 24 octobre 2003, version du 19 janvier 2026 : 127 peuplements sélectionnés de sapin pectiné, 8 392 ha, dont 4 388 ha dans la région de provenance « Massif vosgien ».
 
 ---
 

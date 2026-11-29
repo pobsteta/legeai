@@ -109,7 +109,7 @@ La grille est la vôtre : douze glands, un par tome. Le premier porte déjà sa 
 
 ### Page 58 — Sapins à aller voir
 
-**Le sapin Président de la Joux (Jura).** Dans la forêt domaniale de la Joux, sur la route des Sapins, entre Champagnole et Levier. Élu le 17 juin 1964, 45 mètres, 4,30 mètres de tour (1). Une boucle d'un kilomètre et demi mène de lui au belvédère des Chérards (2). [Position par le géocodeur de l'IGN.]
+**Le sapin Président de la Joux (Jura).** Dans la forêt domaniale de la Joux, sur la route des Sapins, entre Champagnole et Levier. Élu le 17 juin 1964, 45 mètres, 4,30 mètres de tour (1). Il se trouve sur la commune de Supt, dans le Jura (5). Une boucle d'un kilomètre et demi mène de lui au belvédère des Chérards (2).
 
 **Le sapin Président des Fourgs (Doubs).** Dans la forêt communale des Fourgs. Baptisé le 25 septembre 1971, cassé par un orage en 2003 à vingt-neuf mètres, coiffé d'un chapeau de cuivre et sculpté en 2006 ; on lui prête 450 ans. Sa fête a lieu le dernier week-end de juillet (3).
 
@@ -127,6 +127,7 @@ La grille est la vôtre : douze glands, un par tome. Le premier porte déjà sa 
 **(2)** Parc naturel régional du Haut-Jura, randonnée « La maison forestière du Chevreuil » : variante au sapin Président, boucle de 1,5 km vers le belvédère des Chérards.
 **(3)** Montagnes du Jura et macommune.info, « Sapin Président des Fourgs » [9].
 **(4)** ONF Jura et PNR du Haut-Jura, Docob Natura 2000 « Forêt du Massacre », 2006 [57].
+**(5)** IGN, géocodeur de la Géoplateforme, objet « arbre » « Sapin Président de la Joux, 39300 Supt » (46,8596 N ; 6,0152 E), relevé le 29 novembre 2026.
 
 ---
 

@@ -83,5 +83,18 @@
    "tomes/02-le-sapin/images/p03-jacques-graine-ailee-joux_JNQvm7cOq4.jpg"
   ],
   "hauteur_mm": 95
+ },
+ "6-7": {
+  "zones": [
+   {
+    "fichiers": [
+     "tomes/02-le-sapin/images/p06-07-carte-peuplements-sapin.png"
+    ],
+    "hauteur_mm": 105
+   },
+   {
+    "fichiers": []
+   }
+  ]
  }
 }
