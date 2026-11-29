@@ -113,10 +113,10 @@ if HAS_PATRICK:
                                   italic="PatrickHand", boldItalic="PatrickHand")
 
 # ---------- Couleurs ----------
-GREEN = colors.HexColor("#2E5339")
+GREEN = colors.HexColor(os.environ.get("LEGEAI_COULEUR", "#2E5339"))  # couleur du tome
 OCHRE = colors.HexColor("#8F6418")
 JACQUES_BG = colors.HexColor("#FBF3DF")
-REGARD_BG = colors.HexColor("#EEF1EA")
+REGARD_BG = colors.HexColor(os.environ.get("LEGEAI_FOND_REGARD", "#EEF1EA"))
 PLACE_BG = colors.HexColor("#F7F7F4")
 GREY = colors.HexColor("#6A6A66")
 DARK = colors.HexColor("#222222")
@@ -253,9 +253,11 @@ def _appel(m):
     a = _ancre(cle, num)
     if not (ARGS.kdp and cle) or a not in LIENS["notes"]:  # pas de note correspondante : pas de lien
         return sup
-    nom = "" if a in LIENS["appels"] else '<a name="appel_%s"/>' % a
+    # l'ancre est posée à chaque occurrence : un même texte peut être rendu dans deux branches d'un DocIf
+    # (légende en pleine page à droite ou à la suite du texte), dont une seule est dessinée
+    nom = '<a name="appel_%s"/>' % a
     LIENS["appels"].add(a)
-    return '%s<a href="#note_%s" color="#2F5D3A">%s</a>' % (nom, a, sup)
+    return '%s<a href="#note_%s" color="%s">%s</a>' % (nom, a, os.environ.get("LEGEAI_COULEUR", "#2F5D3A"), sup)
 
 
 def inline(s, flag_brackets=True, superscript_refs=True):
@@ -971,8 +973,8 @@ def build():
             for n in lignes:
                 m = re.match(r"^\*\*\((\d+)\)\*\*\s*(.*)$", n)
                 a = _ancre(cle, m.group(1))
-                story.append(Paragraph('<a name="note_%s"/><a href="#appel_%s" color="#2F5D3A"><b>(%s)</b></a> %s'
-                                       % (a, a, m.group(1), inline(m.group(2), superscript_refs=False)), note))
+                story.append(Paragraph('<a name="note_%s"/><a href="#appel_%s" color="%s"><b>(%s)</b></a> %s'
+                                       % (a, a, os.environ.get("LEGEAI_COULEUR", "#2F5D3A"), m.group(1), inline(m.group(2), superscript_refs=False)), note))
             story.append(Spacer(1, 3))
     doc.build(story)
     if ARGS.kdp:

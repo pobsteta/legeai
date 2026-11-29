@@ -1,0 +1,27 @@
+{
+ "_doc": "Images de la maquette du tome 2, par page (même format que le tome 1). Pages absentes : cadre « image à produire ».",
+ "37": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p37-vieux-sapin-cime-plate_cp7rn7p0eP.jpg"
+  ],
+  "hauteur_mm": 110
+ },
+ "48": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p48-bois-trois-images.jpg"
+  ],
+  "hauteur_mm": 150
+ },
+ "50": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p50-dabo-deux-images.jpg"
+  ],
+  "hauteur_mm": 80
+ },
+ "58": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p58-sapin-president-printemps_bxenFdl5Y2.jpg"
+  ],
+  "hauteur_mm": 125
+ }
+}

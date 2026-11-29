@@ -8,7 +8,7 @@
 
 ## Page 1 — Titre
 
-**[Épigraphe]** « Il cède très difficilement à la pourriture, et jamais aux vers. » — Thomas de Cantimpré, *De natura rerum*, livre X, « De abiete » (vers 1240), traduit du latin (1)
+**[Épigraphe]** « Il cède très difficilement à la pourriture, et jamais aux vers. » — Thomas de Cantimpré, *De natura rerum*, livre X, « De abiete » (vers 1240), traduit du latin
 
 **LE SAPIN PECTINÉ**
 Le vrai sapin des forêts de montagne
@@ -20,8 +20,6 @@ Sapin pectiné, *Abies alba*
 raconté par le Jacques
 
 **[Image]** Une graine de sapin et son aile, seule au centre de la page.
-
-**(1)** *Hec difficillime cedit putredini, vermibus vero nunquam.* Texte cité d'après l'édition en ligne du Thomas Project (Kalamazoo College), chapitre « De abiete » ; numéro du livre et texte à vérifier sur l'édition Boese (De Gruyter, 1973) avant parution.
 
 ---
 
@@ -123,6 +121,6 @@ Dans le Jura et en Savoie, le pays a donné son nom à la forêt. En francoprove
 ## Annexe — Ce qui reste à relever pour ces pages
 
 - La planche (p. 4-5) passe la liste de contrôle botanique sur la Flore t. 2 : bourgeons, couleur des cônes, écorce du vieil arbre, caractères de l'épicéa.
-- L'épigraphe de Thomas de Cantimpré : vérifier le texte et le numéro du livre sur l'édition imprimée.
+- L'épigraphe de Thomas de Cantimpré (*Hec difficillime cedit putredini, vermibus vero nunquam*, d'après l'édition en ligne du Thomas Project, Kalamazoo College) : vérifier le texte et le numéro du livre sur l'édition Boese (De Gruyter, 1973) ; la source passe en bibliographie (pages 60-61).
 - Jougne : vérifier que le nom se rattache bien à *joux* avant de le citer ; sinon, le retirer.
 - Le nom allemand et l'article de la WSL (note 1, p. 6) : vérifier la référence exacte.

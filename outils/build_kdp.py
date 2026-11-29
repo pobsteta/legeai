@@ -10,13 +10,21 @@ from pathlib import Path
 from pypdf import PdfReader, PdfWriter
 
 RACINE = Path(__file__).resolve().parent.parent
-TOME = RACINE / "tomes/01-le-chene"
-LIVRAISONS = ["livraison-1-p01-27", "livraison-2-p28-45", "livraison-3-p46-53", "livraison-4-p54-64"]
 BUDGET_TOTAL = 64
 ap = argparse.ArgumentParser()
+ap.add_argument("--tome-dir", dest="tome_dir", default="tomes/01-le-chene", help="dossier du tome, relatif à la racine")
+ap.add_argument("--livraisons", default="livraison-1-p01-27,livraison-2-p28-45,livraison-3-p46-53,livraison-4-p54-64",
+                help="fichiers du dossier texte, dans l'ordre, sans extension, séparés par des virgules")
+ap.add_argument("--tome", default="Tome 1"); ap.add_argument("--titre", default="Le Chêne")
+ap.add_argument("--couleur", default=None, help="couleur du tome (hexadécimal), sinon le vert du tome 1")
 ap.add_argument("--format", default="7x10", choices=["7x10", "8x10", "8.25x11", "8.5x11"])
 ap.add_argument("--double", action="store_true", help="une double page par page du chemin de fer (budget 144)")
 A = ap.parse_args(); FMT = A.format
+import os, re
+TOME = RACINE / A.tome_dir
+LIVRAISONS = A.livraisons.split(",")
+if A.couleur:
+    os.environ["LEGEAI_COULEUR"] = A.couleur
 SUFFIXE = FMT + ("-double" if A.double else "")
 if A.double:
     BUDGET_TOTAL = 144
@@ -30,6 +38,8 @@ def construire(renvois=None):
         md = (TOME / "texte" / f"{nom}.md").read_text(encoding="utf-8")
         if i:  # en-tête des livraisons suivantes (titre, paragraphes de présentation) : retiré
             md = md[md.index("\n## "):]
+        # sections de travail (sources nouvelles, vérifications) : traitées comme des annexes, hors du livre
+        md = re.sub(r"^## (Sources nouvelles|À vérifier)", r"## Annexe — \1", md, flags=re.M)
         parties.append(md)
     src = tmp / f"tome-{SUFFIXE}.md"
     src.write_text("\n\n".join(parties), encoding="utf-8")
@@ -37,7 +47,8 @@ def construire(renvois=None):
     page = 1  # en mode double, la page 1 (blanche ou épigraphe) est produite par build_pdf
     nf = tmp / "notes-vides.json"; nf.write_text("[]", encoding="utf-8")
     cmd = [sys.executable, str(RACINE / "outils/build_pdf.py"), str(src), str(out), "--illustre", "--kdp",
-           "--format", FMT, "--sans-couverture", "--premiere-page", str(page), "--notes-fin", str(nf)]
+           "--format", FMT, "--sans-couverture", "--tome", A.tome, "--titre", A.titre,
+           "--images", str(TOME / "maquette/images.json"), "--poses", str(TOME / "maquette/poses.json"), "--premiere-page", str(page), "--notes-fin", str(nf)]
     cmd += ["--double"] if A.double else []
     cmd += ["--renvois", str(renvois)] if renvois else []
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL)
@@ -89,7 +100,7 @@ for i, (cle, debut) in enumerate(debuts):
 depassements.sort(reverse=True)
 pages_notes = next((total + 1 - d for c, d in debuts if c == "Notes"), 0)
 rapport = [
-    f"# Tome 1 — Calibrage de l'intérieur KDP, format {FMT.replace('x', ' × ')} pouces",
+    f"# {A.tome} — Calibrage de l'intérieur KDP, format {FMT.replace('x', ' × ')} pouces",
     "",
     "Marges miroir, corps 11 pt, notes de source renvoyées en fin de volume. "
     f"Généré par `outils/build_kdp.py --format {FMT}{' --double' if A.double else ''}`."
