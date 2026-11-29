@@ -1,0 +1,129 @@
+# Le Geai — Tome 2 : *Le Sapin pectiné* — Texte, livraison 1a (pages 1 à 7)
+
+*Premier jet du 29 novembre 2026 pour l'ouverture. Conventions du tome 1 : **[Regard]** = italique sur l'image pleine page ; corps de texte = l'enquête ; **[Bulle]** et **[Parole du Jacques]** = le Jacques ; **[Légende]** sous l'image ; **[Encadré]** cadre dans la page ; **(n)** note de bas de page, numérotée par page. Les crochets [ ] signalent ce qui dépend de l'arbre suivi, qui n'est pas encore choisi, ou ce qui reste à vérifier. Les numéros entre crochets dans les notes renvoient aux sources du chemin de fer.*
+
+*Contrôles faits : les caractères de la planche viennent de la fiche Phénoclim du CREA Mont-Blanc [24] et doivent encore passer, point par point, la Flore forestière française t. 2 [1] ; les chiffres de répartition viennent de la fiche MFR du ministère (2022) et de l'IGN. L'épigraphe est un texte du XIIIe siècle, à vérifier sur l'édition imprimée avant parution.*
+
+---
+
+## Page 1 — Titre
+
+**[Épigraphe]** « Il cède très difficilement à la pourriture, et jamais aux vers. » — Thomas de Cantimpré, *De natura rerum*, livre X, « De abiete » (vers 1240), traduit du latin (1)
+
+**LE SAPIN PECTINÉ**
+Le vrai sapin des forêts de montagne
+*le reconnaître, le planter, l'observer*
+
+Sapin pectiné, *Abies alba*
+
+**Le Geai** — Arbres & arbustes de France — Tome 2
+raconté par le Jacques
+
+**[Image]** Une graine de sapin et son aile, seule au centre de la page.
+
+**(1)** *Hec difficillime cedit putredini, vermibus vero nunquam.* Texte cité d'après l'édition en ligne du Thomas Project (Kalamazoo College), chapitre « De abiete » ; numéro du livre et texte à vérifier sur l'édition Boese (De Gruyter, 1973) avant parution.
+
+---
+
+## Page 2 — Comment lire ce livre
+
+Ce livre raconte un arbre sur deux horloges. **L'année** (pages 8 à 27) suit un seul sapin, le même du printemps à l'hiver, dans la forêt de la Joux, sur le second plateau du Jura. **La vie** (pages 28 à 39) suit l'espèce, de la graine ailée au vieux tronc couché, sur cinq ou six siècles.
+
+Trois voix s'y partagent les pages, comme au premier tome. *En italique, sur les grandes images*, un regard sur le paysage et le temps long. En romain, l'enquête : des faits, des chiffres, des sources en bas de page. Dans les marges, le Jacques — un geai des chênes, qui cette fois n'est pas chez lui.
+
+Si vous commencez la collection ici, il vous suffit de savoir ceci : au tome 1, le Jacques plantait des chênes sans le vouloir, en oubliant les glands qu'il cachait. Ici, il cherche des glands et n'en trouve pas.
+
+Vous trouverez aussi : la planche pour ne plus jamais confondre le sapin et l'épicéa (p. 4-5) ; ses habitants (p. 40-43) ; le même arbre seul, en forêt ou en plantation, et vingt minutes à passer sous lui (p. 44-45) ; d'où il vient et où il va (p. 46-47) ; ce que nous en avons fait, des mâts du roi aux sapins de Noël, et ce qu'on en découvre aujourd'hui (p. 48-51) ; des pages à faire (p. 54-56) ; et la deuxième lettre de l'énigme du Jacques (p. 57).
+
+**[Sommaire]** Ouverture 3 — Reconnaître 4 — Qui êtes-vous ? 6 — Printemps 8 — Été 13 — Automne 18 — Hiver 23 — Graine 28 — Jeune pousse 31 — Adulte 34 — Sénescence 37 — Les habitants 40 — Seul ou en forêt 44 — D'où il vient, où il va 46 — L'arbre et nous 48 — Menaces et protection 52 — À faire 54 — L'énigme du Jacques 57 — Sapins à aller voir 58 — Lexique 59 — Sources 60 — Le Jacques vous écrit 62 — Prochain tome 63 — La collection 64.
+
+**[Bulle]** « Je suis un geai des chênes. Ici, je suis en visite. Je vous préviens : je vais apprendre en même temps que vous. »
+
+---
+
+## Page 3 — Ouverture par le Jacques
+
+### Décembre, la Joux
+
+J'ai suivi le froid vers l'est, et le froid m'a mené ici.
+
+Ce n'est pas une forêt comme les miennes. Pas de grosses branches tordues, pas de lumière qui passe. Des colonnes grises, droites, serrées, qui montent si haut que je ne vois pas où elles finissent. La neige étouffe tout. Personne ne parle, pas même moi.
+
+Je cherche des glands. Par habitude. Il n'y en a pas.
+
+Sous le plus grand des arbres, la neige est piquée de petites écailles brunes, comme si quelqu'un avait effeuillé quelque chose là-haut. Et parmi elles, des graines. Je m'approche de l'une : un grain triangulaire, à peine plus gros qu'une puce, avec une aile fine collée dessus, comme une pelure.
+
+J'avance le bec. Le vent passe. La graine glisse sur la neige, se soulève, tourne une fois, deux fois, et s'en va entre les troncs.
+
+Personne ne l'a portée. Personne ne la cachera. Personne n'oubliera de venir la reprendre.
+
+Au tome d'avant, je racontais ce qui pousse quand j'oublie. Ici, je vais vous raconter ce qui pousse sans moi.
+
+*Parole du Jacques.*
+
+**[Légende]** Le sapin pectiné, *Abies alba*. Ses cônes ne tombent jamais entiers : ils se défont sur la branche, écaille par écaille, et lâchent leurs graines ailées au vent (1).
+
+**(1)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24] ; Mastweb (WSL), fiche *Abies alba* [28].
+
+---
+
+## Pages 4-5 — Reconnaître le sapin, et ne plus le confondre
+
+Tout le monde dit « sapin » pour tout ce qui est vert et pointu à Noël. Dans les forêts de France, deux arbres se partagent ce nom : le sapin pectiné et l'épicéa. Ils poussent ensemble, ils se ressemblent de loin, et il suffit de trois gestes pour ne plus jamais les confondre.
+
+**Le sapin pectiné.** Ses aiguilles sont plates, souples, longues de 1,5 à 3 cm, et ne piquent pas. Elles sont vert foncé dessus et portent dessous **deux bandes blanches**. Sur les rameaux à l'ombre, elles se rangent de part et d'autre, en deux rangs, comme les dents d'un peigne : c'est le sens de *pectiné*. Quand une aiguille tombe, elle laisse sur le rameau une **cicatrice ronde et lisse** (1). Ses cônes, longs de 10 à 15 cm, **se dressent** sur les branches du haut, et ne tombent jamais entiers : à maturité, ils se défont sur l'arbre, et il ne reste sur la branche qu'un axe nu, comme une bougie (1)(2). L'écorce du jeune arbre est lisse et claire, piquée de petites poches de résine ; elle se fend avec l'âge [à vérifier sur la Flore : bourgeons, couleur des cônes, écorce du vieil arbre].
+
+**L'épicéa**, pour comparer — il aura son propre tome. Ses aiguilles piquent, elles sont carrées quand on les roule entre les doigts, et elles poussent tout autour du rameau. Quand elles tombent, elles laissent un petit piquet, et le rameau dénudé râpe comme une lime. Ses cônes pendent, et tombent entiers : ce sont eux que vous ramassez par terre [à vérifier sur la Flore].
+
+**[Encadré — Les trois gestes]**
+1. **L'aiguille.** Plate, souple, deux bandes blanches dessous : sapin. Piquante, carrée : épicéa.
+2. **Le rameau.** Une cicatrice ronde et lisse : sapin. Un petit piquet qui râpe : épicéa.
+3. **Le cône.** Debout sur la branche, jamais par terre : sapin. Pendant, puis au sol : épicéa.
+
+**[Légende]** Planche d'identification, échelle en centimètres et pièce de 1 € : rameau de sapin recto et verso, cicatrice, bourgeon, cône dressé et axe nu, graine ailée, écorces jeune et vieille, silhouette. En encart, le rameau d'épicéa, son piquet et son cône pendant.
+
+**[Bulle]** « Un sapin qui pique, c'est un épicéa. Un cône par terre aussi. J'ai appris ça le premier jour. »
+
+**[Bulle — page de droite]** « Si vous trouvez un cône de sapin entier au sol, regardez au-dessus : un écureuil l'a coupé avant qu'il se défasse. » [Bulle à garder seulement si la page 19 confirme, sources à l'appui, que l'écureuil détache des cônes verts.]
+
+**(1)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24].
+**(2)** Mastweb (WSL), fiche *Abies alba* [28].
+
+---
+
+## Pages 6-7 — Qui êtes-vous ?
+
+**Les noms.** *Abies* est le nom que les Latins donnaient au sapin. *Alba* veut dire « blanche » : pour l'écorce claire du jeune arbre, gris argent quand les autres troncs sont bruns. On l'appelle aussi sapin blanc ; en allemand, *Weisstanne*, le sapin blanc, là encore (1). *Pectiné* veut dire « en peigne » : c'est l'aiguille rangée sur deux rangs.
+
+Dans le Jura et en Savoie, le pays a donné son nom à la forêt. En francoprovençal, la *joux* — on disait *zheù* ou *dzeù* selon les vallées — désignait d'abord un bois de conifères, et les cartes en sont pleines : la Joux, Jougne, la vallée de Joux (2). Le nom même du Jura apparaît en 862 dans une donation de l'empereur, *silvam quae vocatur Juris*, « la forêt qu'on appelle Juris » ; on le rattache à une racine gauloise, mais son sens exact, « forêt de montagne », reste une hypothèse discutée (3).
+
+**La famille.** Les Pinacées, avec les pins, l'épicéa, le mélèze et le douglas. Le sapin pectiné est le plus grand des sapins d'Europe : 500 à 600 ans dans de bonnes conditions, et près de 60 mètres, voire 65 (4). À la Joux, certains approchent cinquante mètres (5).
+
+**Où le trouver.** Dans tous les grands massifs : dans les Vosges, il est l'essence forestière par excellence ; dans le Jura, il domine une grande partie des forêts ; il est aussi dans les Alpes, le Massif central et les Pyrénées (6). Il est rare en plaine : il lui faut de l'eau, beaucoup, et un air humide toute l'année (7). En France, il est l'essence principale de plus d'un demi-million d'hectares de forêt (6).
+
+**Les cousins.** Le sapin que vous achetez à Noël est presque toujours un **sapin de Nordmann**, venu du Caucase, qui garde ses aiguilles au salon. Dans les parcs, vous croiserez le sapin de Céphalonie, venu de Grèce, ou des sapins d'Amérique aux aiguilles bleutées. Le **douglas** porte le nom de sapin sans en être un : ses cônes pendent, et il aura son tome, le quatrième. Les sapins d'Europe et de Méditerranée sont si proches qu'ils se croisent facilement entre eux (8).
+
+**[Légende]** À gauche, la carte de France « à la Cassini » : en bleu nuit, les massifs du sapin. À droite, une aiguille de chaque cousin, à la même échelle : sapin pectiné, Nordmann, Céphalonie, un sapin d'Amérique, et l'aiguille du douglas, pour finir.
+
+**[Bulle]** « *Alba*, le blanc. Gardez-le pour la page 57. »
+
+**[Bulle — page de droite]** « Un pays entier qui porte le nom d'une forêt. Moi, je porte celui d'un chêne. »
+
+**(1)** Häne K., Kaennel Dobbertin M., « Mon beau sapin, roi des forêts », *La Forêt* 12/06, WSL.
+**(2)** Bessat H., Germi C., *Lieux en mémoire de l'Alpe : toponymie des alpages en Savoie et vallée d'Aoste* [26].
+**(3)** [27] ; Jules César, *La Guerre des Gaules*, I, 2 : *monte Iura altissimo, qui est inter Sequanos et Helvetios*.
+**(4)** Wolf H., fiche technique EUFORGEN [21] ; Mauri et al., JRC, 2016 [22].
+**(5)** Jura Tourisme et Geotrek CD39, fiche « Forêt de la Joux » [3].
+**(6)** Ministère de l'Agriculture, fiche de conseils d'utilisation des MFR, *Abies alba*, version du 7 février 2022 : essence principale sur 557 000 ha, environ 212 millions de m³ sur pied (IGN 2016-2020).
+**(7)** DSF Bourgogne-Franche-Comté, *Information technique sapin pectiné*, mars 2023 [5].
+**(8)** Ministère de l'Agriculture, fiche MFR *Abies pinsapo* : les *Abies* euro-méditerranéens, très proches génétiquement, s'hybrident facilement, y compris avec le sapin pectiné.
+
+---
+
+## Annexe — Ce qui reste à relever pour ces pages
+
+- La planche (p. 4-5) passe la liste de contrôle botanique sur la Flore t. 2 : bourgeons, couleur des cônes, écorce du vieil arbre, caractères de l'épicéa.
+- L'épigraphe de Thomas de Cantimpré : vérifier le texte et le numéro du livre sur l'édition imprimée.
+- La bulle de l'écureuil (p. 4-5) : à garder seulement si une source confirme le geste.
+- Jougne : vérifier que le nom se rattache bien à *joux* avant de le citer ; sinon, le retirer.
+- Le nom allemand et l'article de la WSL (note 1, p. 6) : vérifier la référence exacte.
