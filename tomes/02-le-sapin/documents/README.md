@@ -37,7 +37,7 @@ Ces images portent la mention « Reproduction soumise à autorisation du titulai
 
 Redessins : `images/p48-grume-scierie-bouvet_bxeYKmU5Y2.jpg` et `images/p48-voiturier-fardier-hiver_yiHh4jSPW9.jpg`.
 
-**Schlittage dans les Vosges, cartes fournies par l'auteur le 29 novembre 2026 (pages 48 et 50).** L'auteur a publié un article sur le schlittage et le bois bourgeois de Dabo-Engenthal dans la *Gazette de Lorraine* (référence à relever).
+**Schlittage dans les Vosges, cartes fournies par l'auteur le 29 novembre 2026 (pages 48 et 50).** L'auteur a publié un article sur le schlittage et le bois bourgeois de Dabo-Engenthal dans *La Gazette lorraine*, n° 68, « Dabo et le bois bourgeois » (année et pages à relever).
 
 | Fichier | Légende imprimée | Éditeur | À vérifier |
 |---|---|---|---|
