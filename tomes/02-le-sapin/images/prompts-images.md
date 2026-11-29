@@ -48,3 +48,9 @@ Composition provisoire de la planche : `images/p04-05-planche-en-cours.jpg` (ram
 | Page | Identifiant | Source (Magnific) | Format | Sujet | Contrôle et réserves |
 |---|---|---|---|---|---|
 | 3 | `JNQvm7cOq4` (retenu) | planche modèle du Jacques v0 (`JNhfAn4Oq4`, comme au tome 1) ; cônes dressés, photo de l'auteur (`w4EtVK27EI`) | 3:4, scène | Le Jacques dans la neige de la Joux, en décembre, regarde une graine ailée s'envoler ; au-dessus, un cône dressé qui se défait, écailles qui tombent. | Cône bien debout sur le rameau. Les rameaux du haut retombent un peu : à surveiller. Le Jacques reste celui de la planche v0, à remplacer par le Jacques v1 comme au tome 1. **Rejeté** : `nVSx1GGYQD`, dont le cône pend (port d'épicéa). |
+
+## Pages 6-7 — aiguilles des cousins (image d'étude provisoire)
+
+| Page | Identifiant | Source | Format | Sujet | Contrôle et réserves |
+|---|---|---|---|---|---|
+| 6-7 | `TdOgYqhVNR` (retenu ; variante `lJvoxWQgv9`) | **aucune photo** : dessinée d'après la légende seule, sur décision de l'auteur du 29 novembre 2026, comme les images d'étude du tome 1 | 16:9, gravure | Cinq aiguilles vues dessous, de gauche à droite : sapin pectiné (sommet échancré, deux bandes blanches), Nordmann (plus longue, échancrée), Céphalonie (pointe piquante), sapin du Colorado (longue, arquée, pâle), douglas (sommet arrondi, court pétiole). | **Provisoire, ne paraît pas en l'état.** Les aiguilles sont dessinées trop larges pour leur longueur ; l'échelle n'est pas vérifiée. À refaire d'après les photos de l'auteur (un rameau de chaque cousin, dessus et dessous, avec une règle), puis contrôle sur la *Flore forestière française*. Le « sapin d'Amérique » de la légende est figuré par le sapin du Colorado (*Abies concolor*) : à confirmer avec l'espèce photographiée. |
