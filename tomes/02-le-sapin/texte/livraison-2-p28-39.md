@@ -1,0 +1,234 @@
+# Le Geai — Tome 2 : *Le Sapin pectiné* — Texte, livraison 2 (pages 28 à 39, la vie)
+
+*Premier jet du 29 novembre 2026. Conventions du tome 1. Les crochets [ ] signalent ce qui reste à vérifier. Les numéros entre crochets dans les notes renvoient aux sources du chemin de fer et des livraisons précédentes ; les nouvelles sources sont numérotées [52] à [56] et reportées à la fin.*
+
+*Les pages de « La vie » expliquent ce que « L'année » a montré. Elles reprennent donc des faits déjà vus, sous l'angle de la vie entière de l'arbre ; les renvois aux pages précédentes sont indiqués.*
+
+---
+
+## LA VIE
+
+### Page 28 — Graine
+
+Le sapin n'a pas de fruit. Il a des cônes, et dans chaque écaille du cône, deux graines nues, posées dessus [nombre de graines par écaille à vérifier sur la Flore].
+
+Coupez une graine en deux. Sous une enveloppe dure, une réserve blanche entoure l'embryon, un petit bâton déjà muni de ses premières feuilles. L'enveloppe est chargée d'huiles essentielles odorantes, de la famille de celles de la térébenthine. Ce sont elles qui empêchent la graine de germer trop tôt : elles la tiennent endormie pendant un hiver (1). D'où le froid humide dont elle a besoin pour lever (page 21).
+
+**[Légende]** Une graine de sapin en coupe, grossie cinq fois : l'aile, l'enveloppe et ses poches d'essences, la réserve, l'embryon. À côté, une écaille de cône vue de dessus, avec ses deux graines et, dessous, sa bractée.
+
+**[Bulle]** « Un gland, c'est un fruit avec une graine dedans. Ici, la graine est toute nue, posée sur une écaille. Je trouve ça un peu léger. »
+
+**(1)** Wolf H., fiche technique EUFORGEN, *Abies alba* : la dormance des semences, causée par les huiles essentielles (terpènes) stockées dans le tégument, dure généralement un hiver ; les graines conservées en sécherie exigent une stratification froide [21].
+
+---
+
+### Page 29 — La sécherie de la Joux
+
+Une graine de sapin ne se garde pas comme un grain de blé. Pour planter des sapins là où la forêt ne les sème plus, il faut récolter les graines les bonnes années, les sécher, les trier et les conserver, puis les réveiller par le froid avant de les semer en pépinière (1). Et les bonnes années ne reviennent que tous les un à trois ans (2).
+
+C'est le métier d'un lieu caché dans la forêt de la Joux : la **sécherie**. Le service des graines et plants de l'Office national des forêts, plus connu sous son ancien nom de « sécherie de la Joux », y prépare des graines pour les forêts de toute la France (3). [Ce qu'on y fait aujourd'hui pour le sapin — récolte, séchage, conservation au froid, quantités — à décrire d'après la visite demandée à l'ONF.]
+
+**[Légende]** La sécherie de la Joux, d'après la photographie de la visite [ou d'après les photographies de l'Inventaire du patrimoine, dossier IA39000156, si l'autorisation est accordée].
+
+**[Bulle]** « Une maison entière pour garder des graines. Moi, j'ai un gosier et une mauvaise mémoire. »
+
+**(1)** Wolf H., fiche EUFORGEN [21].
+**(2)** Mastweb (WSL), fiche *Abies alba* [28].
+**(3)** Jura Tourisme et Geotrek CD39, fiche « Forêt de la Joux » [3].
+
+---
+
+### Page 30 — L'âge du voyage
+
+Au tome 1, trois cercles montraient jusqu'où va un gland : à quelques mètres s'il tombe, à quelques dizaines de mètres si un mulot l'emporte, à des centaines de mètres si un geai le cache.
+
+Pour le sapin, le premier cercle est le même : la graine qui tombe sous sa mère. Le deuxième est celui du vent : la moitié des graines voyagent moins de trente et un mètres (1). Le troisième cercle est vide. Aucun oiseau ne porte au loin les graines du sapin et ne les enterre.
+
+C'est pour cela que le sapin a avancé si lentement après la dernière glaciation (pages 46-47). Et c'est pour cela qu'une sapinière se renouvelle sur place : qui sème une forêt de sapins ? La forêt elle-même.
+
+**[Légende]** Les trois cercles, au gabarit du tome 1 : la gravité, le vent, et le troisième, en pointillé, vide.
+
+**[Bulle]** « Au tome 1, le troisième cercle, c'était moi. Ici, il est vide. »
+
+**(1)** Cremer E. et al., 2012 [42].
+
+---
+
+### Page 31 — Jeune pousse
+
+La plantule de l'année n'a qu'une couronne de cotylédons (page 21). L'année suivante, elle ajoute une petite pousse, puis une autre. Les premières années, le sapin grandit à peine.
+
+Il lui faut peu de lumière : une graine de sapin germe avec à peine un pour cent de la lumière du jour (1), et un dixième de ciel dégagé au-dessus de lui suffit au jeune sapin pour bien grandir (2). Sous un couvert plus épais, il attend. Un jeune sapin peut ainsi mettre sa croissance en veilleuse pendant cent à deux cents ans, en attendant que la lumière revienne (1).
+
+**[Légende]** La même échelle pour quatre âges : la graine, la plantule de l'année, un semis de dix ans, un semis d'ombre de cent ans — à peine plus grand.
+
+**[Bulle]** « Un pour cent de lumière. Sous mes chênes, rien ne pousse avec si peu. »
+
+**(1)** Häne K., Kaennel Dobbertin M., « Mon beau sapin, roi des forêts », *La Forêt* 12/2006, WSL : germination avec à peine 1 % de lumière diurne ; croissance en veilleuse pendant 100 à 200 ans [36].
+**(2)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » : un faible pourcentage de ciel dégagé, autour de 10 %, permet une bonne croissance en hauteur [24].
+
+---
+
+### Page 32 — Les dangers des premières années
+
+Le premier danger porte des sabots. Les cerfs, les chevreuils et les chamois apprécient particulièrement les plantules de sapin, et en les broutant, ils limitent leur croissance et l'extension de l'espèce (1) ; de tous les arbres que l'on exploite en Europe, le sapin est le plus brouté (2).
+
+Le deuxième tombe du ciel une nuit de mai : la gelée de printemps, à laquelle le sapin est très sensible (3), et plus encore à basse altitude (4).
+
+Le troisième est la sécheresse, de l'air comme du sol (4), qui tue les semis avant d'affaiblir les grands arbres.
+
+**[Légende]** Planche des dangers : au centre, un semis de cinq ans ; autour, une tête de chevreuil, une pousse gelée, roussie, une feuille de sol craquelé.
+
+**[Bulle]** « Un sabot, une gelée, un été sec. Trois façons de ne jamais devenir un grand sapin. »
+
+**(1)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24].
+**(2)** Mauri A. et al., JRC, 2016 [22].
+**(3)** Wolf H., fiche EUFORGEN [21].
+**(4)** Ministère de l'Agriculture, fiche MFR *Abies alba*, 2022 : contrairement à l'épicéa, il craint les gelées de printemps, en particulier à basse altitude ; sensible à la sécheresse de l'air et du sol [6 de la livraison 1a].
+
+---
+
+### Page 33 — Grandir ensemble : la futaie jardinée
+
+Parce que les jeunes sapins savent attendre à l'ombre, les forestiers ont inventé pour eux une forêt particulière : la **futaie jardinée**. Au lieu de couper tous les arbres d'une parcelle en même temps et de replanter, on y prélève de temps en temps les plus gros, un par un, ou par petits groupes. Les arbres de tous les âges vivent mêlés : les grands, les moyens, les petits sapins de l'ombre, prêts à prendre la place. La forêt ne disparaît jamais. Historiquement, c'est ainsi qu'on a cultivé le sapin, le plus souvent mêlé à d'autres essences (1).
+
+Le sapin s'y régénère très bien sous lui-même (2). Les forestiers aiment y garder du hêtre, jusqu'au quart environ du couvert (2). [À vérifier : le traitement appliqué aujourd'hui à la forêt domaniale de la Joux, d'après le plan d'aménagement demandé à l'ONF.]
+
+À la Joux, un sapin met plus de deux siècles à faire un arbre de quarante-cinq mètres (3).
+
+**[Légende]** Coupe d'une futaie jardinée : des sapins de tous les âges, un hêtre, une souche fraîche là où l'on a prélevé un gros arbre, et, dans sa lumière, les petits qui repartent.
+
+**[Bulle]** « Une forêt où l'on coupe sans jamais tout couper. Mes chênes de plaine n'ont pas eu cette chance. »
+
+**(1)** Réussir, « Pour que le roi des forêts ne vacille pas » : la sylviculture du sapin, historiquement en futaie jardinée, généralement en mélange avec d'autres essences [52].
+**(2)** Schéma régional de gestion sylvicole de PACA, fiche « Sapin pectiné : futaie sur stations favorables » (CRPF, OFME) : le sapin se régénère très bien sous lui-même ; présence du hêtre souhaitable jusqu'à 20 à 30 % du couvert [53].
+**(3)** Jura Tourisme et Geotrek CD39, fiche « Forêt de la Joux » [3].
+
+---
+
+### Page 34 — Adulte
+
+Un sapin adulte atteint d'ordinaire cinquante à cinquante-cinq mètres (1), et parfois davantage. Son tronc est droit et cylindrique, ses branches presque horizontales, rangées par étages (1). Dans une forêt mélangée, sa couronne occupe la moitié à deux tiers de la hauteur de l'arbre (2).
+
+C'est cette rectitude qui a fait la gloire de la Joux. À partir du XVIIe siècle, ses sapins très hauts et d'une seule pièce ont été choisis pour les mâts de la marine royale (3).
+
+Le plus grand qu'on y montre aujourd'hui est le **sapin Président**. Élu le 17 juin 1964, il mesure 45 mètres de haut et 4,30 mètres de tour, mesurés à 1,40 mètre du sol (4) ; on lui donne plus de deux siècles (3). Il est le quatrième à porter ce titre depuis 1897 (3).
+
+[L'arbre suivi : hauteur, tour à 1,30 m, âge estimé — mesures de l'auteur.]
+
+**[Image]** Pleine page : l'arbre suivi en été, un adulte au pied pour l'échelle.
+
+**[Bulle]** « Quarante-cinq mètres. Je suis monté tout en haut. On voit le Jura entier, et pas un chêne. » [Bulle de fantaisie : le Jura entier n'est pas visible ; à garder comme exagération du Jacques ou à reformuler.]
+
+**(1)** Häne K., Kaennel Dobbertin M., WSL [36].
+**(2)** Wolf H., fiche EUFORGEN [21].
+**(3)** Jura Tourisme et Geotrek CD39, fiche « Forêt de la Joux » [3] ; Montagnes du Jura [7].
+**(4)** Jura Tourisme, « Je suis partie à la rencontre des arbres remarquables du Jura », d'après Piers F., *Arbres exceptionnels du Jura* [54].
+
+---
+
+### Page 35 — Sous terre
+
+Le sapin enfonce une racine pivotante, profonde, qui s'accommode des sols humides et lourds et les retient ; elle le rend beaucoup moins vulnérable que l'épicéa aux coups de vent qui déracinent (1). Dans les forêts de montagne, c'est un atout : quand une tempête passe, les sapins restent plus souvent debout.
+
+Sous terre, ses racines vivent aussi avec des champignons, qui les prolongent et l'aident à puiser l'eau et les sels minéraux. [À sourcer : mycorhizes du sapin pectiné et champignons associés, par exemple fiche Waldwissen ou INRAE ; sinon, réduire à la phrase sur la racine.]
+
+**[Légende]** Coupe sol-arbre : la racine pivotante du sapin, à côté de la galette de racines plates d'un épicéa renversé par le vent.
+
+**[Bulle]** « Lui, il plante sa racine comme je plante un gland : droit et profond. »
+
+**(1)** Häne K., Kaennel Dobbertin M., WSL [36].
+
+---
+
+### Page 36 — L'échelle des vies
+
+La frise de la collection. Le chêne y est déjà en couleur, avec ses premières glandées et ses siècles. Le sapin vient se placer à côté :
+
+- **premières graines** : vers 25 à 35 ans pour un sapin isolé, vers 60 à 70 ans en forêt (1) ;
+- **longévité courante** : trois siècles ; **maximale** : jusqu'à six siècles (2)(3).
+
+**[Image]** Frise au gabarit « peau de chèvre » de la collection, le sapin ajouté en bleu nuit.
+
+**[Bulle]** « Soixante ans avant ses premières graines, en forêt. Il n'est pas pressé, même pour ça. »
+
+**(1)** Wolf H., fiche EUFORGEN : floraison à 25-35 ans hors forêt, à 60-70 ans en forêt [21].
+**(2)** Häne K., Kaennel Dobbertin M., WSL : espérance de vie de 300 ans, voire 600 ans [36].
+**(3)** Wolf H., fiche EUFORGEN : 500 à 600 ans dans des conditions favorables [21].
+
+*Note de cohérence : la page 10 donne « vers soixante ans » d'après l'étude de Białowieża ; les deux sources concordent pour le sapin en forêt. La nuance du sapin isolé a été ajoutée à la page 10.*
+
+---
+
+### Page 37 — Sénescence
+
+Un sapin change de silhouette en vieillissant. Jeune, sa cime est un cône pointu. Adulte, elle s'arrondit. Très vieux, il cesse de monter, et sa cime s'étale et s'aplatit : les forestiers la disent en « nid de cigogne » (1)(2).
+
+Puis viennent les branches mortes, le bois du cœur que des champignons attaquent, les cavités. L'arbre peut vivre encore longtemps ainsi, creux et à demi mort, et c'est à ce moment qu'il devient une maison pour d'autres (page 38).
+
+**[Image]** Pleine page : un très vieux sapin à cime plate, d'après la photographie de l'auteur en contre-plongée (sapin Président de la Joux).
+
+**[Bulle]** « Une cime en nid de cigogne, et pas une cigogne à l'horizon. Je propose ma candidature. »
+
+**(1)** Häne K., Kaennel Dobbertin M., WSL : cime d'abord conique et pointue, puis ovoïde, pour finir étalée, en « nid de cigogne » [36].
+**(2)** Wolf H., fiche EUFORGEN : houppier conique sur les jeunes arbres, puis arrondi et finalement tabulaire sur les vieux [21].
+
+---
+
+### Page 38 — Les habitants du vieux bois
+
+Le **pic noir** creuse ses loges dans les gros troncs. Ses anciennes loges ne restent pas vides.
+
+La **chouette de Tengmalm**, petite chouette de montagne aux grands yeux jaunes, niche dans un trou d'arbre, le plus souvent une ancienne loge de pic noir (1)(2). Elle vit dans les forêts de résineux et les forêts mêlées, en particulier les vieilles hêtraies-sapinières riches en cavités (1). Dans les forêts du massif du Jura, elle a perdu en moyenne plus de la moitié de ses effectifs en vingt ans (3).
+
+Le **grand tétras**, le grand coq de bruyère, vit en hiver presque entièrement dans les arbres et se nourrit alors à 90 % d'aiguilles de résineux, avec une nette préférence pour celles du sapin (4). Il fréquente les forêts claires et âgées des hauts plateaux du Jura [à vérifier : présence ou absence à la Joux ; ne pas situer l'oiseau à la Joux sans source].
+
+Et dans le bois mort lui-même, des insectes, des champignons, des mousses, qui le défont lentement [à sourcer : insectes saproxyliques des sapinières, par exemple Cahiers d'habitats ou ONF].
+
+**[Légende]** Planche des hôtes du vieux sapin : une loge de pic noir et le pic à l'entrée ; plus bas, une autre loge, et la chouette de Tengmalm qui en sort la tête ; un grand tétras sur une branche, un rameau de sapin dans le bec.
+
+**[Bulle]** « Le pic creuse, la chouette emménage. Chez les oiseaux aussi, on hérite. »
+
+**[Bulle — page de droite]** « Quatre-vingt-dix pour cent d'aiguilles en hiver. Je préfère encore mes glands. »
+
+**(1)** DREAL Grand Est, fiche « La chouette de Tengmalm » : hêtraies-sapinières, vieux peuplements riches en cavités ; nid souvent dans une ancienne loge de pic noir [55].
+**(2)** Waldwissen, fiche « La chouette de Tengmalm » : utilise les loges de pic noir [55].
+**(3)** Ravussin P.-A. et al., 2015, « Quel avenir pour la chouette de Tengmalm dans le massif du Jura ? », *Nos Oiseaux* 62 : 5-28 [56].
+**(4)** Waldwissen, fiche « Le sapin pectiné ou sapin blanc » : le grand tétras se nourrit en hiver à 90 % d'aiguilles de résineux, avec une nette préférence pour celles du sapin [36].
+
+---
+
+### Page 39 — Mourir debout, mourir couché
+
+Un sapin finit de deux façons. Debout, il sèche, perd ses aiguilles et son écorce, et reste des années comme une colonne grise, une « chandelle », pleine de loges de pics. Couché, déraciné par une tempête ou cassé par la neige, il se défait lentement dans la mousse, et de jeunes sapins poussent parfois sur son bois pourri. [À sourcer : régénération du sapin sur bois mort, et durée de décomposition.]
+
+Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition veut qu'on élise dans chaque forêt le plus majestueux des sapins, le **sapin Président**, et qu'on le protège jusqu'à sa mort, de vieillesse ou d'accident (1). À la Joux, quatre sapins ont porté ce titre depuis 1897 (2). Celui des cartes postales, haut de 52 mètres et de 7 mètres de tour à la base, a été abattu par les forestiers en 1942, très abîmé (3). Celui des Fourgs, dans le Doubs, baptisé en 1971, a été cassé par un orage en 2003 à vingt-neuf mètres de haut ; on a coiffé son tronc d'un chapeau de cuivre et on l'a sculpté (4).
+
+**[Légende]** Le même lieu à quatre-vingts ans d'écart : le Président de la Joux sur une carte postale du début du XXe siècle, et la carte « Le sapin Le Président, son abattage » [date de la carte à vérifier].
+
+**[Bulle]** « Élu à vie. Comme quoi, même chez les arbres, ça ne dure pas toujours. »
+
+**(1)** TourMaG, « Dans le Jura, la forêt de la Joux » [8].
+**(2)** Jura Tourisme et Geotrek CD39 [3].
+**(3)** Blog Krapo arboricole, « Sapin président, forêt de la Joux (Jura) », 2008 [à confirmer sur une source forestière : ONF, Revue forestière française].
+**(4)** Montagnes du Jura et macommune.info, « Sapin Président des Fourgs » [9].
+
+---
+
+## Sources nouvelles de cette livraison (à reporter dans le chemin de fer)
+
+[52] Réussir, « Pour que le roi des forêts ne vacille pas » (Agriculture Massif central).
+[53] CRPF PACA, Schéma régional de gestion sylvicole, fiche n° 272111 « Sapin pectiné : futaie sur stations favorables » (OFME).
+[54] Jura Tourisme, « Je suis partie à la rencontre des arbres remarquables du Jura », d'après Piers F., *Arbres exceptionnels du Jura*.
+[55] DREAL Grand Est, fiche « La chouette de Tengmalm » ; Waldwissen, fiche « La chouette de Tengmalm ».
+[56] Ravussin P.-A. et al., 2015, *Nos Oiseaux* 62 : 5-28.
+
+## À vérifier avant le texte définitif
+
+- Page 28 : nombre de graines par écaille (deux) sur la Flore.
+- Page 29 : tout le paragraphe sur la sécherie aujourd'hui dépend de la visite.
+- Page 33 : traitement actuel de la forêt domaniale de la Joux.
+- Page 34 : les mesures de l'arbre suivi ; la bulle de fantaisie.
+- Page 35 : mycorhizes (source).
+- Page 38 : grand tétras à la Joux ; insectes du bois mort (source).
+- Page 39 : régénération sur bois mort ; date de l'abattage de 1942 sur une source forestière ; date de la carte de l'abattage.

@@ -48,7 +48,7 @@ Les **fleurs mâles** sont de petits chatons jaunes, accrochés sous les rameaux
 
 Les **fleurs femelles** sont tout en haut, dans la cime, dressées sur les rameaux : de petits cônes verts, qui deviendront en septembre les cônes debout de la page 17 (1). Pour les voir, prenez des jumelles, ou cherchez un arbre abattu au printemps.
 
-Un sapin ne fleurit pas jeune. Dans une forêt de Pologne étudiée en 2026, les sapins n'ont commencé à donner des graines que vers l'âge de soixante ans (3). Ensuite, il y a les bonnes années et les mauvaises : un sapin fait beaucoup de graines tous les un à trois ans, et entre-temps se repose (4).
+Un sapin ne fleurit pas jeune. En forêt, il commence vers soixante ou soixante-dix ans ; seul dans un pré, un peu plus tôt, vers vingt-cinq ou trente-cinq ans (5). Dans une forêt de Pologne étudiée en 2026, les sapins n'ont donné leurs premières graines que vers soixante ans (3). Ensuite, il y a les bonnes années et les mauvaises : un sapin fait beaucoup de graines tous les un à trois ans, et entre-temps se repose (4).
 
 **[Légende]** À gauche, un rameau avec ses fleurs mâles, grandeur nature ; à droite, une fleur femelle dressée, très agrandie ; en médaillon, un grain de pollen et ses deux sacs d'air, redessiné d'après une photographie au microscope.
 
@@ -58,6 +58,7 @@ Un sapin ne fleurit pas jeune. Dans une forêt de Pologne étudiée en 2026, les
 **(2)** Wrońska-Pilarek D. et al., 2020, *Pollen Morphology and Variability of Abies alba Mill. Genotypes from South-Western Poland*, Forests 11 : 1125 [30].
 **(3)** Étude des sapins de Białowieża, 2026 [25].
 **(4)** Mastweb (WSL), fiche *Abies alba* [28].
+**(5)** Wolf H., fiche EUFORGEN, *Abies alba* : floraison à 25-35 ans sur les arbres hors forêt, à 60-70 ans en forêt [21].
 
 ---
 
