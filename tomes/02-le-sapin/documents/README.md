@@ -36,3 +36,13 @@ Ces images portent la mention « Reproduction soumise à autorisation du titulai
 | `cpa-exploitation-des-sapins-attelage-boeufs.jpg` | « Exploitation des Sapins » | non visible sur le recto | éditeur, lieu, date (verso) |
 
 Redessins : `images/p48-grume-scierie-bouvet_bxeYKmU5Y2.jpg` et `images/p48-voiturier-fardier-hiver_yiHh4jSPW9.jpg`.
+
+**Schlittage dans les Vosges, cartes fournies par l'auteur le 29 novembre 2026 (pages 48 et 50).** L'auteur a publié un article sur le schlittage et le bois bourgeois de Dabo-Engenthal dans la *Gazette de Lorraine* (référence à relever).
+
+| Fichier | Légende imprimée | Éditeur | À vérifier |
+|---|---|---|---|
+| `cpa-weick-2341-vosges-un-schlitteur.jpg` | « Les Vosges. Un schlitteur » | Imp. Ad. Weick, Saint-Dié, n° 2341 ; timbre Blanc 5 c | date du cachet ; le filigrane du vendeur (cpa-bastille91) est retiré au dessin |
+| `cpa-weick-705-hautes-vosges-les-schlitteurs.jpg` | « Les Hautes Vosges. Les Schlitteurs » | Imp. Ad. Weick, Saint-Dié, n° 705 ; timbre Blanc 5 c | idem |
+| `cpa-schlitteurs-piles-de-bois.jpg` | « Schlitteurs » | non visible | éditeur, lieu (Dabo ?), date |
+
+Non versés au dépôt, en attente de l'auteur : la photo des grumes devant le rocher de Dabo (image de télévision ?), la démonstration de schlittage avec public masqué (photo de presse récente ?) et la photo d'archives marquée « Image'Est » (droits à demander au pôle Image'Est).
