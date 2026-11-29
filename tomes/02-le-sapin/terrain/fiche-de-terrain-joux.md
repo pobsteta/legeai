@@ -75,7 +75,7 @@ La forêt de la Joux est en grande partie domaniale : c'est l'ONF qui la gère.
 ## 6. À demander, à chercher, à acheter
 
 - [ ] *Flore forestière française*, t. 2, *Montagnes* (IDF) : toutes les vérifications de la planche (Annexe A du chemin de fer).
-- [ ] Une **carte postale ancienne** de la forêt de la Joux ou du sapin Président, vers 1900, du domaine public (pages 23 et 48) — si vous en avez une, comme pour Pange.
+- [x] **Cartes postales anciennes du sapin Président** : sept documents relevés le 29 novembre (cinq cartes, deux plaques de verre des Archives du Jura), voir `tomes/02-le-sapin/documents/README.md`. Reste : éditeurs, dates et statut à vérifier ; un **point de vue fixe ancien** à retrouver si l'un d'eux montre un lieu reconnaissable.
 - [ ] Un document ancien sur le **débardage, la schlitte ou le flottage** dans le Jura (page 48), pour redessiner le geste.
 - [ ] Un **miel de sapin** (pot photographié, page 49).
 
