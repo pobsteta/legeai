@@ -48,7 +48,13 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p04-05-planche-en-cours.jpg"
   ],
-  "hauteur_mm": 120,
-  "note": "Planche en cours : rameau face supérieure, cônes dressés et axes nus, écorce du vieux sapin. Manquent la face inférieure, la cicatrice, le bourgeon, la graine ailée, l'écorce jeune, la silhouette et l'encart de l'épicéa."
+  "hauteur_mm": 130,
+  "note": "Planche en cours : rameau dessus et dessous, cônes dressés et axes nus, écorce du vieux sapin. Manquent la cicatrice, le bourgeon, la graine ailée, l'écorce jeune, la silhouette et l'encart de l'épicéa."
+ },
+ "18": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p18-cones-murs-automne_gOaofZHSXO.jpg"
+  ],
+  "hauteur_mm": 110
  }
 }
