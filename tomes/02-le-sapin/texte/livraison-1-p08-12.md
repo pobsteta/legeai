@@ -24,7 +24,7 @@ Dans les sapinières françaises suivies par l'Office national des forêts de 19
 
 Le sapin ne refait pas tout son feuillage chaque printemps. Il garde ses aiguilles une dizaine d'années, et ne remplace chaque année que les plus vieilles (2). Un rameau de sapin porte ainsi dix printemps à la fois, rangés du bout vers la base : la pousse de l'année au bout, la plus vieille près du tronc.
 
-Le danger du printemps tient en une nuit : la gelée tardive, quand elle tombe sur les pousses tendres à peine sorties, les brûle. [Source à trouver sur la sensibilité du sapin aux gelées tardives ; à défaut, retirer la phrase.]
+Le danger du printemps tient en une nuit : la gelée tardive. Le sapin y est très sensible (3) ; quand elle tombe sur les pousses tendres à peine sorties, elle les brûle.
 
 **[Encadré — Chez l'épicéa]** Il débourre à peine plus tôt : vers le 10 mai, dans le même réseau de suivi (1). Le calendrier ne sépare pas les deux arbres. L'aiguille, si (pages 4-5).
 
@@ -36,6 +36,7 @@ Le danger du printemps tient en une nuit : la gelée tardive, quand elle tombe s
 
 **(1)** Lebourgeois F. et al., réseau RENECOFOR, phénologie 1997-2003 [23] : débourrement moyen du sapin pectiné le 12 mai, de l'épicéa le 10 mai.
 **(2)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24].
+**(3)** Wolf H., fiche technique EUFORGEN, *Abies alba* : très sensible aux gelées de printemps [21].
 
 ---
 
@@ -106,6 +107,6 @@ On m'a raconté qu'en montagne, des forestiers posent des graines sur des tables
 ## À vérifier avant le texte définitif
 
 - Page 8 : le regard entier dépend de la feuille de Cassini et de la première visite.
-- Page 9 : la gelée tardive (source) ; les deux bulles (écart chênes-sapin ; comptage des pousses annuelles).
+- Page 9 : les deux bulles (écart chênes-sapin ; comptage des pousses annuelles).
 - Page 11 : l'espèce de puceron ; la bulle du pot de miel dépend de la page 49.
 - Page 12 : les tables à fruits, sur une source ONF.
