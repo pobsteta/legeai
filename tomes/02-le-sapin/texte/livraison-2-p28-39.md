@@ -181,7 +181,7 @@ Le **pic noir** creuse ses loges dans les gros troncs. Ses anciennes loges ne re
 
 La **chouette de Tengmalm**, petite chouette de montagne aux grands yeux jaunes, niche dans un trou d'arbre, le plus souvent une ancienne loge de pic noir (1)(2). Elle vit dans les forêts de résineux et les forêts mêlées, en particulier les vieilles hêtraies-sapinières riches en cavités (1). Dans les forêts du massif du Jura, elle a perdu en moyenne plus de la moitié de ses effectifs en vingt ans (3).
 
-Le **grand tétras**, le grand coq de bruyère, vit en hiver presque entièrement dans les arbres et se nourrit alors à 90 % d'aiguilles de résineux, avec une nette préférence pour celles du sapin (4). Il fréquente les forêts claires et âgées des hauts plateaux du Jura [à vérifier : présence ou absence à la Joux ; ne pas situer l'oiseau à la Joux sans source].
+Le **grand tétras**, le grand coq de bruyère, vit en hiver presque entièrement dans les arbres et se nourrit alors à 90 % d'aiguilles de résineux, avec une nette préférence pour celles du sapin (4). On ne le trouve pas à la Joux, mais plus au sud, dans les forêts d'altitude du Haut-Jura, comme la **forêt du Massacre**, au-dessus de Lamoura, où il fait l'objet d'une protection de biotope depuis 1992 et d'un site Natura 2000 (5). Il y va mal : entre 1990 et 2000, ses effectifs y ont chuté d'environ 70 % (6).
 
 Et dans le bois mort lui-même, des insectes, des champignons, des mousses, qui le défont lentement [à sourcer : insectes saproxyliques des sapinières, par exemple Cahiers d'habitats ou ONF].
 
@@ -195,6 +195,8 @@ Et dans le bois mort lui-même, des insectes, des champignons, des mousses, qui 
 **(2)** Waldwissen, fiche « La chouette de Tengmalm » : utilise les loges de pic noir [55].
 **(3)** Ravussin P.-A. et al., 2015, « Quel avenir pour la chouette de Tengmalm dans le massif du Jura ? », *Nos Oiseaux* 62 : 5-28 [56].
 **(4)** Waldwissen, fiche « Le sapin pectiné ou sapin blanc » : le grand tétras se nourrit en hiver à 90 % d'aiguilles de résineux, avec une nette préférence pour celles du sapin [36].
+**(5)** ONF Jura et PNR du Haut-Jura, *Document d'objectifs Natura 2000, site de la forêt du Massacre*, 2006 : arrêté préfectoral de protection de biotope « Grand Tétras » n° 327 du 14 avril 1992 [57] ; Jura Tourisme, « Le Grand Tétras » : zones de protection de biotope de la Combe Noire, de la Haute-Joux, du Risoux et du Massacre.
+**(6)** INPN, fiche du site Natura 2000 FR4312003 « Forêt du Massacre » : diminution des effectifs de l'ordre de 70 % entre 1990 et 2000 ; population liée à celle des forêts du Ban et des Arobiers [58]. [Chiffres plus récents à demander au Groupe Tétras Jura.]
 
 ---
 
@@ -222,6 +224,8 @@ Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition
 [54] Jura Tourisme, « Je suis partie à la rencontre des arbres remarquables du Jura », d'après Piers F., *Arbres exceptionnels du Jura*.
 [55] DREAL Grand Est, fiche « La chouette de Tengmalm » ; Waldwissen, fiche « La chouette de Tengmalm ».
 [56] Ravussin P.-A. et al., 2015, *Nos Oiseaux* 62 : 5-28.
+[57] ONF Jura, PNR du Haut-Jura, Document d'objectifs Natura 2000 « Forêt du Massacre » (FR4301320), 22 juin 2006.
+[58] INPN, site Natura 2000 FR4312003 « Forêt du Massacre ».
 
 ## À vérifier avant le texte définitif
 
@@ -230,5 +234,5 @@ Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition
 - Page 33 : traitement actuel de la forêt domaniale de la Joux.
 - Page 34 : les mesures de l'arbre suivi ; la bulle de fantaisie.
 - Page 35 : mycorhizes (source).
-- Page 38 : grand tétras à la Joux ; insectes du bois mort (source).
+- Page 38 : grand tétras situé dans la forêt du Massacre (indication de l'auteur, 29 novembre, confirmée par le Docob et l'INPN) ; chiffres récents à demander au Groupe Tétras Jura ; insectes du bois mort (source).
 - Page 39 : régénération sur bois mort ; date de l'abattage de 1942 sur une source forestière ; date de la carte de l'abattage.
