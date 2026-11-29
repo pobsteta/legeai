@@ -45,4 +45,4 @@ Redessins : `images/p48-grume-scierie-bouvet_bxeYKmU5Y2.jpg` et `images/p48-voit
 | `cpa-weick-705-hautes-vosges-les-schlitteurs.jpg` | « Les Hautes Vosges. Les Schlitteurs » | Imp. Ad. Weick, Saint-Dié, n° 705 ; timbre Blanc 5 c | idem |
 | `cpa-schlitteurs-piles-de-bois.jpg` | « Schlitteurs » | non visible | éditeur, lieu (Dabo ?), date |
 
-Non versés au dépôt, en attente de l'auteur : la photo des grumes devant le rocher de Dabo (image de télévision ?), la démonstration de schlittage avec public masqué (photo de presse récente ?) et la photo d'archives marquée « Image'Est » (droits à demander au pôle Image'Est).
+Les photos des grumes devant le rocher de Dabo et de la démonstration de schlittage sont de l'auteur : versées dans `photos/`. Non versée : la photo d'archives marquée « Image'Est » (droits à demander au pôle Image'Est).
