@@ -27,3 +27,12 @@ Relevé du 29 novembre 2026. Usage prévu : redessiner **le lieu** (charte, exce
 - Le dossier IA39000156, « Usine de sélection de semences dite Sécherie de la Joux », photos d'Yves Sancey de 1997, et le dossier IM39001463 sur la ligne d'extraction des graines (1997).
 
 Ces images portent la mention « Reproduction soumise à autorisation du titulaire des droits d'exploitation ». L'auteur, membre du conseil régional, a donné son accord le 29 novembre 2026. Il reste à obtenir l'autorisation écrite du service de l'Inventaire (docinvpat@bourgognefranchecomte.fr), avec les fichiers en haute définition. La seule copie disponible en ligne est la fiche PDF, et le proxy de l'atelier ne permet pas de la télécharger.
+
+**Cartes fournies par l'auteur le 29 novembre 2026 (page 48, le transport des sapins) :**
+
+| Fichier | Légende imprimée | Éditeur | À vérifier |
+|---|---|---|---|
+| `cpa-106-figuet-salins-sapin-arrivant-scierie-bouvet.jpg` | « 106. SALINS-les-BAINS (Jura) — Sapin arrivant à la Scierie Bouvet » | Édit. Figuet, Salins | date ; statut (éditeur et photographe) |
+| `cpa-exploitation-des-sapins-attelage-boeufs.jpg` | « Exploitation des Sapins » | non visible sur le recto | éditeur, lieu, date (verso) |
+
+Redessins : `images/p48-grume-scierie-bouvet_bxeYKmU5Y2.jpg` et `images/p48-voiturier-fardier-hiver_yiHh4jSPW9.jpg`.
