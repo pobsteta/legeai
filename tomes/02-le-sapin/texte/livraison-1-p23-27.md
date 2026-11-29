@@ -65,7 +65,7 @@ Et les sapins d'ombre de la page 14 ? Leurs premiers cernes sont si serrés qu'o
 
 ### Page 26 — La faim d'hiver
 
-En hiver, quand la neige couvre l'herbe, le chevreuil et le cerf mangent ce qui dépasse : les bourgeons et les jeunes pousses des petits arbres. Le sapin est leur préféré. De tous les arbres des forêts d'Europe que l'on exploite, c'est le plus brouté (1).
+En hiver, quand la neige couvre l'herbe, le chevreuil et le cerf mangent ce qui dépasse : les bourgeons et les jeunes pousses des petits arbres. Le sapin y passe plus que les autres : de tous les arbres des forêts d'Europe que l'on exploite, c'est le plus brouté (1).
 
 Un semis dont on mange la pousse de tête chaque hiver ne grandit plus. Il reste un petit buisson rond, taillé par les dents, pendant des années. Là où les cerfs et les chevreuils sont trop nombreux, les petits sapins disparaissent, et la forêt où tous les âges se mêlent (page 33) n'a plus de jeunes pour prendre la relève. [À sourcer : effet de l'abroutissement sur le renouvellement des sapinières, par exemple ONF ou IGN, signes de présence des ongulés.]
 
