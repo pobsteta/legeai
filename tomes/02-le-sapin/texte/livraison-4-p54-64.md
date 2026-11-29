@@ -136,6 +136,8 @@ La grille est la vôtre : douze glands, un par tome. Le premier porte déjà sa 
 
 **[Bulle]** « Dix-neuf mots. Le plus beau : joux. Le plus long à vivre : banque de semis. »
 
+**[Page libre — Citation]** « Qu'y a-t-il de plus grand que le sapin, et quel autre végétal pourrait vivre dans le même lieu ? » — Pline l'Ancien, *Histoire naturelle*, XVII, 3 (vers 77), traduction d'Émile Littré (1848)
+
 ---
 
 ## SOURCES
@@ -150,7 +152,7 @@ Les notes donnent, à chaque chiffre, son auteur et son année ; voici les réf�
 
 **Institutions, rapports, fiches.** IGN, *Inventaire forestier national*, résultats 2026. — Département de la santé des forêts : informations techniques sapin pectiné (2023) et scolytes (2025), fiches « Le curvidenté » et « Gui et dépérissement ». — DRAAF Auvergne-Rhône-Alpes et Bourgogne-Franche-Comté. — ONF Jura et PNR du Haut-Jura, Docob « Forêt du Massacre », 2006. — INPN, fiches Natura 2000 et ZNIEFF. — INAO, « Miel de sapin des Vosges ». — WSL : Mastweb ; Protection de la forêt suisse. — CREA Mont-Blanc, Phénoclim. — Waldwissen. — Assemblée nationale, question écrite n° 1399 (2024).
 
-**Sources anciennes.** Thomas de Cantimpré, *De natura rerum*, « De abiete » (vers 1240). — Pariset, *Bûcheron usager de l'ancien comté de Dabo*, *Les Ouvriers des deux mondes*, n° 45 (enquête de 1863). — Livre de comptes de Sélestat, 1521 (Archives municipales de Sélestat). — Jules César, *La Guerre des Gaules*, I, 2.
+**Sources anciennes et citations.** Thomas de Cantimpré, *De natura rerum*, « De abiete » (vers 1240). — Ésope, *Fables*, trad. É. Chambry, Les Belles Lettres, 1927. — Virgile, *Bucoliques* et *Géorgiques* (texte latin ; traduction de l'auteur). — Ovide, *Métamorphoses*, X (texte latin ; traduction de l'auteur). — Pline l'Ancien, *Histoire naturelle*, XVI et XVII, trad. É. Littré, Dubochet, 1848. — Jean-Jacques Rousseau, *Les Rêveries du promeneur solitaire*, Genève, 1782. — Victor Hugo, *En voyage*, t. II, Ollendorff, 1910. — Pariset, *Bûcheron usager de l'ancien comté de Dabo*, *Les Ouvriers des deux mondes*, n° 45 (enquête de 1863). — Livre de comptes de Sélestat, 1521 (Archives municipales de Sélestat). — Jules César, *La Guerre des Gaules*, I, 2.
 
 **Documents anciens et photographies.** Cartes postales anciennes de la forêt de la Joux et du sapin Président (éditions Figuet, Salins ; « Excursion en Franche-Comté » ; « Jura Pittoresque ») ; plaques de verre du fonds Agathe et Élisée Coutemoine, Archives départementales du Jura, 69 Fi ; cartes postales de schlitteurs (imprimerie Weick, Saint-Dié) ; cartes et photographies fournies par l'auteur. [Éditeurs, dates et droits de chaque document : voir le relevé des documents.]
 
@@ -213,5 +215,7 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 ---
 
 ## Annexe — Ce qui reste à fixer
+
+Citations ajoutées le 29 novembre 2026 pour suivre le gabarit du tome 1 (pages libres des pages 2, 4-5, 6-7 et 59 ; citations des pages 3, 4-5 et 48). Vérifiées en ligne : Rousseau sur l'édition de Genève, 1782, p. 477 (rousseauonline.ch) ; Ésope sur Chambry, fable 101 (Wikisource, remacle.org) ; Pline XVI, 18 et XVII, 3 sur Littré (remacle.org, Wikisource) ; Virgile *Buc.* VII, 65-66 et *Géorg.* II, 68 sur le texte latin ; Hugo sur l'édition Ollendorff, 1910 (Wikisource). À vérifier : la numérotation des vers d'Ovide (X, 93-94) sur une édition de référence. Les traductions du latin sont de l'auteur. Dans la citation de Pline (XVI, 18), le *picea* est l'épicéa selon la note de Littré ; la citation de Pline XVII, 3 est l'opinion d'un auteur ancien, pas un fait (le hêtre vit avec le sapin, page 44).
 
 Pages 54-55 : règle d'âge (aucune pour le sapin) ; vente du sapin pectiné comme sapin de Noël. Page 58 : trois sapins à choisir hors du Jura ; sentiers. Pages 60-61 : bibliographie complète à reprendre de toutes les notes. Page 62 : adresse. Page 63 : ISBN, dépôt légal.

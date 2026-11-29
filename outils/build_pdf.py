@@ -799,6 +799,14 @@ def build():
                 story.extend(bulles_de_droite())
             return
         H = PAGE_H - TM - BM
+        if any(isinstance(IMAGES.get(k), dict) and IMAGES[k].get("une_par_page") for k, _, _ in droite):
+            # planches en pleine page, une par page (comme au tome 1) : jamais tassées sur la page de droite
+            for key, leg, z in droite:
+                story.extend(image_zone(key, leg, W, zone=z))
+            if bulles_droite:
+                story.extend(bulles_de_droite())
+            droite.clear()
+            return
         n = len(droite)
         h_zone = (H - n * 30 * mm) / n  # 30 mm par légende et espacement
         bloc = []

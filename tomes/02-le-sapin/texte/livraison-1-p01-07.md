@@ -33,13 +33,21 @@ Si vous commencez la collection ici, il vous suffit de savoir ceci : au tome 1, 
 
 Vous trouverez aussi : la planche pour ne plus jamais confondre le sapin et l'épicéa (p. 4-5) ; ses habitants (p. 40-43) ; le même arbre seul, en forêt ou en plantation, et vingt minutes à passer sous lui (p. 44-45) ; d'où il vient et où il va (p. 46-47) ; ce que nous en avons fait, des mâts du roi aux sapins de Noël, et ce qu'on en découvre aujourd'hui (p. 48-51) ; des pages à faire (p. 54-56) ; et la deuxième lettre de l'énigme du Jacques (p. 57).
 
+Les codes QR renvoient au vent dans la Joux, au débourrement en accéléré et aux photographies qui ont servi aux dessins.
+
 **[Sommaire]** Ouverture 3 — Reconnaître 4 — Qui êtes-vous ? 6 — Printemps 8 — Été 13 — Automne 18 — Hiver 23 — Graine 28 — Jeune pousse 31 — Adulte 34 — Sénescence 37 — Les habitants 40 — Seul ou en forêt 44 — D'où il vient, où il va 46 — L'arbre et nous 48 — Menaces et protection 52 — À faire 54 — L'énigme du Jacques 57 — Sapins à aller voir 58 — Lexique 59 — Sources 60 — Le Jacques vous écrit 62 — Prochain tome 63 — La collection 64.
 
 **[Bulle]** « Je suis un geai des chênes. Ici, je suis en visite. Je vous préviens : je vais apprendre en même temps que vous. »
 
+**[Bulle]** « Lisez dans l'ordre ou dans le désordre. Ici, je ne connais pas le chemin : je vous suis. »
+
+**[Page libre — Citation]** « De noirs sapins entremêlés de hêtres prodigieux, dont plusieurs tombés de vieillesse et entrelacés les uns dans les autres, fermaient ce réduit de barrières impénétrables. » — Jean-Jacques Rousseau, *Les Rêveries du promeneur solitaire*, Septième promenade (1782), orthographe modernisée
+
 ---
 
 ## Page 3 — Ouverture par le Jacques
+
+**[Citation]** « Le frêne est le plus beau dans les forêts, le pin dans les jardins, le peuplier au bord des fleuves, le sapin sur les hautes montagnes. » — Virgile, *Bucoliques*, VII, 65-66 (vers 40 av. J.-C.), traduit du latin
 
 ### Décembre, la Joux
 
@@ -59,6 +67,8 @@ Au tome d'avant, je racontais ce qui pousse quand j'oublie. Ici, je vais vous ra
 
 *Parole du Jacques.*
 
+**[Citation]** « Du reste les arbres de cette forêt de mes rêves n'étaient ni des sapins, ni des ormes, ni des chênes ; c'étaient des arbres. » — Victor Hugo, « La Forêt-Noire », *En voyage*, Voyages et excursions, 1840
+
 **[Légende]** Le sapin pectiné, *Abies alba*. Ses cônes ne tombent jamais entiers : ils se défont sur la branche, écaille par écaille, et lâchent leurs graines ailées au vent (1).
 
 **(1)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24] ; Mastweb (WSL), fiche *Abies alba* [28].
@@ -66,6 +76,8 @@ Au tome d'avant, je racontais ce qui pousse quand j'oublie. Ici, je vais vous ra
 ---
 
 ## Pages 4-5 — Reconnaître le sapin, et ne plus le confondre
+
+**[Page libre — Citation]** « Le sapin et la ronce disputaient ensemble. Le sapin se vantait et disait : “Je suis beau, élancé et haut, et je sers à construire des toits aux temples et des vaisseaux. Comment oses-tu te comparer à moi ? — Si tu te souvenais, répliqua la ronce, des haches et des scies qui te coupent, tu préférerais toi aussi le sort de la ronce.” » — Ésope, « Le Sapin et la Ronce », *Fables*, 101, traduction d'Émile Chambry (1927)
 
 Tout le monde dit « sapin » pour tout ce qui est vert et pointu à Noël. Dans les forêts de France, deux arbres se partagent ce nom : le sapin pectiné et l'épicéa. Ils poussent ensemble, ils se ressemblent de loin, et il suffit de trois gestes pour ne plus jamais les confondre.
 
@@ -80,6 +92,8 @@ Tout le monde dit « sapin » pour tout ce qui est vert et pointu à Noël. Dans
 
 **[Légende]** Planche d'identification, échelle en centimètres et pièce de 1 € : rameau de sapin recto et verso, cicatrice, bourgeon, cône dressé et axe nu, graine ailée, écorces jeune et vieille, silhouette. En encart, le rameau d'épicéa, son piquet et son cône pendant.
 
+**[Citation]** « Le sapin habite le haut des monts, comme s'il fuyait les mers ; la forme n'en est pas différente de celle du picea. » — Pline l'Ancien, *Histoire naturelle*, XVI, 18 (vers 77), traduction d'Émile Littré (1848)
+
 **[Bulle]** « Un sapin qui pique, c'est un épicéa. Un cône par terre aussi. J'ai appris ça le premier jour. »
 
 **[Bulle — page de droite]** « Un cône entier par terre, sous un “sapin” ? Levez les yeux : c'est un épicéa. »
@@ -90,6 +104,8 @@ Tout le monde dit « sapin » pour tout ce qui est vert et pointu à Noël. Dans
 ---
 
 ## Pages 6-7 — Qui êtes-vous ?
+
+**[Page libre — Citation]** « …et les coudriers fragiles, et le frêne bon pour les lances, et le sapin sans nœuds, et l'yeuse courbée sous ses glands. » — Ovide, *Métamorphoses*, X, 93-94 (vers l'an 8) : les arbres venus écouter Orphée, traduit du latin
 
 **Les noms.** *Abies* est le nom que les Latins donnaient au sapin. *Alba* veut dire « blanche » : pour l'écorce claire du jeune arbre, gris argent quand les autres troncs sont bruns. On l'appelle aussi sapin blanc ; en allemand, *Weisstanne*, le sapin blanc, là encore (1). *Pectiné* veut dire « en peigne » : c'est l'aiguille rangée sur deux rangs.
 
