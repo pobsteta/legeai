@@ -36,6 +36,8 @@ Le danger du printemps tient en une nuit : la gelée tardive. Le sapin y est tr�
 
 **[Bulle]** « Une nuit de gel en mai, et toutes ces pousses tendres sont brûlées. Le sapin y est très sensible. » (3)
 
+**[Bulle]** « L'épicéa ouvre ses bourgeons deux jours plus tôt. Pour les distinguer, le calendrier ne vous aidera pas : regardez les aiguilles. » (1)
+
 **[Bulle — page de droite]** « Regardez le quatrième rameau : il a gagné une pousse au bout. Un printemps, une pousse. »
 
 **[Bulle — page de droite]** « La pousse neuve est d'un vert si tendre qu'il paraît jaune. Revenez en août : vous ne la retrouverez plus. »
