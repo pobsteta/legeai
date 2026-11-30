@@ -297,3 +297,28 @@ Aucun dessin nouveau, aucune génération : les mêmes images, reprises en haute
 - **Figures de données** (cartes, graphiques, fiches, grille, dos de collection) : régénérées par `outils/figures_tome2.py` à 330 ppp (`fv.DPI`), cadres et papiers mis à l'échelle ; p. 9 (quatre stades) et p. 25 (rondelle datée) refaites depuis leur source en 2 048 et 1 600 px.
 - Cinq dessins dont l'original Magnific ne fait que 1 536 × 2 048 px (p. 3, 23, 35, 58, 63) : agrandis de 13 % (Lanczos) pour atteindre 300 ppp ; pas de détail ajouté.
 - Mise en page : le PDF KDP ne réduit plus les PNG (plafond porté de 1 600 à 5 000 px) ; vignettes du Jacques à 480 px.
+
+## 30 novembre 2026 — passe « plus de détails » Magnific sur les 19 dessins pleine page
+Upscale Magnific *Illusio* en mode créatif réglé au plus discret (créativité −3, ressemblance 5, fractalité −2, optimisé *ArtAndIllustration*), ×2 depuis les originaux 1 536 × 2 048 px, ×1 sinon. Prompt : « Naturalist book illustration, pen and ink with fine hatching and light watercolour wash, crisp clean lines; keep every shape, colour and the composition exactly as in the original. » (variante « botanical engraving » pour les gravures p. 1 et p. 63). Résultat ramené à la taille 300 ppp par redimensionnement simple, récupéré par tuiles. Chaque image comparée à l'ancienne : composition, couleurs et caractères d'espèce inchangés (moustache et couvertures bleues du geai, caroncule rouge et tache blanche d'épaule du grand tétras vérifiées au détail) ; seul le trait est plus net. Les planches montées, vignettes et figures de données ne sont pas passées.
+
+| Image (original) | Upscale | Taille finale |
+|---|---|---|
+| `p01-graine-ailee-gravure_YMUiyCaWeC.jpg` (`YMUiyCaWeC`) | `KLBxS2Dkqp` | 1714 × 2286 |
+| `p03-jacques-rameau-de-sapin_fHWXX7bCDY.jpg` (`fHWXX7bCDY`) | `tCGaQoOmZJ` | 1740 × 2320 |
+| `p08-arbre-suivi-fin-avril_1loewXBr4r.jpg` (`1loewXBr4r`) | `8a2hEo5IrU` | 1740 × 2320 |
+| `p13-arbre-suivi-juillet_cp7gB7W0eP.jpg` (`cp7gB7W0eP`) | `gOf79UZSXO` | 1740 × 2320 |
+| `p14-sapin-d-ombre-cernes_s7h8PsTl8e.jpg` (`s7h8PsTl8e`) | `aFWu5uPfSh` | 1740 × 2320 |
+| `p17-rameau-aout-cones_xSIXO3fjfW.jpg` (`xSIXO3fjfW`) | `lJaw4Jxgv9` | 1740 × 2320 |
+| `p18-arbre-suivi-octobre_lJvI4Cygv9.jpg` (`lJvI4Cygv9`) | `1l8LwSBr4r` | 1740 × 2320 |
+| `p23-arbre-suivi-janvier_tCA3FYVmZJ.jpg` (`tCA3FYVmZJ`) | `iGr2WWv3uK` | 1740 × 2320 |
+| `p23-visiteurs-president-vers-1900_yiHacVGPW9.jpg` (`yiHacVGPW9`) | `YMwTdBGWeC` | 1740 × 2320 |
+| `p24-sapin-suspendu-d-apres-zix-1806_O6FCJFTynm.jpg` (`O6FCJFTynm`) | `P3b6AWp42C` | 1740 × 2320 |
+| `p34-adulte-ete-echelle_Bh39CzBoQR.jpg` (`Bh39CzBoQR`) | `UPEO6pswny` | 1524 × 2286 |
+| `p35-racines-sapin-epicea-portrait_Do4McUJpcl.jpg` (`Do4McUJpcl`) | `SyCJNnwUb8` | 1740 × 2320 |
+| `p38-hotes-vieux-sapin_gOatNQXSXO.jpg` (`gOatNQXSXO`) | `BhRtC1BoQR` | 1740 × 2320 |
+| `p39-abattage-ancien-president-portrait_xSIxJivjfW.jpg` (`xSIxJivjfW`) | `SyCJNd3Ub8` | 1524 × 2286 |
+| `p39-ancien-president-52m_79umn0wJAL.jpg` (`79umn0wJAL`) | `ksojU0Y16B` | 1524 × 2286 |
+| `p40-41-immeuble_jUtByuVLD0.jpg` (`jUtByuVLD0`) | `fHcQKZrCDY` | 1524 × 2286 |
+| `p51-adn-europe-portrait_Bh3BeezoQR.jpg` (`Bh3BeezoQR`) | `hunCqRwvqL` | 1524 × 2286 |
+| `p58-sapin-president-printemps_bxenFdl5Y2.jpg` (`bxenFdl5Y2`) | `hunCqU5vqL` | 1740 × 2320 |
+| `p63-rameau-epicea_aFYAkAifSh.jpg` (`aFYAkAifSh`) | `p8NBtcFehw` | 1740 × 2320 |
