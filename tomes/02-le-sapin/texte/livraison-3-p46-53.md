@@ -129,9 +129,11 @@ Au pied du rocher de grès rose qui porte la chapelle Saint-Léon, il existe un 
 
 L'ancien comté de Dabo — *Dagsburg* en allemand — couvre quelques villages de montagne, entre la Moselle et le Bas-Rhin. Pour peupler cette terre pauvre et couverte de forêts, ses seigneurs, les comtes de Linange, y ont accordé des droits d'usage : faire paître les bêtes, prendre le bois mort, du bois pour bâtir et du bois pour se chauffer. Une ordonnance de 1613 les fixe en vingt-trois articles (3)(4). Parmi eux, le **droit bourgeois** : en 1863, l'enquêteur Pariset le décrit comme une délivrance annuelle de huit sapins sur pied à certains habitants de Dabo et d'Engenthal — quatre pour les veuves (3).
 
-Le droit a traversé les siècles. En 1905, la cour d'appel de Colmar puis celle de Leipzig l'ont confirmé (4). Il vit encore : chaque année, les descendants des familles du comté reçoivent un lot de sapins ou d'autres résineux des forêts domaniales (4). [Comment se fait la délivrance aujourd'hui, d'après l'article de l'auteur (5).]
+Le droit a traversé les siècles. En 1905, la cour d'appel de Colmar puis celle de Leipzig l'ont confirmé (4). Il vit encore. Y ont droit les descendants des familles établies dans le comté avant 1793, ou venues s'y fixer avant le 14 février 1817 en payant un droit d'entrée, s'ils sont des hommes majeurs et habitent Dabo ou Engenthal avec leur propre « pot et feu » (6)(7). En 2009, la Cour de cassation a jugé que c'est un droit personnel : il ne se vend pas et ne s'hérite pas comme un bien (8).
 
-Un héritage de quatre siècles a ses règles, et elles font débat. Le droit passe aux descendants mâles. En 2024, une question posée au gouvernement à l'Assemblée nationale demande si cela reste compatible avec l'égalité entre les femmes et les hommes (4).
+Chaque année, après le 11 novembre, les ayants droit se retrouvent dans la salle des comtes de Linange (5). On appelle les noms ; chacun signe le registre, puis tire au sort, dans une boîte en bois, la feuille qui décrit son lot : huit résineux sur pied marqués par l'Office national des forêts, une douzaine de mètres cubes de sapins et d'épicéas (6)(7). La plupart revendent aussitôt leur lot à une scierie de la vallée (7). En 2021, environ 675 hommes en bénéficiaient à Dabo, et 170 à Engenthal ; les veuves reçoivent un demi-lot (7).
+
+Un héritage de quatre siècles a ses règles, et elles font débat. Le droit passe aux descendants mâles. En 2024, une question posée au gouvernement à l'Assemblée nationale demande si cela reste compatible avec l'égalité entre les femmes et les hommes (4). Le ministère a répondu que ce droit d'usage, survivance du droit féodal, reste reconnu par le code forestier (9).
 
 **[Légende]** Des grumes de sapin au pied du rocher de Dabo, d'après une photographie de l'auteur ; dans l'encadré, des schlitteurs devant leurs piles de bois, d'après une carte postale ancienne.
 
@@ -143,7 +145,11 @@ Un héritage de quatre siècles a ses règles, et elles font débat. Le droit pa
 **(2)** TourMaG, « Dans le Jura, la forêt de la Joux » [8].
 **(3)** Pariset, *Bûcheron usager de l'ancien comté de Dabo*, 1863, p. 426-430 [18].
 **(4)** Assemblée nationale, question écrite n° 1399, JO du 29 octobre 2024 [19].
-**(5)** Obstetar P., « Dabo et le bois bourgeois », *La Gazette lorraine*, n° 68 [20].
+**(5)** Obstetar P., « Dabo et le bois bourgeois », *La Gazette lorraine*, n° 68 [20] ; témoignage de l'auteur pour la salle des comtes de Linange. [En 2021, l'AFP situait le tirage dans la grande salle des sports de la commune : vérifier le lieu actuel.]
+**(6)** Lexbase, « Conditions de l'octroi du droit au bois bourgeois de Dabo », brève sur Cass. civ. 3e, 13 mai 2009 : descendants des familles ayant habité Dabo avant 1793 ou venues avant le 14 février 1817 en payant un droit d'entrée ; don, par tirage au sort, de huit arbres résineux par an [83].
+**(7)** AFP, « À Dabo, la forêt source d'un privilège séculaire », *L'essentiel*, 4 février 2021 : appel des noms, registre, tirage du lot dans une boîte en bois, lots d'environ 12 m³ revendus aux scieries ; environ 675 bénéficiaires à Dabo et 170 à Engenthal ; demi-lot pour les veuves ; condition du foyer indépendant [84].
+**(8)** Cour de cassation, 3e chambre civile, 13 mai 2009, n° 08-16.525 : droit personnel et exclusivement individuel, inaliénable, incessible et non transmissible par voie de succession, subordonné au fait d'habiter Dabo ou Engenthal [83].
+**(9)** Assemblée nationale, question écrite n° 3654 (17e législature) et réponse du ministère : les droits d'usage forestiers, survivance du droit féodal, admis par l'article L. 241-2 du code forestier ; le bois bourgeois répond à ces conditions [19]. [Date de la réponse à relever.]
 
 ---
 
@@ -215,5 +221,7 @@ Pour le sapin seul, la ressource française représente environ 212 millions de 
 [80] Passera L., 2019, *Bulletin de la Société d'histoire naturelle de Toulouse* 155 : 65-88.
 [81] Svanberg I., Berggren Å., 2019, *Journal of Ethnobiology and Ethnomedicine* 15 : 68.
 [82] Hildegarde de Bingen, *Physica*, livre III, chap. XXIII « De Abiete », *Patrologia Latina* 197, Migne, 1882, col. 1233 ; édition critique Hildebrandt R., Gloning T., De Gruyter, 2010.
+[83] Lexbase, brève sur Cass. civ. 3e, 13 mai 2009, n° 08-16.525 (bois bourgeois de Dabo).
+[84] AFP, « À Dabo, la forêt source d'un privilège séculaire », *L'essentiel*, 4 février 2021.
 
-À vérifier : origine des sapins du Jura (p. 46) ; données de dépérissement par région (p. 47) ; itinéraire des mâts et usages actuels du bois (p. 48) ; térébenthine, identification de l'*abies* d'Hildegarde, usage vosgien de l'*Ameisengeist* (p. 49) ; toponymes et délivrance actuelle du bois bourgeois (p. 50) ; génome du geai (bulle p. 51) ; chiffres IGN par essence (p. 52).
+À vérifier : origine des sapins du Jura (p. 46) ; données de dépérissement par région (p. 47) ; itinéraire des mâts et usages actuels du bois (p. 48) ; térébenthine, identification de l'*abies* d'Hildegarde, usage vosgien de l'*Ameisengeist* (p. 49) ; toponymes, lieu actuel du tirage du bois bourgeois et date de la réponse ministérielle (p. 50) ; génome du geai (bulle p. 51) ; chiffres IGN par essence (p. 52).
