@@ -211,3 +211,6 @@ Page 26 du livre (30 novembre 2026) : abroutissement et cage sous le texte (115 
 ## Page 28, page de gauche (PDF 56) — graine en coupe et écaille, refaites
 - Sur remarque de l'auteur (30 novembre 2026) : sur l'ancien dessin `3zr5Ds1REY`, les ailes étaient des ovales symétriques et la bractée une lame dentée décalée. D'après Thomé 1885, fig. 6-8 : l'aile est asymétrique, bord droit et épais du côté de la graine ; sur l'écaille, les deux ailes sont en miroir, **bords droits au centre**, le long de l'arête ; seule la pointe de la bractée dépasse au milieu du bord.
 - Nouveau dessin `w4ESXLa7EI` (variante `6Ak9ayViJO`, rejetée : coupe de graine confuse), gravure dans le style de l'ancien (`xSI10IyjfW`), d'après le montage Thomé (`tCAXo0gmZJ`) et le quadriptyque (`XmieSZHBfo`). Contrôle : conforme. Légende reprise (« grossie cinq fois » retiré : échelle non mesurée).
+
+## Page 19, page de droite (PDF 39) — écaille, bractée et gland, refaits
+- Même correction que la page 56 (30 novembre 2026) : ailes en miroir, bords droits au centre, graines à la base ; bractée en languette au dos, pointe au-delà du bord (Thomé 1885, fig. 5-7). Écaille et bractée : Magnific `fHWvZSNCDY` (variante `ovRXPkB829`), style de l'ancienne planche `Lwm5aYIswO` ; gland de l'ancienne planche conservé, remonté par Claude à la même place et à la même hauteur. Légende reprise.

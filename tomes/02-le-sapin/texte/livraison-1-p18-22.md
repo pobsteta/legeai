@@ -32,7 +32,7 @@ Une bonne partie des graines ne lèvera jamais. Certaines sont vides. D'autres o
 
 **[Image dans le texte]** Le mégastigme, très agrandi : une petite guêpe de quelques millimètres, la tache sombre de son aile avant, et la longue tarière avec laquelle la femelle pond dans la graine encore dans le cône. À droite, une graine ouverte : la larve, sans pattes, a mangé l'amande (4). [Espèce et taille à préciser.]
 
-**[Légende]** Planche, à la même échelle : une écaille du cône vue de dessus, avec ses deux graines ailées ; la même écaille vue de dessous, et sa bractée qui dépasse ; à droite, un gland du tome 1, pour comparer. [Échelle relative à vérifier sur un cône réel.]
+**[Légende]** Planche, à la même échelle : une écaille du cône vue du côté de l'axe, avec ses deux graines ailées posées en miroir, bords droits des ailes au centre ; la même écaille vue de dos, et sa bractée, étroite languette dont la pointe dépasse le bord ; à droite, un gland du tome 1, pour comparer. [Échelle relative à vérifier sur un cône réel.]
 
 **[Bulle]** « Une graine de sapin pèse cent fois moins qu'un gland. Je ne sais même pas où la mettre dans mon gosier. »
 
