@@ -104,6 +104,8 @@ Les Vosgiens en tiraient un remède, l'*Ameisengeist*, l'« esprit de fourmis »
 
 **[Légende]** Une poche de résine percée sur une jeune écorce ; une pousse de printemps vert tendre ; un pot de miel de sapin, presque noir ; et le grimoire de la collection, ouvert.
 
+**[Légende]** L'*Ameisengeist* en train de se faire : au pied d'un vieux sapin, une grosse fourmilière de fourmis rousses, et sur son dôme une bouteille garnie de miel de sapin, où les fourmis entrent. [Image d'étude, d'après le témoignage de l'auteur.]
+
 **[Bulle]** « Le pot de la page 11, le voilà. Vous pouvez l'ouvrir. »
 
 **(1)** Waldwissen, « Le sapin pectiné ou sapin blanc » : pousses cueillies au printemps et transformées en tisane, sirop « maison » ou bonbons, vieux remède contre les affections respiratoires [36].

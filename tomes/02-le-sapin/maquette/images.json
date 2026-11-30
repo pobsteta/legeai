@@ -352,10 +352,19 @@
   "sur_la_page": true
  },
  "49": {
-  "fichiers": [
-   "tomes/02-le-sapin/images/p49-resine-miel-grimoire_If2iHJhtvE.jpg"
-  ],
-  "hauteur_mm": 95
+  "zones": [
+   {
+    "fichiers": [
+     "tomes/02-le-sapin/images/p49-resine-miel-grimoire_If2iHJhtvE.jpg"
+    ]
+   },
+   {
+    "fichiers": [
+     "tomes/02-le-sapin/images/p49-ameisengeist-fourmiliere_9Z59skHNYZ.jpg"
+    ],
+    "note": "Magnific 9Z59skHNYZ (variante p89pA6Kehw rejetée : cônes pendants), style If2iHJhtvE, d'après le témoignage de l'auteur"
+   }
+  ]
  },
  "51": {
   "fichiers": [
