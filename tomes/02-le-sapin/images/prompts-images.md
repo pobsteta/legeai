@@ -175,3 +175,5 @@ Page 20 du livre (30 novembre 2026) : le Jacques au bord de la trouée sous la p
 Page 21 du livre (30 novembre 2026) : la plantule sous le texte (125 mm) ; page de droite : Virgile, *Géorgiques*, II, traduction Nisard (1868), vérifiée sur Wikisource.
 
 Page 22 du livre (30 novembre 2026) : semis aux premières neiges sous le texte (115 mm), la bulle de droite passe sous l'image ; page de droite : Roucher, *Les Mois*, « Décembre » (chant X), vérifié sur Wikisource.
+
+Page 23 du livre (30 novembre 2026) : l'arbre de janvier sous le regard (170 mm, marqueur « Image dans le texte », clé 23-texte) ; les visiteurs du Président vers 1900 seuls en pleine page à droite ; la note (1) passe dans la légende.

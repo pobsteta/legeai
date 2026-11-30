@@ -24,21 +24,18 @@
   ],
   "hauteur_mm": 125
  },
+ "23-texte": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p23-arbre-suivi-janvier_tCA3FYVmZJ.jpg"
+  ],
+  "hauteur_mm": 170
+ },
  "23": {
-  "zones": [
-   {
-    "fichiers": [
-     "tomes/02-le-sapin/images/p23-arbre-suivi-janvier_tCA3FYVmZJ.jpg"
-    ],
-    "hauteur_mm": 130
-   },
-   {
-    "fichiers": [
-     "tomes/02-le-sapin/images/p23-visiteurs-president-vers-1900_yiHacVGPW9.jpg"
-    ],
-    "hauteur_mm": 130
-   }
-  ]
+  "fichiers": [
+   "tomes/02-le-sapin/images/p23-visiteurs-president-vers-1900_yiHacVGPW9.jpg"
+  ],
+  "hauteur_mm": 200,
+  "note": "seule sur la page de droite, en pleine page"
  },
  "39": {
   "fichiers": [

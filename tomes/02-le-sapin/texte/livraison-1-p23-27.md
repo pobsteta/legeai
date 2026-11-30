@@ -12,9 +12,9 @@
 
 *Le sapin, lui, tient sous la neige. Ses branches plient sans casser, la neige glisse, la branche se relève. [Ce que l'on voit depuis le point de vue fixe en janvier.]*
 
-**[Image]** Pleine page : l'arbre suivi en janvier, depuis le point de vue fixe. En regard, demi-page : visiteurs au pied du sapin Président vers 1900, d'après une plaque de verre du fonds Coutemoine (1) ; en vignette, le fardier sous la neige, d'après la carte « Exploitation des sapins ».
+**[Image dans le texte]** L'arbre suivi en janvier, depuis le point de vue fixe.
 
-**[Légende]** Le sapin Président de la Joux au début du XXe siècle. Sur une carte postale de la même époque, on lit sous lui : « Circonférence de la base, 7 m. À hauteur d'homme, 5 m. Hauteur totale, 52 m. » (2) Ce n'est pas celui d'aujourd'hui (page 39).
+**[Légende]** Le sapin Président de la Joux au début du XXe siècle, et ses visiteurs, d'après une plaque de verre du fonds Coutemoine (1). Sur une carte postale de la même époque, on lit sous lui : « Circonférence de la base, 7 m. À hauteur d'homme, 5 m. Hauteur totale, 52 m. » (2) Ce n'est pas celui d'aujourd'hui (page 39).
 
 **(1)** Archives départementales du Jura, 69 Fi 1430, fonds Agathe (1867-1931) et Élisée Coutemoine, plaques de verre, 1890-1930 [documents/README.md]. [Conditions de réutilisation des AD39 à vérifier.]
 **(2)** Carte postale « Excursion en Franche-Comté, 982. Le Président, le plus gros sapin de la Forêt de Joux (Jura) », éditeur et date à relever ; une carte de même titre est datée de 1908.
