@@ -220,3 +220,6 @@ Page 26 du livre (30 novembre 2026) : abroutissement et cage sous le texte (115 
 - Textes des cercles sur cartouches blancs (30 novembre 2026, demande de l'auteur).
 - Carte remontée sur la page de gauche (sur_la_page, 120 mm) ; page de droite : Page libre, La Fontaine IX, 4 (30 novembre 2026).
 - Page 31 : illustration remontée sur la page de gauche ; page libre La Fontaine XI, 8 (texte vérifié sur l'éd. Garnier 1868, Gutenberg 56327) (30 novembre 2026).
+
+## Page 32 (PDF 64) — frottis du chevreuil et du cerf
+- Demande de l'auteur (30 novembre 2026). `p32-frottis-chevreuil-cerf_u5TCmlgQLD.jpg` (variante `1loKFPFr4r`), Magnific, dans le style de la planche des dangers (`79uaREdJAL`, référence `MBPTnXbDCm`). Aucune photo : image d'étude d'après les critères des fiches WSL (chevreuil : tige de 2-5 cm, écorce arrachée de 20 à 150 cm, d'un côté ; cerf : jusqu'à 2 m, arbres de 5-10 ans). Posée dans le texte (clé `32-texte`) ; les deux bulles ajoutées à la page sont retirées pour lui faire place.

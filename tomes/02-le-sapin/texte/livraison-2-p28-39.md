@@ -83,22 +83,25 @@ Il lui faut peu de lumière : une graine de sapin germe avec à peine un pour ce
 
 Le premier danger porte des sabots. Les cerfs, les chevreuils et les chamois apprécient particulièrement les plantules de sapin, et en les broutant, ils limitent leur croissance et l'extension de l'espèce (1) ; de tous les arbres que l'on exploite en Europe, le sapin est le plus brouté (2).
 
-Le deuxième tombe du ciel une nuit de mai : la gelée de printemps, à laquelle le sapin est très sensible (3), et plus encore à basse altitude (4).
+Les cerfs et les chevreuils blessent aussi les jeunes sapins avec leurs bois. Le chevreuil mâle frotte ses bois contre des tiges de deux à cinq centimètres, pour en faire tomber le velours, puis pour marquer son territoire : l'écorce est arrachée entre vingt centimètres et un mètre et demi du sol, et pend en lanières sur le bois mis à nu (3). Le cerf fait de même au début de juillet, plus haut, jusqu'à deux mètres, sur des sapins de cinq à dix ans (4). Ce sont les **frottis**. Pour faire tomber le velours, le frottement reste léger, d'un seul côté ; au moment du rut, il est violent : branches cassées, écorce arrachée sur tout le tour de la tige (5).
 
-Le troisième est la sécheresse, de l'air comme du sol (4), qui tue les semis avant d'affaiblir les grands arbres.
+**[Image dans le texte]** Deux jeunes sapins frottés. À gauche, par un chevreuil : l'écorce arrachée d'un côté, à hauteur de genou. À droite, par un cerf : écorce arrachée presque tout autour, jusqu'à hauteur d'homme, branches cassées (3)(4). [Image d'étude, d'après les fiches de diagnostic du WSL.]
+
+Le deuxième tombe du ciel une nuit de mai : la gelée de printemps, à laquelle le sapin est très sensible (6), et plus encore à basse altitude (7).
+
+Le troisième est la sécheresse, de l'air comme du sol (7), qui tue les semis avant d'affaiblir les grands arbres.
 
 **[Légende]** Planche des dangers : au centre, un semis de cinq ans ; autour, une tête de chevreuil, une pousse gelée, roussie, une feuille de sol craquelé.
 
 **[Bulle]** « Un sabot, une gelée, un été sec. Trois façons de ne jamais devenir un grand sapin. »
 
-**[Bulle]** « Cerfs, chevreuils, chamois : tout le monde passe à table chez les petits sapins. Moi, je ne fais que regarder. » (1)
-
-**[Bulle]** « Une gelée en mai, et toute la pousse de l'année roussit. Et plus on descend dans la vallée, pire c'est. » (3)(4)
-
 **(1)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24].
 **(2)** Mauri A. et al., JRC, 2016 [22].
-**(3)** Wolf H., fiche EUFORGEN [21].
-**(4)** Ministère de l'Agriculture, fiche MFR *Abies alba*, 2022 : contrairement à l'épicéa, il craint les gelées de printemps, en particulier à basse altitude ; sensible à la sécheresse de l'air et du sol [6 de la livraison 1a].
+**(3)** WSL, Protection de la forêt suisse, fiche de diagnostic « Chevreuil (dégâts de frayure et d'estocade) » : sapin parmi les essences touchées ; tiges de 2 à 5 cm, écorce blessée de 20 à 150 cm au-dessus du sol, morceaux d'écorce pendants, aubier à nu [72].
+**(4)** WSL, fiche « Cerf (frayure et estocade) » : *Abies alba* parmi les essences touchées ; écorce blessée sur 0,3 à 2 m, arbres de 5 à 10 ans ; au début de juillet, le cerf frotte ses bois pour en faire tomber le velours, puis frappe l'arbre pour marquer son territoire [72].
+**(5)** Fransylva, fiche technique « Dégâts de gibier », frottis : peu violent et d'un seul côté pour le velours ; souvent très violent au rut, rameaux brisés, écorce arrachée sur tout le pourtour [73].
+**(6)** Wolf H., fiche EUFORGEN [21].
+**(7)** Ministère de l'Agriculture, fiche MFR *Abies alba*, 2022 : contrairement à l'épicéa, il craint les gelées de printemps, en particulier à basse altitude ; sensible à la sécheresse de l'air et du sol [6 de la livraison 1a].
 
 ---
 
@@ -243,6 +246,8 @@ Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition
 [56] Ravussin P.-A. et al., 2015, *Nos Oiseaux* 62 : 5-28.
 [57] ONF Jura, PNR du Haut-Jura, Document d'objectifs Natura 2000 « Forêt du Massacre » (FR4301320), 22 juin 2006.
 [58] INPN, site Natura 2000 FR4312003 « Forêt du Massacre ».
+[72] WSL, Protection de la forêt suisse, Diagnostic en ligne : fiches « Chevreuil (dégâts de frayure et d'estocade) » et « Cerf (frayure et estocade) ».
+[73] Fransylva, fiches techniques « Dégâts de gibier » (frottis, écorçage).
 [67] Vaillot B., « L'empreinte écologique de la frontière franco-allemande (1871-1914) », *Revue du Rhin supérieur*, 3, 2021, p. 21-40 (en ligne sur ouvroir.fr).
 
 ## À vérifier avant le texte définitif
