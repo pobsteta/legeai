@@ -14,7 +14,7 @@ Le sapin n'a pas de fruit. Il a des cônes, et dans chaque écaille du cône, de
 
 Coupez une graine en deux. Sous une enveloppe dure, une réserve blanche entoure l'embryon, un petit bâton déjà muni de ses premières feuilles. L'enveloppe est chargée d'huiles essentielles odorantes, de la famille de celles de la térébenthine. Ce sont elles qui empêchent la graine de germer trop tôt : elles la tiennent endormie pendant un hiver (1). D'où le froid humide dont elle a besoin pour lever (page 21).
 
-**[Légende]** Une graine de sapin en coupe, grossie cinq fois : l'aile, l'enveloppe et ses poches d'essences, la réserve, l'embryon. À côté, une écaille de cône vue de dessus, avec ses deux graines et, dessous, sa bractée.
+**[Légende]** Une graine ailée, coupée en long : l'enveloppe dure, la réserve et, au milieu, l'embryon. L'aile n'est pas symétrique : un bord droit et épais, du côté de la graine, un bord arrondi de l'autre. À côté, une écaille vue du côté de l'axe : ses deux graines côte à côte, ailes en miroir, les bords droits au centre ; derrière, seule dépasse la pointe de la bractée.
 
 **[Bulle]** « Un gland, c'est un fruit avec une graine dedans. Ici, la graine est toute nue, posée sur une écaille. Je trouve ça un peu léger. »
 
