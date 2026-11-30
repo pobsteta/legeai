@@ -129,3 +129,9 @@ L'auteur a photographié la fiche *Abies alba* (t. 2, p. 345), la planche des sa
 | texte | Longévité : la Flore donne 200 à 300 ans, EUFORGEN 500 à 600 ans. | Le texte donne les deux, sourcés. |
 
 **Tome 1.** Planche des cousins (`eI767rRdqL`) : le chêne-liège était dessiné épineux comme un houx, le tauzin et le chevelu à lobes en soies comme le chêne rouge. Refaite (`Eb08gYtuuO`, variante `rg8QNBtxtc`) d'après les critères écrits : liège à petites dents courtes non épineuses, tauzin à sinus profonds et lobes oblongs arrondis, chevelu à lobes triangulaires terminés par une petite pointe ; recomposée à l'échelle par `outils/planche_cousins.py`. Planche II : la légende du chêne sessile disait « rameau plus mince », alors que la Flore (p. 715) dessine le rameau du sessile plus fort : mention retirée de la planche et du texte, à vérifier sur un rameau réel.
+
+## Page 1 du livre (page 3 du PDF) — frontispice refait au gabarit du tome 1 (30 novembre 2026)
+
+| Page | Identifiant | Références | Format | Sujet | Réserves |
+|---|---|---|---|---|---|
+| 1 | `YMUiyCaWeC` (retenu ; variante `SyfkFcGUb8`) | photo de l'auteur `ovR4LHZ829` (sujet) ; gravure du gland germé du tome 1 `TdlylfPVNR` (style seulement) | 3:4 | La graine ailée seule au centre, gravure sur papier ancien crème, pleine page comme le gland du tome 1. | Graine montrée séparée de l'aile, comme sur la photo ; la légende le dit. Bloc « Gravure » avec « papier ancien légèrement crème » au lieu de « papier blanc ». |
