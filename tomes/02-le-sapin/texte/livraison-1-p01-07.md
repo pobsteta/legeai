@@ -2,7 +2,7 @@
 
 *Premier jet du 29 novembre 2026 pour l'ouverture. Conventions du tome 1 : **[Regard]** = italique sur l'image pleine page ; corps de texte = l'enquête ; **[Bulle]** et **[Parole du Jacques]** = le Jacques ; **[Légende]** sous l'image ; **[Encadré]** cadre dans la page ; **(n)** note de bas de page, numérotée par page. Les crochets [ ] signalent ce qui dépend de l'arbre suivi, qui n'est pas encore choisi, ou ce qui reste à vérifier. Les numéros entre crochets dans les notes renvoient aux sources du chemin de fer.*
 
-*Contrôles faits : les caractères de la planche viennent de la fiche Phénoclim du CREA Mont-Blanc [24] et doivent encore passer, point par point, la Flore forestière française t. 2 [1] ; les chiffres de répartition viennent de la fiche MFR du ministère (2022) et de l'IGN. L'épigraphe est un texte du XIIIe siècle, à vérifier sur l'édition imprimée avant parution.*
+*Contrôles faits : les caractères de la planche viennent de la fiche Phénoclim du CREA Mont-Blanc [24] et ont été contrôlés le 30 novembre 2026 sur la Flore forestière française t. 2, p. 345 [1] ; les chiffres de répartition viennent de la fiche MFR du ministère (2022) et de l'IGN. L'épigraphe est un texte du XIIIe siècle, à vérifier sur l'édition imprimée avant parution.*
 
 ---
 
@@ -25,7 +25,7 @@ raconté par le Jacques
 
 ## Page 2 — Comment lire ce livre
 
-Ce livre raconte un arbre sur deux horloges. **L'année** (pages 8 à 27) suit un seul sapin, le même du printemps à l'hiver, dans la forêt de la Joux, sur le second plateau du Jura. **La vie** (pages 28 à 39) suit l'espèce, de la graine ailée au vieux tronc couché, sur cinq ou six siècles.
+Ce livre raconte un arbre sur deux horloges. **L'année** (pages 8 à 27) suit un seul sapin, le même du printemps à l'hiver, dans la forêt de la Joux, sur le second plateau du Jura. **La vie** (pages 28 à 39) suit l'espèce, de la graine ailée au vieux tronc couché, sur plusieurs siècles.
 
 Trois voix s'y partagent les pages, comme au premier tome. *En italique, sur les grandes images*, un regard sur le paysage et le temps long. En romain, l'enquête : des faits, des chiffres, des sources en bas de page. Dans les marges, le Jacques — un geai des chênes, qui cette fois n'est pas chez lui.
 
