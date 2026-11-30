@@ -155,7 +155,7 @@ Puis, très vieux, le sapin cesse de monter. Sa flèche ralentit, s'arrête ou s
 
 **[Image]** Pleine page : l'arbre suivi en été, un adulte au pied pour l'échelle.
 
-**[Bulle]** « Quarante-cinq mètres. Je suis monté tout en haut. On voit le Jura entier, et pas un chêne. » [Bulle de fantaisie : le Jura entier n'est pas visible ; à garder comme exagération du Jacques ou à reformuler.]
+**[Bulle]** « Quarante-cinq mètres. Je suis monté tout en haut. On voit le Jura entier, et pas un chêne. »
 
 **[Bulle]** « Un jeune arbre qui pousse sur un vieux. Chez nous, on appelle ça rester vivre chez ses parents. » (6)
 
@@ -279,7 +279,7 @@ Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition
 - Page 28 : nombre de graines par écaille (deux) sur la Flore ; le triptyque de la page de droite est fait d'après Thomé 1885 (domaine public), exception à la règle des documents anciens décidée par l'auteur le 30 novembre ; la citation de La Fontaine (Le Gland et la Citrouille) passe en page libre de la page 30.
 - Page 29 : tout le paragraphe sur la sécherie aujourd'hui dépend de la visite.
 - Page 33 : traitement actuel de la forêt domaniale de la Joux ; l'encadré 1871-1918 repose sur un seul article (Vaillot 2021) : à recouper sur l'article « Les forêts d'Alsace-Lorraine (1871-1918) : les contrastes de l'héritage allemand, reflets de l'annexion », Histoire, économie et société, 1999 [auteur à relever] ; la « double révolution » évoquée par l'auteur reste à identifier.
-- Page 34 : les mesures de l'arbre suivi ; la bulle de fantaisie.
+- Page 34 : les mesures de l'arbre suivi ; la bulle « On voit le Jura entier » est une exagération du Jacques (le Jura entier n'est pas visible) : à garder ou à reformuler.
 - Page 35 : mycorhizes (source).
 - Page 38 : grand tétras situé dans la forêt du Massacre (indication de l'auteur, 29 novembre, confirmée par le Docob et l'INPN) ; chiffres récents à demander au Groupe Tétras Jura ; insectes du bois mort (source).
 - Page 39 : régénération sur bois mort ; date de l'abattage de 1942 sur une source forestière ; date de la carte de l'abattage.
