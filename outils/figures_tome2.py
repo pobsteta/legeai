@@ -147,9 +147,11 @@ def fig_trois_cercles():
     ax.text(0, -9.5, "la gravité : quelques mètres", **st)
     ax.text(0, 31, "le vent : la moitié des graines à moins de 31 m", **st)
     ax.text(0, 52, "le troisième cercle : vide — aucun oiseau ne porte ni n'enterre la graine", style="italic", **dict(st, fontsize=10, color=fv.GREY))
-    fig.text(0.125, 0.07, "Rayons des deux premiers cercles à l'échelle de la photographie (environ 120 m de côté) ; le troisième, "
-             "sans échelle, pour mémoire (tome 1 : le geai). Distance de dispersion : Cremer et al., 2012. "
-             "Fond : sapinière vue du ciel, image générée.", wrap=True, **fv.NOTE)
+    import textwrap
+    note = ("Rayons des deux premiers cercles à l'échelle de la photographie (environ 120 m de côté) ; le troisième, "
+            "sans échelle, pour mémoire (tome 1 : le geai). Distance de dispersion : Cremer et al., 2012. "
+            "Fond : sapinière vue du ciel, image générée.")
+    ax.text(-60, -62.5, "\n".join(textwrap.wrap(note, 128)), ha="left", va="top", clip_on=False, **fv.NOTE)
     fv.save(fig, "p30-trois-cercles", "carte")
 
 
