@@ -109,7 +109,7 @@ Fin novembre. Les premières neiges tiennent sur les branches. La sapinière gar
 ## À vérifier avant le texte définitif
 
 - Page 18 : les hêtres visibles depuis le point de vue fixe.
-- Page 19 : recouper le poids des graines sur une source française ; auteurs de [41] ; espèce exacte du mégastigme.
+- Page 19 : recouper le poids des graines sur une source française ; auteurs de [41] ; espèce exacte du mégastigme, et sur une source entomologique les détails de l’illustration (tache de l’aile, tarière, ponte dans la graine du cône, larve sans pattes).
 - Page 21 : le nombre de cotylédons.
 - Bulle de la page 19 sur les centaines de mètres : s'appuie sur le tome 1 (Bossema ; Gómez) ; vérifier la formulation.
 - Correction faite en conséquence aux pages 4-5 : la bulle sur l'écureuil qui couperait les cônes de sapin est retirée, la source [46] montrant qu'il évite plutôt le sapin.
