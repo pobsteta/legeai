@@ -195,3 +195,8 @@ Page 26 du livre (30 novembre 2026) : abroutissement et cage sous le texte (115 
 
 ## Page 29 (PDF 58-59) — sécherie remontée
 - `p29-secherie-generique_8aZ6Q7kIrU.jpg` posée sur la page de gauche (sur_la_page, 95 mm) ; page de droite : Page libre, Virgile, Géorgiques II, trad. Delille (Michaud, 1819), texte relevé sur Wikisource.
+
+## Page 28, page de droite (PDF 57) — bractée, écaille, graines
+- `p28-bractee-ecaille-graines_Syfjer3Ub8.jpg` (retenu ; variante `ksBHYuY16B`), Magnific, rendu photographique demandé par l'auteur le 30 novembre 2026. Référence : schéma vectoriel `images/schemas/p28-bractee-ecaille-schema.png` (Magnific `eINTl9fdqL`), dessiné d'après le cône de la *Flore forestière française* (bractées saillantes recourbées, caractère n° 5) ; aucune œuvre de tiers donnée au générateur.
+- Contrôle : deux étages bractée + écaille sur l'axe ; bractée attachée à l'axe sous l'écaille, plus longue, pointe recourbée ; deux graines à la base de l'écaille, ailes vers le bord ; vue de face, pointe de bractée au milieu du bord. Conforme au schéma. Réserves : écaille un peu épaisse, axe dessiné comme un rameau à écorce ; image d'étude, à contrôler sur un cône réel.
+- Posée en page libre (« Page libre — Image », clé `28-libre`) ; la citation de La Fontaine est mise de côté.

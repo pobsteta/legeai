@@ -43,6 +43,12 @@
   ],
   "note": "outils/figures_tome2.py, fig_plan_de_chasse ; données tomes/02-le-sapin/donnees/tableaux-chasse-cerf-chevreuil.csv"
  },
+ "28-libre": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p28-bractee-ecaille-graines_Syfjer3Ub8.jpg"
+  ],
+  "note": "Magnific Syfjer3Ub8, d'après le schéma images/schemas/p28-bractee-ecaille-schema.png (variante ksBHYuY16B)"
+ },
  "39": {
   "fichiers": [
    "tomes/02-le-sapin/images/p39-ancien-president-52m_79umn0wJAL.jpg",

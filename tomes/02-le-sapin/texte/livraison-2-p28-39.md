@@ -18,7 +18,7 @@ Coupez une graine en deux. Sous une enveloppe dure, une réserve blanche entoure
 
 **[Bulle]** « Un gland, c'est un fruit avec une graine dedans. Ici, la graine est toute nue, posée sur une écaille. Je trouve ça un peu léger. »
 
-**[Page libre — Citation]** « Dieu fait bien ce qu'il fait. Sans en chercher la preuve / En tout cet univers, et l'aller parcourant, / Dans les citrouilles je la treuve. » — La Fontaine, *Fables*, IX, 4, « Le Gland et la Citrouille » (1679), éd. Garnier frères, 1868, ill. Grandville
+**[Page libre — Image]** Une pièce du cône de sapin, en vrai. À gauche, coupée le long de l'axe : deux étages, chacun fait d'une bractée attachée sur l'axe, d'une écaille posée au-dessus d'elle, et de ses graines ailées ; la bractée, plus longue que l'écaille, dépasse et se recourbe. Entre deux écailles, la bractée de l'étage du haut se voit comme une pièce à part. À droite, une écaille vue de face, côté de l'axe : les deux graines à la base, les ailes vers le bord, et la pointe de la bractée qui dépasse derrière. [Image d'étude, d'après un schéma : proportions à contrôler sur un cône réel.]
 
 **(1)** Wolf H., fiche technique EUFORGEN, *Abies alba* : la dormance des semences, causée par les huiles essentielles (terpènes) stockées dans le tégument, dure généralement un hiver ; les graines conservées en sécherie exigent une stratification froide [21].
 
@@ -237,7 +237,7 @@ Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition
 
 ## À vérifier avant le texte définitif
 
-- Page 28 : nombre de graines par écaille (deux) sur la Flore.
+- Page 28 : nombre de graines par écaille (deux) sur la Flore ; l'illustration de la page de droite (bractée, écaille, graines) est une image d'étude : épaisseur de l'écaille et forme de la bractée à contrôler sur un cône réel ; la citation de La Fontaine (Le Gland et la Citrouille) est mise de côté.
 - Page 29 : tout le paragraphe sur la sécherie aujourd'hui dépend de la visite.
 - Page 33 : traitement actuel de la forêt domaniale de la Joux ; l'encadré 1871-1918 repose sur un seul article (Vaillot 2021) : à recouper sur l'article « Les forêts d'Alsace-Lorraine (1871-1918) : les contrastes de l'héritage allemand, reflets de l'annexion », Histoire, économie et société, 1999 [auteur à relever] ; la « double révolution » évoquée par l'auteur reste à identifier.
 - Page 34 : les mesures de l'arbre suivi ; la bulle de fantaisie.
