@@ -177,3 +177,5 @@ Page 21 du livre (30 novembre 2026) : la plantule sous le texte (125 mm) ; page 
 Page 22 du livre (30 novembre 2026) : semis aux premières neiges sous le texte (115 mm), la bulle de droite passe sous l'image ; page de droite : Roucher, *Les Mois*, « Décembre » (chant X), vérifié sur Wikisource.
 
 Page 23 du livre (30 novembre 2026) : l'arbre de janvier sous le regard (170 mm, marqueur « Image dans le texte », clé 23-texte) ; les visiteurs du Président vers 1900 seuls en pleine page à droite ; la note (1) passe dans la légende.
+
+Page 25 du livre (30 novembre 2026) : à la demande de l'auteur, dates de l'histoire de France posées sur la rondelle (outils/rondelle_dates_tome2.py → p25-rondelle-dates-histoire.png). Schéma : sapin supposé germé vers 1800, libéré vers 1900, abattu en 2025 ; rayons interpolés, pas mesurés. Deux bulles ajoutées en page de gauche.

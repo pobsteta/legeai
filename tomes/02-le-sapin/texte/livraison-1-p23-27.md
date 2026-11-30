@@ -57,9 +57,13 @@ Les forestiers s'en servent pour interroger le passé. Au début des années 198
 
 Et les sapins d'ombre de la page 14 ? Leurs premiers cernes sont si serrés qu'on les compte à la loupe : des décennies d'attente écrites en quelques millimètres.
 
-**[Légende]** Une rondelle de sapin légendée : le cœur, les cernes serrés de la jeunesse à l'ombre, puis les cernes larges de l'arbre libéré, l'écorce. [D'après la souche photographiée sur une coupe de l'ONF.]
+**[Légende]** Une rondelle de sapin, et ce que ses cernes ont traversé : au cœur, les cernes serrés d'un siècle d'attente à l'ombre ; plus loin, les cernes larges de l'arbre libéré ; au bord, l'écorce. Les dates de l'histoire de France sont posées comme sur un sapin germé vers 1800 et abattu en 2025 : c'est un schéma, pas une mesure. [D'après la souche photographiée sur une coupe de l'ONF.]
 
 **[Bulle]** « Un arbre qui tient son journal sans écrire un mot. Je devrais essayer. »
+
+**[Bulle]** « Des centaines de sapins carottés, et dans les Vosges, aucun ne poussait moins qu'au début du siècle. Ils jaunissaient, mais ils grandissaient. » (1)
+
+**[Bulle]** « Un cerne large, une année mouillée ; un cerne étroit, une année sèche. Il note la météo mieux que moi. »
 
 **(1)** Becker M., 1987, « Bilan de santé actuel et rétrospectif du sapin (*Abies alba* Mill.) dans les Vosges. Étude écologique et dendrochronologique », Annales des sciences forestières 44 (4) : 379-402 [50].
 **(2)** Bert G. D., Becker M., Schipfer R., 1990, « Vitalité actuelle et passée du sapin (*Abies alba* Mill.) dans le Jura. Étude dendroécologique », Annales des sciences forestières 47 (5) [51].
