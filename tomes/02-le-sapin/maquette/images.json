@@ -334,7 +334,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p44-trois-silhouettes_dt6PfcLXSL.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 95,
+  "sur_la_page": true
  },
  "12": {
   "fichiers": [

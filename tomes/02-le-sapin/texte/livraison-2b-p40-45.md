@@ -87,6 +87,8 @@ Un vieux sapin de la Joux, de la racine à la cime, comme un immeuble dont chaqu
 
 **[Bulle]** « Seul, il fleurit à vingt-cinq ans. En forêt, à soixante. La compagnie, ça retarde. »
 
+**[Page libre — Citation]** « La Nature est un temple où de vivants piliers / Laissent parfois sortir de confuses paroles ; / L'homme y passe à travers des forêts de symboles … » — Charles Baudelaire, *Les Fleurs du mal*, « Correspondances » (Poulet-Malassis et de Broise, 1857)
+
 **(1)** Wolf H., fiche EUFORGEN [21].
 **(2)** INPN, ZNIEFF « Forêt du Mont Noir » (Jura) : forêt mixte caractéristique des montagnes très arrosées, la hêtraie-sapinière représentant le stade climacique [5 bis, à reporter].
 **(3)** CRPF PACA, SRGS, fiche n° 272111 [53].
