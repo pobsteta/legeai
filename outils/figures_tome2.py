@@ -151,7 +151,7 @@ def fig_trois_cercles():
     note = ("Rayons des deux premiers cercles à l'échelle de la photographie (environ 120 m de côté) ; le troisième, "
             "sans échelle, pour mémoire (tome 1 : le geai). Distance de dispersion : Cremer et al., 2012. "
             "Fond : sapinière vue du ciel, image générée.")
-    ax.text(-60, -62.5, "\n".join(textwrap.wrap(note, 128)), ha="left", va="top", clip_on=False, **fv.NOTE)
+    ax.text(0, -62.5, "\n".join(textwrap.wrap(note, 128)), ha="center", va="top", multialignment="center", clip_on=False, **fv.NOTE)
     fv.save(fig, "p30-trois-cercles", "carte")
 
 
