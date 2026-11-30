@@ -255,3 +255,8 @@ Les trois dessins de `79uaREdJAL` (chevreuil et semis, pousse gelée, sol craque
 | Page | Retenu | Source | Format | Sujet | Contrôle |
 |---|---|---|---|---|---|
 | 39 (pleine page, remplace `s7hXRnml8e`) | `xSIxJivjfW` (variante `TdOT8CuVNR` ; agrandissement `VXyV8x8MMU` rejeté) | `s7hXRnml8e` redessinée en hauteur | 2:3 | Le Président abattu dans la futaie, bûcheron à la souche, grands sapins à branches en étages. | Même composition. Le bûcheron reste monté sur la souche (sur la carte, il est debout à côté). Mêmes réserves sur les droits de la carte d'origine. |
+
+### 30 novembre 2026 — p. 42-43 : deux portraits de plus
+| Page | Retenu | Source | Format | Sujet | Contrôle |
+|---|---|---|---|---|---|
+| 42-43 (rangée du bas) | `Do4DFaYpcl` (essais `gOag2xGSXO`, `Do4DucOpcl` rejetés : cônes pendants ou ambigus ; variante `p89pHCkehw`) | style `If2iFVStvE` | 16:9 | Chouette de Tengmalm dans une loge ovale de pic noir ; abeille buvant une goutte de miellat sur un rameau de sapin à aiguilles en peigne, sans cône. | Conforme. Assemblée sous les cinq portraits (`p42-43-sept-portraits.jpg`), fonds blanchis. |

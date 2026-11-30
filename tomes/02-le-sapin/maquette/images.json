@@ -325,9 +325,10 @@
  },
  "42-43": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p42-43-cinq-portraits_If2iFVStvE.jpg"
+   "tomes/02-le-sapin/images/p42-43-sept-portraits.jpg"
   ],
-  "hauteur_mm": 95
+  "une_par_page": true,
+  "note": "If2iFVStvE (cinq portraits) + Do4DFaYpcl (chouette de Tengmalm, abeille), assemblage par Claude"
  },
  "44": {
   "fichiers": [
