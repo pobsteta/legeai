@@ -28,8 +28,6 @@ Un vieux sapin de la Joux, de la racine à la cime, comme un immeuble dont chaqu
 
 **[Bulle]** « Les mésanges grignotent des graines de sapin tout l'hiver. Heureusement que je préfère les glands : on se serait disputé le grenier. » (7)
 
-**[Bulle — page de droite]** « Le bec-croisé ouvre les cônes avec un bec en ciseaux. Moi, j'ouvre les glands avec un bec droit. Chacun ses outils. »
-
 **(1)** Skrzydłowski T., 2004, Sylwan 10 [45].
 **(2)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24] ; Mauri A. et al., JRC, 2016 [22].
 **(3)** TourMaG, « Dans le Jura, la forêt de la Joux » : chevreuils, renards, lynx et chamois [8].
