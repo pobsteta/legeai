@@ -54,6 +54,8 @@ C'est pour cela que le sapin a avancé si lentement après la dernière glaciati
 
 **[Bulle]** « Au tome 1, le troisième cercle, c'était moi. Ici, il est vide. »
 
+**[Page libre — Citation]** « Dieu fait bien ce qu'il fait. Sans en chercher la preuve / En tout cet univers, et l'aller parcourant, / Dans les citrouilles je la treuve. » — La Fontaine, *Fables*, IX, 4, « Le Gland et la Citrouille » (1679), éd. Garnier frères, 1868, ill. Grandville
+
 **(1)** Cremer E. et al., 2012 [42].
 
 ---
@@ -237,7 +239,7 @@ Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition
 
 ## À vérifier avant le texte définitif
 
-- Page 28 : nombre de graines par écaille (deux) sur la Flore ; le triptyque de la page de droite est fait d'après Thomé 1885 (domaine public), exception à la règle des documents anciens décidée par l'auteur le 30 novembre ; la citation de La Fontaine (Le Gland et la Citrouille) est mise de côté.
+- Page 28 : nombre de graines par écaille (deux) sur la Flore ; le triptyque de la page de droite est fait d'après Thomé 1885 (domaine public), exception à la règle des documents anciens décidée par l'auteur le 30 novembre ; la citation de La Fontaine (Le Gland et la Citrouille) passe en page libre de la page 30.
 - Page 29 : tout le paragraphe sur la sécherie aujourd'hui dépend de la visite.
 - Page 33 : traitement actuel de la forêt domaniale de la Joux ; l'encadré 1871-1918 repose sur un seul article (Vaillot 2021) : à recouper sur l'article « Les forêts d'Alsace-Lorraine (1871-1918) : les contrastes de l'héritage allemand, reflets de l'annexion », Histoire, économie et société, 1999 [auteur à relever] ; la « double révolution » évoquée par l'auteur reste à identifier.
 - Page 34 : les mesures de l'arbre suivi ; la bulle de fantaisie.

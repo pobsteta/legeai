@@ -359,7 +359,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p30-trois-cercles.png"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 120,
+  "sur_la_page": true
  },
  "36": {
   "fichiers": [

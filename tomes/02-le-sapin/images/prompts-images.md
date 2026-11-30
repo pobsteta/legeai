@@ -218,3 +218,4 @@ Page 26 du livre (30 novembre 2026) : abroutissement et cage sous le texte (115 
 ## Page 30 (PDF 61) — les trois cercles sur une sapinière vue du ciel
 - Demande de l'auteur (30 novembre 2026), d'après une photo d'exemple de forêt de conifères vue du ciel (non utilisée : image de tiers). Fond généré par Magnific, `bxeHezd5Y2` (sapinière du Jura vue d'un drone, environ 120 m de côté, un sapin au centre ; essais `YMUzSjyWeC`, `MBPTywoDCm` trop rapprochés, `8aZBZJuIrU` variante), rangé dans `images/fonds/`. Passé en noir et blanc et recadré sur le sapin central dans `fig_trois_cercles` ; cercles blancs de 5, 31 et 52 m à l'échelle de la photo (le troisième sans échelle, comme avant).
 - Textes des cercles sur cartouches blancs (30 novembre 2026, demande de l'auteur).
+- Carte remontée sur la page de gauche (sur_la_page, 120 mm) ; page de droite : Page libre, La Fontaine IX, 4 (30 novembre 2026).
