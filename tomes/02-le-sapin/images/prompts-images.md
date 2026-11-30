@@ -147,3 +147,7 @@ Page 8 : l'arbre de fin avril agrandi (185 mm). Page 10 : la planche des fleurs 
 Page 11 du livre (30 novembre 2026) : l'abeille et le miellat restent sur la page de gauche, sous le texte (« sur_la_page ») ; la page de droite reçoit Virgile, *Géorgiques*, IV, 1, traduction Nisard, texte vérifié sur Wikisource.
 
 Pages 12 et 13 du livre (30 novembre 2026) : la vignette du Jacques (110 mm, pour laisser la page de droite à la citation) et l'arbre de juillet (185 mm) restent sous le texte. Pages de droite : La Fontaine, « Le Geai paré des plumes du Paon », IV, 9 ; Roucher, *Les Mois*, « Juillet » (chant V). Textes vérifiés sur Wikisource ; « Décembre » corrigé en chant X.
+
+## Page 11 du livre — le puceron refait (30 novembre 2026)
+
+Médaillon refait d'après deux photos de l'auteur (`5jdCCMoKxe` puceron noir, `1loQQB6r4r` puceron et goutte de miellat), le reste de l'image `Eb0nrxUuuO` gardé : retenu `5jdCCCbKxe` (variante `WDwRRZLcXe`). Écartés : `u5TtIljQLD` et `s7h5bihl8e` (d'après description seule, silhouette d'araignée). Une photo INRA (*Acyrthosiphon pisum*, puceron du pois) proposée d'abord n'a été ni donnée au générateur ni enregistrée : autre espèce et droits d'un tiers. Réserve : espèce du puceron à préciser.

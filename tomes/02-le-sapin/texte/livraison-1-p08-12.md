@@ -80,7 +80,7 @@ Au printemps, sur les rameaux tendres, de petits pucerons s'installent et piquen
 
 Les abeilles le récoltent comme du nectar. Le miel qu'elles en font ne vient donc d'aucune fleur : c'est un miel de sapin. Celui des Vosges a été en 1996 le premier miel de France à recevoir une appellation d'origine (1). Il est presque noir, avec des reflets verts, et peu sucré (1)(2). Les apiculteurs ne savent pas d'avance si l'année sera bonne : la venue des pucerons, d'où tout dépend, reste aujourd'hui mal expliquée (2).
 
-**[Légende]** Une abeille sur une aiguille luisante de miellat ; dans le coin, un puceron du sapin très agrandi [espèce à préciser].
+**[Légende]** Une abeille sur une aiguille luisante de miellat ; dans le médaillon, un puceron du sapin très agrandi, une goutte de miellat au bout de l'abdomen, dessiné d'après les photographies de l'auteur [espèce à préciser : une lachnide du genre *Cinara* ?].
 
 **[Bulle]** « Du miel sans fleur. Je savais que cette forêt était bizarre. »
 
