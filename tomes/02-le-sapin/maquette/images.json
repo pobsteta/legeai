@@ -267,7 +267,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p31-quatre-ages_YMUsXlAWeC.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 95,
+  "sur_la_page": true
  },
  "32": {
   "fichiers": [
