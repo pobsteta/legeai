@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="700" viewBox="0 0 750 350">
+<rect width="750" height="350" fill="#ffffff"/>
+<defs>
+<g id="u">
+<path d="M44 154 L210 94 L226 92 L230 100 L48 166 Z" fill="#B98A55" stroke="#6E4A28" stroke-width="0.8"/>
+<path d="M44 166 L230 100 L236 100 L240 108 L236 118 L231 110 L50 172 Z" fill="#8E5A34" stroke="#5A3418" stroke-width="0.8"/>
+<path d="M70 140 L200 94 L205 98 L80 146 Z" fill="#EBD7B6" stroke="#8A6A45" stroke-width="0.6"/>
+<path d="M58 147 L74 138 L80 144 L64 151 Z" fill="#7A5230"/>
+</g>
+<path id="sc" d="M88 270 L100 270 L104 228 Q40 220 20 160 Q6 120 2 92 Q30 64 60 58 Q94 46 128 58 Q158 64 186 92 Q182 120 168 160 Q148 220 84 228 Z" fill="#B98A55" stroke="#6E4A28"/>
+</defs>
+<line x1="44" y1="20" x2="44" y2="330" stroke="#8A6A45" stroke-width="7" stroke-linecap="round"/>
+<use href="#u"/>
+<use href="#u" y="110"/>
+<g transform="translate(276,30)">
+<use href="#sc"/>
+<polygon points="91,52 94,34 97,52" fill="#8E5A34" stroke="#5A3418"/>
+<path d="M50 212 L40 92 L90 80 L90 200 Z" fill="#EBD7B6" stroke="#8A6A45" stroke-width="0.7"/>
+<path d="M138 212 L148 92 L98 80 L98 200 Z" fill="#EBD7B6" stroke="#8A6A45" stroke-width="0.7"/>
+<path d="M54 200 L88 200 L86 228 L62 226 Z" fill="#7A5230"/>
+<path d="M100 200 L134 200 L126 226 L102 228 Z" fill="#7A5230"/>
+</g>
+<g transform="translate(508,30)">
+<use href="#sc"/>
+<path d="M88 270 L100 270 L102 130 Q112 118 110 92 Q106 70 94 68 Q82 70 78 92 Q76 118 86 130 Z" fill="#8E5A34" stroke="#5A3418"/>
+<path d="M90 70 L94 40 L98 70 Z" fill="#8E5A34" stroke="#5A3418"/>
+</g>
+</svg>
