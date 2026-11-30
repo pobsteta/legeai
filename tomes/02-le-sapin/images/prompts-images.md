@@ -106,3 +106,9 @@ Composition provisoire de la planche : `images/p04-05-planche-en-cours.jpg` (ram
 | Page | Identifiant | Source | Réserves |
 |---|---|---|---|
 | 24 (remplace `eINyaKcdqL`, scène de 1600 imaginée) | `O6FCJFTynm`, mis au style de la collection depuis `1loekyGr4r` (variante `79uawA2JAL`) | Gravure de Benjamin Zix, 1806 (mort en 1811 : domaine public), Cabinet des Estampes et des Dessins, Musées de Strasbourg ; capture d'écran d'article envoyée par l'auteur le 29 novembre 2026, **gardée hors du dépôt public** (photographie du musée, M. Bertola). | L'envoi de la gravure à Magnific a été refusé par le réseau de l'atelier : le dessin est fait **d'après la description** de la gravure, pas avec elle en référence. Composition proche (sapin suspendu garni de jouets, mère qui fait silence, panier, lampe, pommes, enfant au lit à baldaquin), mais pas fidèle trait pour trait : à refaire avec la gravure en référence. |
+
+## Page 3, refaite au gabarit du tome 1 (30 novembre 2026)
+
+| Page | Identifiant | Source | Réserves |
+|---|---|---|---|
+| 3 (remplace `JNQvm7cOq4`) | `fHWXX7bCDY` (variante `TdOZZHlVNR`, cône fermé) | page 3 du tome 1 (`fHZcZSSCDY`, importé `gOa554qSXO`) pour le cadrage, le style et le fond ; rameau de l'auteur (`rg8D2Ztxtc`) | Demande de l'auteur : même dessin que le tome 1, en gros plan sur fond papier. Cône dressé qui se défait par le haut, écailles qui tombent, graine ailée devant le bec : conforme. Aiguilles un peu longues et espacées. Jacques v0. |
