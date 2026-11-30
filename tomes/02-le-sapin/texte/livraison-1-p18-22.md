@@ -38,6 +38,8 @@ Une bonne partie des graines ne lèvera jamais. Certaines sont vides. D'autres o
 
 **[Bulle — page de droite]** « Trente et un mètres. Moi, je porte un gland à des centaines de mètres. Chacun son métier. »
 
+**[Bulle — page de droite]** « Même l'écureuil les boude, ces graines-là. Il leur préfère celles de l'épicéa. » (6)
+
 **(1)** Étude des graines de sapin des Beskides (Carpates polonaises), Journal of Forest Science 55, 2009 [auteurs à relever] : poids de mille graines inférieur à 55 g, moyenne de long terme en Pologne [41]. [À recouper sur une source française : catalogue des graines de l'ONF, sécherie de la Joux.]
 **(2)** Cremer E. et al., 2012, *Local seed dispersal in European silver fir (Abies alba Mill.): lessons learned from a seed trap experiment* : distance médiane de dispersion de 31 m pour les graines pleines, mères identifiées par génotypage [42].
 **(3)** Paluch J., Zarek M., 2020, *Seed dispersal of anemochoric Abies alba Mill.*, Annals of Forest Research 63 : la zone des houppiers peut raccourcir sensiblement le trajet des graines [43].

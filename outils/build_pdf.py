@@ -87,6 +87,8 @@ JACQUES_POSES = {
     "J7": ("Jacques_J07_vexe_v0.png", "d"), "J8": ("Jacques_J08_dubitatif_v0.png", "d"),
     "J9": ("Jacques_J09_sentinelle_v0.png", "d"), "J10": ("Jacques_J10_gourmand_v0.png", "d"),
     "J11": ("Jacques_J11_patient_v0.png", "d"), "J12": ("Jacques_J12_scribe_v0.png", "d"),
+    # variante du tome 2 : le planteur avec une graine ailée de sapin au lieu du gland
+    "J3S": ("Jacques_J03s_planteur-graine-de-sapin_v0.png", "g"),
 }
 POSE_CYCLE = ["J1", "J8", "J6", "J2", "J7", "J11", "J9", "J4", "J3", "J5", "J10", "J12"]
 
