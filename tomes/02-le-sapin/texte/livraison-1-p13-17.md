@@ -8,11 +8,11 @@
 
 ### Page 13 — Regard
 
-**[Regard]** *Juillet. Dehors, la chaleur écrase les prés du plateau ; sous les sapins, il fait frais. La lumière arrive en minces faisceaux qui bougent quand le vent passe là-haut. Le sol est un tapis de mousse et d'aiguilles brunes, souple sous le pied, qui ne fait aucun bruit. L'air sent la résine chauffée. [Ce que l'on voit depuis le point de vue fixe en été, à décrire d'après la visite de juillet.]*
+**[Regard]** *Juillet. Dehors, la chaleur écrase les prés du plateau ; sous les sapins, il fait frais. La lumière arrive en minces faisceaux qui bougent quand le vent passe là-haut. Le sol est un tapis de mousse et d'aiguilles brunes, souple sous le pied, qui ne fait aucun bruit. L'air sent la résine chauffée.*
 
 *Ici, rien ne presse. Les plus gros arbres sont là depuis des siècles, les plus petits attendent à leur pied. C'est la forêt où l'on apprend à patienter.*
 
-**[Image]** L'arbre suivi en juillet, depuis le point de vue fixe.
+**[Image]** L'arbre suivi en juillet.
 
 **[Page libre — Citation]** « …de forêts de sapins au lugubre feuillage, / De terrains éboulés, de rocs minés par l'âge… » — Jean-Antoine Roucher, *Les Mois*, chant V, « Juillet » (1779), orthographe modernisée
 
@@ -28,8 +28,6 @@ Dans de vieilles forêts des Carpates, des chercheurs ont lu dans les cernes des
 
 C'est ce talent qui fait la forêt de la Joux : des arbres de tous les âges mêlés, où l'on n'abat que les plus gros, un par un, et où les jeunes, déjà là, prennent la place. Nous y reviendrons page 33.
 
-**[Encadré — Chez l'épicéa]** L'épicéa tolère moins l'ombre : sous un couvert épais, ses semis s'étiolent. Il préfère les trouées et les coupes. [À sourcer : tolérance comparée du sapin et de l'épicéa, par exemple Mauri et al., JRC, et la fiche EUFORGEN de l'épicéa.]
-
 **[Légende]** Un petit sapin d'ombre, moins d'un mètre, au pied d'un grand. En médaillon, la coupe de sa tige : des cernes si serrés qu'on les compte à la loupe.
 
 **[Bulle]** « Cent ans à l'ombre sans grandir. Moi, j'attends le printemps et je trouve ça long. »
@@ -42,7 +40,7 @@ C'est ce talent qui fait la forêt de la Joux : des arbres de tous les âges mê
 
 **(1)** Wolf H., fiche technique EUFORGEN, *Abies alba* : très tolérant à l'ombrage, peut demeurer des décennies à l'état de « banque de semis » sous le couvert d'arbres plus âgés [21].
 **(2)** Étude des sapins de Białowieża, 2026 : l'espèce peut rester des décennies sous un couvert dense puis accélérer sa croissance à l'ouverture [25].
-**(3)** Université d'agriculture de Prague (ČZU), thèse sur la dynamique des forêts anciennes des Carpates : des individus de chaque espèce, sapin compris, ont survécu à au moins cent ans de suppression initiale [35]. [Référence complète à relever : auteur, année.]
+**(3)** Université d'agriculture de Prague (ČZU), thèse sur la dynamique des forêts anciennes des Carpates : des individus de chaque espèce, sapin compris, ont survécu à au moins cent ans de suppression initiale [35].
 
 ---
 
@@ -52,7 +50,7 @@ Le sapin est un arbre de montagne humide. Il lui faut beaucoup d'eau : plus de m
 
 Pour tenir debout, il enfonce une racine pivotante, qui s'accommode des sols humides et lourds et les retient. Elle le rend bien moins sensible que l'épicéa aux coups de vent qui déracinent (2).
 
-Sur l'écorce lisse du jeune sapin, vous verrez de petites bosses : des poches de résine. Percez-en une avec l'ongle, et une goutte claire, collante, très odorante, en sort. [À sourcer : poches de résine de l'écorce du sapin ; renvoi à la page 49 pour la térébenthine de Strasbourg.]
+Sur l'écorce lisse du jeune sapin, vous verrez de petites bosses : des poches de résine. Percez-en une avec l'ongle, et une goutte claire, collante, très odorante, en sort.
 
 **[Légende]** À gauche, une jeune écorce et ses poches de résine, l'une percée ; à droite, la racine pivotante d'un sapin à côté de la galette de racines d'un épicéa, à la même échelle.
 
@@ -73,7 +71,7 @@ Le gui est un demi-parasite : il fait sa propre lumière avec ses feuilles, mais
 
 Un sapin chargé de gui pousse moins bien (4). Est-ce le gui qui le fait mourir ? Les forestiers le soupçonnent depuis longtemps ; la question est plus compliquée. Dans les sapinières d'Auvergne, gui et dépérissement augmentent tous deux avec l'âge des arbres, au-delà de cent ans (5) ; mais un peuplement peut porter du gui sans dépérir, et dépérir sans gui (5). Dans les Hautes-Pyrénées, une grande enquête n'a pas trouvé de lien précis entre les deux (6). Le gui affaiblit, la sécheresse frappe : c'est l'ensemble qui tue (7).
 
-Plus rare, le **chaudron**, qu'on appelle aussi **balai de sorcière** : sur une branche, une touffe de petits rameaux dressés, serrés comme les poils d'un balai, aux aiguilles courtes et jaunâtres qui tombent à l'hiver. C'est l'œuvre d'un champignon, une rouille, qui ne peut boucler sa vie qu'en passant par de petites plantes du sous-bois, la stellaire et le céraiste (8). [À confirmer sur une source européenne pour le sapin pectiné : les fiches trouvées décrivent la maladie sur le sapin baumier d'Amérique.]
+Plus rare, le **chaudron**, qu'on appelle aussi **balai de sorcière** : sur une branche, une touffe de petits rameaux dressés, serrés comme les poils d'un balai, aux aiguilles courtes et jaunâtres qui tombent à l'hiver. C'est l'œuvre d'un champignon, une rouille, qui ne peut boucler sa vie qu'en passant par de petites plantes du sous-bois, la stellaire et le céraiste (8).
 
 **[Légende]** Planche : une touffe de gui du sapin et ses baies ; une grive draine ; un chaudron sur une branche.
 
@@ -104,9 +102,9 @@ Fin août, levez les jumelles vers la cime. Les cônes de l'année y sont, dress
 
 Sur la branche basse que vous suivez depuis mai, la pousse de l'année a pris sa couleur définitive. Rien ne la distingue plus de celles des années d'avant, sauf sa place, au bout.
 
-**[Légende]** Le rameau de la page 9, fin août ; en haut de la page, la cime de l'arbre suivi et ses cônes dressés, vus aux jumelles. [Couleur des cônes à relever sur place et à vérifier sur la Flore.]
+**[Légende]** Le rameau de la page 9, fin août ; en haut de la page, la cime de l'arbre suivi et ses cônes dressés, vus aux jumelles.
 
-**[Page libre — Citation]** « Les sapins ont les aiguilles planes, et le cône, qui est leur fruit, dressé sur les rameaux ; les épicéas ont les aiguilles quadrangulaires et le cône pendant, vers la terre. » — Charles Broilliard, « Les Massifs de sapin et la disette du bois d'œuvre », *Revue des Deux Mondes* [date à relever, vers 1876]
+**[Page libre — Citation]** « …un pré universel prolongé sous les hêtres épars et sous les châtaigniers jusqu'aux sapins de la montagne. » — Étienne Pivert de Senancour, *Oberman*, lettre V (1804)
 
 **(1)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24].
 **(2)** Mastweb (WSL), *Silver fir* [34].

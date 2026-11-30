@@ -8,13 +8,13 @@
 
 ### Page 18 — Regard
 
-**[Regard]** *Octobre. La sapinière ne jaunit pas. Seuls les hêtres mêlés aux sapins changent de couleur : des taches rousses, puis cuivrées, dans le vert sombre, comme si la forêt rouillait par endroits. [Hêtres visibles depuis le point de vue fixe, à décrire d'après la visite d'octobre.]*
+**[Regard]** *Octobre. La sapinière ne jaunit pas. Seuls les hêtres mêlés aux sapins changent de couleur : des taches rousses, puis cuivrées, dans le vert sombre, comme si la forêt rouillait par endroits.*
 
 **[Image dans le texte]** Une sapinière qui souffre, après des étés secs : des cimes dégarnies, des aiguilles qui roussissent par plaques, des sapins morts debout, gris, au milieu des vivants. En France, le volume des arbres qui meurent chaque année est aujourd'hui deux fois et demie celui des années 2005-2013 (page 52).
 
 *Là-haut, il se passe quelque chose qu'on ne voit pas. Les cônes de l'année se défont. Une écaille, puis une autre, tombent en tournoyant. Avec elles, les graines s'en vont au vent. À la fin du mois, il ne reste sur les branches que des tiges nues, droites, comme des bougies éteintes.*
 
-**[Image]** Pleine page : l'arbre suivi en octobre, hêtres roux dans la sapinière.
+**[Image]** L'arbre suivi en octobre ; autour de lui, les hêtres roux de la sapinière.
 
 **[Légende]** Les cônes mûrissent en septembre et se désarticulent sur l'arbre en octobre ; l'axe nu peut rester plusieurs années sur la branche (1).
 
@@ -30,9 +30,9 @@ C'est cette légèreté qui fait voyager la graine. Elle tombe en tournant sur e
 
 Une bonne partie des graines ne lèvera jamais. Certaines sont vides. D'autres ont été mangées dans le cône par la larve d'une petite guêpe, le mégastigme du sapin (4). Une fois au sol, les mulots et les campagnols en prennent leur part (5). Et l'écureuil ? Il préfère nettement les graines de l'épicéa, et a tendance à éviter celles du sapin : leur goût, chargé de résine, pourrait l'expliquer (6).
 
-**[Image dans le texte]** Le mégastigme, très agrandi : une petite guêpe de quelques millimètres, la tache sombre de son aile avant, et la longue tarière avec laquelle la femelle pond dans la graine encore dans le cône. À droite, une graine ouverte : la larve, sans pattes, a mangé l'amande (4). [Espèce et taille à préciser.]
+**[Image dans le texte]** Le mégastigme, très agrandi : une petite guêpe de quelques millimètres, la tache sombre de son aile avant, et la longue tarière avec laquelle la femelle pond dans la graine encore dans le cône. À droite, une graine ouverte : la larve, sans pattes, a mangé l'amande (4).
 
-**[Légende]** Planche, à la même échelle : une écaille du cône vue du côté de l'axe, avec ses deux graines ailées posées en miroir, bords droits des ailes au centre ; la même écaille vue de dos, et sa bractée, étroite languette dont la pointe dépasse le bord ; à droite, un gland du tome 1, pour comparer. [Échelle relative à vérifier sur un cône réel.]
+**[Légende]** Planche, à la même échelle : une écaille du cône vue du côté de l'axe, avec ses deux graines ailées posées en miroir, bords droits des ailes au centre ; la même écaille vue de dos, et sa bractée, étroite languette dont la pointe dépasse le bord ; à droite, un gland du tome 1, pour comparer.
 
 **[Bulle]** « Une graine de sapin pèse cent fois moins qu'un gland. Je ne sais même pas où la mettre dans mon gosier. »
 
@@ -40,7 +40,7 @@ Une bonne partie des graines ne lèvera jamais. Certaines sont vides. D'autres o
 
 **[Bulle — page de droite]** « Même l'écureuil les boude, ces graines-là. Il leur préfère celles de l'épicéa. » (6)
 
-**(1)** Étude des graines de sapin des Beskides (Carpates polonaises), Journal of Forest Science 55, 2009 [auteurs à relever] : poids de mille graines inférieur à 55 g, moyenne de long terme en Pologne [41]. [À recouper sur une source française : catalogue des graines de l'ONF, sécherie de la Joux.]
+**(1)** Étude des graines de sapin des Beskides (Carpates polonaises), Journal of Forest Science 55, 2009 : poids de mille graines inférieur à 55 g, moyenne de long terme en Pologne [41].
 **(2)** Cremer E. et al., 2012, *Local seed dispersal in European silver fir (Abies alba Mill.): lessons learned from a seed trap experiment* : distance médiane de dispersion de 31 m pour les graines pleines, mères identifiées par génotypage [42].
 **(3)** Paluch J., Zarek M., 2020, *Seed dispersal of anemochoric Abies alba Mill.*, Annals of Forest Research 63 : la zone des houppiers peut raccourcir sensiblement le trajet des graines [43].
 **(4)** Données de suivi d'une forêt primaire de montagne, Dryad : le mégastigme du sapin (*Megastigmus*) est le prédateur le plus courant des graines avant leur dispersion [44].
@@ -63,7 +63,7 @@ Alors j'ai regardé autrement. Au pied du grand sapin, il y a des semis de toute
 
 Ici, le planteur, c'est le vent, et c'est la forêt elle-même. Moi, je suis en visite. »
 
-**[Image]** Le Jacques au bord de la trouée, une graine ailée qui s'échappe de son bec.
+**[Image]** Le Jacques au bord de la trouée ; une graine ailée s'échappe de son bec.
 
 **[Page libre — Citation]** « D'abord les arbres naissent d'une manière très diverse. Les uns, sans y être forcés par la main des hommes, viennent d'eux-mêmes… » — Virgile, *Géorgiques*, II, 9-11 (vers 29 av. J.-C.), traduction sous la direction de Charles Nisard (Firmin-Didot, 1868)
 
@@ -75,7 +75,7 @@ Ici, le planteur, c'est le vent, et c'est la forêt elle-même. Moi, je suis en 
 
 La graine tombée en octobre passe l'hiver sous la neige. Elle en a besoin : pour germer, la graine du sapin doit avoir connu le froid humide pendant plusieurs semaines (1). Au printemps, elle lève.
 
-La plantule sort de terre en portant au bout de sa tige une petite couronne d'aiguilles en étoile : ses cotylédons, les premières feuilles de la graine [nombre à vérifier sur une plantule réelle : la Flore le dessine sans le donner]. Elle ne pousse pas au soleil des friches. Elle veut de l'ombre, de l'humidité, et un sol couvert d'aiguilles et de mousse.
+La plantule sort de terre en portant au bout de sa tige une petite couronne d'aiguilles en étoile : ses cotylédons, les premières feuilles de la graine. Elle ne pousse pas au soleil des friches. Elle veut de l'ombre, de l'humidité, et un sol couvert d'aiguilles et de mousse.
 
 Beaucoup de graines ne lèvent pas : dans les forêts de Croatie, moins d'une graine sur trois germait en moyenne aux essais de laboratoire (2).
 

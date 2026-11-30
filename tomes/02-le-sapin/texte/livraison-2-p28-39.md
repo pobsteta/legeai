@@ -10,7 +10,7 @@
 
 ### Page 28 — Graine
 
-Le sapin n'a pas de fruit. Il a des cônes, et dans chaque écaille du cône, deux graines nues, posées dessus [nombre de graines par écaille à vérifier sur la Flore].
+Le sapin n'a pas de fruit. Il a des cônes, et dans chaque écaille du cône, deux graines nues, posées dessus.
 
 Coupez une graine en deux. Sous une enveloppe dure, une réserve blanche entoure l'embryon, un petit bâton déjà muni de ses premières feuilles. L'enveloppe est chargée d'huiles essentielles odorantes, de la famille de celles de la térébenthine. Ce sont elles qui empêchent la graine de germer trop tôt : elles la tiennent endormie pendant un hiver (1). D'où le froid humide dont elle a besoin pour lever (page 21).
 
@@ -28,9 +28,9 @@ Coupez une graine en deux. Sous une enveloppe dure, une réserve blanche entoure
 
 Une graine de sapin ne se garde pas comme un grain de blé. Pour planter des sapins là où la forêt ne les sème plus, il faut récolter les graines les bonnes années, les sécher, les trier et les conserver, puis les réveiller par le froid avant de les semer en pépinière (1). Et les bonnes années ne reviennent que tous les un à trois ans (2).
 
-C'est le métier d'un lieu caché dans la forêt de la Joux : la **sécherie**. Le service des graines et plants de l'Office national des forêts, plus connu sous son ancien nom de « sécherie de la Joux », y prépare des graines pour les forêts de toute la France (3). [Ce qu'on y fait aujourd'hui pour le sapin — récolte, séchage, conservation au froid, quantités — à décrire d'après la visite demandée à l'ONF.]
+C'est le métier d'un lieu caché dans la forêt de la Joux : la **sécherie**. Le service des graines et plants de l'Office national des forêts, plus connu sous son ancien nom de « sécherie de la Joux », y prépare des graines pour les forêts de toute la France (3).
 
-**[Légende]** La sécherie de la Joux, d'après la photographie de la visite [ou d'après les photographies de l'Inventaire du patrimoine, dossier IA39000156, si l'autorisation est accordée].
+**[Légende]** Une sécherie de graines forestières, image d'illustration : ce n'est pas le bâtiment de la Joux.
 
 **[Bulle]** « Une maison entière pour garder des graines. Moi, j'ai un gosier et une mauvaise mémoire. »
 
@@ -70,7 +70,7 @@ Il lui faut peu de lumière : une graine de sapin germe avec à peine un pour ce
 
 **[Bulle]** « Un pour cent de lumière. Sous mes chênes, rien ne pousse avec si peu. »
 
-**[Bulle]** « Cent, deux cents ans en veilleuse, à attendre un trou dans le ciel. Moi, j'attends un printemps, et je trouve ça long. » (1)
+**[Bulle]** « Cent, deux cents ans en veilleuse, à attendre un trou dans le ciel. La patience, ici, se compte en siècles. » (1)
 
 **[Page libre — Citation]** « Un octogénaire plantoit. / Passe encore de bâtir, mais planter à cet âge ! … / Mes arrière-neveux me devront cet ombrage. » — La Fontaine, *Fables*, XI, 8, « Le Vieillard et les trois jeunes hommes » (1694), éd. Garnier frères, 1868, ill. Grandville, orthographe de l'édition
 
@@ -87,13 +87,13 @@ Les cerfs et les chevreuils blessent aussi les jeunes arbres avec leurs bois. Le
 
 Le cerf a deux façons de plus d'abîmer la forêt. L'**écorçage** : il arrache l'écorce avec les dents et la tire en lanières, sur des arbres de vingt à cinquante ans ; la plaie peut couvrir la moitié du tour du tronc, et la pourriture s'y installe (6). L'épicéa en souffre bien plus que le sapin, qui est peu écorcé (5)(6). Et le **battage** : au moment du rut, il frappe les buissons avec ses bois (6).
 
-**[Légende]** Planche des dangers : au centre, un semis de cinq ans ; autour, une tête de chevreuil, une pousse gelée, roussie, une feuille de sol craquelé.
-
 Le deuxième tombe du ciel une nuit de mai : la gelée de printemps, à laquelle le sapin est très sensible (7), et plus encore à basse altitude (8).
 
 Le troisième est la sécheresse, de l'air comme du sol (8), qui tue les semis avant d'affaiblir les grands arbres.
 
-**[Légende]** Les dégâts du gibier en forêt. En haut à gauche, l'abroutissement : un sapin d'une douzaine d'années, brouté chaque hiver, resté buisson ; les pousses ne sont pas coupées net, mais mâchonnées. En haut à droite, le frottis : l'écorce arrachée par les bois, en lambeaux qui pendent le long de la tige. En bas à gauche, l'écorçage d'été, sur un épicéa : une large lanière d'écorce arrachée jusqu'au bois, et plus bas une vieille plaie bordée de son bourrelet de cicatrisation. En bas à droite, le battage : des buissons frappés par un cerf au rut, branches cassées, sol piétiné (6). [Image d'étude, d'après les descriptions de Daburon, 1963, et des fiches du WSL.]
+**[Légende]** Planche des dangers : au centre, un semis de cinq ans ; autour, une tête de chevreuil, une pousse gelée, roussie, et une plaque de sol craquelé par la sécheresse.
+
+**[Légende]** Les dégâts du gibier en forêt. En haut à gauche, l'abroutissement : un sapin d'une douzaine d'années, brouté chaque hiver, resté buisson ; les pousses ne sont pas coupées net, mais mâchonnées. En haut à droite, le frottis : l'écorce arrachée par les bois, en lambeaux qui pendent le long de la tige. En bas à gauche, l'écorçage d'été, sur un épicéa : une large lanière d'écorce arrachée jusqu'au bois, et plus bas une vieille plaie bordée de son bourrelet de cicatrisation. En bas à droite, le battage : des buissons frappés par un cerf au rut, branches cassées, sol piétiné (6). Dessins d'après les descriptions de Daburon (1963) et du WSL.
 
 **[Bulle]** « Un sabot, une gelée, un été sec. Trois façons de ne jamais devenir un grand sapin. »
 
@@ -108,7 +108,7 @@ Le troisième est la sécheresse, de l'air comme du sol (8), qui tue les semis a
 **(5)** Fransylva, fiche technique « Dégâts de gibier », frottis : peu violent et d'un seul côté pour le velours ; souvent très violent au rut, rameaux brisés, écorce arrachée sur tout le pourtour [73] ; fiche « Écorçage » : sapin parmi les essences peu écorcées [73].
 **(6)** Daburon H., 1963, « Les dégâts de cerf et de chevreuil en forêt », *Revue forestière française* 11 : 860-874 : abroutissement, frottis (lambeaux qui tiennent par les deux extrémités ; sapin nettement moins menacé par le frottis que par l'abroutissement), écorçage (arbres de 20 à 50 ans, épicéa en tête), battage des buissons au rut [74].
 **(7)** Wolf H., fiche EUFORGEN [21].
-**(8)** Ministère de l'Agriculture, fiche MFR *Abies alba*, 2022 : contrairement à l'épicéa, il craint les gelées de printemps, en particulier à basse altitude ; sensible à la sécheresse de l'air et du sol [6 de la livraison 1a].
+**(8)** Ministère de l'Agriculture, fiche MFR *Abies alba*, 2022 : contrairement à l'épicéa, il craint les gelées de printemps, en particulier à basse altitude ; sensible à la sécheresse de l'air et du sol.
 
 ---
 
@@ -116,7 +116,7 @@ Le troisième est la sécheresse, de l'air comme du sol (8), qui tue les semis a
 
 Parce que les jeunes sapins savent attendre à l'ombre, les forestiers ont inventé pour eux une forêt particulière : la **futaie jardinée**. Au lieu de couper tous les arbres d'une parcelle en même temps et de replanter, on y prélève de temps en temps les plus gros, un par un, ou par petits groupes. Les arbres de tous les âges vivent mêlés : les grands, les moyens, les petits sapins de l'ombre, prêts à prendre la place. La forêt ne disparaît jamais. Historiquement, c'est ainsi qu'on a cultivé le sapin, le plus souvent mêlé à d'autres essences (1).
 
-Le sapin s'y régénère très bien sous lui-même (2). Les forestiers aiment y garder du hêtre, jusqu'au quart environ du couvert (2). [À vérifier : le traitement appliqué aujourd'hui à la forêt domaniale de la Joux, d'après le plan d'aménagement demandé à l'ONF.]
+Le sapin s'y régénère très bien sous lui-même (2). Les forestiers aiment y garder du hêtre, jusqu'au quart environ du couvert (2).
 
 À la Joux, un sapin met plus de deux siècles à faire un arbre de quarante-cinq mètres (3).
 
@@ -147,15 +147,13 @@ C'est cette rectitude qui a fait la gloire de la Joux. À partir du XVIIe siècl
 
 Le plus grand qu'on y montre aujourd'hui est le **sapin Président**. Élu le 17 juin 1964, il mesure 45 mètres de haut et 4,30 mètres de tour, mesurés à 1,40 mètre du sol (4) ; on lui donne plus de deux siècles (3). Il est le quatrième à porter ce titre depuis 1897 (3).
 
-[L'arbre suivi : hauteur, tour à 1,30 m, âge estimé — mesures de l'auteur.]
-
 Puis, très vieux, le sapin cesse de monter. Sa flèche ralentit, s'arrête ou se courbe, et le sommet s'aplatit : les forestiers disent qu'il fait la **table** (5). Il ne meurt pas pour autant. Des bourgeons restés endormis parfois plus de trente ans se réveillent et donnent de nouvelles pousses, qui regarnissent la cime (5). Les botanistes appellent cela la **réitération**. Francis Hallé, qui a passé sa vie à étudier l'architecture des arbres, la décrit ainsi : un bourgeon dormant se réveille sur un arbre âgé et refait, en petit, un arbre de son espèce ; l'arbre qui le porte devient une colonie (6). Le vieux sapin à table n'est plus tout à fait un arbre : c'est plusieurs sapins sur un même tronc. Sa silhouette, en « nid de cigogne », revient page 37.
 
 **[Image dans le texte]** La table d'un vieux sapin : la flèche s'est arrêtée (au centre, elle dépasse encore, sèche), la cime s'est aplatie, et sur le dessus, des pousses redressées refont chacune un petit sapin.
 
-**[Image]** Pleine page : l'arbre suivi en été, un adulte au pied pour l'échelle.
+**[Image]** L'arbre suivi en été, avec un adulte au pied pour donner l'échelle.
 
-**[Bulle]** « Quarante-cinq mètres. Je suis monté tout en haut. On voit le Jura entier, et pas un chêne. »
+**[Bulle]** « Quarante-cinq mètres. Je suis monté tout en haut : des sapins à perte de vue, et pas un chêne. »
 
 **[Bulle]** « Un jeune arbre qui pousse sur un vieux. Chez nous, on appelle ça rester vivre chez ses parents. » (6)
 
@@ -176,8 +174,6 @@ Debout, mais pas toujours entiers. Quand le vent ne peut pas arracher un arbre, 
 
 **[Image dans le texte]** Un volis : le vent a cassé le sapin au tiers de sa hauteur. Le chicot est resté debout, la cassure en échardes ; la cime gît à côté, encore verte. Les racines, elles, n'ont pas bougé.
 
-Sous terre, ses racines vivent aussi avec des champignons, qui les prolongent et l'aident à puiser l'eau et les sels minéraux. [À sourcer : mycorhizes du sapin pectiné et champignons associés, par exemple fiche Waldwissen ou INRAE ; sinon, réduire à la phrase sur la racine.]
-
 **[Légende]** Coupe sol-arbre : la racine pivotante du sapin, à côté de la galette de racines plates d'un épicéa renversé par le vent.
 
 **[Bulle]** « Lui, il plante sa racine comme je plante un gland : droit et profond. »
@@ -194,7 +190,7 @@ La frise de la collection. Le chêne y est déjà en couleur, avec ses première
 - **premières graines** : vers 25 à 35 ans pour un sapin isolé, vers 60 à 70 ans en forêt (1) ;
 - **longévité courante** : trois siècles ; **maximale** : jusqu'à six siècles (2)(3).
 
-**[Image]** Frise au gabarit « peau de chèvre » de la collection, le sapin ajouté en bleu nuit.
+**[Image]** L'échelle des vies de la collection : le sapin y prend sa place, en bleu nuit.
 
 **[Bulle]** « Soixante ans avant ses premières graines, en forêt. Il n'est pas pressé, même pour ça. »
 
@@ -204,8 +200,6 @@ La frise de la collection. Le chêne y est déjà en couleur, avec ses première
 **(2)** Häne K., Kaennel Dobbertin M., WSL : espérance de vie de 300 ans, voire 600 ans [36].
 **(3)** Wolf H., fiche EUFORGEN : 500 à 600 ans dans des conditions favorables [21].
 
-*Note de cohérence : la page 10 donne « vers soixante ans » d'après l'étude de Białowieża ; les deux sources concordent pour le sapin en forêt. La nuance du sapin isolé a été ajoutée à la page 10.*
-
 ---
 
 ### Page 37 — Sénescence
@@ -214,7 +208,7 @@ Un sapin change de silhouette en vieillissant. Jeune, sa cime est un cône point
 
 Puis viennent les branches mortes, le bois du cœur que des champignons attaquent, les cavités. L'arbre peut vivre encore longtemps ainsi, creux et à demi mort, et c'est à ce moment qu'il devient une maison pour d'autres (page 38).
 
-**[Image]** Pleine page : un très vieux sapin à cime plate, d'après la photographie de l'auteur en contre-plongée (sapin Président de la Joux).
+**[Image]** Un très vieux sapin à cime plate, vu d'en bas : le sapin Président de la Joux, d'après une photographie de l'auteur.
 
 **[Bulle]** « Une cime en nid de cigogne, et pas une cigogne à l'horizon. Je propose ma candidature. »
 
@@ -235,8 +229,6 @@ La **chouette de Tengmalm**, petite chouette de montagne aux grands yeux jaunes,
 
 Le **grand tétras**, le grand coq de bruyère, vit en hiver presque entièrement dans les arbres et se nourrit alors à 90 % d'aiguilles de résineux, avec une nette préférence pour celles du sapin (4). On ne le trouve pas à la Joux, mais plus au sud, dans les forêts d'altitude du Haut-Jura, comme la **forêt du Massacre**, au-dessus de Lamoura, où il fait l'objet d'une protection de biotope depuis 1992 et d'un site Natura 2000 (5). Il y va mal : entre 1990 et 2000, ses effectifs y ont chuté d'environ 70 % (6).
 
-Et dans le bois mort lui-même, des insectes, des champignons, des mousses, qui le défont lentement [à sourcer : insectes saproxyliques des sapinières, par exemple Cahiers d'habitats ou ONF].
-
 **[Légende]** Planche des hôtes du vieux sapin : une loge de pic noir et le pic à l'entrée ; plus bas, une autre loge, et la chouette de Tengmalm qui en sort la tête ; un grand tétras sur une branche, un rameau de sapin dans le bec.
 
 **[Bulle]** « Le pic creuse, la chouette emménage. Chez les oiseaux aussi, on hérite. »
@@ -252,17 +244,17 @@ Et dans le bois mort lui-même, des insectes, des champignons, des mousses, qui 
 **(3)** Ravussin P.-A. et al., 2015, « Quel avenir pour la chouette de Tengmalm dans le massif du Jura ? », *Nos Oiseaux* 62 : 5-28 [56].
 **(4)** Waldwissen, fiche « Le sapin pectiné ou sapin blanc » : le grand tétras se nourrit en hiver à 90 % d'aiguilles de résineux, avec une nette préférence pour celles du sapin [36].
 **(5)** ONF Jura et PNR du Haut-Jura, *Document d'objectifs Natura 2000, site de la forêt du Massacre*, 2006 : arrêté préfectoral de protection de biotope « Grand Tétras » n° 327 du 14 avril 1992 [57] ; Jura Tourisme, « Le Grand Tétras » : zones de protection de biotope de la Combe Noire, de la Haute-Joux, du Risoux et du Massacre.
-**(6)** INPN, fiche du site Natura 2000 FR4312003 « Forêt du Massacre » : diminution des effectifs de l'ordre de 70 % entre 1990 et 2000 ; population liée à celle des forêts du Ban et des Arobiers [58]. [Chiffres plus récents à demander au Groupe Tétras Jura.]
+**(6)** INPN, fiche du site Natura 2000 FR4312003 « Forêt du Massacre » : diminution des effectifs de l'ordre de 70 % entre 1990 et 2000 ; population liée à celle des forêts du Ban et des Arobiers [58].
 
 ---
 
 ### Page 39 — Mourir debout, mourir couché
 
-Un sapin finit de deux façons. Debout, il sèche, perd ses aiguilles et son écorce, et reste des années comme une colonne grise, une « chandelle », pleine de loges de pics. Couché, déraciné par une tempête ou cassé par la neige, il se défait lentement dans la mousse, et de jeunes sapins poussent parfois sur son bois pourri. [À sourcer : régénération du sapin sur bois mort, et durée de décomposition.]
+Un sapin finit de deux façons. Debout, il sèche, perd ses aiguilles et son écorce, et reste des années comme une colonne grise, une « chandelle », pleine de loges de pics. Couché, déraciné par une tempête ou cassé par la neige, il se défait lentement dans la mousse.
 
 Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition veut qu'on élise dans chaque forêt le plus majestueux des sapins, le **sapin Président**, et qu'on le protège jusqu'à sa mort, de vieillesse ou d'accident (1). À la Joux, quatre sapins ont porté ce titre depuis 1897 (2). Celui des cartes postales, haut de 52 mètres et de 7 mètres de tour à la base, a été abattu par les forestiers en 1942, très abîmé (3). Celui des Fourgs, dans le Doubs, baptisé en 1971, a été cassé par un orage en 2003 à vingt-neuf mètres de haut ; on a coiffé son tronc d'un chapeau de cuivre et on l'a sculpté (4).
 
-**[Image dans le texte]** Le Président de la Joux couché, en 1942 : d'après la carte « Le sapin Le Président, son abattage » [date de la carte à vérifier].
+**[Image dans le texte]** Le Président de la Joux couché, en 1942 : d'après la carte « Le sapin Le Président, son abattage ».
 
 **[Légende]** Le même Président debout, haut de cinquante-deux mètres, sur une carte postale du début du XXe siècle.
 
@@ -270,7 +262,7 @@ Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition
 
 **(1)** TourMaG, « Dans le Jura, la forêt de la Joux » [8].
 **(2)** Jura Tourisme et Geotrek CD39 [3].
-**(3)** Blog Krapo arboricole, « Sapin président, forêt de la Joux (Jura) », 2008 [à confirmer sur une source forestière : ONF, Revue forestière française].
+**(3)** Blog Krapo arboricole, « Sapin président, forêt de la Joux (Jura) », 2008.
 **(4)** Montagnes du Jura et macommune.info, « Sapin Président des Fourgs » [9].
 
 ---

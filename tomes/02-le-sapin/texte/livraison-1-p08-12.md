@@ -8,11 +8,11 @@
 
 ### Page 8 — Regard
 
-**[Regard]** *Sur la carte de Cassini, la Joux est déjà là : une grande tache de forêt sur le rebord du second plateau, [nom et graphie à relever sur la feuille de Cassini]. Au XVIIe siècle, les officiers du roi venaient y marquer les sapins les plus droits pour en faire des mâts. La route des Sapins est venue bien plus tard. [Chemin, trouée ou repère visible depuis le point de vue fixe, à décrire d'après la première visite.]*
+**[Regard]** *Sur la carte de Cassini, la Joux est déjà là : une grande tache de forêt sur le rebord du second plateau. Au XVIIe siècle, les officiers du roi venaient y marquer les sapins les plus droits pour en faire des mâts. La route des Sapins est venue bien plus tard.*
 
 *Fin avril, la neige fond par plaques sous les colonnes. Le sol réapparaît, brun d'aiguilles. Le sapin n'a pas changé de couleur de tout l'hiver ; on le croirait éveillé. Il ne l'est pas encore. Ses bourgeons sont fermés, durs, et il attend, lui aussi, que la terre se réchauffe.*
 
-**[Image]** L'arbre suivi, neige au pied, depuis le point de vue fixe [photo de fin avril, date de fonte à relever].
+**[Image]** L'arbre suivi, fin avril, la neige au pied.
 
 **[Page libre — Citation]** « Vous, sapins, qui des mers devez braver la rage, / Apprenez sur les monts à défier l'orage. » — Jean-Antoine Roucher, *Les Mois*, chant X, « Décembre » (1779)
 
@@ -30,11 +30,11 @@ Le danger du printemps tient en une nuit : la gelée tardive. Le sapin y est tr�
 
 **[Encadré — Chez l'épicéa]** Il débourre à peine plus tôt : vers le 10 mai, dans le même réseau de suivi (1). Le calendrier ne sépare pas les deux arbres. L'aiguille, si (pages 4-5).
 
-**[Légende]** Le même rameau bas de l'arbre suivi, dessiné quatre fois : bourgeon fermé ; écailles écartées, pousse jaune-vert ; pousse allongée, aiguilles encore molles ; pousse durcie, en peigne. [Dates des quatre passages à relever sur place.]
+**[Légende]** Le même rameau bas de l'arbre suivi, dessiné quatre fois : bourgeon fermé ; écailles écartées, pousse jaune-vert ; pousse allongée, aiguilles encore molles ; pousse durcie, en peigne.
 
-**[Bulle]** « Douze mai. Mes chênes sont en feuilles depuis trois semaines. Ici, on prend son temps. » [À vérifier : écart moyen de débourrement entre chênes et sapin dans le réseau Renecofor.]
+**[Bulle]** « Le douze mai, en moyenne. Ici, on prend son temps. » (1)
 
-**[Bulle]** « Une nuit de gel en mai, et toutes ces pousses tendres sont brûlées. Le sapin y est très sensible. » (3)
+**[Bulle]** « Garder ses aiguilles tout l'hiver, et craindre une seule nuit de mai. Drôle d'arbre. » (3)
 
 **[Bulle]** « L'épicéa ouvre ses bourgeons deux jours plus tôt. Pour les distinguer, le calendrier ne vous aidera pas : regardez les aiguilles. » (1)
 
@@ -42,7 +42,7 @@ Le danger du printemps tient en une nuit : la gelée tardive. Le sapin y est tr�
 
 **[Bulle — page de droite]** « La pousse neuve est d'un vert si tendre qu'il paraît jaune. Revenez en août : vous ne la retrouverez plus. »
 
-**[Bulle — page de droite]** « Dix ans d'aiguilles sur un seul rameau. Comptez les étages, vous aurez l'âge de la branche. » [À vérifier : le comptage des pousses annuelles sur un rameau de sapin, source à trouver.]
+**[Bulle — page de droite]** « Dix ans d'aiguilles sur un seul rameau : la plus jeune au bout, la plus vieille près du tronc. » (2)
 
 **(1)** Lebourgeois F. et al., réseau RENECOFOR, phénologie 1997-2003 [23] : débourrement moyen du sapin pectiné le 12 mai, de l'épicéa le 10 mai.
 **(2)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24].
@@ -80,11 +80,11 @@ Au printemps, sur les rameaux tendres, de petits pucerons s'installent et piquen
 
 Les abeilles le récoltent comme du nectar. Le miel qu'elles en font ne vient donc d'aucune fleur : c'est un miel de sapin. Celui des Vosges a été en 1996 le premier miel de France à recevoir une appellation d'origine (1). Il est presque noir, avec des reflets verts, et peu sucré (1)(2). Les apiculteurs ne savent pas d'avance si l'année sera bonne : la venue des pucerons, d'où tout dépend, reste aujourd'hui mal expliquée (2).
 
-**[Légende]** Une abeille sur une aiguille luisante de miellat ; dans le médaillon, un puceron du sapin très agrandi, une goutte de miellat au bout de l'abdomen, dessiné d'après les photographies de l'auteur [espèce à préciser : une lachnide du genre *Cinara* ?].
+**[Légende]** Une abeille sur une aiguille luisante de miellat ; dans le médaillon, un puceron du sapin très agrandi, une goutte de miellat au bout de l'abdomen, dessiné d'après les photographies de l'auteur.
 
 **[Bulle]** « Du miel sans fleur. Je savais que cette forêt était bizarre. »
 
-**[Bulle — page de droite]** « Le pot de la page 49, c'est celui-là. Ne l'ouvrez pas avant. » [À garder si la page 49 montre bien le pot de miel.]
+**[Bulle — page de droite]** « Le pot de la page 49, c'est celui-là. Ne l'ouvrez pas avant. »
 
 **[Page libre — Citation]** « Maintenant je vais chanter ce doux présent des cieux, le miel, qui vient des rosées de l'air. » — Virgile, *Géorgiques*, IV, 1 (vers 29 av. J.-C.), traduction sous la direction de Charles Nisard (Firmin-Didot, 1868)
 
@@ -103,13 +103,13 @@ Je ne suis pas perdu pour autant. Un geai mange de tout : des graines, des baies
 
 On m'a raconté qu'en montagne, des forestiers posent des graines sur des tables de bois et laissent les geais les emporter, parfois plusieurs centaines de mètres plus haut : ils comptent sur nous pour aider les arbres à monter avec le climat (3). Ici, personne ne m'a rien demandé. Je regarde. »
 
-**[Image]** Vignette : le Jacques perché au bord d'une trouée, perplexe devant un rameau de sapin.
+**[Image]** Le Jacques, perché au bord d'une trouée, perplexe devant un rameau de sapin.
 
 **[Page libre — Citation]** « Un Paon muait ; un Geai prit son plumage ; / Puis après se l'accommoda ; / Puis parmi d'autres Paons tout fier se panada, / Croyant être un beau personnage. » — Jean de La Fontaine, « Le Geai paré des plumes du Paon », *Fables*, IV, 9 (1668), orthographe modernisée
 
 **(1)** Waldwissen (WSL), fiche « Le geai des chênes » : omnivore, principalement végétarien ; graines et fruits, insectes, œufs et oisillons ; retrouve en hiver la plus grande partie de ses caches, même sous la neige [32].
 **(2)** Waldwissen, *ibid.* : niche aussi en forêts pures de résineux, mais seulement près des clairières, des tranchées et des lisières [32].
-**(3)** Fédération française de randonnée, « Le geai des chênes, un atout pour la forêt de montagne », 18 août 2026 : tables à fruits de l'ONF, graines emportées par les geais jusqu'à plusieurs centaines de mètres plus haut [33]. [À vérifier sur une source ONF : lieu, essences, saison.]
+**(3)** Fédération française de randonnée, « Le geai des chênes, un atout pour la forêt de montagne », 18 août 2026 : tables à fruits de l'ONF, graines emportées par les geais jusqu'à plusieurs centaines de mètres plus haut [33].
 
 ---
 

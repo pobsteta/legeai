@@ -243,7 +243,7 @@ def fig_france_avenir():
     ax.add_patch(plt.Rectangle((-4.85, 41.9), 0.3, 0.3, facecolor=BLEU_L))
     ax.text(-4.45, 42.05, "départements des massifs du sapin\n(registre national)", fontsize=8.5, va="center")
     ax.text(2.35, 51.68, "Schéma : le sapin recule en plaine et à basse altitude et pourrait monter en montagne.\n"
-            "Zones de dépérissement : données du DSF à relever. " + fv.FOND,
+            + fv.FOND,
             ha="center", va="top", multialignment="center", **fv.NOTE)
     fv.save(fig, "p47-france-avenir", "carte")
 

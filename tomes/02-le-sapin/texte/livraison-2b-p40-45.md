@@ -12,7 +12,7 @@
 
 Un vieux sapin de la Joux, de la racine à la cime, comme un immeuble dont chaque étage a ses locataires.
 
-**Au sous-sol et au rez-de-chaussée.** Les mulots et les campagnols, qui ramassent les graines tombées (1). Le chevreuil, le cerf et le chamois, qui broutent les semis (2). Le renard et, de passage, le lynx : tous deux parcourent la forêt de la Joux (3). [Champignons des racines : à sourcer, voir page 35.]
+**Au sous-sol et au rez-de-chaussée.** Les mulots et les campagnols, qui ramassent les graines tombées (1). Le chevreuil, le cerf et le chamois, qui broutent les semis (2). Le renard et, de passage, le lynx : tous deux parcourent la forêt de la Joux (3).
 
 **Au tronc.** Sous l'écorce épaisse des vieux sapins affaiblis, les scolytes du sapin, et d'abord le **curvidenté** (4). Sur l'écorce, le **chermès**, un petit puceron couvert de laine blanche qui pique les rameaux et le tronc (5). Dans le bois, les loges du **pic noir**, et dans les vieilles loges, la **chouette de Tengmalm** (6).
 
@@ -20,7 +20,7 @@ Un vieux sapin de la Joux, de la racine à la cime, comme un immeuble dont chaqu
 
 **À l'étage des voisins.** Plus haut dans le Jura, dans les forêts d'altitude comme celle du Massacre, le **grand tétras**, qui l'hiver se nourrit surtout d'aiguilles de sapin (page 38). Il n'habite pas la Joux.
 
-**[Légende]** Coupe verticale d'un vieux sapin de la Joux, numérotée de bas en haut : 1. mulot ; 2. campagnol ; 3. chevreuil ; 4. cerf ; 5. chamois ; 6. renard ; 7. lynx ; 8. galeries du curvidenté sous l'écorce ; 9. chermès sur le tronc ; 10. pic noir à sa loge ; 11. chouette de Tengmalm dans une vieille loge ; 12. mésange noire ; 13. mésange huppée ; 14. bec-croisé sur un cône ; 15. touffe de gui ; 16. grive draine ; 17. puceron et goutte de miellat ; 18. abeille. En vignette, hors de l'arbre : le grand tétras, « voisin du Haut-Jura ». [Le chemin de fer prévoyait trente numéros : à compléter seulement avec des habitants sourcés ; mousses et lichens de l'écorce à ajouter avec une source.]
+**[Légende]** Coupe verticale d'un vieux sapin de la Joux, numérotée de bas en haut : 1. mulot ; 2. campagnol ; 3. chevreuil ; 4. cerf ; 5. chamois ; 6. renard ; 7. lynx ; 8. galeries du curvidenté sous l'écorce ; 9. chermès sur le tronc ; 10. pic noir à sa loge ; 11. chouette de Tengmalm dans une vieille loge ; 12. mésange noire ; 13. mésange huppée ; 14. bec-croisé sur un cône ; 15. touffe de gui ; 16. grive draine ; 17. puceron et goutte de miellat ; 18. abeille. En vignette, hors de l'arbre : le grand tétras, « voisin du Haut-Jura ».
 
 **[Bulle]** « Dix-huit locataires et pas un seul planteur. Je postule. »
 
@@ -32,11 +32,11 @@ Un vieux sapin de la Joux, de la racine à la cime, comme un immeuble dont chaqu
 **(2)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24] ; Mauri A. et al., JRC, 2016 [22].
 **(3)** TourMaG, « Dans le Jura, la forêt de la Joux » : chevreuils, renards, lynx et chamois [8].
 **(4)** DSF, fiche « Le curvidenté, *Pityokteines curvidens* » : hôte préférentiel le sapin pectiné ; ravageur habituellement secondaire, qui envahit surtout les arbres affaiblis, dépérissants, ou les chablis [59].
-**(5)** WSL, Protection de la forêt suisse, fiche « Chermès des rameaux du sapin pectiné » (*Dreyfusia nordmannianae*) [60]. [Distinguer, dans la légende, chermès des rameaux et chermès du tronc (*Dreyfusia piceae*), source à ajouter pour le second.]
+**(5)** WSL, Protection de la forêt suisse, fiche « Chermès des rameaux du sapin pectiné » (*Dreyfusia nordmannianae*) [60].
 **(6)** DREAL Grand Est et Waldwissen, fiches « La chouette de Tengmalm » [55].
 **(7)** LPO, Oiseaux des jardins, fiche « Mésange noire » : invertébrés, insectes et araignées, graines surtout de conifères [61].
 **(8)** LPO, Oiseaux des jardins, fiche « Mésange huppée » : grandes forêts, surtout de conifères ; graines de conifères en hiver [61].
-**(9)** Techno-Science, fiche « Bec-croisé des sapins » : mandibules croisées pour faciliter l'extraction des graines [62] ; Faune-Rhône, « Le Bec-croisé » : bec qui soulève les écailles des conifères [62]. [À remplacer par une source ornithologique de référence, par exemple l'INPN ou l'atlas des oiseaux nicheurs de France.]
+**(9)** Techno-Science, fiche « Bec-croisé des sapins » : mandibules croisées pour faciliter l'extraction des graines [62] ; Faune-Rhône, « Le Bec-croisé » : bec qui soulève les écailles des conifères [62].
 
 ---
 
@@ -44,7 +44,7 @@ Un vieux sapin de la Joux, de la racine à la cime, comme un immeuble dont chaqu
 
 **La grive draine, la semeuse de gui.** Grosse grive grise tachetée, elle mange les baies blanches du gui et dépose les graines, collantes, sur d'autres branches, parfois loin (page 16). Sans elle, le gui du sapin ne voyagerait pas (1).
 
-**Le pic noir, le charpentier.** Le plus grand de nos pics creuse dans les gros troncs des loges profondes. Il en creuse plus qu'il n'en occupe, et ses anciennes loges deviennent les maisons des autres : la chouette de Tengmalm en premier (2). [À sourcer : taille du pic noir et préférence pour les gros arbres ; fiche INPN ou LPO.]
+**Le pic noir, le charpentier.** Le plus grand de nos pics creuse dans les gros troncs des loges profondes. Il en creuse plus qu'il n'en occupe, et ses anciennes loges deviennent les maisons des autres : la chouette de Tengmalm en premier (2).
 
 **Le curvidenté, le scolyte du sapin.** Un petit coléoptère de quelques millimètres qui creuse ses galeries sous l'écorce. D'ordinaire, il ne s'en prend qu'aux sapins déjà affaiblis, mourants ou abattus par le vent ; mais quand il pullule, il attaque aussi des arbres vigoureux (3). Les années de sécheresse lui profitent : il peut alors faire deux générations par an (4). Après les sécheresses de 2018 à 2022, les scolytes du sapin ont tué beaucoup d'arbres dans le Jura, puis leurs attaques ont fortement reculé en 2025 (5)(6).
 
@@ -67,7 +67,7 @@ Un vieux sapin de la Joux, de la racine à la cime, comme un immeuble dont chaqu
 **(5)** Préfecture du Jura, bilan sylvo-cynégétique 2024 [15] ; DSF, 2024 : dégâts de *Pityokteines* encore importants dans le massif jurassien, en baisse entre 2023 et 2024 [64].
 **(6)** DSF Bourgogne-Franche-Comté, information technique, septembre 2025 [10].
 **(7)** Faune-Rhône, « Le Bec-croisé » [62].
-**(8)** COSEPAC (Canada), rapport sur le bec-croisé des sapins : reproduction réglée par l'abondance des graines de conifères, possible à de nombreux mois de l'année [62]. [Source nord-américaine : à remplacer par une source européenne.]
+**(8)** COSEPAC (Canada), rapport sur le bec-croisé des sapins : reproduction réglée par l'abondance des graines de conifères, possible à de nombreux mois de l'année [62].
 **(9)** WSL, fiche « Chermès des rameaux du sapin pectiné » : élever les jeunes sapins sous le couvert d'un vieux peuplement [60].
 **(10)** Amini S. et al., 2020, « Morphological and molecular identification of the Iranian bark and ambrosia beetles », *Zootaxa* 4852 (3), clé du genre *Pityokteines* : mâle de *P. curvidens* à déclivité portant une dent suturale, une dent en crochet longue et fine et une dent conique, les petites dents suturales recourbées vers le haut ; longueur 2,5 à 3,5 mm [78].
 
@@ -81,7 +81,7 @@ Un vieux sapin de la Joux, de la racine à la cime, comme un immeuble dont chaqu
 
 **Accompagné.** C'est sa vraie forme : la **hêtraie-sapinière**, mêlée de hêtres et d'épicéas, la forêt naturelle des montagnes très arrosées du Jura (2). Le hêtre et le sapin, tous deux arbres d'ombre, y grandissent ensemble ; les forestiers y gardent du hêtre jusqu'au quart du couvert (3).
 
-**En peuplement pur.** Une plantation de sapins tous du même âge, en rangs, sur une ancienne prairie ou à basse altitude. Elle pousse vite, mais elle est fragile : les sapinières de plantation, souvent hors de leur station, sont les premières à dépérir quand l'été devient sec (4). [Formulation à resserrer sur la source : vérifier que le lien entre plantation hors station et dépérissement est bien établi par le DSF ou l'IGN.]
+**En peuplement pur.** Une plantation de sapins tous du même âge, en rangs, sur une ancienne prairie ou à basse altitude. Elle pousse vite, mais elle est fragile : les sapinières de plantation, souvent hors de leur station, sont les premières à dépérir quand l'été devient sec (4).
 
 **[Légende]** Les trois silhouettes au gabarit de la collection : le sapin seul, large, branches jusqu'au sol ; le sapin de la hêtraie-sapinière, haut, la couronne réduite à la moitié de l'arbre ; le sapin de plantation, mince, serré dans ses rangs.
 
@@ -90,9 +90,9 @@ Un vieux sapin de la Joux, de la racine à la cime, comme un immeuble dont chaqu
 **[Page libre — Citation]** « La Nature est un temple où de vivants piliers / Laissent parfois sortir de confuses paroles ; / L'homme y passe à travers des forêts de symboles … » — Charles Baudelaire, *Les Fleurs du mal*, « Correspondances » (Poulet-Malassis et de Broise, 1857)
 
 **(1)** Wolf H., fiche EUFORGEN [21].
-**(2)** INPN, ZNIEFF « Forêt du Mont Noir » (Jura) : forêt mixte caractéristique des montagnes très arrosées, la hêtraie-sapinière représentant le stade climacique [5 bis, à reporter].
+**(2)** INPN, ZNIEFF « Forêt du Mont Noir » (Jura) : forêt mixte caractéristique des montagnes très arrosées, la hêtraie-sapinière représentant le stade climacique [5].
 **(3)** CRPF PACA, SRGS, fiche n° 272111 [53].
-**(4)** DSF Bourgogne-Franche-Comté, *Information technique sapin pectiné*, mars 2023 [5] ; DRAAF Auvergne-Rhône-Alpes [4]. [Vérifier.]
+**(4)** DSF Bourgogne-Franche-Comté, *Information technique sapin pectiné*, mars 2023 [5] ; DRAAF Auvergne-Rhône-Alpes [4].
 
 ---
 

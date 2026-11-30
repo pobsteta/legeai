@@ -19,7 +19,7 @@ Sapin pectiné, *Abies alba*
 **Le Geai** — Arbres & arbustes de France — Tome 2
 raconté par le Jacques
 
-**[Image]** Une graine de sapin et son aile, seule au centre de la page.
+**[Image]** Une graine de sapin et son aile.
 
 ---
 
@@ -27,13 +27,11 @@ raconté par le Jacques
 
 Ce livre raconte un arbre sur deux horloges. **L'année** (pages 8 à 27) suit un seul sapin, le même du printemps à l'hiver, dans la forêt de la Joux, sur le second plateau du Jura. **La vie** (pages 28 à 39) suit l'espèce, de la graine ailée au vieux tronc couché, sur plusieurs siècles.
 
-Trois voix s'y partagent les pages, comme au premier tome. *En italique, sur les grandes images*, un regard sur le paysage et le temps long. En romain, l'enquête : des faits, des chiffres, des sources en bas de page. Dans les marges, le Jacques — un geai des chênes, qui cette fois n'est pas chez lui.
+Trois voix s'y partagent les pages, comme au premier tome. *En italique, sur les grandes images*, un regard sur le paysage et le temps long. En romain, l'enquête : des faits, des chiffres, des sources réunies en fin d'ouvrage. Dans les marges, le Jacques — un geai des chênes, qui cette fois n'est pas chez lui.
 
 Si vous commencez la collection ici, il vous suffit de savoir ceci : au tome 1, le Jacques plantait des chênes sans le vouloir, en oubliant les glands qu'il cachait. Ici, il cherche des glands et n'en trouve pas.
 
 Vous trouverez aussi : la planche pour ne plus jamais confondre le sapin et l'épicéa (p. 4-5) ; ses habitants (p. 40-43) ; le même arbre seul, en forêt ou en plantation, et vingt minutes à passer sous lui (p. 44-45) ; d'où il vient et où il va (p. 46-47) ; ce que nous en avons fait, des mâts du roi aux sapins de Noël, et ce qu'on en découvre aujourd'hui (p. 48-51) ; des pages à faire (p. 54-56) ; et la deuxième lettre de l'énigme du Jacques (p. 57).
-
-Les codes QR renvoient au vent dans la Joux, au débourrement en accéléré et aux photographies qui ont servi aux dessins.
 
 **[Sommaire]** Ouverture 3 — Reconnaître 4 — Qui êtes-vous ? 6 — Printemps 8 — Été 13 — Automne 18 — Hiver 23 — Graine 28 — Jeune pousse 31 — Adulte 34 — Sénescence 37 — Les habitants 40 — Seul ou en forêt 44 — D'où il vient, où il va 46 — L'arbre et nous 48 — Menaces et protection 52 — À faire 54 — L'énigme du Jacques 57 — Sapins à aller voir 58 — Lexique 59 — Sources 60 — Le Jacques vous écrit 62 — Prochain tome 63 — La collection 64.
 
@@ -83,7 +81,7 @@ Tout le monde dit « sapin » pour tout ce qui est vert et pointu à Noël. Dans
 
 **Le sapin pectiné.** Ses aiguilles sont plates, souples, longues de 1,5 à 3 cm, tronquées ou un peu échancrées au bout, et ne piquent pas (3). Elles sont vert foncé dessus et portent dessous **deux bandes blanches**. Sur les rameaux à l'ombre, elles se rangent de part et d'autre, en deux rangs, dans un même plan, comme les dents d'un peigne : c'est le sens de *pectiné*. Sur les rameaux qui portent des cônes, en haut de l'arbre, elles se dressent en brosse (3). Quand une aiguille tombe, elle laisse sur le rameau une **cicatrice ronde et lisse** (1). Ses cônes, longs de 10 à 15 cm, **se dressent** sur les branches du haut, et ne tombent jamais entiers : à maturité, ils se défont sur l'arbre, et il ne reste sur la branche qu'un axe nu, comme une bougie (1)(2). Entre les écailles du cône dépassent de petites languettes, les bractées (3). Les bourgeons sont brun châtain et ne collent pas : ils ne sont pas résineux. L'écorce du jeune arbre est lisse, gris argenté, piquée de petites poches de résine ; chez l'adulte, elle se fend de crevasses en long (3).
 
-**L'épicéa**, pour comparer — il aura son propre tome. Ses aiguilles piquent, elles sont carrées quand on les roule entre les doigts, et elles poussent tout autour du rameau. Quand elles tombent, elles laissent un petit piquet, et le rameau dénudé râpe comme une lime. Ses cônes pendent, et tombent entiers : ce sont eux que vous ramassez par terre [à vérifier sur la Flore, fiche *Picea abies*].
+**L'épicéa**, pour comparer — il aura son propre tome. Ses aiguilles piquent, elles sont carrées quand on les roule entre les doigts, et elles poussent tout autour du rameau. Quand elles tombent, elles laissent un petit piquet, et le rameau dénudé râpe comme une lime. Ses cônes pendent, et tombent entiers : ce sont eux que vous ramassez par terre.
 
 **[Encadré — Les trois gestes]**
 1. **L'aiguille.** Plate, souple, deux bandes blanches dessous : sapin. Piquante, carrée : épicéa.
@@ -110,13 +108,13 @@ Tout le monde dit « sapin » pour tout ce qui est vert et pointu à Noël. Dans
 
 **Les noms.** *Abies* est le nom que les Latins donnaient au sapin. *Alba* veut dire « blanche » : pour l'écorce claire du jeune arbre, gris argent quand les autres troncs sont bruns. On l'appelle aussi sapin blanc ; en allemand, *Weisstanne*, le sapin blanc, là encore (1). *Pectiné* veut dire « en peigne » : c'est l'aiguille rangée sur deux rangs.
 
-Dans le Jura et en Savoie, le pays a donné son nom à la forêt. En francoprovençal, la *joux* — on disait *zheù* ou *dzeù* selon les vallées — désignait d'abord un bois de conifères, et les cartes en sont pleines : la Joux, Jougne, la vallée de Joux (2). Le nom même du Jura apparaît en 862 dans une donation de l'empereur, *silvam quae vocatur Juris*, « la forêt qu'on appelle Juris » ; on le rattache à une racine gauloise, mais son sens exact, « forêt de montagne », reste une hypothèse discutée (3).
+Dans le Jura et en Savoie, le pays a donné son nom à la forêt. En francoprovençal, la *joux* — on disait *zheù* ou *dzeù* selon les vallées — désignait d'abord un bois de conifères, et les cartes en sont pleines : la Joux, la vallée de Joux (2). Le nom même du Jura est très ancien : Jules César parle déjà du mont Jura, entre les Séquanes et les Helvètes (3).
 
 **La famille.** Les Pinacées, avec les pins, l'épicéa, le mélèze et le douglas. Le sapin pectiné est le plus grand des sapins d'Europe : il peut atteindre 60 mètres (4)(9). Il vit couramment deux à trois siècles (9), et jusqu'à cinq ou six dans de bonnes conditions (4). À la Joux, certains approchent cinquante mètres (5).
 
 **Où le trouver.** Dans tous les grands massifs : dans les Vosges, il est l'essence forestière par excellence ; dans le Jura, il domine une grande partie des forêts ; il est aussi dans les Alpes, le Massif central et les Pyrénées (6). Il est rare en plaine : il lui faut de l'eau, beaucoup, et un air humide toute l'année (7). En France, il est l'essence principale de plus d'un demi-million d'hectares de forêt (6). Pour récolter ses graines, les forestiers ont choisi et inscrit au registre national 127 peuplements de sapin, sur près de 8 400 hectares, de la Normandie à la Corse ; plus de la moitié de cette surface est dans les Vosges (10).
 
-**[Carte]** France « à la Cassini » : les 127 peuplements de sapin pectiné choisis pour leurs graines, chacun à sa place, de la taille de sa surface ; en bleu, les départements qui en comptent au moins un. L'étoile rouge : le sapin Président de la forêt de la Joux.
+**[Carte]** Carte « à la Cassini » : les 127 peuplements de sapin pectiné choisis pour leurs graines, chacun à sa place, de la taille de sa surface ; en bleu, les départements qui en comptent au moins un. L'étoile rouge : le sapin Président de la forêt de la Joux.
 
 **Les cousins.** Le sapin que vous achetez à Noël est presque toujours un **sapin de Nordmann**, venu du Caucase, qui garde ses aiguilles au salon. Dans les parcs, vous croiserez le sapin de Céphalonie, venu de Grèce, ou des sapins d'Amérique aux aiguilles bleutées. Le **douglas** porte le nom de sapin sans en être un : ses cônes pendent, et il aura son tome, le quatrième. Les sapins d'Europe et de Méditerranée sont si proches qu'ils se croisent facilement entre eux (8).
 
@@ -136,7 +134,7 @@ Dans le Jura et en Savoie, le pays a donné son nom à la forêt. En francoprove
 
 **(1)** Häne K., Kaennel Dobbertin M., « Mon beau sapin, roi des forêts », *La Forêt* 12/06, WSL.
 **(2)** Bessat H., Germi C., *Lieux en mémoire de l'Alpe : toponymie des alpages en Savoie et vallée d'Aoste* [26].
-**(3)** [27] ; Jules César, *La Guerre des Gaules*, I, 2 : *monte Iura altissimo, qui est inter Sequanos et Helvetios*.
+**(3)** Jules César, *La Guerre des Gaules*, I, 2 : *monte Iura altissimo, qui est inter Sequanos et Helvetios*
 **(4)** Wolf H., fiche technique EUFORGEN [21] ; Mauri et al., JRC, 2016 [22].
 **(5)** Jura Tourisme et Geotrek CD39, fiche « Forêt de la Joux » [3].
 **(6)** Ministère de l'Agriculture, fiche de conseils d'utilisation des MFR, *Abies alba*, version du 7 février 2022 : essence principale sur 557 000 ha, environ 212 millions de m³ sur pied (IGN 2016-2020).

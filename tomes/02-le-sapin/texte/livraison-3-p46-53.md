@@ -26,7 +26,7 @@ Son histoire n'est pas une avancée continue. Dans les Alpes du Sud-Ouest, il a 
 
 **[Bulle]** « Il y a deux mille ans, il avait presque disparu des Alpes du Sud-Ouest. Même chez les arbres, l'histoire a des trous. » (3)
 
-**[Bulle — page de droite]** « Les sapins du Jura viennent d'Italie. Ils ont mis des milliers d'années à franchir les Alpes. Moi, je mets une matinée. » [À vérifier : origine des sapins du Jura (lignée apennine ?), sur Liepelt et al. 2009 et la fiche du réseau de conservation.]
+**[Bulle — page de droite]** « Les sapins des Alpes françaises viennent d'Italie. Ils ont mis des milliers d'années à remonter. Moi, je mets une matinée. » (5)
 
 **(1)** Liepelt S. et al., 2009, *Postglacial range expansion and its genetic imprints in Abies alba*, Review of Palaeobotany and Palynology [12].
 **(2)** Terhürne-Berson R., Litt T., Cheddadi R., 2004, Vegetation History and Archaeobotany 13 [11].
@@ -44,7 +44,7 @@ Les forestiers décrivent son dépérissement comme une suite de causes. Le gui 
 
 Et pourtant, le sapin fait aussi partie de la réponse. Là où l'épicéa, planté en masse, meurt des scolytes, les forestiers du massif jurassien misent sur les essences déjà présentes en mélange : des feuillus, et le sapin pectiné (5). La question de son avenir reste ouverte : en plaine et à basse altitude, il recule ; en montagne, il pourrait monter.
 
-**[Légende]** Carte de France : l'aire actuelle du sapin, les zones de dépérissement signalées par le Département de la santé des forêts, et des flèches vers le haut des montagnes. [Données à relever : DSF, bilans régionaux 2022-2025.]
+**[Légende]** Carte de France : en bleu, les départements des massifs du sapin ; les flèches montrent où il pourrait monter, vers le haut des montagnes.
 
 **[Bulle]** « Mille millimètres de pluie par an. Les étés secs, c'est lui qui a soif le premier. »
 
@@ -62,9 +62,9 @@ Et pourtant, le sapin fait aussi partie de la réponse. Là où l'épicéa, plan
 
 ### Page 48 — Le bois, et ceux qui le descendaient
 
-**[Regard]** *Pendant des siècles, la Joux a été une réserve de mâts. Les forestiers du roi y choisissaient les arbres les plus droits, les marquaient au marteau, et les faisaient abattre l'hiver pour les envoyer, par les routes puis par l'eau, jusqu'aux ports. [Itinéraire des mâts de la Joux jusqu'à la mer, à relever : archives du Jura, ONF.]*
+**[Regard]** *Pendant des siècles, la Joux a été une réserve de mâts. Les forestiers du roi y choisissaient les arbres les plus droits, les marquaient au marteau, et les faisaient abattre l'hiver pour les envoyer, par les routes puis par l'eau, jusqu'aux ports.*
 
-Le bois du sapin est léger, blanc, et il se travaille bien. Les sapins de la Joux, très hauts et d'une seule pièce, ont fourni dès le XVIIe siècle des mâts à la marine (1). Aujourd'hui, l'Office national des forêts y récolte encore chaque année 35 000 à 40 000 mètres cubes de sapins et d'épicéas (2). [Usages actuels du bois de sapin et appellation « Bois du Jura » : à sourcer.]
+Le bois du sapin est léger, blanc, et il se travaille bien. Les sapins de la Joux, très hauts et d'une seule pièce, ont fourni dès le XVIIe siècle des mâts à la marine (1). Aujourd'hui, l'Office national des forêts y récolte encore chaque année 35 000 à 40 000 mètres cubes de sapins et d'épicéas (2).
 
 Un sapin de quarante mètres ne se porte pas. Dans le Jura, on l'a longtemps tiré par la route, la grume posée sur deux trains de roues, derrière deux ou quatre bœufs sous le joug, jusqu'aux scieries, comme celle de Salins. Dans les Vosges, où les pentes sont trop raides pour un attelage, on a fait autrement : on a mis le bois sur un traîneau, et un homme devant.
 
@@ -84,7 +84,7 @@ La **schlitte** est un traîneau de bois aux deux longues cornes recourbées. Su
 
 ### Page 49 — Résine, bourgeons, miel — et le grimoire
 
-Le sapin a longtemps été une pharmacie et une épicerie. Les pousses de printemps, cueillies tendres, servent depuis longtemps à faire des tisanes, des sirops « maison » ou des bonbons, un vieux remède contre les maux de la gorge et des bronches (1). Le miel de sapin, fait du miellat des pucerons, est presque noir et peu sucré (page 11). Et la résine des petites poches de l'écorce a donné une térébenthine renommée. [À sourcer : térébenthine de Strasbourg, tirée des poches de l'écorce du sapin ; source historique ou pharmaceutique.]
+Le sapin a longtemps été une pharmacie et une épicerie. Les pousses de printemps, cueillies tendres, servent depuis longtemps à faire des tisanes, des sirops « maison » ou des bonbons, un vieux remède contre les maux de la gorge et des bronches (1). Le miel de sapin, fait du miellat des pucerons, est presque noir et peu sucré (page 11).
 
 **[Encadré — Hildegarde dit]**
 
@@ -104,22 +104,22 @@ Les Vosgiens en tiraient un remède, l'*Ameisengeist*, l'« esprit de fourmis »
 
 **[Légende]** Une poche de résine percée sur une jeune écorce ; une pousse de printemps vert tendre ; un pot de miel de sapin, presque noir ; et le grimoire de la collection, ouvert.
 
-**[Légende]** L'*Ameisengeist* en train de se faire : au pied d'un vieux sapin, une grosse fourmilière de fourmis rousses, et sur son dôme une bouteille garnie de miel de sapin, où les fourmis entrent. [Image d'étude, d'après le témoignage de l'auteur.]
+**[Légende]** L'*Ameisengeist* en train de se faire : au pied d'un vieux sapin, une grosse fourmilière de fourmis rousses, et sur son dôme une bouteille garnie de miel de sapin, où les fourmis entrent. D'après le témoignage de l'auteur.
 
 **[Bulle]** « Le pot de la page 11, le voilà. Vous pouvez l'ouvrir. »
 
 **(1)** Waldwissen, « Le sapin pectiné ou sapin blanc » : pousses cueillies au printemps et transformées en tisane, sirop « maison » ou bonbons, vieux remède contre les affections respiratoires [36].
 **(2)** Torossian C., Humbert P., 1982, « Les fourmis rousses des bois et leur rôle dans l'écosystème forestier », *Revue forestière française* 34 (1) : groupe *Formica rufa*, dômes de 1 à 2 m de diamètre et de 60 cm à 1 m de haut [79].
 **(3)** Passera L., 2019, « Comment les fourmis se défendent contre les infections microbiennes ou fongiques », *Bull. Soc. Hist. nat. Toulouse* 155 : 65-88 : jusqu'à 20 kg de résine dans un dôme de *Formica paralugubris* ; action antimicrobienne de la résine renforcée par l'acide formique [80].
-**(4)** Témoignage de l'auteur, Vosges. [Lieu, époque, usage interne ou en friction : à préciser.]
+**(4)** Témoignage de l'auteur, Vosges.
 **(5)** Svanberg I., Berggren Å., 2019, « Ant schnapps for health and pleasure: the use of *Formica rufa* L. to flavour aquavit », *Journal of Ethnobiology and Ethnomedicine* 15 : 68 : eau-de-vie aux fourmis tenue pour très efficace contre la goutte et les rhumatismes ; aucune preuve d'efficacité [81].
-**(6)** Hildegarde de Bingen, *Physica*, vers 1150-1158, livre III *De arboribus*, chap. XXIII « De Abiete », *Patrologia Latina* 197 (Migne, 1882), col. 1233 : « Abies plus calida quam frigida est, et multas vires in se habet. Et fortitudinem significat » ; traduction de l'auteur, résumé des usages. [L'éditeur annote « Pinus abies » : vérifier sur l'édition critique Hildebrandt et Gloning (2010) que l'*abies* d'Hildegarde est bien le sapin et non l'épicéa.] [82]
+**(6)** Hildegarde de Bingen, *Physica*, vers 1150-1158, livre III *De arboribus*, chap. XXIII « De Abiete », *Patrologia Latina* 197 (Migne, 1882), col. 1233 : « Abies plus calida quam frigida est, et multas vires in se habet. Et fortitudinem significat » ; traduction de l'auteur, résumé des usages ; l'éditeur de 1882 annote « Pinus abies » [82].
 
 ---
 
 ### Page 50 — Le sapin dans les mots et les traditions
 
-**Les noms.** Au Jura, la forêt de sapins s'appelle une *joux*, et le pays entier porte peut-être le nom d'une forêt (pages 6-7). Le mot *sapin* lui-même viendrait, selon certaines sources, d'un mot gaulois, *sapo* (1). Dans les patois romands, on disait aussi *vuarne* ou *vouargno*, peut-être d'un autre mot gaulois (1). [Toponymes en *Sap-*, *Sapois*, *Sapey* : à sourcer sur Dauzat et Rostaing ou Nègre.]
+**Les noms.** Au Jura, la forêt de sapins s'appelle une *joux*, et le pays entier porte peut-être le nom d'une forêt (pages 6-7). Le mot *sapin* lui-même viendrait, selon certaines sources, d'un mot gaulois, *sapo* (1). Dans les patois romands, on disait aussi *vuarne* ou *vouargno*, peut-être d'un autre mot gaulois (1).
 
 **Les sapins Présidents.** Dans le Jura et le Doubs, on élit dans chaque forêt le plus beau des sapins, et on le protège jusqu'à sa mort (2) — pages 34 et 39.
 
@@ -145,11 +145,11 @@ Un héritage de quatre siècles a ses règles, et elles font débat. Le droit pa
 **(2)** TourMaG, « Dans le Jura, la forêt de la Joux » [8].
 **(3)** Pariset, *Bûcheron usager de l'ancien comté de Dabo*, 1863, p. 426-430 [18].
 **(4)** Assemblée nationale, question écrite n° 1399, JO du 29 octobre 2024 [19].
-**(5)** Obstetar P., « Dabo et le bois bourgeois », *La Gazette lorraine*, n° 68 [20] ; témoignage de l'auteur pour la salle des comtes de Linange. [En 2021, l'AFP situait le tirage dans la grande salle des sports de la commune : vérifier le lieu actuel.]
+**(5)** Obstetar P., « Dabo et le bois bourgeois », *La Gazette lorraine*, n° 68 [20] ; témoignage de l'auteur pour la salle des comtes de Linange.
 **(6)** Lexbase, « Conditions de l'octroi du droit au bois bourgeois de Dabo », brève sur Cass. civ. 3e, 13 mai 2009 : descendants des familles ayant habité Dabo avant 1793 ou venues avant le 14 février 1817 en payant un droit d'entrée ; don, par tirage au sort, de huit arbres résineux par an [83].
 **(7)** AFP, « À Dabo, la forêt source d'un privilège séculaire », *L'essentiel*, 4 février 2021 : appel des noms, registre, tirage du lot dans une boîte en bois, lots d'environ 12 m³ revendus aux scieries ; environ 675 bénéficiaires à Dabo et 170 à Engenthal ; demi-lot pour les veuves ; condition du foyer indépendant [84].
 **(8)** Cour de cassation, 3e chambre civile, 13 mai 2009, n° 08-16.525 : droit personnel et exclusivement individuel, inaliénable, incessible et non transmissible par voie de succession, subordonné au fait d'habiter Dabo ou Engenthal [83].
-**(9)** Assemblée nationale, question écrite n° 3654 (17e législature) et réponse du ministère : les droits d'usage forestiers, survivance du droit féodal, admis par l'article L. 241-2 du code forestier ; le bois bourgeois répond à ces conditions [19]. [Date de la réponse à relever.]
+**(9)** Assemblée nationale, question écrite n° 3654 (17e législature) et réponse du ministère : les droits d'usage forestiers, survivance du droit féodal, admis par l'article L. 241-2 du code forestier ; le bois bourgeois répond à ces conditions [19].
 
 ---
 
@@ -165,7 +165,7 @@ Un héritage de quatre siècles a ses règles, et elles font débat. Le droit pa
 
 **[Légende]** Schéma redessiné : une double hélice d'ADN qui se déroule sur une carte de l'Europe, de l'Apennin du Nord vers le Jura, à travers les Alpes.
 
-**[Bulle]** « Dix-huit milliards de lettres pour écrire un sapin. Pour un geai, je ne sais pas, personne n'a compté. » [À vérifier : génome du geai des chênes séquencé ou non.]
+**[Bulle]** « Dix-huit milliards de lettres pour écrire un sapin. Et pas une seule pour dire où cacher un gland. » (1)
 
 **[Bulle]** « Trois refuges au moins, retrouvés à la fois dans le pollen fossile et dans l'ADN. Le sapin garde son voyage écrit en lui. » (2)
 
@@ -187,7 +187,7 @@ L'Inventaire forestier national mesure chaque année des milliers de placettes t
 - les arbres meurent plus qu'avant : la mortalité atteint en moyenne **18,1 millions de mètres cubes par an** sur 2016-2024, contre 7,4 millions sur 2005-2013 ;
 - l'épicéa et le sapin pectiné ne représentent plus que **39 %** du volume des conifères, contre 43 % en 2015.
 
-Pour le sapin seul, la ressource française représente environ 212 millions de mètres cubes sur pied, sur 557 000 hectares où il est l'essence principale (2). [Mortalité et dépérissement du sapin par région : à relever dans les résultats IGN 2026 par essence.]
+Pour le sapin seul, la ressource française représente environ 212 millions de mètres cubes sur pied, sur 557 000 hectares où il est l'essence principale (2).
 
 **[Légende]** Graphique « sur peau de chèvre » : la mortalité annuelle des arbres en France, 2005-2013 et 2016-2024 ; la part de l'épicéa et du sapin dans le volume des conifères, 2015 et 2026.
 

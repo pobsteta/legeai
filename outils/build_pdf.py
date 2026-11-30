@@ -107,6 +107,10 @@ pdfmetrics.registerFont(TTFont("Carlito-Bold", FD + "Carlito-Bold.ttf"))
 pdfmetrics.registerFont(TTFont("Carlito-BoldItalic", FD + "Carlito-BoldItalic.ttf"))
 pdfmetrics.registerFontFamily("Carlito", normal="Carlito", bold="Carlito-Bold",
                               italic="Carlito-Italic", boldItalic="Carlito-BoldItalic")
+# police de base du canevas : sans cela, reportlab déclare Helvetica (non incorporée) sur chaque page, ce que KDP refuse
+rl_config.canvas_basefontname = "Carlito"
+from reportlab.platypus.tables import CellStyle as _CellStyle
+_CellStyle.fontname = "Carlito"  # police par défaut des cellules de tableau (Helvetica, non incorporée, sinon)
 # Patrick Hand (OFL) : la police des bulles du Jacques, choisie dans la charte
 _PH = os.path.join(REPO, "collection", "jacques", "PatrickHand-Regular.ttf")
 HAS_PATRICK = os.path.exists(_PH)
@@ -264,6 +268,8 @@ def _appel(m):
 
 
 def inline(s, flag_brackets=True, superscript_refs=True):
+    if ARGS.kdp:  # les numéros de sources du chemin de fer ([24], [41b]) ne parlent pas au lecteur
+        s = re.sub(r"\s*(?:\[\d+[a-z]?\])+", "", s)
     s = esc(renvois(s))
     s = french_spaces(s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
@@ -973,11 +979,11 @@ def build():
                 story += encadre_box(title, rest, W)
             elif mk in ("Image", "Carte") and illustre and SPREAD and sur_la_page(cur_page):
                 # images.json « sur_la_page » : l'image reste sur la page de gauche, à la suite du texte
-                story += image_zone(cur_page, mk + " : " + rest, W, zone=zone_idx); zone_idx += 1
+                story += image_zone(cur_page, (rest if ARGS.kdp else mk + " : " + rest), W, zone=zone_idx); zone_idx += 1
             elif mk in ("Image", "Carte") and illustre and SPREAD:
-                droite.append((cur_page, mk + " : " + rest, zone_idx)); zone_idx += 1
+                droite.append((cur_page, (rest if ARGS.kdp else mk + " : " + rest), zone_idx)); zone_idx += 1
             elif mk in ("Image", "Carte") and illustre:
-                story += image_zone(cur_page, mk + " : " + rest, W, zone=zone_idx); zone_idx += 1
+                story += image_zone(cur_page, (rest if ARGS.kdp else mk + " : " + rest), W, zone=zone_idx); zone_idx += 1
             elif mk == "Sommaire" and RENVOIS:
                 story += placeholder_box(mk, re.sub(r"(?<=\D )(\d{1,2})(?= —|\.?$)",
                                                     lambda x: str(RENVOIS.get(int(x.group(1)), (x.group(1),))[0]), rest), W)

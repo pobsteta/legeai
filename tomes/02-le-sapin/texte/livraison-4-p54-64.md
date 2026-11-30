@@ -20,7 +20,7 @@ Choisissez un sapin — celui de la forêt où vous marchez, du parc, d'un pâtu
 
 **Sa hauteur, sans grimper.** La méthode du bâton, comme au tome 1 : tenez un bâton à bout de bras, verticalement, et reculez jusqu'à ce qu'il paraisse aussi haut que l'arbre. La distance qui vous sépare du tronc est, à peu près, sa hauteur (1). Dans une forêt de sapins, il est rare de voir la cime : cherchez une trouée.
 
-**Son tour.** À un mètre trente du sol, avec une ficelle reportée sur un mètre. [Pas de règle d'âge simple pour le sapin, qui peut attendre un siècle à l'ombre avant de grossir (page 14) : le dire, plutôt que donner un chiffre.]
+**Son tour.** À un mètre trente du sol, avec une ficelle reportée sur un mètre. N'en tirez pas son âge : un sapin peut attendre un siècle à l'ombre avant de grossir (page 14).
 
 **Qui habite là ?** Cochez : des petits sapins à son pied ; du gui dans la couronne ; des cônes debout ; des axes nus de cônes ; une loge de pic ; des écailles de cônes par terre ; une mésange noire ; une écorce qui saigne de la résine. Et la case vide : ce que vous ne savez pas nommer. Dessinez-le.
 
@@ -51,7 +51,7 @@ Choisissez un sapin — celui de la forêt où vous marchez, du parc, d'un pâtu
 
 1. **Le Nordmann** — presque tous les sapins vendus en France (page 24) : aiguilles plates, larges, brillantes, deux bandes blanches dessous, qui ne piquent pas. Un cousin du sapin pectiné, venu du Caucase (4).
 2. **L'épicéa** — aiguilles courtes et piquantes, tout autour du rameau ; il perd ses aiguilles au chaud plus vite que le Nordmann (5).
-3. **Le sapin pectiné** — plus rare chez le marchand : aiguilles plus fines que celles du Nordmann, rangées en peigne, deux bandes blanches. [À vérifier : vente du sapin pectiné comme sapin de Noël en France, et caractères qui le distinguent du Nordmann.]
+3. **Le sapin pectiné** — plus rare chez le marchand : aiguilles plus fines que celles du Nordmann, rangées en peigne, deux bandes blanches.
 
 **[Légende]** En haut, en six croquis, de la graine ailée au semis d'un an dans son pot, à l'ombre. En bas, trois rameaux, de gauche à droite : le Nordmann, aiguilles serrées couvrant le dessus du rameau en demi-cercle ; l'épicéa, aiguilles piquantes tout autour, chacune sur un petit piquet ; le sapin pectiné, aiguilles en peigne dans un plan, à pointe échancrée. Dessus en haut, dessous en bas.
 
@@ -77,15 +77,9 @@ Choisissez un sapin — celui de la forêt où vous marchez, du parc, d'un pâtu
 
 L'hiver, rien ne change : le sapin garde ses aiguilles, et les axes nus de ses cônes restent dressés dans la cime.
 
-**Trois codes à flasher.**
+**Gardez vos observations.** Votre fiche de la page 54, une photo de votre sapin, une question, une erreur trouvée dans ce livre : le Jacques ouvre son courrier au tome 3 (page 62).
 
-- **Le vent dans la Joux** — trois minutes de sapinière, en hiver et en été, enregistrées par l'auteur [adresse à fixer].
-- **Le débourrement en accéléré** — le rameau suivi, du bourgeon fermé à la pousse durcie, une photo par jour [adresse à fixer].
-- **Les photographies d'origine** — pour chaque dessin du livre, la photo de l'auteur ou le document ancien dont il est tiré [adresse à fixer].
-
-**Envoyez votre observation au Jacques.** Votre fiche de la page 54, une photo de votre sapin, une question, une erreur trouvée dans ce livre : [adresse web à fixer]. Le Jacques répond à partir du tome 3 (page 62).
-
-**[Légende]** Les trois gestes. En haut, l'aiguille du sapin pectiné tenue entre deux doigts, vue dessous : deux bandes blanches, et la pointe échancrée, en gros plan. Au milieu, le rameau sous la loupe : à la place des aiguilles tombées, des cicatrices rondes, plates et lisses. En bas, le cône debout du sapin, bractées dépassant entre les écailles, et le cône pendant de l'épicéa. [Les trois codes QR seront ajoutés et testés avant impression.]
+**[Légende]** Les trois gestes. En haut, l'aiguille du sapin pectiné tenue entre deux doigts, vue dessous : deux bandes blanches, et la pointe échancrée, en gros plan. Au milieu, le rameau sous la loupe : à la place des aiguilles tombées, des cicatrices rondes, plates et lisses. En bas, le cône debout du sapin, bractées dépassant entre les écailles, et le cône pendant de l'épicéa.
 
 **[Bulle]** « Trois gestes, une poche. Même en hiver, ils marchent. »
 
@@ -123,13 +117,11 @@ La grille est la vôtre : douze glands, un par tome. Le premier porte déjà sa 
 
 **Le sapin Président des Fourgs (Doubs).** Dans la forêt communale des Fourgs. Baptisé le 25 septembre 1971, cassé par un orage en 2003 à vingt-neuf mètres, coiffé d'un chapeau de cuivre et sculpté en 2006 ; on lui prête 450 ans. Sa fête a lieu le dernier week-end de juillet (3).
 
-**La forêt du Massacre (Jura).** Pour les forêts d'altitude, les sapins et les épicéas du Haut-Jura, et le grand tétras — qu'on ne dérange pas : la forêt est protégée en hiver et au printemps (4). [Sentiers autorisés à préciser.]
+**La forêt du Massacre (Jura).** Pour les forêts d'altitude, les sapins et les épicéas du Haut-Jura, et le grand tétras — qu'on ne dérange pas : la forêt est protégée en hiver et au printemps (4) : restez sur les sentiers.
 
-**Dabo (Moselle).** Le rocher et la chapelle Saint-Léon, les forêts de sapins du bois bourgeois (page 50). [Sentier ou point de vue à préciser avec l'auteur.]
+**Dabo (Moselle).** Le rocher et la chapelle Saint-Léon, les forêts de sapins du bois bourgeois (page 50).
 
-[Un grand sapin des Vosges, un du Massif central et un des Pyrénées : à choisir, avec photo de l'auteur si possible.]
-
-**[Légende]** Le sapin Président de la Joux au printemps, au bord de la route des Sapins, avec son panneau ; dessin d'après une photographie de l'auteur. [La carte « à la Cassini » des sapins et des forêts de la page reste à dessiner, en vectoriel.]
+**[Légende]** Le sapin Président de la Joux au printemps, au bord de la route des Sapins, avec son panneau ; dessin d'après une photographie de l'auteur.
 
 **[Bulle]** « Le Président de la Joux reçoit des visites. Saluez-le de ma part : il ne m'a pas répondu. »
 
@@ -147,9 +139,9 @@ La grille est la vôtre : douze glands, un par tome. Le premier porte déjà sa 
 
 ### Page 59 — Lexique
 
-**Abroutissement** — le fait, pour un chevreuil ou un cerf, de brouter les pousses d'un jeune arbre. **Axe du cône** — la tige centrale du cône de sapin, qui reste dressée sur la branche quand les écailles sont tombées. **Banque de semis** — les jeunes sapins qui attendent à l'ombre, parfois un siècle. **Bractée** — la petite languette sous chaque écaille du cône. **Chaudron** — balai de sorcière, touffe de rameaux déformés par un champignon. **Chermès** — puceron couvert de laine blanche, qui pique l'écorce. **Cicatrice foliaire** — la marque ronde et lisse laissée sur le rameau par une aiguille tombée. **Cône dressé** — le cône du sapin, debout sur la branche. **Cotylédons** — les premières feuilles de la plantule, en étoile. **Curvidenté** — le scolyte du sapin. **Futaie jardinée** — forêt où des arbres de tous les âges vivent mêlés, et où l'on prélève les plus gros un par un. **Hêtraie-sapinière** — forêt de montagne mêlée de hêtres et de sapins. **Joux** — en francoprovençal, un bois de conifères. **Miellat** — les gouttelettes sucrées rejetées par les pucerons. **Pectiné** — rangé en peigne. **Sapin Président** — le plus beau sapin d'une forêt, élu et protégé jusqu'à sa mort. **Schlitte** — traîneau à cornes des Vosges, pour descendre le bois. **Sécherie** — l'atelier où l'on sèche et conserve les graines. **Tempérament d'ombre** — se dit d'un arbre qui grandit à l'ombre des autres.
+**Abroutissement** — le fait, pour un chevreuil ou un cerf, de brouter les pousses d'un jeune arbre. **Ameisengeist** — l'« esprit de fourmis » des Vosges, eau-de-vie aux fourmis rousses (page 49). **Axe du cône** — la tige centrale du cône de sapin, qui reste dressée sur la branche quand les écailles sont tombées. **Banque de semis** — les jeunes sapins qui attendent à l'ombre, parfois un siècle. **Bois bourgeois** — à Dabo, le lot de sapins que reçoivent chaque année les descendants des familles du comté (page 50). **Bractée** — la petite languette sous chaque écaille du cône. **Chablis** — arbre entier déraciné ou cassé par le vent. **Chaudron** — balai de sorcière, touffe de rameaux déformés par un champignon. **Chermès** — puceron couvert de laine blanche, qui pique l'écorce. **Cicatrice foliaire** — la marque ronde et lisse laissée sur le rameau par une aiguille tombée. **Cône dressé** — le cône du sapin, debout sur la branche. **Cotylédons** — les premières feuilles de la plantule, en étoile. **Curvidenté** — le scolyte du sapin. **Écorçage** — l'écorce arrachée en lanières par les dents du cerf. **Frottis** — l'écorce d'un jeune arbre arrachée par les bois d'un chevreuil ou d'un cerf. **Futaie jardinée** — forêt où des arbres de tous les âges vivent mêlés, et où l'on prélève les plus gros un par un. **Hêtraie-sapinière** — forêt de montagne mêlée de hêtres et de sapins. **Joux** — en francoprovençal, un bois de conifères. **Miellat** — les gouttelettes sucrées rejetées par les pucerons. **Pectiné** — rangé en peigne. **Réitération** — un bourgeon endormi qui se réveille sur un vieil arbre et refait, en petit, un arbre entier (page 34). **Sapin Président** — le plus beau sapin d'une forêt, élu et protégé jusqu'à sa mort. **Schlitte** — traîneau à cornes des Vosges, pour descendre le bois. **Sécherie** — l'atelier où l'on sèche et conserve les graines. **Table** — la cime aplatie d'un très vieux sapin, qui ne monte plus. **Tempérament d'ombre** — se dit d'un arbre qui grandit à l'ombre des autres. **Volis** — la partie haute d'un tronc cassé par le vent.
 
-**[Bulle]** « Dix-neuf mots. Le plus beau : joux. Le plus long à vivre : banque de semis. »
+**[Bulle]** « Vingt-sept mots. Le plus beau : joux. Le plus long à vivre : banque de semis. »
 
 **[Bulle]** « Un balai de sorcière dans un sapin, c'est un champignon, pas une sorcière. J'ai vérifié. »
 
@@ -163,7 +155,7 @@ La grille est la vôtre : douze glands, un par tome. Le premier porte déjà sa 
 
 ### Pages 60-61 — Sources et bibliographie
 
-Les notes donnent, à chaque chiffre, son auteur et son année ; voici les références principales. Ce qui est encore entre crochets dans les pages n'est pas affirmé : c'est à vérifier.
+Les notes donnent, à chaque chiffre, son auteur et son année ; voici les références principales.
 
 **Références de la collection.** Rameau J.-C., Mansion D., Dumé G. et al., *Flore forestière française*, t. 2, *Montagnes*, IDF, 1993 — référence des critères d'identification. Wolf H., *Sapin pectiné, Abies alba*, fiche technique EUFORGEN (trad. française, ministère de l'Agriculture). Mauri A., de Rigo D., Caudullo G., 2016, *Abies alba in Europe*, European Atlas of Forest Tree Species, JRC. Ministère de l'Agriculture, fiche de conseils d'utilisation des MFR, *Abies alba*, 2022.
 
@@ -171,9 +163,9 @@ Les notes donnent, à chaque chiffre, son auteur et son année ; voici les réf�
 
 **Institutions, rapports, fiches.** IGN, *Inventaire forestier national*, résultats 2026. — Département de la santé des forêts : informations techniques sapin pectiné (2023) et scolytes (2025), fiches « Le curvidenté » et « Gui et dépérissement ». — DRAAF Auvergne-Rhône-Alpes et Bourgogne-Franche-Comté. — ONF Jura et PNR du Haut-Jura, Docob « Forêt du Massacre », 2006. — INPN, fiches Natura 2000 et ZNIEFF. — INAO, « Miel de sapin des Vosges ». — WSL : Mastweb ; Protection de la forêt suisse. — CREA Mont-Blanc, Phénoclim. — Waldwissen. — Assemblée nationale, question écrite n° 1399 (2024).
 
-**Sources anciennes et citations.** Thomas de Cantimpré, *De natura rerum*, « De abiete » (vers 1240). — Ésope, *Fables*, trad. É. Chambry, Les Belles Lettres, 1927. — Virgile, *Bucoliques* et *Géorgiques* (texte latin ; traduction de l'auteur). — Ovide, *Métamorphoses*, X (texte latin ; traduction de l'auteur). — Pline l'Ancien, *Histoire naturelle*, XVI et XVII, trad. É. Littré, Dubochet, 1848. — Jean-Jacques Rousseau, *Les Rêveries du promeneur solitaire*, Genève, 1782. — Victor Hugo, *En voyage*, t. II, Ollendorff, 1910. — Pariset, *Bûcheron usager de l'ancien comté de Dabo*, *Les Ouvriers des deux mondes*, n° 45 (enquête de 1863). — Livre de comptes de Sélestat, 1521 (Archives municipales de Sélestat). — Jules César, *La Guerre des Gaules*, I, 2.
+**Sources anciennes et citations.** Thomas de Cantimpré, *De natura rerum*, « De abiete » (vers 1240). — Ésope, *Fables*, trad. É. Chambry, Les Belles Lettres, 1927. — Virgile, *Bucoliques* et *Géorgiques* (texte latin ; traduction de l'auteur). — Ovide, *Métamorphoses*, X (texte latin ; traduction de l'auteur). — Pline l'Ancien, *Histoire naturelle*, XVI et XVII, trad. É. Littré, Dubochet, 1848. — Jean-Jacques Rousseau, *Les Rêveries du promeneur solitaire*, Genève, 1782. — Victor Hugo, *En voyage*, t. II, Ollendorff, 1910. — Pariset, *Bûcheron usager de l'ancien comté de Dabo*, *Les Ouvriers des deux mondes*, n° 45 (enquête de 1863). — Livre de comptes de Sélestat, 1521 (Archives municipales de Sélestat). — Jules César, *La Guerre des Gaules*, I, 2. — Hildegarde de Bingen, *Physica*, III, 23, *Patrologia Latina* 197, 1882. — Jean de La Fontaine, *Fables*, éd. Garnier frères, 1868, et éd. Bernardin-Béchet, 1874. — Pierre de Ronsard, *Élégies*, éd. E. Crépet, *Les Poëtes français*, t. II. — Jean-Antoine Roucher, *Les Mois*, 1779. — Étienne Pivert de Senancour, *Oberman*, 1804. — Chateaubriand, *Mémoires d'outre-tombe*, éd. E. Biré, Garnier frères. — Alphonse de Lamartine, *Œuvres complètes*, 1860, t. 1. — Victor Hugo, *Les Contemplations*, 1856, et *Toute la lyre*, 1888. — Charles Baudelaire, *Les Fleurs du mal*, 1857. — Élisée Reclus, *Histoire d'une montagne*, 1880.
 
-**Documents anciens et photographies.** Cartes postales anciennes de la forêt de la Joux et du sapin Président (éditions Figuet, Salins ; « Excursion en Franche-Comté » ; « Jura Pittoresque ») ; plaques de verre du fonds Agathe et Élisée Coutemoine, Archives départementales du Jura, 69 Fi ; cartes postales de schlitteurs (imprimerie Weick, Saint-Dié) ; cartes et photographies fournies par l'auteur. [Éditeurs, dates et droits de chaque document : voir le relevé des documents.]
+**Documents anciens et photographies.** Cartes postales anciennes de la forêt de la Joux et du sapin Président (éditions Figuet, Salins ; « Excursion en Franche-Comté » ; « Jura Pittoresque ») ; plaques de verre du fonds Agathe et Élisée Coutemoine, Archives départementales du Jura, 69 Fi ; cartes postales de schlitteurs (imprimerie Weick, Saint-Dié) ; cartes et photographies fournies par l'auteur.
 
 **L'enquête de l'auteur.** Obstetar P., « Dabo et le bois bourgeois », *La Gazette lorraine*, n° 68.
 
@@ -195,7 +187,7 @@ Le courrier du Jacques commence au tome 3. D'ici là, il lit tout.
 
 **Ce que vous pouvez lui envoyer.** Votre fiche de la page 54 ; une photo de votre sapin, en hiver de préférence ; la date où les bourgeons s'ouvrent près de chez vous ; vos réponses à l'énigme ; et les erreurs de ce livre — surtout les erreurs.
 
-**Pour écrire au Jacques.** [Adresse web du formulaire « Envoyez votre observation » — à fixer.] Les enfants écrivent avec un adulte, qui laisse son adresse.
+**Pour écrire au Jacques.** L'adresse sera donnée au tome 3. Les enfants écrivent avec un adulte, qui laisse son adresse.
 
 **[Légende]** Le Jacques à son bureau, une souche de sapin ; une aiguille de sapin pour plume ; une pile de fiches de la page 54 ; et, dans le coin, une graine ailée qu'on a tout de même envoyée.
 
@@ -215,7 +207,7 @@ Le courrier du Jacques commence au tome 3. D'ici là, il lit tout.
 
 L'autre « sapin » : celui dont les aiguilles piquent, dont les cônes pendent et tombent entiers, celui qui laisse sur le rameau un petit piquet. L'arbre de Noël de nos parents. Celui qu'on a planté partout, et que les scolytes ont tué par millions de mètres cubes ces dernières années. Pourquoi lui, et pourquoi si vite ? C'est l'affaire du tome 3 — et de la troisième lettre de votre grille.
 
-**Colophon.** *Le Geai*, tome 2 : *Le Sapin pectiné — Le vrai sapin des forêts de montagne*. Texte, découpage, photographies et vérification : Pascal Obstetar. Narrateur : le Jacques. Les images de ce livre sont des dessins générés avec un outil d'intelligence artificielle (Magnific) à partir des photographies de l'auteur, sous sa direction, et vérifiés contre la *Flore forestière française* — sauf les scènes anciennes (pages 23, 39, 48 et 50), dessinées d'après des cartes postales et des plaques de verre anciennes ; les cartes et graphiques sont dessinés en vectoriel d'après les données citées pages 60-61. Caractères : Caladea, Carlito, Patrick Hand (licence OFL). Format 17,8 × 25,4 cm. Impression à la demande : Amazon KDP. ISBN [à fixer]. Dépôt légal : [à fixer]. © Pascal Obstetar, tous droits réservés.
+**Colophon.** *Le Geai*, tome 2 : *Le Sapin pectiné — Le vrai sapin des forêts de montagne*. Texte, découpage, photographies et vérification : Pascal Obstetar. Narrateur : le Jacques. Les images de ce livre sont des dessins générés avec un outil d'intelligence artificielle (Magnific) à partir des photographies de l'auteur, sous sa direction, et vérifiés contre la *Flore forestière française* — sauf les scènes anciennes (pages 23, 39, 48 et 50), dessinées d'après des cartes postales et des plaques de verre anciennes ; les cartes et graphiques sont dessinés en vectoriel d'après les données citées pages 60-61. Caractères : Caladea, Carlito, Patrick Hand (licence OFL). Format 17,8 × 25,4 cm. Impression à la demande : Amazon KDP. © Pascal Obstetar, tous droits réservés.
 
 **[Légende]** Un rameau d'épicéa : les aiguilles tout autour, et, au bout, un cône qui pend.
 

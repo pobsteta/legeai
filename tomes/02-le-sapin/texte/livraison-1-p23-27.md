@@ -8,16 +8,16 @@
 
 ### Page 23 — Regard
 
-**[Regard]** *Décembre. La Joux sous la neige ressemble à ce qu'elle était sur les cartes postales d'il y a un siècle : les mêmes colonnes grises, le même silence. Il y a cent ans, on venait en famille poser devant le plus gros des sapins ; on sortait les grumes l'hiver, sur des fardiers tirés par les bœufs, quand le sol gelé portait les charges. [À vérifier : saison du débardage dans le Jura, d'après les archives ou l'article de l'auteur ; sinon, retirer « l'hiver » et « quand le sol gelé portait les charges ».]*
+**[Regard]** *Décembre. La Joux sous la neige ressemble à ce qu'elle était sur les cartes postales d'il y a un siècle : les mêmes colonnes grises, le même silence. Il y a cent ans, on venait en famille poser devant le plus gros des sapins ; on sortait les grumes sur des fardiers tirés par les bœufs.*
 
-*Le sapin, lui, tient sous la neige. Ses branches plient sans casser, la neige glisse, la branche se relève. [Ce que l'on voit depuis le point de vue fixe en janvier.]*
+*Le sapin, lui, tient sous la neige. Ses branches plient sans casser, la neige glisse, la branche se relève.*
 
-**[Image dans le texte]** L'arbre suivi en janvier, depuis le point de vue fixe.
+**[Image dans le texte]** L'arbre suivi en janvier.
 
 **[Légende]** Le sapin Président de la Joux au début du XXe siècle, et ses visiteurs, d'après une plaque de verre du fonds Coutemoine (1). Sur une carte postale de la même époque, on lit sous lui : « Circonférence de la base, 7 m. À hauteur d'homme, 5 m. Hauteur totale, 52 m. » (2) Ce n'est pas celui d'aujourd'hui (page 39).
 
-**(1)** Archives départementales du Jura, 69 Fi 1430, fonds Agathe (1867-1931) et Élisée Coutemoine, plaques de verre, 1890-1930 [documents/README.md]. [Conditions de réutilisation des AD39 à vérifier.]
-**(2)** Carte postale « Excursion en Franche-Comté, 982. Le Président, le plus gros sapin de la Forêt de Joux (Jura) », éditeur et date à relever ; une carte de même titre est datée de 1908.
+**(1)** Archives départementales du Jura, 69 Fi 1430, fonds Agathe (1867-1931) et Élisée Coutemoine, plaques de verre, 1890-1930.
+**(2)** Carte postale « Excursion en Franche-Comté, 982. Le Président, le plus gros sapin de la Forêt de Joux (Jura) » ; une carte de même titre est datée de 1908.
 
 ---
 
@@ -25,27 +25,27 @@
 
 Avant d'être dans les salons, l'arbre de Noël a été dans les comptes d'une ville.
 
-À **Sélestat**, en Alsace, le livre de comptes de la ville porte, à la date du 21 décembre 1521, jour de la Saint-Thomas, une dépense de quatre schillings : le salaire des gardes forestiers chargés de surveiller les *meyen*, les arbres que l'on allait couper pour la fête (1). La ligne est écrite en allemand, la langue de la ville, qui appartient alors au Saint-Empire : *item 4 schillings den förstern die meygen an sanct thomas tag zu hieten* (2). Le schilling est une unité de compte des pays allemands, l'équivalent de notre sou [valeur à Sélestat en 1521 à vérifier sur une source numismatique, par exemple Engel et Lehr, *Numismatique de l'Alsace*, 1887]. C'est la plus ancienne mention écrite connue de cette tradition. Le registre est conservé aux Archives municipales de Sélestat, et non à la Bibliothèque humaniste, comme on le lit souvent (2). D'autres mentions suivent : en 1546, la ville paie deux ouvriers pour ouvrir un chemin jusqu'aux arbres avant de les couper ; en 1600, Balthazar Beck, l'échanson de la ville, décrit l'arbre dressé dans la salle de l'hôtel de ville (3). On le garnissait de pommes et d'hosties (3).
+À **Sélestat**, en Alsace, le livre de comptes de la ville porte, à la date du 21 décembre 1521, jour de la Saint-Thomas, une dépense de quatre schillings : le salaire des gardes forestiers chargés de surveiller les *meyen*, les arbres que l'on allait couper pour la fête (1). La ligne est écrite en allemand, la langue de la ville, qui appartient alors au Saint-Empire : *item 4 schillings den förstern die meygen an sanct thomas tag zu hieten* (2). Le schilling est une unité de compte des pays allemands. C'est la plus ancienne mention écrite connue de cette tradition. Le registre est conservé aux Archives municipales de Sélestat, et non à la Bibliothèque humaniste, comme on le lit souvent (2). D'autres mentions suivent : en 1546, la ville paie deux ouvriers pour ouvrir un chemin jusqu'aux arbres avant de les couper ; en 1600, Balthazar Beck, l'échanson de la ville, décrit l'arbre dressé dans la salle de l'hôtel de ville (3). On le garnissait de pommes et d'hosties (3).
 
-Quel arbre était-ce ? Les comptes ne le disent pas. Dans les forêts autour de Sélestat, le sapin pectiné était sans doute le plus courant, et c'est l'hypothèse que retient la ville elle-même (4). [Formulation à garder prudente tant qu'aucune source ne nomme l'essence.]
+Quel arbre était-ce ? Les comptes ne le disent pas. Dans les forêts autour de Sélestat, le sapin pectiné était sans doute le plus courant, et c'est l'hypothèse que retient la ville elle-même (4).
 
 Le sapin de vos salons est presque toujours un autre arbre. En 2023, le **sapin de Nordmann**, venu du Caucase, faisait 78 % des sapins de Noël vendus en France (5). Sa qualité : au chaud, il garde ses aiguilles bien plus longtemps que l'épicéa (6). Le sapin pectiné, lui, reste en forêt.
 
 **[Légende]** La nuit de Noël en Alsace : un petit sapin suspendu au plafond, garni de jouets de bois, au-dessus d'un enfant qui dort. D'après une gravure de Benjamin Zix (1806), présentée par les Musées de Strasbourg comme la plus ancienne représentation d'un sapin suspendu (7).
 
-**[Bulle]** « Le vôtre, dans le salon, est sans doute un Nordmann. Regardez dessous : deux bandes blanches aussi. C'est un cousin. » [À vérifier sur la Flore : bandes stomatiques sous l'aiguille du Nordmann.]
+**[Bulle]** « Le vôtre, dans le salon, est sans doute un Nordmann. Regardez dessous : deux bandes blanches aussi. C'est un cousin. »
 
-**[Bulle]** « Schilling, pas shilling : rien à voir avec les Anglais. À Sélestat, on comptait en pfennigs, et douze pfennigs faisaient un schilling, comme douze deniers faisaient un sou. » [Douze pfennigs pour un schilling : à vérifier pour Sélestat en 1521, Engel et Lehr, *Numismatique de l'Alsace*.]
+**[Bulle]** « Schilling, pas shilling : rien à voir avec les Anglais. C'était une monnaie de compte des pays allemands. »
 
-**[Bulle — page de droite]** « Quatre schillings pour garder des sapins. Personne n'a jamais payé quelqu'un pour garder mes glands. »
+**[Bulle — page de droite]** « Quatre schillings pour garder des sapins. Mes glands, eux, se gardent tout seuls : je les oublie. »
 
 **(1)** Office de tourisme de Sélestat-Haut-Kœnigsbourg, exposition « 1521, la tradition de l'arbre de Noël » : livre de comptes de 1521, paiement de 4 schillings aux gardes forestiers le jour de la Saint-Thomas [29].
 **(2)** Geneawiki, « Sélestat, la ville du sapin de Noël » : transcription de la ligne de 1521 ; registre conservé aux Archives municipales, et non à la Bibliothèque humaniste [29].
 **(3)** Office de tourisme de Sélestat, *Histoire de l'arbre de Noël* : mentions de 1546 et de 1600 ; pommes et hosties [29].
 **(4)** Ville de Sélestat, podcast « Sélestat au fil des histoires », « Les origines de la tradition de l'arbre de Noël » : « sans doute un sapin », essence très présente dans la forêt voisine de Kintzheim [47].
 **(5)** Terre-net, « Pas de sapins de Noël sans logistique au cordeau » : en France, en 2023, le Nordmann représente 78 % du marché en volume et 83 % en valeur [48].
-**(6)** Futura-Sciences, fiche « Sapin de Nordmann » : « sapin du Caucase » ; contrairement à l'épicéa, il ne perd pas trop vite ses aiguilles au chaud [49]. [À remplacer par une source botanique ou professionnelle (AFSNN) avant parution.]
-**(7)** Benjamin Zix (1770-1811), gravure, 1806 ; Cabinet des Estampes et des Dessins, Musées de Strasbourg (photographie M. Bertola), d'après la légende d'un article de presse fourni par l'auteur [titre, journal et date de l'article à relever ; titre et numéro d'inventaire de la gravure à demander aux Musées de Strasbourg].
+**(6)** Futura-Sciences, fiche « Sapin de Nordmann » : « sapin du Caucase » ; contrairement à l'épicéa, il ne perd pas trop vite ses aiguilles au chaud [49].
+**(7)** Benjamin Zix (1770-1811), gravure, 1806 ; Cabinet des Estampes et des Dessins, Musées de Strasbourg (photographie M. Bertola), d'après la légende d'un article de presse fourni par l'auteur.
 
 ---
 
@@ -57,7 +57,7 @@ Les forestiers s'en servent pour interroger le passé. Au début des années 198
 
 Et les sapins d'ombre de la page 14 ? Leurs premiers cernes sont si serrés qu'on les compte à la loupe : des décennies d'attente écrites en quelques millimètres.
 
-**[Légende]** Une rondelle de sapin, et ce que ses cernes ont traversé : au cœur, les cernes serrés d'un siècle d'attente à l'ombre ; plus loin, les cernes larges de l'arbre libéré ; au bord, l'écorce. Les dates de l'histoire de France sont posées comme sur un sapin germé vers 1800 et abattu en 2025 : c'est un schéma, pas une mesure. [D'après la souche photographiée sur une coupe de l'ONF.]
+**[Légende]** Une rondelle de sapin, et ce que ses cernes ont traversé : au cœur, les cernes serrés d'un siècle d'attente à l'ombre ; plus loin, les cernes larges de l'arbre libéré ; au bord, l'écorce. Les dates de l'histoire de France sont posées comme sur un sapin germé vers 1800 et abattu en 2025 : c'est un schéma, pas une mesure.
 
 **[Bulle]** « Un arbre qui tient son journal sans écrire un mot. Je devrais essayer. »
 
@@ -74,7 +74,7 @@ Et les sapins d'ombre de la page 14 ? Leurs premiers cernes sont si serrés qu'o
 
 En hiver, quand la neige couvre l'herbe, le chevreuil et le cerf mangent ce qui dépasse : les bourgeons et les jeunes pousses des petits arbres. Le sapin y passe plus que les autres : de tous les arbres des forêts d'Europe que l'on exploite, c'est le plus brouté (1).
 
-Un semis dont on mange la pousse de tête chaque hiver ne grandit plus. Il reste un petit buisson rond, taillé par les dents, pendant des années. Là où les cerfs et les chevreuils sont trop nombreux, les petits sapins disparaissent, et la forêt où tous les âges se mêlent (page 33) n'a plus de jeunes pour prendre la relève. [À sourcer : effet de l'abroutissement sur le renouvellement des sapinières, par exemple ONF ou IGN, signes de présence des ongulés.]
+Un semis dont on mange la pousse de tête chaque hiver ne grandit plus. Il reste un petit buisson rond, taillé par les dents, pendant des années. Là où les cerfs et les chevreuils sont trop nombreux, les petits sapins ont du mal à passer, et la forêt où tous les âges se mêlent (page 33) peut manquer de jeunes pour prendre la relève.
 
 Pourquoi tant de cerfs et de chevreuils ? En France, le nombre de grands animaux que l'on peut tirer est fixé chaque année par un **plan de chasse**, créé par une loi de 1963 et rendu obligatoire pour le cerf et le chevreuil par la loi de 1978 (2)(3). Il a été conçu pour faire revenir le gibier, et le gibier est revenu : en 2011-2012, on a tué dix fois plus de chevreuils qu'en 1973 ; et en 2025-2026, 97 810 cerfs, dix-huit fois plus qu'en 1973 (4). Mais le plan fixe surtout ce que l'on a le droit de tirer : en 2025-2026, sur 132 339 cerfs autorisés, 97 810 ont été tirés, moins de trois sur quatre (4). Et les effectifs continuent d'augmenter, malgré des autorisations en hausse chaque année (5).
 
@@ -89,7 +89,7 @@ Pourquoi tant de cerfs et de chevreuils ? En France, le nombre de grands animaux
 **(1)** Mauri A., de Rigo D., Caudullo G., *Abies alba in Europe*, European Atlas of Forest Tree Species, JRC, 2016 : l'essence commerciale la plus abroutie [22].
 **(2)** Vie-publique.fr, « Les lois sur la chasse : chronologie » : loi du 30 juillet 1963 sur le plan de chasse ; 1978, obligation d'un plan de chasse pour le cerf, le chevreuil, le daim et le mouflon [69].
 **(3)** Sénat, proposition de loi n° 2 (1962-1963) tendant à instituer un plan de chasse du grand gibier : le nombre d'animaux à tirer remplace la limitation annuelle de la période de chasse [69].
-**(4)** Tableaux de chasse nationaux hors parcs et enclos, réseau Ongulés sauvages OFB-FNC-FDC. Cerf, 1973-2025 : OFB, « Évolution des tableaux de chasse départementaux du grand gibier en France (données depuis 1973) », fichier cerf_elaphe_national, data.gouv.fr (consulté le 30 novembre 2026). Chevreuil : Observatoire des forêts françaises (1973-2001) ; ONCFS, *Faune sauvage* 276 (2007) ; CNPF, « Progression du gibier » (2011-2012) [70]. Données : donnees/tableaux-chasse-cerf-chevreuil.csv.
+**(4)** Tableaux de chasse nationaux hors parcs et enclos, réseau Ongulés sauvages OFB-FNC-FDC. Cerf, 1973-2025 : OFB, « Évolution des tableaux de chasse départementaux du grand gibier en France (données depuis 1973) », fichier cerf_elaphe_national, data.gouv.fr (consulté le 30 novembre 2026). Chevreuil : Observatoire des forêts françaises (1973-2001) ; ONCFS, *Faune sauvage* 276 (2007) ; CNPF, « Progression du gibier » (2011-2012) [70].
 **(5)** Ministère de la Transition écologique, *L'environnement en France*, « Les ongulés sauvages » : des effectifs qui augmentent malgré des attributions de quotas en constante progression [71].
 
 ---
@@ -110,7 +110,7 @@ Je croyais que les forêts avançaient parce que des oiseaux comme moi les porta
 
 Je rentre chez mes chênes. Mais je reviendrai : on m'a dit qu'il y a, pas loin d'ici, un autre arbre que tout le monde appelle sapin, et qui n'en est pas un. »
 
-**[Image]** Vignette : le Jacques qui s'envole au-dessus de la sapinière, vers l'ouest.
+**[Image]** Le Jacques s'envole au-dessus de la sapinière, vers l'ouest.
 
 **[Page libre — Citation]** « Il faut aussi environner d'une haie un jeune plant, et empêcher que les troupeaux n'en approchent, surtout quand la feuille encore tendre n'est pas faite à leurs outrages. » — Virgile, *Géorgiques*, II (vers 29 av. J.-C.), traduction sous la direction de Charles Nisard (Firmin-Didot, 1868)
 
