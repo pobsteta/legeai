@@ -97,6 +97,8 @@ Le troisième est la sécheresse, de l'air comme du sol (8), qui tue les semis a
 
 **[Bulle]** « Un sabot, une gelée, un été sec. Trois façons de ne jamais devenir un grand sapin. »
 
+**[Bulle]** « De tous les arbres d'Europe, c'est lui le plus brouté. Être appétissant, ça a ses inconvénients. » (2)
+
 **[Page libre — Citation]** « Ils les rappellent donc. Le cerf, hors de danger, / Broute sa bienfaitrice : ingratitude extrême ! » — La Fontaine, *Fables*, V, 15, « Le Cerf et la Vigne » (1668), éd. Bernardin-Béchet, 1874
 
 **(1)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24].
@@ -120,11 +122,15 @@ Le sapin s'y régénère très bien sous lui-même (2). Les forestiers aiment y 
 
 **[Encadré — De l'autre côté de la frontière, 1871-1918]** De 1871 à 1918, l'Alsace et la Moselle sont allemandes, et leurs forêts aussi. Les forestiers de l'Alsace-Lorraine, formés à l'école prussienne d'Eberswalde, y appliquent leur méthode : couper à blanc, puis planter (4). Pour faire vite une futaie, ils préfèrent les pins et les épicéas ; après les tempêtes de 1898 et de 1902, c'est l'épicéa qui repeuple les parcelles (4). Ils coupent les sapins vers cent vingt ans, quand on les coupe vers cent ans côté français (4). Les Eaux et Forêts, en face, restent fidèles au sapin blanc et convertissent lentement, par éclaircies successives (4). D'un côté des forêts plus uniformes, de l'autre plus mêlées (4). C'est aussi sous l'administration allemande que le sapin de Nordmann arrive dans les Vosges, au Champ du Feu, à partir de 1890 (4).
 
-**[Légende]** La même forêt en vrai, sous la première neige : des sapins de tous les âges, et les jeunes qui attendent au pied des grands. À droite, un forestier mesure le tour d'un gros sapin au ruban. D'après une photographie de l'auteur [lieu et date à préciser].
+**[Légende]** La même forêt en vrai, sous la première neige : des sapins de tous les âges, et les jeunes qui attendent au pied des grands. À droite, un forestier mesure le tour d'un gros sapin au ruban.
 
 **[Légende]** Coupe d'une futaie jardinée : des sapins de tous les âges, un hêtre, une souche fraîche là où l'on a prélevé un gros arbre, et, dans sa lumière, les petits qui repartent.
 
 **[Bulle]** « Une forêt où l'on coupe sans jamais tout couper. Mes chênes de plaine n'ont pas eu cette chance. »
+
+**[Bulle]** « Deux siècles pour faire quarante-cinq mètres. En deux siècles, moi, j'aurais planté une forêt entière. » (3)
+
+**[Bulle]** « De l'autre côté de la frontière, on coupait tout et on replantait des épicéas. Ici, on a laissé les sapins grandir à leur rythme. » (4)
 
 **(1)** Réussir, « Pour que le roi des forêts ne vacille pas » : la sylviculture du sapin, historiquement en futaie jardinée, généralement en mélange avec d'autres essences [52].
 **(2)** Schéma régional de gestion sylvicole de PACA, fiche « Sapin pectiné : futaie sur stations favorables » (CRPF, OFME) : le sapin se régénère très bien sous lui-même ; présence du hêtre souhaitable jusqu'à 20 à 30 % du couvert [53].

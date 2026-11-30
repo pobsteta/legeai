@@ -232,3 +232,6 @@ La planche des dangers (79uaREdJAL) quitte le texte et revient en pleine page ; 
 | Page | Retenu | Source | Format | Sujet | Contrôle |
 |---|---|---|---|---|---|
 | 33 | `SyfgGGbUb8` (variante `If281rutvE`) | photo de l'auteur `photos/ABI-ALB_date-inconnue_futaie-neige-mesure-du-tour.jpg` (`nVSzmp4YQD`) ; style de `TdOUIyuVNR` | 16:9 | Futaie de sapins de tous âges sous la première neige, semis au pied des grands, forestier mesurant le tour d'un gros sapin au ruban. | Fidèle à la photo (cadrage, forestier, ruban). Branches horizontales, pas de port d'épicéa. Posée au-dessus de la coupe de futaie jardinée, page de droite. Lieu et date de la photo à préciser. |
+
+### 30 novembre 2026 — p. 32 : planche des dangers en pleine page
+Les trois dessins de `79uaREdJAL` (chevreuil et semis, pousse gelée, sol craquelé) recomposés en hauteur par Claude, agrandis, pour remplir la page de droite (`p32-dangers-pleine-page.jpg`). Essai d'agrandissement Magnific `xSIrRKPjfW` écarté : il n'ajoutait que du blanc. Aucun dessin nouveau.
