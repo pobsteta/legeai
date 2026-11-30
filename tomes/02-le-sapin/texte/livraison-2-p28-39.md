@@ -96,6 +96,8 @@ Le sapin s'y régénère très bien sous lui-même (2). Les forestiers aiment y 
 
 À la Joux, un sapin met plus de deux siècles à faire un arbre de quarante-cinq mètres (3).
 
+**[Encadré — De l'autre côté de la frontière, 1871-1918]** De 1871 à 1918, l'Alsace et la Moselle sont allemandes, et leurs forêts aussi. Les forestiers de l'Alsace-Lorraine, formés à l'école prussienne d'Eberswalde, y appliquent leur méthode : couper à blanc, puis planter (4). Pour faire vite une futaie, ils préfèrent les pins et les épicéas ; après les tempêtes de 1898 et de 1902, c'est l'épicéa qui repeuple les parcelles (4). Ils coupent les sapins vers cent vingt ans, quand on les coupe vers cent ans côté français (4). Les Eaux et Forêts, en face, restent fidèles au sapin blanc et convertissent lentement, par éclaircies successives (4). D'un côté des forêts plus uniformes, de l'autre plus mêlées (4). C'est aussi sous l'administration allemande que le sapin de Nordmann arrive dans les Vosges, au Champ du Feu, à partir de 1890 (4).
+
 **[Légende]** Coupe d'une futaie jardinée : des sapins de tous les âges, un hêtre, une souche fraîche là où l'on a prélevé un gros arbre, et, dans sa lumière, les petits qui repartent.
 
 **[Bulle]** « Une forêt où l'on coupe sans jamais tout couper. Mes chênes de plaine n'ont pas eu cette chance. »
@@ -103,6 +105,7 @@ Le sapin s'y régénère très bien sous lui-même (2). Les forestiers aiment y 
 **(1)** Réussir, « Pour que le roi des forêts ne vacille pas » : la sylviculture du sapin, historiquement en futaie jardinée, généralement en mélange avec d'autres essences [52].
 **(2)** Schéma régional de gestion sylvicole de PACA, fiche « Sapin pectiné : futaie sur stations favorables » (CRPF, OFME) : le sapin se régénère très bien sous lui-même ; présence du hêtre souhaitable jusqu'à 20 à 30 % du couvert [53].
 **(3)** Jura Tourisme et Geotrek CD39, fiche « Forêt de la Joux » [3].
+**(4)** Vaillot B., « L'empreinte écologique de la frontière franco-allemande (1871-1914) », *Revue du Rhin supérieur*, 3, 2021, p. 21-40 [67].
 
 ---
 
@@ -226,12 +229,13 @@ Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition
 [56] Ravussin P.-A. et al., 2015, *Nos Oiseaux* 62 : 5-28.
 [57] ONF Jura, PNR du Haut-Jura, Document d'objectifs Natura 2000 « Forêt du Massacre » (FR4301320), 22 juin 2006.
 [58] INPN, site Natura 2000 FR4312003 « Forêt du Massacre ».
+[67] Vaillot B., « L'empreinte écologique de la frontière franco-allemande (1871-1914) », *Revue du Rhin supérieur*, 3, 2021, p. 21-40 (en ligne sur ouvroir.fr).
 
 ## À vérifier avant le texte définitif
 
 - Page 28 : nombre de graines par écaille (deux) sur la Flore.
 - Page 29 : tout le paragraphe sur la sécherie aujourd'hui dépend de la visite.
-- Page 33 : traitement actuel de la forêt domaniale de la Joux.
+- Page 33 : traitement actuel de la forêt domaniale de la Joux ; l'encadré 1871-1918 repose sur un seul article (Vaillot 2021) : à recouper sur l'article « Les forêts d'Alsace-Lorraine (1871-1918) : les contrastes de l'héritage allemand, reflets de l'annexion », Histoire, économie et société, 1999 [auteur à relever] ; la « double révolution » évoquée par l'auteur reste à identifier.
 - Page 34 : les mesures de l'arbre suivi ; la bulle de fantaisie.
 - Page 35 : mycorhizes (source).
 - Page 38 : grand tétras situé dans la forêt du Massacre (indication de l'auteur, 29 novembre, confirmée par le Docob et l'INPN) ; chiffres récents à demander au Groupe Tétras Jura ; insectes du bois mort (source).
