@@ -113,7 +113,7 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p08-arbre-suivi-fin-avril_1loewXBr4r.jpg"
   ],
-  "hauteur_mm": 150,
+  "hauteur_mm": 185,
   "sur_la_page": true,
   "note": "posée sur la page de gauche, sous le texte, à la demande de l'auteur (30 novembre 2026) ; la page de droite reçoit la citation de Roucher"
  },
@@ -170,7 +170,9 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p10-fleurs-et-pollen_Do4Jhmwpcl.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 95,
+  "sur_la_page": true,
+  "note": "posée sur la page de gauche, sous le texte, à la demande de l'auteur (30 novembre 2026) ; la page de droite reçoit la citation de Reclus"
  },
  "11": {
   "fichiers": [

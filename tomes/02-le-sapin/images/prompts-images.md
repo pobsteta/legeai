@@ -139,3 +139,7 @@ L'auteur a photographié la fiche *Abies alba* (t. 2, p. 345), la planche des sa
 ## Page 9 du livre (page 19 du PDF) — les quatre stades remis à la bonne longueur (30 novembre 2026)
 
 Remarque de l'auteur : la pousse de l'année doit allonger le rameau. La planche `gOatN4RSXO` dessinait les quatre rameaux de même longueur. Deux nouvelles générations (`eINWf8YdqL`, `vQnXKuka47`) montraient bien l'allongement mais des aiguilles disposées tout autour du rameau, comme chez l'épicéa, et un dernier rameau ramifié : écartées (une planche fausse est une erreur). La planche est donc recomposée sans rien redessiner, par `outils/planche_p09_tome2.py` : au stade 3, la jeune pousse en pinceau est étirée en longueur ; au stade 4, un tronçon de peigne est ajouté au bout du rameau ; les quatre rameaux sont alignés sur leur branche pour que les longueurs se comparent. Fichier : `p09-rameau-quatre-stades-allonges.png`. Réserve : les proportions de l'allongement sont indicatives ; à refaire d'après les quatre passages sur l'arbre suivi.
+
+## Pages 8 et 10 du livre (30 novembre 2026)
+
+Page 8 : l'arbre de fin avril agrandi (185 mm). Page 10 : la planche des fleurs reste sur la page de gauche, sous le texte (« sur_la_page ») ; la page de droite reçoit une citation d'Élisée Reclus, *Histoire d'une montagne*, chapitre XVI (1880), texte vérifié sur Wikisource.

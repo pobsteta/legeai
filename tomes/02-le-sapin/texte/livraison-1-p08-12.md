@@ -34,6 +34,12 @@ Le danger du printemps tient en une nuit : la gelée tardive. Le sapin y est tr�
 
 **[Bulle]** « Douze mai. Mes chênes sont en feuilles depuis trois semaines. Ici, on prend son temps. » [À vérifier : écart moyen de débourrement entre chênes et sapin dans le réseau Renecofor.]
 
+**[Bulle]** « Une nuit de gel en mai, et toutes ces pousses tendres sont brûlées. Le sapin y est très sensible. » (3)
+
+**[Bulle — page de droite]** « Regardez le quatrième rameau : il a gagné une pousse au bout. Un printemps, une pousse. »
+
+**[Bulle — page de droite]** « La pousse neuve est d'un vert si tendre qu'il paraît jaune. Revenez en août : vous ne la retrouverez plus. »
+
 **[Bulle — page de droite]** « Dix ans d'aiguilles sur un seul rameau. Comptez les étages, vous aurez l'âge de la branche. » [À vérifier : le comptage des pousses annuelles sur un rameau de sapin, source à trouver.]
 
 **(1)** Lebourgeois F. et al., réseau RENECOFOR, phénologie 1997-2003 [23] : débourrement moyen du sapin pectiné le 12 mai, de l'épicéa le 10 mai.
@@ -55,6 +61,8 @@ Un sapin ne fleurit pas jeune. En forêt, il commence vers soixante ou soixante-
 **[Légende]** À gauche, un rameau avec ses fleurs mâles, grandeur nature ; à droite, une fleur femelle dressée, très agrandie ; en médaillon, un grain de pollen et ses deux sacs d'air, redessiné d'après une photographie au microscope.
 
 **[Bulle]** « Les fleurs femelles sont tout en haut. Pour une fois, seuls les oiseaux les voient. »
+
+**[Page libre — Citation]** « Là-haut, sous la pâle lumière reflétée par les cieux du nord, voici les sapins aux sombres rameaux ; sous la clarté vivifiante du midi, bien à leur aise comme en un immense espalier, voici les mélèzes au vert délicat. » — Élisée Reclus, *Histoire d'une montagne*, chapitre XVI (1880)
 
 **(1)** Mastweb (WSL), *Silver fir* : fleurs entre fin avril et mi-juin, juste avant les pousses ; fleurs femelles surtout dans le haut de la couronne ; fleurs mâles sous les pousses de l'année précédente, dans toute la couronne ; cônes mûrs en septembre [28].
 **(2)** Wrońska-Pilarek D. et al., 2020, *Pollen Morphology and Variability of Abies alba Mill. Genotypes from South-Western Poland*, Forests 11 : 1125 [30].
