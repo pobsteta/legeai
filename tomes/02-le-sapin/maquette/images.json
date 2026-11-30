@@ -289,10 +289,19 @@
   ]
  },
  "33": {
-  "fichiers": [
-   "tomes/02-le-sapin/images/p33-futaie-jardinee_TdOUIyuVNR.jpg"
-  ],
-  "hauteur_mm": 95
+  "zones": [
+   {
+    "fichiers": [
+     "tomes/02-le-sapin/images/p33-futaie-neige-mesure_SyfgGGbUb8.jpg"
+    ],
+    "note": "d'après la photo de l'auteur nVSzmp4YQD (futaie sous la neige, mesure du tour), style TdOUIyuVNR"
+   },
+   {
+    "fichiers": [
+     "tomes/02-le-sapin/images/p33-futaie-jardinee_TdOUIyuVNR.jpg"
+    ]
+   }
+  ]
  },
  "35": {
   "fichiers": [

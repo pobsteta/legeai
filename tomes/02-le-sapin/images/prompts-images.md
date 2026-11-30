@@ -227,3 +227,8 @@ Page 26 du livre (30 novembre 2026) : abroutissement et cage sous le texte (115 
 
 ### 30 novembre 2026 — p. 32 : les deux planches en pleine page
 La planche des dangers (79uaREdJAL) quitte le texte et revient en pleine page ; la planche des dégâts du gibier suit sur sa propre page. Le tome gagne une page du livre (deux pages du PDF double). La page blanche qui suit reçoit une page libre : La Fontaine, « Le Cerf et la Vigne » (V, 15), vers vérifiés sur l'édition Bernardin-Béchet, 1874. Aucune génération nouvelle.
+
+### 30 novembre 2026 — p. 33 : la futaie sous la neige
+| Page | Retenu | Source | Format | Sujet | Contrôle |
+|---|---|---|---|---|---|
+| 33 | `SyfgGGbUb8` (variante `If281rutvE`) | photo de l'auteur `photos/ABI-ALB_date-inconnue_futaie-neige-mesure-du-tour.jpg` (`nVSzmp4YQD`) ; style de `TdOUIyuVNR` | 16:9 | Futaie de sapins de tous âges sous la première neige, semis au pied des grands, forestier mesurant le tour d'un gros sapin au ruban. | Fidèle à la photo (cadrage, forestier, ruban). Branches horizontales, pas de port d'épicéa. Posée au-dessus de la coupe de futaie jardinée, page de droite. Lieu et date de la photo à préciser. |

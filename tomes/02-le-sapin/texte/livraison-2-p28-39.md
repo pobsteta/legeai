@@ -120,6 +120,8 @@ Le sapin s'y régénère très bien sous lui-même (2). Les forestiers aiment y 
 
 **[Encadré — De l'autre côté de la frontière, 1871-1918]** De 1871 à 1918, l'Alsace et la Moselle sont allemandes, et leurs forêts aussi. Les forestiers de l'Alsace-Lorraine, formés à l'école prussienne d'Eberswalde, y appliquent leur méthode : couper à blanc, puis planter (4). Pour faire vite une futaie, ils préfèrent les pins et les épicéas ; après les tempêtes de 1898 et de 1902, c'est l'épicéa qui repeuple les parcelles (4). Ils coupent les sapins vers cent vingt ans, quand on les coupe vers cent ans côté français (4). Les Eaux et Forêts, en face, restent fidèles au sapin blanc et convertissent lentement, par éclaircies successives (4). D'un côté des forêts plus uniformes, de l'autre plus mêlées (4). C'est aussi sous l'administration allemande que le sapin de Nordmann arrive dans les Vosges, au Champ du Feu, à partir de 1890 (4).
 
+**[Légende]** La même forêt en vrai, sous la première neige : des sapins de tous les âges, et les jeunes qui attendent au pied des grands. À droite, un forestier mesure le tour d'un gros sapin au ruban. D'après une photographie de l'auteur [lieu et date à préciser].
+
 **[Légende]** Coupe d'une futaie jardinée : des sapins de tous les âges, un hêtre, une souche fraîche là où l'on a prélevé un gros arbre, et, dans sa lumière, les petits qui repartent.
 
 **[Bulle]** « Une forêt où l'on coupe sans jamais tout couper. Mes chênes de plaine n'ont pas eu cette chance. »
