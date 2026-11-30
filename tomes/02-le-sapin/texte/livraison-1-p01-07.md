@@ -130,6 +130,8 @@ Dans le Jura et en Savoie, le pays a donné son nom à la forêt. En francoprove
 
 **[Bulle — page de droite]** « Un pays entier qui porte le nom d'une forêt. Moi, je porte celui d'un chêne. »
 
+**[Bulle — page de droite]** « Regardez votre sapin de Noël par-dessus : des aiguilles serrées en demi-cercle ? C'est un Nordmann, pas un pectiné. » (9)
+
 **[Bulle — page de droite]** « Le douglas s'appelle sapin et n'en est pas un. Moi, je m'appelle geai des chênes, et je suis dans un sapin. »
 
 **(1)** Häne K., Kaennel Dobbertin M., « Mon beau sapin, roi des forêts », *La Forêt* 12/06, WSL.
