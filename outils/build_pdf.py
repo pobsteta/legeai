@@ -781,6 +781,10 @@ def build():
     SPREAD = ARGS.double and ARGS.kdp and ARGS.illustre
     droite = []  # emplacements d'image de la page courante, posés en pleine page à droite (mode double)
 
+    def sur_la_page(key):
+        spec = IMAGES.get(key)
+        return isinstance(spec, dict) and bool(spec.get("sur_la_page"))
+
     def bulles_de_droite():
         """Les bulles placées sous l'image, sur la page de droite : alternées gauche, droite (miroir), gauche."""
         out, pose0 = [], None
@@ -930,7 +934,7 @@ def build():
                 else:
                     story += jacques_box(rest, W, "Parole")
             elif mk == "Légende":
-                if illustre and SPREAD:
+                if illustre and SPREAD and not sur_la_page(cur_page):
                     droite.append((cur_page, rest, zone_idx)); zone_idx += 1
                 elif illustre:
                     story += image_zone(cur_page, rest, W, zone=zone_idx); zone_idx += 1
@@ -939,6 +943,9 @@ def build():
             elif mk.startswith("Encadré"):
                 title = mk.split("—", 1)[1].strip() if "—" in mk else ""
                 story += encadre_box(title, rest, W)
+            elif mk in ("Image", "Carte") and illustre and SPREAD and sur_la_page(cur_page):
+                # images.json « sur_la_page » : l'image reste sur la page de gauche, à la suite du texte
+                story += image_zone(cur_page, mk + " : " + rest, W, zone=zone_idx); zone_idx += 1
             elif mk in ("Image", "Carte") and illustre and SPREAD:
                 droite.append((cur_page, mk + " : " + rest, zone_idx)); zone_idx += 1
             elif mk in ("Image", "Carte") and illustre:

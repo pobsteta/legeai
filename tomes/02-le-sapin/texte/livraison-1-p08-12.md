@@ -12,7 +12,9 @@
 
 *Fin avril, la neige fond par plaques sous les colonnes. Le sol réapparaît, brun d'aiguilles. Le sapin n'a pas changé de couleur de tout l'hiver ; on le croirait éveillé. Il ne l'est pas encore. Ses bourgeons sont fermés, durs, et il attend, lui aussi, que la terre se réchauffe.*
 
-**[Image]** Pleine page : l'arbre suivi, neige au pied, depuis le point de vue fixe [photo de fin avril, date de fonte à relever].
+**[Image]** L'arbre suivi, neige au pied, depuis le point de vue fixe [photo de fin avril, date de fonte à relever].
+
+**[Page libre — Citation]** « Vous, sapins, qui des mers devez braver la rage, / Apprenez sur les monts à défier l'orage. » — Jean-Antoine Roucher, *Les Mois*, chant XII, « Décembre » (1779)
 
 ---
 
