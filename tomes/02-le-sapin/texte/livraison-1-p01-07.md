@@ -134,7 +134,7 @@ Dans le Jura et en Savoie, le pays a donné son nom à la forêt. En francoprove
 
 **(1)** Häne K., Kaennel Dobbertin M., « Mon beau sapin, roi des forêts », *La Forêt* 12/06, WSL.
 **(2)** Bessat H., Germi C., *Lieux en mémoire de l'Alpe : toponymie des alpages en Savoie et vallée d'Aoste* [26].
-**(3)** Jules César, *La Guerre des Gaules*, I, 2 : *monte Iura altissimo, qui est inter Sequanos et Helvetios*
+**(3)** Jules César, *La Guerre des Gaules*, I, 2 : *monte Iura altissimo, qui est inter Sequanos et Helvetios*.
 **(4)** Wolf H., fiche technique EUFORGEN [21] ; Mauri et al., JRC, 2016 [22].
 **(5)** Jura Tourisme et Geotrek CD39, fiche « Forêt de la Joux » [3].
 **(6)** Ministère de l'Agriculture, fiche de conseils d'utilisation des MFR, *Abies alba*, version du 7 février 2022 : essence principale sur 557 000 ha, environ 212 millions de m³ sur pied (IGN 2016-2020).
