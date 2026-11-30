@@ -87,7 +87,7 @@ Les cerfs et les chevreuils blessent aussi les jeunes arbres avec leurs bois. Le
 
 Le cerf a deux façons de plus d'abîmer la forêt. L'**écorçage** : il arrache l'écorce avec les dents et la tire en lanières, sur des arbres de vingt à cinquante ans ; la plaie peut couvrir la moitié du tour du tronc, et la pourriture s'y installe (6). L'épicéa en souffre bien plus que le sapin, qui est peu écorcé (5)(6). Et le **battage** : au moment du rut, il frappe les buissons avec ses bois (6).
 
-**[Image dans le texte]** Planche des dangers : au centre, un semis de cinq ans ; autour, une tête de chevreuil, une pousse gelée, roussie, une feuille de sol craquelé.
+**[Légende]** Planche des dangers : au centre, un semis de cinq ans ; autour, une tête de chevreuil, une pousse gelée, roussie, une feuille de sol craquelé.
 
 Le deuxième tombe du ciel une nuit de mai : la gelée de printemps, à laquelle le sapin est très sensible (7), et plus encore à basse altitude (8).
 
@@ -96,6 +96,8 @@ Le troisième est la sécheresse, de l'air comme du sol (8), qui tue les semis a
 **[Légende]** Les dégâts du gibier en forêt. En haut à gauche, l'abroutissement : un sapin d'une douzaine d'années, brouté chaque hiver, resté buisson ; les pousses ne sont pas coupées net, mais mâchonnées. En haut à droite, le frottis : l'écorce arrachée par les bois, en lambeaux qui pendent le long de la tige. En bas à gauche, l'écorçage d'été, sur un épicéa : une large lanière d'écorce arrachée jusqu'au bois, et plus bas une vieille plaie bordée de son bourrelet de cicatrisation. En bas à droite, le battage : des buissons frappés par un cerf au rut, branches cassées, sol piétiné (6). [Image d'étude, d'après les descriptions de Daburon, 1963, et des fiches du WSL.]
 
 **[Bulle]** « Un sabot, une gelée, un été sec. Trois façons de ne jamais devenir un grand sapin. »
+
+**[Page libre — Citation]** « Ils les rappellent donc. Le cerf, hors de danger, / Broute sa bienfaitrice : ingratitude extrême ! » — La Fontaine, *Fables*, V, 15, « Le Cerf et la Vigne » (1668), éd. Bernardin-Béchet, 1874
 
 **(1)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24].
 **(2)** Mauri A. et al., JRC, 2016 [22].

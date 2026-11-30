@@ -49,13 +49,6 @@
   ],
   "note": "Panneaux 1-3 : Magnific Lwmkx7OswO, d'après Thomé 1885, fig. 3-8. Panneau 4 (éclaté) : montage des pièces de Magnific w4ElFIw7EI (pointillés retirés), assemblé par Claude ; mise en grille 2 x 2"
  },
- "32-texte": {
-  "fichiers": [
-   "tomes/02-le-sapin/images/p32-dangers_79uaREdJAL.jpg"
-  ],
-  "hauteur_mm": 50,
-  "note": "planche des dangers, passée dans le texte le 30 novembre 2026"
- },
  "39": {
   "fichiers": [
    "tomes/02-le-sapin/images/p39-ancien-president-52m_79umn0wJAL.jpg",
@@ -278,10 +271,22 @@
   "sur_la_page": true
  },
  "32": {
-  "fichiers": [
-   "tomes/02-le-sapin/images/p32-degats-gibier-planche.jpg"
-  ],
-  "note": "planche des dégâts : Magnific SyfgwRSUb8 (abroutissement), YMUncvpWeC (frottis), lJvsSYwgv9 (écorçage), LwmjlWhswO (battage), style 79uaREdJAL ; d'après les descriptions de Daburon 1963 (RFF) et des fiches WSL ; assemblage et titres par Claude"
+  "zones": [
+   {
+    "fichiers": [
+     "tomes/02-le-sapin/images/p32-dangers_79uaREdJAL.jpg"
+    ],
+    "une_par_page": true,
+    "note": "planche des dangers, remise en pleine page le 30 novembre 2026 (page ajoutée au tome)"
+   },
+   {
+    "fichiers": [
+     "tomes/02-le-sapin/images/p32-degats-gibier-planche.jpg"
+    ],
+    "une_par_page": true,
+    "note": "planche des dégâts : Magnific SyfgwRSUb8 (abroutissement), YMUncvpWeC (frottis), lJvsSYwgv9 (écorçage), LwmjlWhswO (battage), style 79uaREdJAL ; d'après les descriptions de Daburon 1963 (RFF) et des fiches WSL ; assemblage et titres par Claude"
+   }
+  ]
  },
  "33": {
   "fichiers": [
