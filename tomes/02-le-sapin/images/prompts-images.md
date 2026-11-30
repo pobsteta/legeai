@@ -135,3 +135,7 @@ L'auteur a photographié la fiche *Abies alba* (t. 2, p. 345), la planche des sa
 | Page | Identifiant | Références | Format | Sujet | Réserves |
 |---|---|---|---|---|---|
 | 1 | `YMUiyCaWeC` (retenu ; variante `SyfkFcGUb8`) | photo de l'auteur `ovR4LHZ829` (sujet) ; gravure du gland germé du tome 1 `TdlylfPVNR` (style seulement) | 3:4 | La graine ailée seule au centre, gravure sur papier ancien crème, pleine page comme le gland du tome 1. | Graine montrée séparée de l'aile, comme sur la photo ; la légende le dit. Bloc « Gravure » avec « papier ancien légèrement crème » au lieu de « papier blanc ». |
+
+## Page 9 du livre (page 19 du PDF) — les quatre stades remis à la bonne longueur (30 novembre 2026)
+
+Remarque de l'auteur : la pousse de l'année doit allonger le rameau. La planche `gOatN4RSXO` dessinait les quatre rameaux de même longueur. Deux nouvelles générations (`eINWf8YdqL`, `vQnXKuka47`) montraient bien l'allongement mais des aiguilles disposées tout autour du rameau, comme chez l'épicéa, et un dernier rameau ramifié : écartées (une planche fausse est une erreur). La planche est donc recomposée sans rien redessiner, par `outils/planche_p09_tome2.py` : au stade 3, la jeune pousse en pinceau est étirée en longueur ; au stade 4, un tronçon de peigne est ajouté au bout du rameau ; les quatre rameaux sont alignés sur leur branche pour que les longueurs se comparent. Fichier : `p09-rameau-quatre-stades-allonges.png`. Réserve : les proportions de l'allongement sont indicatives ; à refaire d'après les quatre passages sur l'arbre suivi.

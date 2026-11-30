@@ -161,9 +161,10 @@
  },
  "9": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p09-rameau-quatre-stades_gOatN4RSXO.jpg"
+   "tomes/02-le-sapin/images/p09-rameau-quatre-stades-allonges.png"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 95,
+  "note": "recomposée par outils/planche_p09_tome2.py d'après gOatN4RSXO : la pousse de l'année allonge le rameau (stades 3 et 4)"
  },
  "10": {
   "fichiers": [
