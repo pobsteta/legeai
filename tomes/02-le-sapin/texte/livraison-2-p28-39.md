@@ -218,6 +218,8 @@ Puis viennent les branches mortes, le bois du cœur que des champignons attaquen
 
 **[Bulle]** « Une cime en nid de cigogne, et pas une cigogne à l'horizon. Je propose ma candidature. »
 
+**[Bulle]** « Une pointe, puis un œuf, puis une table. Moi, en vieillissant, je change de plumes, pas de silhouette. » (1)
+
 **[Page libre — Citation]** « Arbres de la forêt, vous connaissez mon âme ! / Au gré des envieux, la foule loue et blâme ; / Vous me connaissez, vous ! … » — Victor Hugo, *Les Contemplations*, III, 24, « Aux arbres » (1856)
 
 **(1)** Häne K., Kaennel Dobbertin M., WSL : cime d'abord conique et pointue, puis ovoïde, pour finir étalée, en « nid de cigogne » [36].
