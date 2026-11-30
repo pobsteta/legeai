@@ -73,10 +73,17 @@
  },
  "18-texte": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p18-sapiniere-en-souffrance_vQnBg77a47.jpg"
+   "tomes/02-le-sapin/images/p18-sapiniere-en-souffrance_Eb0tZNiuuO.jpg"
   ],
-  "hauteur_mm": 128,
+  "hauteur_mm": 165,
   "note": "image d'étude, générée d'après description (sapins pectinés dépérissants) ; à refaire d'après une photographie de l'auteur"
+ },
+ "19-texte": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p19-megastigme-et-graine_If2pNNmtvE.jpg"
+  ],
+  "hauteur_mm": 75,
+  "note": "image d'étude, d'après description du genre Megastigmus et la photo de graine de l'auteur ; espèce à préciser"
  },
  "19": {
   "fichiers": [

@@ -30,6 +30,8 @@ C'est cette légèreté qui fait voyager la graine. Elle tombe en tournant sur e
 
 Une bonne partie des graines ne lèvera jamais. Certaines sont vides. D'autres ont été mangées dans le cône par la larve d'une petite guêpe, le mégastigme du sapin (4). Une fois au sol, les mulots et les campagnols en prennent leur part (5). Et l'écureuil ? Il préfère nettement les graines de l'épicéa, et a tendance à éviter celles du sapin : leur goût, chargé de résine, pourrait l'expliquer (6).
 
+**[Image dans le texte]** Le mégastigme, très agrandi : une petite guêpe de quelques millimètres, la tache sombre de son aile avant, et la longue tarière avec laquelle la femelle pond dans la graine encore dans le cône. À droite, une graine ouverte : la larve, sans pattes, a mangé l'amande (4). [Espèce et taille à préciser.]
+
 **[Légende]** Planche : la graine et son aile, grandeur nature et grossies cinq fois ; une écaille de cône avec sa bractée ; à côté, pour l'échelle, un gland du tome 1.
 
 **[Bulle]** « Une graine de sapin pèse cent fois moins qu'un gland. Je ne sais même pas où la mettre dans mon gosier. »

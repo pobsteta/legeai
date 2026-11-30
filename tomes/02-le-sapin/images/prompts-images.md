@@ -159,3 +159,9 @@ Page 17 du livre (30 novembre 2026) : bulle du Jacques retirée à la demande de
 ## Page 18 du livre — une sapinière qui souffre (30 novembre 2026)
 
 Demande de l'auteur : une illustration « forêt en souffrance » sur la page de gauche, entre le regard et « Là-haut ». Nouveau marqueur `**[Image dans le texte]**` (clé `18-texte` dans images.json). Retenu `vQnBg77a47` (bloc « Scène », style de `lJvI4Cygv9`, silhouette d'après la photo de l'auteur `huz9I2QvqL`). Écartés : `N2K7DyT6D9`, `Lwm5R1qswO` (branches retombantes d'épicéa, bouleaux), `rg8HRzUxtc`. Image d'étude : à refaire d'après une photographie de l'auteur d'une sapinière dépérissante.
+
+Page 18, sapinière qui souffre, plus haute : `Eb0tZNiuuO` (même scène redessinée en 4:5 d'après `vQnBg77a47`). Écartés : `YMURb9MWeC` et `u5TmZFJQLD` (élargissements : sol coupé, ciel vide), `5jdEW2uKxe`.
+
+## Page 19 du livre — le mégastigme (30 novembre 2026)
+
+Demande de l'auteur : illustrer la petite guêpe. `If2pNNmtvE` retenu (graine d'après la photo de l'auteur `ovR4LHZ829`, guêpe d'après la description du genre *Megastigmus* : tache sombre de l'aile avant, longue tarière). Écartés : `tCAe98BmZJ` et `gOa1BlvSXO` (larve à pattes : les larves de chalcidiens n'en ont pas), `1loFDMzr4r` (deux taches par aile). Image d'étude : espèce, couleur et taille à vérifier sur une source entomologique.
