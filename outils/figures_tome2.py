@@ -125,18 +125,30 @@ def _fond_france(ax, depts=()):
 
 
 def fig_trois_cercles():
+    """Les trois cercles posés sur une sapinière vue du ciel, en noir et blanc (fond : Magnific bxeHezd5Y2, ~120 m de côté)."""
+    from PIL import Image as _Im
+    import numpy as np
+    import matplotlib.patheffects as pe
+    fond = _Im.open(os.path.join(TOME, "images", "fonds", "p30-sapiniere-vue-du-ciel_bxeHezd5Y2.jpg")).convert("L")
+    a = np.asarray(fond).astype(float) / 255.0
+    lo, hi = np.percentile(a, (1, 99.5))
+    a = np.clip((a - lo) / (hi - lo), 0, 1) * 0.9 + 0.05  # étire le contraste
     fig, ax = plt.subplots(figsize=(7.2, 7.2))
+    # 800 px pour 120 m ; l'arbre central est au pixel (395, 395)
+    c = 395 * 120 / 800 - 60
+    ax.imshow(a, cmap="gray", vmin=0, vmax=1, extent=(-60 - c, 60 - c, -60 + c, 60 + c), interpolation="lanczos")
     ax.set_xlim(-60, 60); ax.set_ylim(-60, 60); ax.set_aspect(1); ax.axis("off")
-    ax.add_patch(Circle((0, 0), 5, facecolor=BLEU_L, edgecolor=BLEU_NUIT, lw=1.4))
-    ax.add_patch(Circle((0, 0), 31, facecolor="none", edgecolor=BLEU_NUIT, lw=1.4))
-    ax.add_patch(Circle((0, 0), 52, facecolor="none", edgecolor=fv.GREY, lw=1.2, ls=(0, (2, 3))))
-    ax.plot([0], [0], marker="^", ms=16, color=fv.GREEN, mec=fv.INK)
-    ax.text(0, -8.5, "la gravité : quelques mètres", ha="center", fontsize=10, color=fv.INK)
-    ax.text(0, 33.5, "le vent : la moitié des graines à moins de 31 m", ha="center", fontsize=10, color=BLEU_NUIT)
-    ax.text(0, 54.5, "le troisième cercle : vide — aucun oiseau ne porte ni n'enterre la graine", ha="center", fontsize=10,
-            color=fv.GREY, style="italic")
-    ax.text(-58, -58, "Rayons des deux premiers cercles à l'échelle ; le troisième, sans échelle, pour mémoire (tome 1 : le geai). "
-            "Distance de dispersion : Cremer et al., 2012.", **fv.NOTE)
+    halo = [pe.withStroke(linewidth=3.2, foreground="black")]
+    ax.add_patch(Circle((0, 0), 5, facecolor=(1, 1, 1, 0.18), edgecolor="white", lw=2.4, path_effects=halo))
+    ax.add_patch(Circle((0, 0), 31, facecolor="none", edgecolor="white", lw=2.4, path_effects=halo))
+    ax.add_patch(Circle((0, 0), 52, facecolor="none", edgecolor="white", lw=2, ls=(0, (3, 3))))
+    st = dict(ha="center", fontsize=10.5, color="white", path_effects=halo)
+    ax.text(0, -9.5, "la gravité : quelques mètres", **st)
+    ax.text(0, 33.5, "le vent : la moitié des graines à moins de 31 m", **st)
+    ax.text(0, 54.5, "le troisième cercle : vide — aucun oiseau ne porte ni n'enterre la graine", style="italic", **dict(st, fontsize=10))
+    fig.text(0.125, 0.07, "Rayons des deux premiers cercles à l'échelle de la photographie (environ 120 m de côté) ; le troisième, "
+             "sans échelle, pour mémoire (tome 1 : le geai). Distance de dispersion : Cremer et al., 2012. "
+             "Fond : sapinière vue du ciel, image générée.", wrap=True, **fv.NOTE)
     fv.save(fig, "p30-trois-cercles", "carte")
 
 

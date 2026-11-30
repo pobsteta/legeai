@@ -50,7 +50,7 @@ Pour le sapin, le premier cercle est le même : la graine qui tombe sous sa mèr
 
 C'est pour cela que le sapin a avancé si lentement après la dernière glaciation (pages 46-47). Et c'est pour cela qu'une sapinière se renouvelle sur place : qui sème une forêt de sapins ? La forêt elle-même.
 
-**[Légende]** Les trois cercles, au gabarit du tome 1 : la gravité, le vent, et le troisième, en pointillé, vide.
+**[Légende]** Les trois cercles, au gabarit du tome 1, posés sur une sapinière vue du ciel : la gravité, quelques mètres autour du sapin du centre ; le vent, la moitié des graines à moins de trente et un mètres ; et le troisième, en pointillé, vide. La photographie couvre environ cent vingt mètres de côté (image générée).
 
 **[Bulle]** « Au tome 1, le troisième cercle, c'était moi. Ici, il est vide. »
 

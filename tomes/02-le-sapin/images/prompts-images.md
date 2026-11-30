@@ -214,3 +214,6 @@ Page 26 du livre (30 novembre 2026) : abroutissement et cage sous le texte (115 
 
 ## Page 19, page de droite (PDF 39) — écaille, bractée et gland, refaits
 - Même correction que la page 56 (30 novembre 2026) : ailes en miroir, bords droits au centre, graines à la base ; bractée en languette au dos, pointe au-delà du bord (Thomé 1885, fig. 5-7). Écaille et bractée : Magnific `fHWvZSNCDY` (variante `ovRXPkB829`), style de l'ancienne planche `Lwm5aYIswO` ; gland de l'ancienne planche conservé, remonté par Claude à la même place et à la même hauteur. Légende reprise.
+
+## Page 30 (PDF 61) — les trois cercles sur une sapinière vue du ciel
+- Demande de l'auteur (30 novembre 2026), d'après une photo d'exemple de forêt de conifères vue du ciel (non utilisée : image de tiers). Fond généré par Magnific, `bxeHezd5Y2` (sapinière du Jura vue d'un drone, environ 120 m de côté, un sapin au centre ; essais `YMUzSjyWeC`, `MBPTywoDCm` trop rapprochés, `8aZBZJuIrU` variante), rangé dans `images/fonds/`. Passé en noir et blanc et recadré sur le sapin central dans `fig_trois_cercles` ; cercles blancs de 5, 31 et 52 m à l'échelle de la photo (le troisième sans échelle, comme avant).
