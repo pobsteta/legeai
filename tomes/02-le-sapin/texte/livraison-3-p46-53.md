@@ -193,7 +193,7 @@ Pour le sapin seul, la ressource française représente environ 212 millions de 
 
 **[Bulle]** « Dix-huit millions de mètres cubes d'arbres morts par an. Je n'ose pas compter en glands. »
 
-**[Page libre — Citation]** « De noirs sapins entremêlés de hêtres prodigieux, dont plusieurs tombés de vieillesse et entrelacés les uns dans les autres, fermaient ce réduit de barrières impénétrables… » — Jean-Jacques Rousseau, *Les Rêveries du promeneur solitaire*, Septième promenade (1782)
+**[Page libre — Citation]** « Mes pins, mes sapins, mes mélèzes, mes cèdres tenant jamais ce qu'ils promettent, la Vallée-aux-Loups deviendra une véritable chartreuse. » — Chateaubriand, *Mémoires d'outre-tombe*, livre premier (La Vallée-aux-Loups, 4 octobre 1811)
 
 **(1)** IGN, *Inventaire forestier national*, résultats 2026, d'après Vie-publique.fr, 2026 [17].
 **(2)** Ministère de l'Agriculture, fiche MFR *Abies alba*, 2022 (IGN 2016-2020).
@@ -212,7 +212,7 @@ Pour le sapin seul, la ressource française représente environ 212 millions de 
 
 **[Légende]** Carte « à la Cassini » des sapinières françaises : Vosges, Jura, Alpes, Massif central, Pyrénées.
 
-**[Page libre — Citation]** « J'ai vu dans les sapins passer la lune horrible, / Et j'ai cru par moments, muet, épouvanté, / Surprendre l'attitude effarée et terrible / De la création devant l'éternité. » — Victor Hugo, *Toute la lyre*, II (Cauterets, 28 août ; publié en 1888)
+**[Page libre — Citation]** « Plus haut, les noirs sapins, mousses des précipices, / Et les grands prés tachés d'éclatantes génisses, / Et les chalets perdus pendant tout un été / Sur les derniers sommets de ce globe habité… » — Alphonse de Lamartine, « Ressouvenir du lac Léman » (1842), *Œuvres complètes*, 1860, t. 1
 
 **(1)** DSF, rencontres franco-allemandes du massif jurassien, juin 2025 [16].
 **(2)** DSF Bourgogne-Franche-Comté, *Information technique sapin pectiné*, mars 2023 [5].
