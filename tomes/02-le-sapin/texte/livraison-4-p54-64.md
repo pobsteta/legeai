@@ -30,6 +30,8 @@ Choisissez un sapin — celui de la forêt où vous marchez, du parc, d'un pâtu
 
 **[Bulle]** « Pas d'âge au tour de taille pour celui-là. Il a pu passer un siècle à l'ombre sans grossir. »
 
+**[Bulle]** « Un bâton, un bras tendu, et deux triangles semblables font le reste. Moi, pour savoir la hauteur, je monte à la cime. » (1)
+
 **(1)** Méthode dite du bâton (ou de la croix du bûcheron), fondée sur les triangles semblables : voir tome 1, page 54, note 1.
 
 ---

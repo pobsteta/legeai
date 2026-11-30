@@ -13,6 +13,7 @@ tomes/01-le-chene/texte/livraison-1-p01-27.md (## Page N — titre, **[Regard]**
 Un encadré long s'ouvre par **[Encadré — titre]** seul sur sa ligne : les paragraphes qui
 suivent lui appartiennent jusqu'au prochain marqueur, note, titre ou séparateur ---.
 """
+import sys
 import re
 import argparse
 from reportlab import rl_config
@@ -848,6 +849,13 @@ def build():
             continue
         if kind == "page" and ARGS.kdp:
             in_annexe = data.startswith("Annexe")
+            if in_annexe and libre and ARGS.double:
+                # la « page libre » de la dernière page avant l'annexe ne doit pas se perdre
+                if SPREAD:
+                    poser_droite()
+                story.append(DocIf("(doc.page + %d) %% 2 == 0" % (ARGS.premiere_page - 1),
+                                   [PageBreak(), cadre_centre(list(libre), W, PAGE_H - TM - BM)]))
+                libre.clear()
         if in_annexe:
             continue
         if kind == "para" and intro_skipped < 2 and not first_page_done:

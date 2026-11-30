@@ -212,7 +212,7 @@ Pour le sapin seul, la ressource française représente environ 212 millions de 
 
 **[Légende]** Carte « à la Cassini » des sapinières françaises : Vosges, Jura, Alpes, Massif central, Pyrénées.
 
-**[Bulle]** « Regardez sous les grands. Les petits disent si la forêt a un avenir. »
+**[Page libre — Citation]** « J'ai vu dans les sapins passer la lune horrible, / Et j'ai cru par moments, muet, épouvanté, / Surprendre l'attitude effarée et terrible / De la création devant l'éternité. » — Victor Hugo, *Toute la lyre*, II (Cauterets, 28 août ; publié en 1888)
 
 **(1)** DSF, rencontres franco-allemandes du massif jurassien, juin 2025 [16].
 **(2)** DSF Bourgogne-Franche-Comté, *Information technique sapin pectiné*, mars 2023 [5].
