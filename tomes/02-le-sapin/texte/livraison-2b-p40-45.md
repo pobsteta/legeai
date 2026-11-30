@@ -54,7 +54,7 @@ Un vieux sapin de la Joux, de la racine à la cime, comme un immeuble dont chaqu
 
 **Qui dépend de qui.** La chouette de Tengmalm dépend du pic noir, qui lui fournit sa maison. Le gui dépend de la grive, qui le sème, et du sapin, qui le nourrit. Le curvidenté dépend de la sécheresse, qui affaiblit le sapin pour lui. Les abeilles du miel de sapin dépendent des pucerons. Et le sapin, lui, ne dépend d'aucun oiseau pour se semer : seulement du vent, et de l'ombre de sa mère.
 
-**[Légende]** Les cinq à connaître, et deux de ceux qui dépendent d'eux. En haut : la grive draine et le bec-croisé des sapins, le pic noir, le curvidenté, vu de profil (un mâle, avec ses dents recourbées au bout des élytres), et le chermès ; ces deux-là sont très agrandis, le curvidenté ne mesurant que trois millimètres environ (10). En bas : la chouette de Tengmalm dans une ancienne loge de pic noir, et l'abeille qui boit une goutte de miellat sur un rameau de sapin.
+**[Légende]** Les cinq à connaître, et deux de ceux qui dépendent d'eux. En haut : la grive draine et le bec-croisé des sapins, le pic noir, le curvidenté, vu de profil (un mâle, avec ses dents recourbées au bout des élytres), et une colonie de chermès sur l'écorce d'un rameau, petits insectes noirs bordés de cire blanche ; ces deux-là sont très agrandis, le curvidenté ne mesurant que trois millimètres environ (10). En bas : la chouette de Tengmalm dans une ancienne loge de pic noir, et l'abeille qui boit une goutte de miellat sur un rameau de sapin.
 
 **[Bulle]** « Une chouette qui habite chez un pic. Je n'ai jamais su construire une maison. »
 
