@@ -142,10 +142,11 @@ def fig_trois_cercles():
     ax.add_patch(Circle((0, 0), 5, facecolor=(1, 1, 1, 0.18), edgecolor="white", lw=2.4, path_effects=halo))
     ax.add_patch(Circle((0, 0), 31, facecolor="none", edgecolor="white", lw=2.4, path_effects=halo))
     ax.add_patch(Circle((0, 0), 52, facecolor="none", edgecolor="white", lw=2, ls=(0, (3, 3))))
-    st = dict(ha="center", fontsize=10.5, color="white", path_effects=halo)
+    st = dict(ha="center", va="center", fontsize=10.5, color=fv.INK,
+              bbox=dict(boxstyle="round,pad=0.35", facecolor="white", edgecolor="none", alpha=0.92))
     ax.text(0, -9.5, "la gravité : quelques mètres", **st)
-    ax.text(0, 33.5, "le vent : la moitié des graines à moins de 31 m", **st)
-    ax.text(0, 54.5, "le troisième cercle : vide — aucun oiseau ne porte ni n'enterre la graine", style="italic", **dict(st, fontsize=10))
+    ax.text(0, 31, "le vent : la moitié des graines à moins de 31 m", **st)
+    ax.text(0, 52, "le troisième cercle : vide — aucun oiseau ne porte ni n'enterre la graine", style="italic", **dict(st, fontsize=10, color=fv.GREY))
     fig.text(0.125, 0.07, "Rayons des deux premiers cercles à l'échelle de la photographie (environ 120 m de côté) ; le troisième, "
              "sans échelle, pour mémoire (tome 1 : le geai). Distance de dispersion : Cremer et al., 2012. "
              "Fond : sapinière vue du ciel, image générée.", wrap=True, **fv.NOTE)
