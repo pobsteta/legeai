@@ -187,7 +187,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p15-ecorce-et-racines_YMUsX81WeC.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 95,
+  "sur_la_page": true
  },
  "16": {
   "fichiers": [

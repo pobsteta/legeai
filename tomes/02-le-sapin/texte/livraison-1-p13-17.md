@@ -58,6 +58,8 @@ Sur l'écorce lisse du jeune sapin, vous verrez de petites bosses : des poches d
 
 **[Bulle]** « Plus de mille millimètres de pluie par an. Je comprends mieux pourquoi j'ai les plumes mouillées. »
 
+**[Page libre — Citation]** « …pleure dans les sapins ; pas de soleil levant ; / Tout frissonne ; le ciel, de teinte grise et mate, / Nous verse tristement un jour de casemate. » — Victor Hugo, *Toute la lyre*, II (1888)
+
 **(1)** DSF Bourgogne-Franche-Comté, *Information technique sapin pectiné*, mars 2023 [5].
 **(2)** Häne K., Kaennel Dobbertin M., « Mon beau sapin, roi des forêts », *La Forêt* 12/06, WSL : racines pivotantes, sapin beaucoup moins vulnérable au déracinement par le vent que l'épicéa [36].
 
