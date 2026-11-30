@@ -280,3 +280,6 @@ Puis recadrage des deux images au format 1,76:1 (p50-grumes-rocher-de-dabo-large
 ## Page 53 (PDF 104) — carte des sapinières en largeur
 `p53-carte-sapinieres` (outils/figures_tome2.py) redessinée en 3:2 : l'Atlantique prolongé à l'ouest (xlim −12,6), titre « Les sapinières françaises par massif » et sous-titre posés dans cet espace. Données inchangées. La carte remonte sur la page de texte (sur_la_page, 130 mm) et occupe toute la largeur ; la bulle passe en page 105.
 Reprise : retour au format carré, la France occupe toute la largeur du cadre (xlim −5,0 → 9,7) ; titre et source sur deux lignes, tout au nord, posés sur la carte. Sur la page de texte à 152 mm (le plus grand qui tient sous le texte avec sa légende). La bulle « Regardez sous les grands » est supprimée ; page 105 : Page libre, Hugo.
+
+## Page 47 (PDF 92) — carte « France avenir »
+`p47-france-avenir` recadrée comme la carte de la page 53 : la France occupe toute la largeur du cadre (xlim −5,0 → 9,7), le titre-note passe sur deux lignes au nord, sur la carte ; la légende (flèche, départements) remonte dans l'angle sud-ouest. Sur la page : 125 mm, le plus grand qui garde la bulle en page 92.

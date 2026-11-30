@@ -234,14 +234,17 @@ def fig_france_avenir():
     rows = _registre()
     fig, ax = plt.subplots(figsize=(7.2, 7.2))
     _fond_france(ax, {r["dept"] for r in rows})
+    # la France occupe toute la largeur du cadre ; le titre, sur deux lignes, est posé tout au nord, sur la carte
+    ax.set_xlim(-5.0, 9.7); ax.set_ylim(41.3, 51.75)
     for nom, x0, y0, x1, y1 in (("Vosges", 6.2, 47.6, 6.9, 48.3), ("Jura", 5.4, 46.2, 6.1, 46.8), ("Alpes", 5.6, 44.6, 6.5, 45.3),
                                  ("Massif central", 2.9, 44.6, 3.0, 45.4), ("Pyrénées", 1.0, 43.6, 1.2, 42.9)):
         ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle="-|>,head_length=6,head_width=3", color=fv.RED, lw=1.8))
-    ax.text(-5.1, 42.2, "→  vers le haut des montagnes", fontsize=9, color=fv.RED, va="center")
-    ax.add_patch(plt.Rectangle((-5.15, 41.55), 0.3, 0.3, facecolor=BLEU_L))
-    ax.text(-4.75, 41.7, "départements des massifs du sapin (registre national)", fontsize=8.5, va="center")
-    ax.text(-5.3, 51.25, "Schéma : le sapin recule en plaine et à basse altitude et pourrait monter en montagne. Zones de dépérissement : "
-            "données du DSF à relever. " + fv.FOND, **fv.NOTE)
+    ax.text(-4.8, 42.55, "→  vers le haut des montagnes", fontsize=9, color=fv.RED, va="center")
+    ax.add_patch(plt.Rectangle((-4.85, 41.9), 0.3, 0.3, facecolor=BLEU_L))
+    ax.text(-4.45, 42.05, "départements des massifs du sapin\n(registre national)", fontsize=8.5, va="center")
+    ax.text(2.35, 51.68, "Schéma : le sapin recule en plaine et à basse altitude et pourrait monter en montagne.\n"
+            "Zones de dépérissement : données du DSF à relever. " + fv.FOND,
+            ha="center", va="top", multialignment="center", **fv.NOTE)
     fv.save(fig, "p47-france-avenir", "carte")
 
 
