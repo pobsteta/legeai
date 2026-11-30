@@ -112,6 +112,8 @@ Je rentre chez mes chênes. Mais je reviendrai : on m'a dit qu'il y a, pas loin 
 
 **[Image]** Vignette : le Jacques qui s'envole au-dessus de la sapinière, vers l'ouest.
 
+**[Page libre — Citation]** « Il faut aussi environner d'une haie un jeune plant, et empêcher que les troupeaux n'en approchent, surtout quand la feuille encore tendre n'est pas faite à leurs outrages. » — Virgile, *Géorgiques*, II (vers 29 av. J.-C.), traduction sous la direction de Charles Nisard (Firmin-Didot, 1868)
+
 ---
 
 ## Sources nouvelles de cette livraison (à reporter dans le chemin de fer)
@@ -129,5 +131,5 @@ Je rentre chez mes chênes. Mais je reviendrai : on m'a dit qu'il y a, pas loin 
 
 - Page 23 : saison du débardage dans le Jura ; conditions de réutilisation des plaques Coutemoine ; éditeur et date de la carte 982.
 - Page 24 : la valeur du schilling à Sélestat en 1521 ; l'essence de l'arbre de 1521 (formulation prudente) ; gravure ancienne pour le dessin ; bandes blanches du Nordmann ; source professionnelle pour le Nordmann.
-- Page 26 : effet de l'abroutissement sur le renouvellement (source française) ; reprendre le graphique sur la série complète de l'OFB (data.gouv.fr, « Évolution des tableaux de chasse départementaux du grand gibier », 1973-2026) au lieu des points épars ; la citation de Virgile (haie autour du jeune plant) est mise de côté.
+- Page 26 : effet de l'abroutissement sur le renouvellement (source française) ; reprendre le graphique sur la série complète de l'OFB (data.gouv.fr, « Évolution des tableaux de chasse départementaux du grand gibier », 1973-2026) au lieu des points épars ; la citation de Virgile (haie autour du jeune plant) passe en page libre de la page 27.
 - Page 27 : la dernière phrase du Jacques annonce l'épicéa, tome 3. Vérifier qu'elle colle au teaser de la page 63.

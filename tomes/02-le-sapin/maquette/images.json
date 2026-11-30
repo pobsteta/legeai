@@ -151,7 +151,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p27-jacques-envol_MBP7tzlDCm.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 105,
+  "sur_la_page": true
  },
  "62": {
   "fichiers": [

@@ -186,3 +186,6 @@ Page 26 du livre (30 novembre 2026) : abroutissement et cage sous le texte (115 
 - `p26-plan-de-chasse.png` : graphique vectoriel (outils/figures_tome2.py, `fig_plan_de_chasse`), aucune génération. Données : `donnees/tableaux-chasse-cerf-chevreuil.csv` (réseau Ongulés sauvages OFB-FNC-FDC, via Observatoire des forêts françaises, ONCFS, CNPF, Le brame du cerf ; 1974 estimé, Sénat 1978).
 - Posé en pleine page à droite (« Page libre — Image », clé `26-libre`), avec la bulle du Jacques ; la citation de Virgile (haie) est mise de côté.
 - À reprendre sur la série complète OFB (data.gouv.fr) : les années manquantes sont en pointillé.
+
+## Page 27 (PDF 54-55) — envol du Jacques remonté
+- `p27-jacques-envol_MBP7tzlDCm.jpg` posé sur la page de gauche (sur_la_page, 105 mm) ; page de droite : Page libre, Virgile, Géorgiques II (haie autour du jeune plant), traduction Nisard 1868.
