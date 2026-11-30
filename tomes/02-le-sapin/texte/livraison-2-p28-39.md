@@ -83,15 +83,17 @@ Il lui faut peu de lumière : une graine de sapin germe avec à peine un pour ce
 
 Le premier danger porte des sabots. Les cerfs, les chevreuils et les chamois apprécient particulièrement les plantules de sapin, et en les broutant, ils limitent leur croissance et l'extension de l'espèce (1) ; de tous les arbres que l'on exploite en Europe, le sapin est le plus brouté (2).
 
-Les cerfs et les chevreuils blessent aussi les jeunes sapins avec leurs bois. Le chevreuil mâle frotte ses bois contre des tiges de deux à cinq centimètres, pour en faire tomber le velours, puis pour marquer son territoire : l'écorce est arrachée entre vingt centimètres et un mètre et demi du sol, et pend en lanières sur le bois mis à nu (3). Le cerf fait de même au début de juillet, plus haut, jusqu'à deux mètres, sur des sapins de cinq à dix ans (4). Ce sont les **frottis**. Pour faire tomber le velours, le frottement reste léger, d'un seul côté ; au moment du rut, il est violent : branches cassées, écorce arrachée sur tout le tour de la tige (5).
+Les cerfs et les chevreuils blessent aussi les jeunes arbres avec leurs bois. Le chevreuil mâle frotte ses bois contre des tiges de deux à cinq centimètres, pour en faire tomber le velours, puis pour marquer son territoire : l'écorce est arrachée entre vingt centimètres et un mètre et demi du sol, et pend en lambeaux qui tiennent souvent encore par les deux bouts (3)(6). Le cerf fait de même au début de juillet, plus haut, jusqu'à deux mètres, sur des arbres de cinq à dix ans (4). Ce sont les **frottis**. Pour faire tomber le velours, le frottement reste léger, d'un seul côté ; au moment du rut, il est violent : branches cassées, écorce arrachée sur tout le tour de la tige (5). Le sapin y est pourtant moins exposé que le mélèze ou le douglas, et bien moins qu'à l'abroutissement (6).
 
-**[Image dans le texte]** Deux jeunes sapins frottés. À gauche, par un chevreuil : l'écorce arrachée d'un côté, à hauteur de genou. À droite, par un cerf : écorce arrachée presque tout autour, jusqu'à hauteur d'homme, branches cassées (3)(4). [Image d'étude, d'après les fiches de diagnostic du WSL.]
+Le cerf a deux façons de plus d'abîmer la forêt. L'**écorçage** : il arrache l'écorce avec les dents et la tire en lanières, sur des arbres de vingt à cinquante ans ; la plaie peut couvrir la moitié du tour du tronc, et la pourriture s'y installe (6). L'épicéa en souffre bien plus que le sapin, qui est peu écorcé (5)(6). Et le **battage** : au moment du rut, il frappe les buissons avec ses bois (6).
 
-Le deuxième tombe du ciel une nuit de mai : la gelée de printemps, à laquelle le sapin est très sensible (6), et plus encore à basse altitude (7).
+**[Image dans le texte]** Planche des dangers : au centre, un semis de cinq ans ; autour, une tête de chevreuil, une pousse gelée, roussie, une feuille de sol craquelé.
 
-Le troisième est la sécheresse, de l'air comme du sol (7), qui tue les semis avant d'affaiblir les grands arbres.
+Le deuxième tombe du ciel une nuit de mai : la gelée de printemps, à laquelle le sapin est très sensible (7), et plus encore à basse altitude (8).
 
-**[Légende]** Planche des dangers : au centre, un semis de cinq ans ; autour, une tête de chevreuil, une pousse gelée, roussie, une feuille de sol craquelé.
+Le troisième est la sécheresse, de l'air comme du sol (8), qui tue les semis avant d'affaiblir les grands arbres.
+
+**[Légende]** Les dégâts du gibier en forêt. En haut à gauche, l'abroutissement : un sapin d'une douzaine d'années, brouté chaque hiver, resté buisson ; les pousses ne sont pas coupées net, mais mâchonnées. En haut à droite, le frottis : l'écorce arrachée par les bois, en lambeaux qui pendent le long de la tige. En bas à gauche, l'écorçage d'été, sur un épicéa : une large lanière d'écorce arrachée jusqu'au bois, et plus bas une vieille plaie bordée de son bourrelet de cicatrisation. En bas à droite, le battage : des buissons frappés par un cerf au rut, branches cassées, sol piétiné (6). [Image d'étude, d'après les descriptions de Daburon, 1963, et des fiches du WSL.]
 
 **[Bulle]** « Un sabot, une gelée, un été sec. Trois façons de ne jamais devenir un grand sapin. »
 
@@ -99,9 +101,10 @@ Le troisième est la sécheresse, de l'air comme du sol (7), qui tue les semis a
 **(2)** Mauri A. et al., JRC, 2016 [22].
 **(3)** WSL, Protection de la forêt suisse, fiche de diagnostic « Chevreuil (dégâts de frayure et d'estocade) » : sapin parmi les essences touchées ; tiges de 2 à 5 cm, écorce blessée de 20 à 150 cm au-dessus du sol, morceaux d'écorce pendants, aubier à nu [72].
 **(4)** WSL, fiche « Cerf (frayure et estocade) » : *Abies alba* parmi les essences touchées ; écorce blessée sur 0,3 à 2 m, arbres de 5 à 10 ans ; au début de juillet, le cerf frotte ses bois pour en faire tomber le velours, puis frappe l'arbre pour marquer son territoire [72].
-**(5)** Fransylva, fiche technique « Dégâts de gibier », frottis : peu violent et d'un seul côté pour le velours ; souvent très violent au rut, rameaux brisés, écorce arrachée sur tout le pourtour [73].
-**(6)** Wolf H., fiche EUFORGEN [21].
-**(7)** Ministère de l'Agriculture, fiche MFR *Abies alba*, 2022 : contrairement à l'épicéa, il craint les gelées de printemps, en particulier à basse altitude ; sensible à la sécheresse de l'air et du sol [6 de la livraison 1a].
+**(5)** Fransylva, fiche technique « Dégâts de gibier », frottis : peu violent et d'un seul côté pour le velours ; souvent très violent au rut, rameaux brisés, écorce arrachée sur tout le pourtour [73] ; fiche « Écorçage » : sapin parmi les essences peu écorcées [73].
+**(6)** Daburon H., 1963, « Les dégâts de cerf et de chevreuil en forêt », *Revue forestière française* 11 : 860-874 : abroutissement, frottis (lambeaux qui tiennent par les deux extrémités ; sapin nettement moins menacé par le frottis que par l'abroutissement), écorçage (arbres de 20 à 50 ans, épicéa en tête), battage des buissons au rut [74].
+**(7)** Wolf H., fiche EUFORGEN [21].
+**(8)** Ministère de l'Agriculture, fiche MFR *Abies alba*, 2022 : contrairement à l'épicéa, il craint les gelées de printemps, en particulier à basse altitude ; sensible à la sécheresse de l'air et du sol [6 de la livraison 1a].
 
 ---
 
@@ -248,6 +251,7 @@ Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition
 [58] INPN, site Natura 2000 FR4312003 « Forêt du Massacre ».
 [72] WSL, Protection de la forêt suisse, Diagnostic en ligne : fiches « Chevreuil (dégâts de frayure et d'estocade) » et « Cerf (frayure et estocade) ».
 [73] Fransylva, fiches techniques « Dégâts de gibier » (frottis, écorçage).
+[74] Daburon H., 1963, « Les dégâts de cerf et de chevreuil en forêt », *Revue forestière française* 11 : 860-874 (HAL hal-03386115).
 [67] Vaillot B., « L'empreinte écologique de la frontière franco-allemande (1871-1914) », *Revue du Rhin supérieur*, 3, 2021, p. 21-40 (en ligne sur ouvroir.fr).
 
 ## À vérifier avant le texte définitif

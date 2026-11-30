@@ -2,7 +2,7 @@
 
 Marges miroir, corps 11 pt, notes de source renvoyées en fin de volume. Généré par `outils/build_kdp.py --format 7x10 --double`. Chaque page du chemin de fer devient une double page, ouverte sur une page paire (à gauche) ; la page 1 est réservée au titre.
 
-**Pages physiques : 131**, dont 123 pour les 64 pages du livre et 8 pour les notes en fin de volume (budget du chemin de fer : 144).
+**Pages physiques : 132**, dont 123 pour les 64 pages du livre et 9 pour les notes en fin de volume (budget du chemin de fer : 144).
 
 Pages du livre qui débordent le plus : .
 
@@ -69,4 +69,4 @@ Repère (7 × 10) : une page en corps 11 tient environ 450 mots sans image, envi
 | 62 | 118 | 2 | 2 | 0 |
 | 63 | 120 | 2 | 2 | 0 |
 | 64 | 122 | 2 | 2 | 0 |
-| Notes (fin de volume) | 124 | 8 | — | hors chemin de fer |
+| Notes (fin de volume) | 124 | 9 | — | hors chemin de fer |

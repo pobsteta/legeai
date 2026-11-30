@@ -51,10 +51,10 @@
  },
  "32-texte": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p32-frottis-chevreuil-cerf_u5TCmlgQLD.jpg"
+   "tomes/02-le-sapin/images/p32-dangers_79uaREdJAL.jpg"
   ],
-  "hauteur_mm": 80,
-  "note": "Magnific u5TCmlgQLD (variante 1loKFPFr4r), style de p32-dangers_79uaREdJAL ; image d'étude d'après les fiches WSL"
+  "hauteur_mm": 50,
+  "note": "planche des dangers, passée dans le texte le 30 novembre 2026"
  },
  "39": {
   "fichiers": [
@@ -279,9 +279,9 @@
  },
  "32": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p32-dangers_79uaREdJAL.jpg"
+   "tomes/02-le-sapin/images/p32-degats-gibier-planche.jpg"
   ],
-  "hauteur_mm": 95
+  "note": "planche des dégâts : Magnific SyfgwRSUb8 (abroutissement), YMUncvpWeC (frottis), lJvsSYwgv9 (écorçage), LwmjlWhswO (battage), style 79uaREdJAL ; d'après les descriptions de Daburon 1963 (RFF) et des fiches WSL ; assemblage et titres par Claude"
  },
  "33": {
   "fichiers": [
