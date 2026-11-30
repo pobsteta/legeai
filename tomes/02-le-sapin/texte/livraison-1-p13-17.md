@@ -73,7 +73,7 @@ Le gui est un demi-parasite : il fait sa propre lumière avec ses feuilles, mais
 
 Un sapin chargé de gui pousse moins bien (4). Est-ce le gui qui le fait mourir ? Les forestiers le soupçonnent depuis longtemps ; la question est plus compliquée. Dans les sapinières d'Auvergne, gui et dépérissement augmentent tous deux avec l'âge des arbres, au-delà de cent ans (5) ; mais un peuplement peut porter du gui sans dépérir, et dépérir sans gui (5). Dans les Hautes-Pyrénées, une grande enquête n'a pas trouvé de lien précis entre les deux (6). Le gui affaiblit, la sécheresse frappe : c'est l'ensemble qui tue (7).
 
-Plus rare, le **chaudron** : sur une branche, une touffe de petits rameaux dressés, serrés comme les poils d'un balai, aux aiguilles courtes et jaunâtres qui tombent à l'hiver. C'est l'œuvre d'un champignon, une rouille, qui ne peut boucler sa vie qu'en passant par de petites plantes du sous-bois, la stellaire et le céraiste (8). [À confirmer sur une source européenne pour le sapin pectiné : les fiches trouvées décrivent la maladie sur le sapin baumier d'Amérique.]
+Plus rare, le **chaudron**, qu'on appelle aussi **balai de sorcière** : sur une branche, une touffe de petits rameaux dressés, serrés comme les poils d'un balai, aux aiguilles courtes et jaunâtres qui tombent à l'hiver. C'est l'œuvre d'un champignon, une rouille, qui ne peut boucler sa vie qu'en passant par de petites plantes du sous-bois, la stellaire et le céraiste (8). [À confirmer sur une source européenne pour le sapin pectiné : les fiches trouvées décrivent la maladie sur le sapin baumier d'Amérique.]
 
 **[Légende]** Planche : une touffe de gui du sapin et ses baies ; une grive draine ; un chaudron sur une branche.
 
