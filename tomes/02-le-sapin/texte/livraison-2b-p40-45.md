@@ -69,7 +69,7 @@ Un vieux sapin de la Joux, de la racine à la cime, comme un immeuble dont chaqu
 **(7)** Faune-Rhône, « Le Bec-croisé » [62].
 **(8)** COSEPAC (Canada), rapport sur le bec-croisé des sapins : reproduction réglée par l'abondance des graines de conifères, possible à de nombreux mois de l'année [62]. [Source nord-américaine : à remplacer par une source européenne.]
 **(9)** WSL, fiche « Chermès des rameaux du sapin pectiné » : élever les jeunes sapins sous le couvert d'un vieux peuplement [60].
-**(10)** Amini S. et al., 2020, « Morphological and molecular identification of the Iranian bark and ambrosia beetles », *Zootaxa* 4852 (3), clé du genre *Pityokteines* : mâle de *P. curvidens* à déclivité portant une dent suturale, une dent en crochet longue et fine et une dent conique, les petites dents suturales recourbées vers le haut ; longueur 2,5 à 3,5 mm [65].
+**(10)** Amini S. et al., 2020, « Morphological and molecular identification of the Iranian bark and ambrosia beetles », *Zootaxa* 4852 (3), clé du genre *Pityokteines* : mâle de *P. curvidens* à déclivité portant une dent suturale, une dent en crochet longue et fine et une dent conique, les petites dents suturales recourbées vers le haut ; longueur 2,5 à 3,5 mm [78].
 
 ---
 
@@ -138,7 +138,7 @@ Vingt minutes. Sans téléphone. Le sapin attend depuis cent ans ; vous pouvez b
 [62] Techno-Science, « Bec-croisé des sapins » ; Faune-Rhône, « Le Bec-croisé », oiseau du mois, 2014 ; COSEPAC, rapport sur le bec-croisé des sapins (Canada). À remplacer par une source européenne de référence.
 [63] WSL, Protection de la forêt suisse, fiche « Scolyte curvidenté ».
 [64] DSF, bilan de la santé des forêts 2024 (note nationale) : *Pityokteines* sur sapin, dégâts encore importants dans le massif jurassien, en baisse entre 2023 et 2024.
-[65] Amini S., Nozari J., Martinez I., Hosseini R., Faccoli M., 2020, *Zootaxa* 4852 (3) (traitement Plazi du genre *Pityokteines*).
+[78] Amini S., Nozari J., Martinez I., Hosseini R., Faccoli M., 2020, *Zootaxa* 4852 (3) (traitement Plazi du genre *Pityokteines*).
 [5 bis] INPN, ZNIEFF 430020532 « Forêt du Mont Noir » (Jura).
 
 ## À vérifier avant le texte définitif
