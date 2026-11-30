@@ -58,6 +58,8 @@ Un vieux sapin de la Joux, de la racine à la cime, comme un immeuble dont chaqu
 
 **[Bulle]** « Une chouette qui habite chez un pic. Je n'ai jamais su construire une maison. »
 
+**[Bulle]** « Les années sèches, le curvidenté fait deux générations au lieu d'une. Le sapin, lui, n'en fait pas deux de plus. » (4)
+
 **(1)** DSF, « Dépérissement et gui sur sapin en Auvergne », 2009 [38] ; Mouly A., 2025 [6].
 **(2)** DREAL Grand Est, fiche « La chouette de Tengmalm » [55].
 **(3)** DSF, fiche « Le curvidenté » [59].
