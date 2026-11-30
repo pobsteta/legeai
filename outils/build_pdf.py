@@ -95,10 +95,15 @@ POSE_CYCLE = ["J1", "J8", "J6", "J2", "J7", "J11", "J9", "J4", "J3", "J5", "J10"
 
 # ---------- Polices ----------
 FD = "/usr/share/fonts/truetype/crosextra/"
-pdfmetrics.registerFont(TTFont("Caladea", FD + "Caladea-Regular.ttf"))
-pdfmetrics.registerFont(TTFont("Caladea-Italic", FD + "Caladea-Italic.ttf"))
-pdfmetrics.registerFont(TTFont("Caladea-Bold", FD + "Caladea-Bold.ttf"))
-pdfmetrics.registerFont(TTFont("Caladea-BoldItalic", FD + "Caladea-BoldItalic.ttf"))
+# Caladea : la version 1.001 (Google Fonts, OFL) est gardée dans le dépôt, collection/polices/. La version 1.002
+# de certains systèmes est plus large d'environ 5 % : le tome 1 y passe de 140 à 147 pages.
+_FC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "collection", "polices") + os.sep
+if not os.path.exists(_FC + "Caladea-Regular.ttf"):
+    _FC = FD
+pdfmetrics.registerFont(TTFont("Caladea", _FC + "Caladea-Regular.ttf"))
+pdfmetrics.registerFont(TTFont("Caladea-Italic", _FC + "Caladea-Italic.ttf"))
+pdfmetrics.registerFont(TTFont("Caladea-Bold", _FC + "Caladea-Bold.ttf"))
+pdfmetrics.registerFont(TTFont("Caladea-BoldItalic", _FC + "Caladea-BoldItalic.ttf"))
 pdfmetrics.registerFontFamily("Caladea", normal="Caladea", bold="Caladea-Bold",
                               italic="Caladea-Italic", boldItalic="Caladea-BoldItalic")
 pdfmetrics.registerFont(TTFont("Carlito", FD + "Carlito-Regular.ttf"))

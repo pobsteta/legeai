@@ -19,7 +19,7 @@ Chêne pédonculé, *Quercus robur* — Chêne sessile, *Quercus petraea*
 **Le Geai** — Arbres & arbustes de France — Tome 1
 raconté par le Jacques
 
-**[Image]** Un gland germé, la radicule plongeante, seul au centre de la page.
+**[Image]** Un gland germé : la radicule sort la première, et plonge.
 
 ---
 
@@ -27,11 +27,9 @@ raconté par le Jacques
 
 Ce livre raconte un arbre sur deux horloges. **L'année** (pages 8 à 27) suit un seul chêne, le même du printemps à l'hiver, dans le parc du château de Pange, en Moselle, au bord de la Nied. **La vie** (pages 28 à 39) suit l'espèce du gland au vieux tronc mort, sur dix siècles.
 
-Trois voix s'y partagent les pages. *En italique, sur les grandes images*, un regard sur le paysage et le temps long. En romain, l'enquête : des faits, des chiffres, des sources en bas de page. Dans les marges, le Jacques — un geai des chênes qui commente, se vante et se trompe parfois ; si vous enlevez ses bulles, le livre tient debout sans lui.
+Trois voix s'y partagent les pages. *En italique, sur les grandes images*, un regard sur le paysage et le temps long. En romain, l'enquête : des faits, des chiffres, des sources en fin de volume. Dans les marges, le Jacques — un geai des chênes qui commente, se vante et se trompe parfois ; si vous enlevez ses bulles, le livre tient debout sans lui.
 
 Vous trouverez aussi : la planche pour reconnaître les deux chênes (p. 4-5) ; leurs habitants (p. 40-43) ; le même arbre seul, en forêt ou en plantation, et vingt minutes à passer sous lui (p. 44-45) ; d'où il vient et où il va (p. 46-47) ; ce que nous en avons fait, de l'encre aux cathédrales, et ce qu'on en découvre aujourd'hui (p. 48-51) ; des pages à faire (p. 54-56) ; et l'énigme du Jacques (p. 57), dont la réponse se construit sur douze tomes — gardez la grille.
-
-Les codes QR renvoient au cri du geai, au débourrement en accéléré et aux photographies qui ont servi aux dessins.
 
 **[Sommaire]** Ouverture 3 — Reconnaître 4 — Qui êtes-vous ? 6 — Printemps 8 — Été 13 — Automne 18 — Hiver 23 — Graine 28 — Jeune pousse 31 — Adulte 34 — Sénescence 37 — Les habitants 40 — Seul ou en forêt 44 — D'où il vient, où il va 46 — L'arbre et nous 48 — Menaces et protection 52 — À faire 54 — L'énigme du Jacques 57 — Chênes à visiter 58 — Lexique 59 — Sources 60 — Le Jacques vous écrit 62 — Prochain tome 63 — La collection 64.
 
@@ -78,8 +76,6 @@ Je suis un geai des chênes. Ici, en Lorraine, on met l'article devant les prén
 
 ## Pages 4-5 — Reconnaître les deux chênes
 
-*Revu le 9 novembre 2026 d'après les planches comparatives (fiches CNPF, formation ONF 2008 de F. Lebourgeois, planche du CDAF-Chimay, Flore forestière française).*
-
 **[Page libre — Citation]** « Le Chêne un jour dit au Roseau : / Vous avez bien sujet d'accuser la Nature ; / Un Roitelet pour vous est un pesant fardeau. » — Jean de La Fontaine, *Le Chêne et le Roseau*, Fables, livre I, 22 (1668)
 
 ### Pédonculé (page de gauche)
@@ -102,7 +98,7 @@ Je suis un geai des chênes. Ici, en Lorraine, on met l'article devant les prén
 
 **Le gland.** Trapu, ovoïde, plus large à la base, sans pédoncule ou presque : **assis** sur le rameau, en bouquet serré — *sessile* veut dire assis.
 
-**Le bourgeon.** Ovoïde allongé, **pointu**, effilé ; mêmes écailles larges et ciliées ; même bouquet au bout du rameau [épaisseur du rameau : la Flore, p. 715, dessine celui du sessile plus fort que celui du pédonculé ; à vérifier sur un rameau réel avant de l'écrire].
+**Le bourgeon.** Ovoïde allongé, **pointu**, effilé ; mêmes écailles larges et ciliées ; même bouquet au bout du rameau.
 
 **L'écorce.** Plus mince, plus lisse, gris clair ; fissurée en long en fines lanières, coupées en petites plaquettes carrées (2).
 
@@ -161,9 +157,9 @@ Quatre gestes d'accord : vous savez. Trois sur quatre : lisez l'encadré. Et l'h
 
 Les deux chênes blancs sont la première essence de France : **333 millions de mètres cubes de bois vivant chacun**, soit, à eux deux, près d'un quart de tout le bois qui pousse dans le pays (2). Le pédonculé est présent sur 5,6 millions d'hectares, le sessile sur 4,2 millions (2) — autant dire partout, sauf en haute montagne et au bord de la Méditerranée.
 
-Ils ne se partagent pourtant pas le territoire au hasard. Le pédonculé aime les sols profonds et frais : les plaines, les fonds de vallée, les bords de rivière, les prés humides et leurs haies. Le sessile se contente de moins d'eau : les coteaux, les plateaux, les sols qui sèchent en été. Sur les plateaux de Lorraine, la forêt type s'appelle la chênaie-charmaie : des chênes au-dessus, des charmes en dessous — et c'est le sessile qui y domine, le pédonculé restant dans les creux [à confirmer sur la carte de la forêt du lieu].
+Ils ne se partagent pourtant pas le territoire au hasard. Le pédonculé aime les sols profonds et frais : les plaines, les fonds de vallée, les bords de rivière, les prés humides et leurs haies. Le sessile se contente de moins d'eau : les coteaux, les plateaux, les sols qui sèchent en été. Sur les plateaux de Lorraine, la forêt type s'appelle la chênaie-charmaie : des chênes au-dessus, des charmes en dessous — et c'est le sessile qui y domine, le pédonculé restant dans les creux.
 
-**[Carte]** France : présence du pédonculé (vert clair) et du sessile (vert sombre), d'après l'inventaire forestier. Le point : Pange (Moselle), où pousse l'individu suivi.
+**[Carte]** France : présence du pédonculé (vert clair) et du sessile (vert sombre), d'après l'inventaire forestier. Le point : Pange (Moselle), où pousse notre chêne.
 
 ### Les cousins
 
@@ -198,11 +194,11 @@ Fin avril. Les saules de la Nied sont en feuilles depuis trois semaines ; le ch�
 
 Regardez-le depuis l'allée : un squelette gris dans un paysage qui a déjà repris des couleurs. Les bourgeons sont là, serrés par petits bouquets au bout des rameaux, bruns, gros comme des grains de blé. Ils gonflent depuis mars. Ils n'ont pas bougé.
 
-Ce retard est une assurance. Un chêne qui ouvre ses feuilles trop tôt les perd à la première gelée blanche, et il doit alors tout refaire avec des réserves entamées. Celui-ci a des dizaines de printemps derrière lui — peut-être trois siècles : le tour du tronc le dira, page 34 — et débourre, chaque année, parmi les derniers du parc. Seul le frêne sortira ses feuilles plus tard encore.
+Ce retard est une assurance. Un chêne qui ouvre ses feuilles trop tôt les perd à la première gelée blanche, et il doit alors tout refaire avec des réserves entamées. Celui-ci a des dizaines de printemps derrière lui — peut-être trois siècles : le tour du tronc permet d'en juger, page 54 — et débourre, chaque année, parmi les derniers du parc. Seul le frêne sortira ses feuilles plus tard encore.
 
 Et puis un matin, sans prévenir, les écailles des bourgeons s'écartent.
 
-**[Légende]** Notre chêne, le [25 avril], depuis l'allée du parc. Les saules de la Nied, au bord de l'eau, sont en feuilles depuis le [3 avril]. Même point de vue à chaque saison.
+**[Légende]** Notre chêne, fin avril, depuis l'allée du parc. Les saules de la Nied, au bord de l'eau, sont en feuilles depuis trois semaines. Même point de vue à chaque saison.
 
 **[Bulle]** « Moi, à cette date, j'ai déjà un nid et des œufs. Lui, pas une feuille. Chacun son rythme. »
 
@@ -220,7 +216,7 @@ Le vrai danger est ailleurs. Une gelée tardive, début mai, et les jeunes feuil
 
 **[Encadré — Chez le sessile]** Le sessile débourre en général quelques jours après le pédonculé. Ses feuilles, portées par un long pétiole, sont plus régulières et n'ont pas d'oreillettes. Dans une forêt où les deux se mélangent, fin avril, on les distingue à cinquante mètres : les pédonculés rougissent déjà, les sessiles sont encore gris.
 
-**[Légende]** Le même rameau les [28 avril], [3 mai], [8 mai] et [15 mai]. Rouge, cuivre, vert tendre, vert.
+**[Légende]** Le même rameau à quatre dates, de la fin avril à la mi-mai. Rouge, cuivre, vert tendre, vert.
 
 **[Bulle]** « Les feuilles rouges, c'est de la crème solaire. Moi, j'ai des plumes. Chacun ses solutions. »
 
@@ -452,7 +448,7 @@ Dans le parc, un oiseau criard commence à faire des réserves.
 ### Page 18 — La glandée
 
 **[Regard]**
-*Octobre. Sous le chêne, le sol craque à chaque pas, et le parc sent la feuille mouillée et le champignon. Le mot est ancien et la seigneurie l'a connu avant d'avoir un château de pierre : la glandée. On menait les cochons sous les chênes, en automne, par le droit qu'avaient les habitants de ramasser ce que l'arbre donnait, et les papiers des seigneurs de Pange, toujours gardés au château, en tiennent peut-être le compte [à demander à la famille], comme les allées que l'on prend encore sans savoir pourquoi elles passent là. Les cochons ne viennent plus. Les sangliers, si.*
+*Octobre. Sous le chêne, le sol craque à chaque pas, et le parc sent la feuille mouillée et le champignon. Le mot est ancien et la seigneurie l'a connu avant d'avoir un château de pierre : la glandée. On menait les cochons sous les chênes, en automne, par le droit qu'avaient les habitants de ramasser ce que l'arbre donnait, et les papiers des seigneurs de Pange, toujours gardés au château, en tiennent peut-être le compte, comme les allées que l'on prend encore sans savoir pourquoi elles passent là. Les cochons ne viennent plus. Les sangliers, si.*
 
 Une bonne année, un chêne adulte laisse tomber plusieurs dizaines de milliers de glands ; les très grandes années, on approche les cent mille (1). L'année suivante, presque rien. Et ce qui frappe, c'est que tous les chênes de la région font la même chose la même année : glandée partout, ou nulle part.
 
@@ -460,7 +456,7 @@ Les forestiers appellent cela une fructification synchronisée ; les biologistes
 
 Ce qui déclenche la glandée se décide dix-huit mois plus tôt : un printemps chaud et sec au moment de la floraison fait une bonne année de glands l'automne d'après (2).
 
-**[Légende]** L'individu suivi en octobre, depuis le point de vue fixe. Au sol, les glands ; à l'orée, une laie et ses marcassins.
+**[Légende]** Notre chêne en octobre, depuis le même point de vue. Au sol, les glands ; à l'orée, une laie et ses marcassins.
 
 **[Bulle]** « Cent mille glands. Je ne peux pas tout prendre. Je fais ce que je peux. »
 
@@ -597,7 +593,7 @@ Ce que l'arbre fait en hiver se voit peu. Il ne dort pas tout à fait : les raci
 
 **[Encadré — Chez le sessile]** En hiver, la différence se voit de loin : le sessile a le fût droit et les branches plus régulières ; le pédonculé a les coudes.
 
-**[Légende]** L'individu suivi en janvier, même point de vue. En médaillon : le bouquet de bourgeons au bout d'un rameau, grandeur ×3. En regard : le même lieu vers 1900, dessiné d'après la carte postale « Pange, Château » — le chêne est le grand arbre de gauche, au bord de la Nied.
+**[Légende]** Notre chêne en janvier, même point de vue. Dessous : le même lieu vers 1900, dessiné d'après la carte postale « Pange, Château » — le chêne est le grand arbre de gauche, au bord de la Nied.
 
 **[Bulle]** « Sur la carte, il était déjà vieux. Moi, j'ai changé de plumes dix-huit fois. »
 
@@ -639,7 +635,7 @@ Mis bout à bout, les cernes de milliers de chênes, vivants et morts, forment u
 
 Et le gui ? Vous en voyez sur les pommiers, les peupliers, les aubépines — presque jamais sur le chêne. C'est précisément pour cela qu'il était sacré : Pline l'Ancien raconte que les druides ne tenaient rien pour plus sacré que le gui et l'arbre qui le portait, pourvu que ce fût un rouvre, et qu'ils le cueillaient en grande cérémonie, à la faucille d'or (3). Une rareté fait toujours une relique.
 
-**[Légende]** Une rondelle de chêne de quatre-vingts ans, cernes légendés : [année] sécheresse, [année] défoliation, [année] bonne année. En bas : la tarière et sa carotte.
+**[Légende]** Une rondelle de chêne : un cerne par année, large les bonnes années, étroit les années de sécheresse ou de défoliation. En bas : la tarière et sa carotte.
 
 **[Bulle]** « Quatre-vingts cernes, et pas un pour dire qui a planté le gland. »
 

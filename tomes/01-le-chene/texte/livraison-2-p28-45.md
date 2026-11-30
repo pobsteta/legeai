@@ -189,11 +189,11 @@ Le chêne a aussi une autre vie, plus courte. Coupez-le au ras du sol : la souch
 
 Un chêne adulte mesure vingt-cinq à quarante mètres ; son tronc atteint un mètre de diamètre vers cent cinquante ou deux cents ans ; son houppier, en plein champ, couvre vingt à trente mètres — la surface d'une maison et de son jardin (1).
 
-Le nôtre : [tour à 1,30 m, hauteur et âge à mesurer dans le parc de Pange — les chênes du parc sont dits tricentenaires ; le tour permettra d'en juger, page 54]. Un chêne de parc de quatre-vingts ans, lui, fait un mètre quatre-vingts de tour à hauteur de poitrine et une vingtaine de mètres de haut, avec des branches maîtresses qui partent à trois mètres du sol parce qu'il a toujours eu la lumière d'un côté. Dans la forêt voisine, un chêne du même âge serait plus haut d'un tiers et sans branche basse ; il attendrait encore ses premiers glands.
+Les chênes du parc de Pange sont dits tricentenaires ; le tour du tronc permet d'en juger, page 54. Un chêne de parc de quatre-vingts ans, lui, fait un mètre quatre-vingts de tour à hauteur de poitrine et une vingtaine de mètres de haut, avec des branches maîtresses qui partent à trois mètres du sol parce qu'il a toujours eu la lumière d'un côté. Dans la forêt voisine, un chêne du même âge serait plus haut d'un tiers et sans branche basse ; il attendrait encore ses premiers glands.
 
 Un adulte, pour un chêne, c'est un arbre qui fructifie, qui tient sa place dans le peuplement et qui ne grandit plus guère en hauteur : il s'élargit. C'est aussi l'âge de la récolte. Dans les grandes futaies de l'Allier et de la Sarthe, on laisse les sessiles pousser deux cents à deux cent cinquante ans, lentement, serrés, pour obtenir un bois à grain fin, sans nœud, que les tonneliers fendent en merrains — on y revient page 48. La forêt de Tronçais a été mise en réserve en 1670, sous Colbert, pour fournir des mâts et des membrures à la marine du roi ; quand ses chênes ont été mûrs, deux siècles plus tard, les navires étaient en acier. Ils font aujourd'hui des barriques (2).
 
-**[Légende]** Pleine page : l'individu suivi en été, depuis le point de vue fixe ; un adulte au pied pour l'échelle. En médaillon : la coupe du tronc à hauteur de poitrine, avec son tour [à mesurer].
+**[Légende]** Notre chêne en été, depuis le même point de vue ; un adulte au pied pour l'échelle.
 
 **[Bulle]** « Un chêne de cent ans, c'est un jeune adulte. Moi, à dix ans, je suis un ancêtre. »
 
@@ -237,7 +237,7 @@ Le chêne est tout à droite. Cinq cents à huit cents ans de vie courante ; mil
 
 Ce que la frise ne dit pas : la vie d'un chêne ne s'arrête pas à sa mort. Un chêne mort debout, puis couché, nourrit la forêt pendant des décennies encore ; c'est le dernier âge, page 37.
 
-**[Légende]** « L'échelle des vies », gabarit de la collection : en abscisse, les années, de un à mille ; chaque espèce est une barre, de sa première graine à sa fin de vie courante, avec un trait pointillé jusqu'au record. Le chêne en couleur du tome ; les autres en gris, colorées au fil des parutions.
+**[Légende]** « L'échelle des vies », la même dans chaque tome : en abscisse, les années, de un à mille ; chaque espèce est une barre, de sa première graine à sa fin de vie courante, avec un trait pointillé jusqu'au record. Le chêne en couleur du tome ; les autres en gris, colorées au fil des parutions.
 
 **[Bulle]** « Je vis dix-huit ans au mieux. Lui en a pour cinq cents. Je plante pour quelqu'un d'autre. »
 
@@ -249,7 +249,7 @@ Ce que la frise ne dit pas : la vie d'un chêne ne s'arrête pas à sa mort. Un 
 
 **[Bulle — page de droite]** « Mort debout, puis couché, il nourrit encore la forêt des décennies. Même après, il travaille. »
 
-**(1)** Longévités et âges de première fructification : *Flore forestière française*, t. 1 et 2 ; valeurs indicatives de l'annexe A du chemin de fer, à confirmer avant maquette ; longévité du geai : jusqu'à 18 ans (oiseaux.net, fiche *Garrulus glandarius*).
+**(1)** Longévités et âges de première fructification : *Flore forestière française*, t. 1 et 2 ; valeurs indicatives ; longévité du geai : jusqu'à 18 ans (oiseaux.net, fiche *Garrulus glandarius*).
 
 ---
 
@@ -263,7 +263,7 @@ Pendant ce temps, le bois mort s'installe dans le bois vivant. Là où une gross
 
 Et c'est là que la forêt commence à vivre de lui. Cavités, fissures, branches mortes, bois pourri, écorce décollée : chacun de ces défauts, pour le forestier, est un logement pour quelqu'un d'autre. On estime qu'en forêt, **près d'un quart des espèces** — insectes, champignons, oiseaux, chauves-souris, mousses — dépendent du bois mort ou des vieux arbres pour vivre (2). Un vieux chêne qui se défait est l'immeuble le plus peuplé du parc.
 
-**[Légende]** Pleine page : un très vieux chêne de plein champ, cime descendante, branches mortes dressées, tronc creux. Numérotés : la tête de cerf, la langue-de-bœuf, le polypore soufré, trois cavités, l'écorce décollée, le pied creux.
+**[Légende]** Un très vieux chêne de plein champ, cime descendante, branches mortes dressées, tronc creux. Numérotés : la tête de cerf, la langue-de-bœuf, le polypore soufré, trois cavités, l'écorce décollée, le pied creux.
 
 **[Bulle]** « Il perd sa tête et il continue. J'aimerais bien. »
 
@@ -346,7 +346,7 @@ Un chêne de quatre-vingts ans, en juillet, coupé de haut en bas comme une mais
 
 **Toit.** 30. La buse variable, posée sur la plus haute branche morte, qui surveille la prairie.
 
-**[Légende]** Coupe verticale pleine double page, du sous-sol à la cime ; les trente numéros renvoient au texte. Tous ces habitants sont présents en juillet sur un chêne de parc ou de haie, en plaine ; aucun n'a été inventé pour la page.
+**[Légende]** Le chêne en coupe, du sous-sol à la cime ; les trente numéros renvoient au texte. Tous ces habitants sont présents en juillet sur un chêne de parc ou de haie, en plaine ; aucun n'a été inventé pour la page.
 
 **[Bulle]** « Je suis au troisième. Avec vue sur la Nied. »
 
@@ -370,9 +370,9 @@ Cinq habitants, grandeur nature, à retenir avant tous les autres.
 
 **[Encadré — Chez le sessile]** Les hôtes sont les mêmes, à peu d'exceptions près : les listes anglaises ne séparent pas les deux chênes, et les insectes non plus. L'oïdium et la processionnaire frappent un peu plus le pédonculé ; le pique-prune se moque de l'espèce et ne regarde que l'âge de la cavité.
 
-**[Parole du Jacques]** « Cinq à connaître, et un seul qui plante. Le cynips construit, la processionnaire démolit, le lucane recycle, le balanin perce. Moi, je sème. Je ne dis pas ça pour me vanter — un peu, si. Mais regardez le réseau en bas de page : toutes les flèches vont vers le chêne, et une seule en part. Devinez laquelle (3). »
+**[Parole du Jacques]** « Cinq à connaître, et un seul qui plante. Le cynips construit, la processionnaire démolit, le lucane recycle, le balanin perce. Moi, je sème. Je ne dis pas ça pour me vanter — un peu, si. Mais regardez le réseau sous les portraits : toutes les flèches vont vers le chêne, et une seule en part. Devinez laquelle (3). »
 
-**[Légende]** Cinq portraits grandeur nature avec leur échelle ; en bas de double page, le réseau : le chêne au centre, les flèches « nourrit » vers ses hôtes, la flèche « plante » du geai vers un jeune chêne, plus loin.
+**[Légende]** Cinq portraits grandeur nature avec leur échelle ; dessous, le réseau : le chêne au centre, les flèches « nourrit » vers ses hôtes, la flèche « plante » du geai vers un jeune chêne, plus loin.
 
 **[Bulle]** « Les processionnaires ? Je les laisse au coucou. »
 

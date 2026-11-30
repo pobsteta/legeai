@@ -11,7 +11,7 @@
 ### Page 46 — Hier
 
 **[Regard]**
-*Posez le doigt sur Pange, tout en haut de la carte. Au temps des glaces, là où vous êtes, il n'y avait pas un arbre : de l'herbe rase, du vent, des rennes. Les chênes attendaient très loin au sud, serrés dans les montagnes, et personne ne savait qu'ils reviendraient. Sur la carte de Cassini, bien plus tard, le bois de Gonvaux est déjà dessiné à sa place [à vérifier sur la feuille de Cassini]. Entre les deux, il y a ce que raconte cette page.*
+*Posez le doigt sur Pange, tout en haut de la carte. Au temps des glaces, là où vous êtes, il n'y avait pas un arbre : de l'herbe rase, du vent, des rennes. Les chênes attendaient très loin au sud, serrés dans les montagnes, et personne ne savait qu'ils reviendraient. Aujourd'hui, la commune a ses bois : Gonvaux, la Bouclière. Entre les deux, il y a ce que raconte cette page.*
 
 Il y a vingt mille ans, la glace couvrait la Scandinavie, la Baltique et la moitié des îles Britanniques ; la France était une steppe froide. Les chênes avaient reculé jusqu'aux montagnes du sud de l'Espagne, du sud de l'Italie et des Balkans — trois refuges, que l'on a retrouvés en lisant le pollen fossile au fond des lacs et des tourbières (1).
 
@@ -21,7 +21,7 @@ Les deux chênes n'ont d'ailleurs pas voyagé de la même façon. Le pédonculé
 
 Reste la vitesse. Le pollen la mesure : cinq cents mètres par an en moyenne, jusqu'à mille certaines années (1). Un gland tombe au pied de l'arbre ; un mulot le porte à trente mètres (page 30). En 1899, le géologue anglais Clement Reid fit le calcul : à ce rythme, le chêne aurait mis près d'un million d'années pour remonter jusqu'en Écosse. Il y est arrivé en quelques milliers. C'est le **paradoxe de Reid**, et sa solution la plus probable porte des plumes bleues : un oiseau qui emporte les glands à des centaines de mètres, parfois à un kilomètre, et en oublie quelques-uns au bon endroit (3). Il suffit d'un voyage lointain sur dix mille pour que la forêt avance au pas de l'oiseau, pas à celui du gland.
 
-**[Légende]** L'Europe au gabarit de la collection : la glace en blanc, la steppe en ocre, les trois refuges en vert sombre ; les flèches datées de la remontée, avec leur vitesse. Le cercle rouge : Pange.
+**[Légende]** L'Europe il y a vingt mille ans : la glace en blanc, la steppe en ocre, les trois refuges en vert sombre ; les flèches datées de la remontée, avec leur vitesse. Le cercle rouge : Pange.
 
 **[Bulle]** « Cinq cents mètres par an. À mon rythme. »
 
@@ -72,7 +72,7 @@ Les forestiers n'attendent pas. Depuis 2011, l'ONF plante des hêtres et des ch�
 ### Page 48 — Le bois, hier et aujourd'hui
 
 **[Regard]**
-*Reprenez la vieille carte postale de la page 23. Derrière la prairie, le château et son reflet dans la Nied ; à gauche, le chêne. Regardez bien la toiture. Ce qui la tient, depuis que le château existe, est sorti d'une forêt qu'on voit depuis la terrasse [charpente et provenance du bois à vérifier auprès des propriétaires].*
+*Reprenez la vieille carte postale de la page 23. Derrière la prairie, le château et son reflet dans la Nied ; à gauche, le chêne. Regardez bien la toiture. Dessous, il y a une charpente — et pendant des siècles, dans ce pays, charpente a voulu dire chêne.*
 
 Trois qualités ont fait du chêne le bois de l'Europe : il est **dur**, **durable** et **fendable**. Dur : il porte des charges sans plier. Durable : son cœur, gorgé de tanins, résiste aux champignons et aux insectes pendant des siècles, dehors comme dedans. Fendable : son fil est droit, et un coin bien placé le sépare en planches sans scie, le long des fibres — ce que ni le hêtre ni le charme ne permettent.
 
@@ -86,7 +86,7 @@ Le reste est partout : parquets, traverses de chemin de fer, piquets de vigne, m
 
 **[Encadré — Chez le sessile]** Pour le merrain, les tonneliers préfèrent le sessile : fût droit, croissance lente, grain fin, bois plus riche en arômes et plus pauvre en tanins durs. Le pédonculé, à grain plus grossier, va au cognac et à l'armagnac, qui aiment ses tanins ; et à la charpente, qui ne lui demande que d'être droit.
 
-**[Légende]** Quatre images. En haut, le fendeur de merrain, qui ouvre au coutre et au maillet une bille de chêne debout, à côté des merrains empilés ; le tonnelier, qui chasse les cercles de fer au marteau et au chasse-cercle pour serrer les douelles. En bas, une ferme de charpente ancienne ; devant l'atelier, un fût « en rose », douelles réunies en haut par les cercles et encore ouvertes en bas, avant d'être cintrées. Les trois scènes de métier d'après des cartes postales anciennes : « Types bordelais — Tonnelier » (n° 12), un fendeur en forêt et un atelier de tonnellerie [éditeurs, dates et dépôts à relever].
+**[Légende]** Quatre images. En haut, le fendeur de merrain, qui ouvre au coutre et au maillet une bille de chêne debout, à côté des merrains empilés ; le tonnelier, qui chasse les cercles de fer au marteau et au chasse-cercle pour serrer les douelles. En bas, une ferme de charpente ancienne ; devant l'atelier, un fût « en rose », douelles réunies en haut par les cercles et encore ouvertes en bas, avant d'être cintrées. Les trois scènes de métier d'après des cartes postales anciennes : « Types bordelais — Tonnelier » (n° 12), un fendeur en forêt et un atelier de tonnellerie.
 
 **[Citation]** « Le bois sous le coutre éclate. / Voici pour nos toits la latte, / Pour nos ceps les échalas / Et le merrain pour la Tonne. » — Achille Millien, vers pour la carte postale *Printemps VIII — Fendeurs au travail*, série *La Forêt en Nivernais* (vers 1905)
 
@@ -118,7 +118,7 @@ Rien de tendre en lui, dit-elle, et son fruit n'est pas fait pour l'homme : il e
 
 **Aujourd'hui.** L'écorce de chêne est riche en tanins, ce qui explique son usage ancien en tannerie et en médecine populaire comme astringent ; le gland cru n'est pas comestible sans lessivage (page 29). *Cité comme histoire, pas comme conseil.*
 
-**[Légende]** Une page de manuscrit à l'encre brune ; des galles ; une botte d'écorce à tan et un écorçoir en os. L'encadré « Hildegarde dit » est au gabarit parchemin de la collection : lettrine, et le chêne dessiné à la manière d'un herbier.
+**[Légende]** Une page de manuscrit à l'encre brune ; des galles ; une botte d'écorce à tan et un écorçoir en os.
 
 **[Bulle]** « Ce livre aurait pu être écrit à l'encre de chêne. Il l'est presque. »
 
@@ -203,7 +203,7 @@ Les chênes dans tout cela ? Les chênaies couvrent six millions et demi d'hecta
 
 Les causes se superposent, et c'est leur accumulation qui tue : les étés secs de 2018, 2019, 2020 et 2022 ; les chenilles qui défolient au printemps — tordeuses, processionnaires — et l'oïdium qui blanchit la repousse ; le chevreuil qui broute les jeunes (page 32). Un chêne survit à chacune ; trois années de suite, c'est autre chose.
 
-**[Légende]** Graphique au gabarit de la collection : volume annuel d'arbres morts en France, par période d'inventaire, 2005-2013, 2013-2021, 2015-2024 ; en encart, la part d'arbres avec symptômes par essence, campagne 2025. Chiffres IGN, cités avec leur année.
+**[Légende]** Le volume annuel d'arbres morts en France, par période d'inventaire, 2005-2013, 2013-2021, 2015-2024 ; en encart, la part d'arbres avec symptômes par essence, campagne 2025. Chiffres IGN, cités avec leur année.
 
 **[Bulle]** « Dix sur cent. Dans mon parc, c'est le deuxième à gauche. »
 
@@ -240,7 +240,7 @@ Pas de sermon : un inventaire des gestes qui marchent, avec ce qu'on en sait.
 
 **Et ne pas trop faire.** Ne pas tondre le semis qui lève au pied de la haie ; laisser la ronce qui le cache ; ne pas arracher le lierre, qui ne lui prend rien et loge ses oiseaux.
 
-**Et vous ?** Les pages suivantes sont à faire : une fiche pour votre chêne, deux recettes, trois gestes à retenir.
+**Et vous ?** Les pages suivantes sont à faire : une fiche pour votre chêne, deux recettes, quatre gestes à retenir.
 
 **[Parole du Jacques]** « On me demande ce qu'il me faut. Peu de choses. Des vieux chênes qui donnent des glands — pas des jeunes, pas des coupes rases. Des friches, des prés, des bords de chemin où les poser, pas trop loin. Et qu'on me laisse travailler : je plante depuis dix mille ans sans subvention. Le reste, les mélanges, les îlots d'avenir, les glands du Sud, c'est votre affaire ; je ne sais pas lire une carte du climat. Mais je sais où sont mes caches. Enfin, la plupart. »
 
