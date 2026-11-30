@@ -100,6 +100,8 @@ Fin novembre. Les premières neiges tiennent sur les branches. La sapinière gar
 
 **[Bulle — page de droite]** « Sous la neige, ils attendent. Ils savent faire. »
 
+**[Page libre — Citation]** « Les vents doivent gronder, les brouillards s'épaissir, / Et la pluie et la neige en glace se durcir. » — Jean-Antoine Roucher, *Les Mois*, chant X, « Décembre » (1779), orthographe modernisée
+
 ---
 
 ## Sources nouvelles de cette livraison (à reporter dans le chemin de fer)

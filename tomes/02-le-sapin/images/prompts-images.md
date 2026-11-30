@@ -173,3 +173,5 @@ Page 20 du livre (30 novembre 2026) : le Jacques planteur (J3) enterrait un glan
 Page 20 du livre (30 novembre 2026) : le Jacques au bord de la trouée sous la parole (105 mm : au-delà, la page de gauche déborde et la page libre se perd) ; page de droite : Virgile, *Géorgiques*, II, 9-11, traduction Nisard (Firmin-Didot, 1868), vérifiée sur Wikisource.
 
 Page 21 du livre (30 novembre 2026) : la plantule sous le texte (125 mm) ; page de droite : Virgile, *Géorgiques*, II, traduction Nisard (1868), vérifiée sur Wikisource.
+
+Page 22 du livre (30 novembre 2026) : semis aux premières neiges sous le texte (115 mm), la bulle de droite passe sous l'image ; page de droite : Roucher, *Les Mois*, « Décembre » (chant X), vérifié sur Wikisource.

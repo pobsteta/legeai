@@ -166,7 +166,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p22-semis-premieres-neiges_UPCh6lUwny.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 115,
+  "sur_la_page": true
  },
  "14": {
   "fichiers": [
