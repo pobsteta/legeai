@@ -82,13 +82,13 @@ def fig_plan_de_chasse():
         for i in range(len(xs) - 1):  # trait plein d'une saison à la suivante, pointillé sur les années non reportées
             ax.plot(xs[i:i + 2], ys[i:i + 2], color=couleur, lw=lw if xs[i + 1] - xs[i] == 1 else lw * 0.7,
                     ls="-" if xs[i + 1] - xs[i] == 1 else (0, (3, 3)))
-        ax.plot(xs, ys, "o", color=couleur, ms=3.5, label=label)
+        ax.plot(xs, ys, "o", color=couleur, ms=2.2 if len(xs) > 20 else 3.5, label=label)
     trace(a2, xa, ya, fv.GREY, 1.4, "cerfs que le plan de chasse autorise à tirer")
     trace(a2, xr, yr, BLEU_NUIT, 2, "cerfs réellement tirés")
     a2.axvline(1979, color=fv.RED, lw=1)
     a2.text(2025, 132.3 + 6, "132 000", ha="center", fontsize=9.5, color=fv.GREY)
     a2.text(2025, 97.8 - 14, "98 000", ha="center", fontsize=9.5, color=BLEU_NUIT)
-    a2.text(1974, 6 + 7, "6 000", ha="center", fontsize=9.5, color=BLEU_NUIT)
+    a2.text(1973, 5.4 + 7, "5 400", ha="center", fontsize=9.5, color=BLEU_NUIT)
     a2.set_xlim(1971, 2027); a2.set_ylim(0, 150)
     a2.set_title("Cerfs : ce que le plan autorise, ce qui est tiré (milliers)", fontsize=11.5, color=fv.DARK, loc="left")
     a2.legend(loc="upper left", bbox_to_anchor=(0.2, 1.0), fontsize=9.5, frameon=False)
@@ -96,9 +96,9 @@ def fig_plan_de_chasse():
         for sp in ("top", "right"):
             a.spines[sp].set_visible(False)
         a.tick_params(labelsize=9.5)
-    fig.text(0.125, 0.035, "Tableaux de chasse nationaux hors parcs et enclos, réseau Ongulés sauvages OFB-FNC-FDC "
-             "(Observatoire des forêts françaises ; ONCFS ; CNPF ; Le brame du cerf, 2026). Pointillés : années non reportées. "
-             "1974 : tableau estimé (Sénat, 1978).", wrap=True, **fv.NOTE)
+    fig.text(0.125, 0.035, "Tableaux de chasse nationaux hors parcs et enclos, réseau Ongulés sauvages OFB-FNC-FDC. "
+             "Cerf : série OFB complète, 1973-2025 (data.gouv.fr). Chevreuil : Observatoire des forêts françaises (1973-2001), "
+             "ONCFS (2005), CNPF (2011) ; pointillés : années non reportées. Ce sont des animaux tués, pas des effectifs.", wrap=True, **fv.NOTE)
     fv.save(fig, "p26-plan-de-chasse", "graphique")
 
 

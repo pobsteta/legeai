@@ -30,12 +30,49 @@ chevreuil;2000;;430262;idem
 chevreuil;2001;;445248;idem
 chevreuil;2005;574237;505333;ONCFS, Faune sauvage n° 276 (2007), tableaux de chasse 2005-2006
 chevreuil;2011;;530805;CNPF, « Progression du gibier » (réalisations 2011-2012)
-cerf;1974;;6000;Sénat, rapport n° 525 (1977-1978) : tableau de chasse estimé 1974-1975
-cerf;1986;;10603;CNPF, « Progression du gibier » (réalisations 1986-1987)
-cerf;2005;56254;41574;ONCFS, Faune sauvage n° 276 (2007), tableaux de chasse 2005-2006
-cerf;2011;;53181;CNPF, « Progression du gibier » (réalisations 2011-2012)
-cerf;2013;79789;57944;ONCFS, Faune sauvage n° 304 (2014), supplément tableaux de chasse 2013-2014
-cerf;2015;85974;59026;Le brame du cerf, « Statistiques du cerf en France » (nov. 2026), d'après OFB, réseau Ongulés sauvages
+cerf;1973;2339;5395;OFB, réseau Ongulés sauvages OFB-FNC-FDC, « Évolution des tableaux de chasse départementaux du grand gibier en France (données depuis 1973) », fichier cerf_elaphe_national, data.gouv.fr (lu via tabular-api.data.gouv.fr le 30 novembre 2026), hors parcs et enclos
+cerf;1974;8267;6573;idem
+cerf;1975;8603;6709;idem
+cerf;1976;9505;7222;idem
+cerf;1977;10023;7958;idem
+cerf;1978;11544;8429;idem
+cerf;1979;13201;8824;idem
+cerf;1980;14284;9853;idem
+cerf;1981;14780;10042;idem
+cerf;1982;14516;9265;idem
+cerf;1983;13272;9076;idem
+cerf;1984;14006;9358;idem
+cerf;1985;14770;10195;idem
+cerf;1986;15288;10603;idem
+cerf;1987;15632;10829;idem
+cerf;1988;16078;11325;idem
+cerf;1989;17998;13045;idem
+cerf;1990;19013;13555;idem
+cerf;1991;20567;15163;idem
+cerf;1992;22446;16555;idem
+cerf;1993;23777;17505;idem
+cerf;1994;25639;18600;idem
+cerf;1995;27843;20084;idem
+cerf;1996;31478;23857;idem
+cerf;1997;37362;27820;idem
+cerf;1998;43190;32622;idem
+cerf;1999;47374;34514;idem
+cerf;2000;48563;35437;idem
+cerf;2001;49565;35553;idem
+cerf;2002;49880;36584;idem
+cerf;2003;51819;38575;idem
+cerf;2004;54130;39734;idem
+cerf;2005;56306;41544;idem
+cerf;2006;59586;44310;idem
+cerf;2007;62987;45137;idem
+cerf;2008;64110;48460;idem
+cerf;2009;70491;49693;idem
+cerf;2010;69655;51836;idem
+cerf;2011;75801;53181;idem
+cerf;2012;77145;55925;idem
+cerf;2013;79789;57931;idem
+cerf;2014;84383;57131;idem
+cerf;2015;85974;59026;idem
 cerf;2016;86450;61412;idem
 cerf;2017;90515;62418;idem
 cerf;2018;95786;65275;idem

@@ -76,7 +76,7 @@ En hiver, quand la neige couvre l'herbe, le chevreuil et le cerf mangent ce qui 
 
 Un semis dont on mange la pousse de tête chaque hiver ne grandit plus. Il reste un petit buisson rond, taillé par les dents, pendant des années. Là où les cerfs et les chevreuils sont trop nombreux, les petits sapins disparaissent, et la forêt où tous les âges se mêlent (page 33) n'a plus de jeunes pour prendre la relève. [À sourcer : effet de l'abroutissement sur le renouvellement des sapinières, par exemple ONF ou IGN, signes de présence des ongulés.]
 
-Pourquoi tant de cerfs et de chevreuils ? En France, le nombre de grands animaux que l'on peut tirer est fixé chaque année par un **plan de chasse**, créé par une loi de 1963 et rendu obligatoire pour le cerf et le chevreuil par la loi de 1978 (2)(3). Il a été conçu pour faire revenir le gibier, et le gibier est revenu : en 2011-2012, on a tué dix fois plus de chevreuils qu'en 1973 ; en 2025-2026, seize fois plus de cerfs qu'au milieu des années 1970 (4). Mais le plan fixe surtout ce que l'on a le droit de tirer : en 2025-2026, sur 132 339 cerfs autorisés, 97 810 ont été tirés, moins de trois sur quatre (4). Et les effectifs continuent d'augmenter, malgré des autorisations en hausse chaque année (5).
+Pourquoi tant de cerfs et de chevreuils ? En France, le nombre de grands animaux que l'on peut tirer est fixé chaque année par un **plan de chasse**, créé par une loi de 1963 et rendu obligatoire pour le cerf et le chevreuil par la loi de 1978 (2)(3). Il a été conçu pour faire revenir le gibier, et le gibier est revenu : en 2011-2012, on a tué dix fois plus de chevreuils qu'en 1973 ; et en 2025-2026, 97 810 cerfs, dix-huit fois plus qu'en 1973 (4). Mais le plan fixe surtout ce que l'on a le droit de tirer : en 2025-2026, sur 132 339 cerfs autorisés, 97 810 ont été tirés, moins de trois sur quatre (4). Et les effectifs continuent d'augmenter, malgré des autorisations en hausse chaque année (5).
 
 **[Légende]** Un jeune sapin abrouti, la pousse de tête coupée net ; à côté, un semis protégé par une cage de grillage, deux fois plus haut.
 
@@ -89,7 +89,7 @@ Pourquoi tant de cerfs et de chevreuils ? En France, le nombre de grands animaux
 **(1)** Mauri A., de Rigo D., Caudullo G., *Abies alba in Europe*, European Atlas of Forest Tree Species, JRC, 2016 : l'essence commerciale la plus abroutie [22].
 **(2)** Vie-publique.fr, « Les lois sur la chasse : chronologie » : loi du 30 juillet 1963 sur le plan de chasse ; 1978, obligation d'un plan de chasse pour le cerf, le chevreuil, le daim et le mouflon [69].
 **(3)** Sénat, proposition de loi n° 2 (1962-1963) tendant à instituer un plan de chasse du grand gibier : le nombre d'animaux à tirer remplace la limitation annuelle de la période de chasse [69].
-**(4)** Tableaux de chasse nationaux hors parcs et enclos, réseau Ongulés sauvages OFB-FNC-FDC : Observatoire des forêts françaises (chevreuil, 1973-2001) ; ONCFS, *Faune sauvage* 276 (2007) et 304 (2014) ; CNPF, « Progression du gibier » ; Le brame du cerf, « Statistiques du cerf en France », novembre 2026 (cerf, 2015-2026) ; tableau 1974-1975 estimé : Sénat, rapport n° 525 (1977-1978) [70]. Données : donnees/tableaux-chasse-cerf-chevreuil.csv.
+**(4)** Tableaux de chasse nationaux hors parcs et enclos, réseau Ongulés sauvages OFB-FNC-FDC. Cerf, 1973-2025 : OFB, « Évolution des tableaux de chasse départementaux du grand gibier en France (données depuis 1973) », fichier cerf_elaphe_national, data.gouv.fr (consulté le 30 novembre 2026). Chevreuil : Observatoire des forêts françaises (1973-2001) ; ONCFS, *Faune sauvage* 276 (2007) ; CNPF, « Progression du gibier » (2011-2012) [70]. Données : donnees/tableaux-chasse-cerf-chevreuil.csv.
 **(5)** Ministère de la Transition écologique, *L'environnement en France*, « Les ongulés sauvages » : des effectifs qui augmentent malgré des attributions de quotas en constante progression [71].
 
 ---
@@ -124,12 +124,12 @@ Je rentre chez mes chênes. Mais je reviendrai : on m'a dit qu'il y a, pas loin 
 [50] Becker M., 1987, Annales des sciences forestières 44 (4) : 379-402.
 [51] Bert G. D., Becker M., Schipfer R., 1990, Annales des sciences forestières 47 (5).
 [69] Vie-publique.fr, « Les lois sur la chasse : chronologie » ; Sénat, proposition de loi n° 2 (1962-1963).
-[70] Réseau Ongulés sauvages OFB-FNC-FDC, tableaux de chasse nationaux (sources détaillées en note 4, page 26).
+[70] OFB, réseau Ongulés sauvages OFB-FNC-FDC, « Évolution des tableaux de chasse départementaux du grand gibier en France (données depuis 1973) », data.gouv.fr (sources détaillées en note 4, page 26).
 [71] Ministère de la Transition écologique, *L'environnement en France*, « Les ongulés sauvages ».
 
 ## À vérifier avant le texte définitif
 
 - Page 23 : saison du débardage dans le Jura ; conditions de réutilisation des plaques Coutemoine ; éditeur et date de la carte 982.
 - Page 24 : la valeur du schilling à Sélestat en 1521 ; l'essence de l'arbre de 1521 (formulation prudente) ; gravure ancienne pour le dessin ; bandes blanches du Nordmann ; source professionnelle pour le Nordmann.
-- Page 26 : effet de l'abroutissement sur le renouvellement (source française) ; reprendre le graphique sur la série complète de l'OFB (data.gouv.fr, « Évolution des tableaux de chasse départementaux du grand gibier », 1973-2026) au lieu des points épars ; la citation de Virgile (haie autour du jeune plant) passe en page libre de la page 27.
+- Page 26 : effet de l'abroutissement sur le renouvellement (source française) ; cerf repris sur la série OFB complète (1973-2025) ; chevreuil encore incomplet après 2001 (fichier chevreuil_national hébergé par data.ofb.fr, indisponible le 30 novembre) ; la citation de Virgile (haie autour du jeune plant) passe en page libre de la page 27.
 - Page 27 : la dernière phrase du Jacques annonce l'épicéa, tome 3. Vérifier qu'elle colle au teaser de la page 63.
