@@ -70,6 +70,8 @@ Il lui faut peu de lumière : une graine de sapin germe avec à peine un pour ce
 
 **[Bulle]** « Un pour cent de lumière. Sous mes chênes, rien ne pousse avec si peu. »
 
+**[Bulle]** « Cent, deux cents ans en veilleuse, à attendre un trou dans le ciel. Moi, j'attends un printemps, et je trouve ça long. » (1)
+
 **[Page libre — Citation]** « Un octogénaire plantoit. / Passe encore de bâtir, mais planter à cet âge ! … / Mes arrière-neveux me devront cet ombrage. » — La Fontaine, *Fables*, XI, 8, « Le Vieillard et les trois jeunes hommes » (1694), éd. Garnier frères, 1868, ill. Grandville, orthographe de l'édition
 
 **(1)** Häne K., Kaennel Dobbertin M., « Mon beau sapin, roi des forêts », *La Forêt* 12/2006, WSL : germination avec à peine 1 % de lumière diurne ; croissance en veilleuse pendant 100 à 200 ans [36].
