@@ -189,3 +189,6 @@ Page 26 du livre (30 novembre 2026) : abroutissement et cage sous le texte (115 
 
 ## Page 27 (PDF 54-55) — envol du Jacques remonté
 - `p27-jacques-envol_MBP7tzlDCm.jpg` posé sur la page de gauche (sur_la_page, 105 mm) ; page de droite : Page libre, Virgile, Géorgiques II (haie autour du jeune plant), traduction Nisard 1868.
+
+## Page 28 (PDF 56-57) — graine en coupe remontée
+- `p28-graine-coupe-ecaille_3zr5Ds1REY.jpg` posée sur la page de gauche (sur_la_page, 85 mm) ; page de droite : Page libre, La Fontaine IX, 4 « Le Gland et la Citrouille » (texte vérifié sur l'éd. Garnier 1868, Project Gutenberg 56327).

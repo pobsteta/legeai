@@ -406,6 +406,7 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p28-graine-coupe-ecaille_3zr5Ds1REY.jpg"
   ],
-  "hauteur_mm": 85
+  "hauteur_mm": 85,
+  "sur_la_page": true
  }
 }

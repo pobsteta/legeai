@@ -18,6 +18,8 @@ Coupez une graine en deux. Sous une enveloppe dure, une réserve blanche entoure
 
 **[Bulle]** « Un gland, c'est un fruit avec une graine dedans. Ici, la graine est toute nue, posée sur une écaille. Je trouve ça un peu léger. »
 
+**[Page libre — Citation]** « Dieu fait bien ce qu'il fait. Sans en chercher la preuve / En tout cet univers, et l'aller parcourant, / Dans les citrouilles je la treuve. » — La Fontaine, *Fables*, IX, 4, « Le Gland et la Citrouille » (1679), éd. Garnier frères, 1868, ill. Grandville
+
 **(1)** Wolf H., fiche technique EUFORGEN, *Abies alba* : la dormance des semences, causée par les huiles essentielles (terpènes) stockées dans le tégument, dure généralement un hiver ; les graines conservées en sécherie exigent une stratification froide [21].
 
 ---
