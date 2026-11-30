@@ -198,6 +198,8 @@ La frise de la collection. Le chêne y est déjà en couleur, avec ses première
 
 **[Bulle]** « Soixante ans avant ses premières graines, en forêt. Il n'est pas pressé, même pour ça. »
 
+**[Page libre — Citation]** « Escoute, Bûcheron, arreste un peu le bras : / Ce ne sont pas des bois que tu jettes à bas … » — Ronsard, *Élégies*, « Contre les bucherons de la forest de Gastine » (1584), éd. E. Crépet, *Les Poëtes français*, Gide, t. II, orthographe de l'édition
+
 **(1)** Wolf H., fiche EUFORGEN : floraison à 25-35 ans hors forêt, à 60-70 ans en forêt [21].
 **(2)** Häne K., Kaennel Dobbertin M., WSL : espérance de vie de 300 ans, voire 600 ans [36].
 **(3)** Wolf H., fiche EUFORGEN : 500 à 600 ans dans des conditions favorables [21].

@@ -389,7 +389,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p36-echelle-des-vies.png"
   ],
-  "hauteur_mm": 125
+  "hauteur_mm": 125,
+  "sur_la_page": true
  },
  "46": {
   "fichiers": [
@@ -451,7 +452,7 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p35-volis-sapin_VXyTzz3MMU.jpg"
   ],
-  "hauteur_mm": 55,
+  "hauteur_mm": 120,
   "note": "Magnific VXyTzz3MMU (variante gOal11zSXO rejetée : tronçon scié), style TdOUIyuVNR"
  }
 }
