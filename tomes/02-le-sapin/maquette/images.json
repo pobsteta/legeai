@@ -405,7 +405,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p47-france-avenir.png"
   ],
-  "hauteur_mm": 105
+  "hauteur_mm": 105,
+  "sur_la_page": true
  },
  "52": {
   "fichiers": [

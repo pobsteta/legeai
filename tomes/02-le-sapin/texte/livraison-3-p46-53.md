@@ -48,6 +48,8 @@ Et pourtant, le sapin fait aussi partie de la réponse. Là où l'épicéa, plan
 
 **[Bulle]** « Mille millimètres de pluie par an. Les étés secs, c'est lui qui a soif le premier. »
 
+**[Page libre — Citation]** « Tantôt je cheminais au hasard dans une forêt de sapins ; d'autres fois, je gagnais les crêtes supérieures pour aller m'asseoir sur une cime dominant l'espace. » — Élisée Reclus, *Histoire d'une montagne* (1880)
+
 **(1)** DSF Bourgogne-Franche-Comté, *Information technique sapin pectiné*, mars 2023 [5].
 **(2)** DRAAF Auvergne-Rhône-Alpes, note sur le dépérissement du sapin pectiné : le gui prédispose, la sécheresse déclenche, les scolytes et pissodes aggravent [4].
 **(3)** Préfecture du Jura, bilan sylvo-cynégétique, 19 avril 2024 [15].
