@@ -143,3 +143,5 @@ Remarque de l'auteur : la pousse de l'année doit allonger le rameau. La planche
 ## Pages 8 et 10 du livre (30 novembre 2026)
 
 Page 8 : l'arbre de fin avril agrandi (185 mm). Page 10 : la planche des fleurs reste sur la page de gauche, sous le texte (« sur_la_page ») ; la page de droite reçoit une citation d'Élisée Reclus, *Histoire d'une montagne*, chapitre XVI (1880), texte vérifié sur Wikisource.
+
+Page 11 du livre (30 novembre 2026) : l'abeille et le miellat restent sur la page de gauche, sous le texte (« sur_la_page ») ; la page de droite reçoit Virgile, *Géorgiques*, IV, 1, traduction Nisard, texte vérifié sur Wikisource.

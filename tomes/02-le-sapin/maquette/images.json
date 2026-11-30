@@ -178,7 +178,9 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p11-abeille-miellat_Eb0nrxUuuO.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 95,
+  "sur_la_page": true,
+  "note": "posée sur la page de gauche, sous le texte, à la demande de l'auteur (30 novembre 2026) ; la page de droite reçoit la citation de Virgile"
  },
  "15": {
   "fichiers": [
