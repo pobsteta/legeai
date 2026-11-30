@@ -262,7 +262,9 @@ Un sapin finit de deux façons. Debout, il sèche, perd ses aiguilles et son éc
 
 Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition veut qu'on élise dans chaque forêt le plus majestueux des sapins, le **sapin Président**, et qu'on le protège jusqu'à sa mort, de vieillesse ou d'accident (1). À la Joux, quatre sapins ont porté ce titre depuis 1897 (2). Celui des cartes postales, haut de 52 mètres et de 7 mètres de tour à la base, a été abattu par les forestiers en 1942, très abîmé (3). Celui des Fourgs, dans le Doubs, baptisé en 1971, a été cassé par un orage en 2003 à vingt-neuf mètres de haut ; on a coiffé son tronc d'un chapeau de cuivre et on l'a sculpté (4).
 
-**[Légende]** Le même lieu à quatre-vingts ans d'écart : le Président de la Joux sur une carte postale du début du XXe siècle, et la carte « Le sapin Le Président, son abattage » [date de la carte à vérifier].
+**[Image dans le texte]** Le Président de la Joux couché, en 1942 : d'après la carte « Le sapin Le Président, son abattage » [date de la carte à vérifier].
+
+**[Légende]** Le même Président debout, haut de cinquante-deux mètres, sur une carte postale du début du XXe siècle.
 
 **[Bulle]** « Élu à vie. Comme quoi, même chez les arbres, ça ne dure pas toujours. »
 

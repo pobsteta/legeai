@@ -24,6 +24,10 @@ Un vieux sapin de la Joux, de la racine à la cime, comme un immeuble dont chaqu
 
 **[Bulle]** « Dix-huit locataires et pas un seul planteur. Je postule. »
 
+**[Bulle]** « Le lynx passe par ici aussi. Lui au rez-de-chaussée, moi au dernier étage : c'est très bien comme ça. » (3)
+
+**[Bulle]** « Les mésanges grignotent des graines de sapin tout l'hiver. Heureusement que je préfère les glands : on se serait disputé le grenier. » (7)
+
 **[Bulle — page de droite]** « Le bec-croisé ouvre les cônes avec un bec en ciseaux. Moi, j'ouvre les glands avec un bec droit. Chacun ses outils. »
 
 **(1)** Skrzydłowski T., 2004, Sylwan 10 [45].

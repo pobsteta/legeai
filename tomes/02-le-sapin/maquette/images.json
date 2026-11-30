@@ -52,10 +52,10 @@
  },
  "39": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p39-ancien-president-52m_79umn0wJAL.jpg",
-   "tomes/02-le-sapin/images/p39-abattage-ancien-president_s7hXRnml8e.jpg"
+   "tomes/02-le-sapin/images/p39-ancien-president-52m_79umn0wJAL.jpg"
   ],
-  "hauteur_mm": 100
+  "une_par_page": true,
+  "note": "le Président debout, d'après la carte postale (79umn0wJAL), en pleine page depuis le 30 novembre 2026"
  },
  "4-5": {
   "fichiers": [
@@ -455,5 +455,12 @@
   ],
   "hauteur_mm": 120,
   "note": "Magnific VXyTzz3MMU (variante gOal11zSXO rejetée : tronçon scié), style TdOUIyuVNR"
+ },
+ "39-texte": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p39-abattage-ancien-president-portrait_xSIxJivjfW.jpg"
+  ],
+  "hauteur_mm": 120,
+  "note": "Magnific xSIxJivjfW : s7hXRnml8e redessinée en hauteur pour la pleine page (agrandissement VXyV8x8MMU rejeté : bande et couture)"
  }
 }

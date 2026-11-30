@@ -250,3 +250,8 @@ Les trois dessins de `79uaREdJAL` (chevreuil et semis, pousse gelée, sol craque
 | 35 (dans le texte) | `VXyTzz3MMU` (variante `gOal11zSXO` rejetée : tronçon tombé scié net) | style `TdOUIyuVNR` | 16:9 | Volis : sapin cassé par le vent au tiers, chicot debout à cassure en échardes, cime verte au sol, racines en place. | Conforme à la définition (OQLF). Quelques sapins du fond ont un port un peu conique. |
 | 35 (pleine page, remplace `eINya3QdqL`) | `Do4McUJpcl` (variante `4RbP7CG9Aa` ; agrandissement `xSIrblOjfW` rejeté) | `eINya3QdqL` redessinée en hauteur | 3:4 | Pivot du sapin dans la coupe de sol, galette de l'épicéa renversé. | Pivot net et profond. Le sapin debout reste un peu conique, comme dans `eINya3QdqL` : à surveiller. |
 | 35 (dans le texte, recadrage) | `VXyTzz3MMU` recadrée en 4:3 (bords du fond retirés) | — | 4:3 | Agrandie pour que la bulle descende en bas de page. Agrandissement Magnific `w4EUSdF7EI` rejeté (bande de branches détachée en bas). | — |
+
+### 30 novembre 2026 — p. 39 : l'abattage en pleine page
+| Page | Retenu | Source | Format | Sujet | Contrôle |
+|---|---|---|---|---|---|
+| 39 (pleine page, remplace `s7hXRnml8e`) | `xSIxJivjfW` (variante `TdOT8CuVNR` ; agrandissement `VXyV8x8MMU` rejeté) | `s7hXRnml8e` redessinée en hauteur | 2:3 | Le Président abattu dans la futaie, bûcheron à la souche, grands sapins à branches en étages. | Même composition. Le bûcheron reste monté sur la souche (sur la carte, il est debout à côté). Mêmes réserves sur les droits de la carte d'origine. |
