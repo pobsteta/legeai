@@ -151,7 +151,7 @@ Le plus grand qu'on y montre aujourd'hui est le **sapin Président**. Élu le 17
 
 Puis, très vieux, le sapin cesse de monter. Sa flèche ralentit, s'arrête ou se courbe, et le sommet s'aplatit : les forestiers disent qu'il fait la **table** (5). Il ne meurt pas pour autant. Des bourgeons restés endormis parfois plus de trente ans se réveillent et donnent de nouvelles pousses, qui regarnissent la cime (5). Les botanistes appellent cela la **réitération**. Francis Hallé, qui a passé sa vie à étudier l'architecture des arbres, la décrit ainsi : un bourgeon dormant se réveille sur un arbre âgé et refait, en petit, un arbre de son espèce ; l'arbre qui le porte devient une colonie (6). Le vieux sapin à table n'est plus tout à fait un arbre : c'est plusieurs sapins sur un même tronc. Sa silhouette, en « nid de cigogne », revient page 37.
 
-**[Image dans le texte]** La table d'un vieux sapin : la flèche s'est arrêtée (au centre, il n'en reste qu'un chicot sec), la cime s'est aplatie, et sur le dessus, des pousses redressées refont chacune un petit sapin.
+**[Image dans le texte]** La table d'un vieux sapin : la flèche s'est arrêtée (au centre, elle dépasse encore, sèche), la cime s'est aplatie, et sur le dessus, des pousses redressées refont chacune un petit sapin.
 
 **[Image]** Pleine page : l'arbre suivi en été, un adulte au pied pour l'échelle.
 

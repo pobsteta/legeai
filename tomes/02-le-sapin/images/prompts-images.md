@@ -240,3 +240,4 @@ Les trois dessins de `79uaREdJAL` (chevreuil et semis, pousse gelée, sol craque
 | Page | Retenu | Source | Format | Sujet | Contrôle |
 |---|---|---|---|---|---|
 | 34 (dans le texte) | `Do4Msj0pcl` (variante `CqcfiNNEEy`) | style `TdOUIyuVNR` ; écorce d'après la contre-plongée de l'auteur `huz9I2QvqL` | 4:3 | Cime d'un vieux sapin en table : chicot sec de l'ancienne flèche au centre, pousses redressées (réitérations) sur le dessus. | Conforme à Drénou et al. 2013 (flèche arrêtée, cime aplatie en table). Le bout des branches basses retombe un peu : à surveiller. |
+| 34 (v2, remplace `Do4Msj0pcl`) | `huzm61RvqL` (variante `vQnhixqa47`) | retouche de `Do4Msj0pcl` | 4:3 | Tronc qui s'amincit dans la cime ; l'ancienne flèche, sèche, dépasse au centre de la table. | Demande de l'auteur : le tronc se terminait trop gros. Conforme. |
