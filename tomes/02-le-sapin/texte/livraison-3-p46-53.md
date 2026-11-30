@@ -22,6 +22,10 @@ Son histoire n'est pas une avancée continue. Dans les Alpes du Sud-Ouest, il a 
 
 **[Bulle]** « Le chêne a eu un geai. Lui a eu le vent, et c'est long. »
 
+**[Bulle]** « Du pollen venu de loin, porté par le vent, a fait croire à un refuge dans le sud de la France. Même les fossiles voyagent. » (3)
+
+**[Bulle]** « Il y a deux mille ans, il avait presque disparu des Alpes du Sud-Ouest. Même chez les arbres, l'histoire a des trous. » (3)
+
 **[Bulle — page de droite]** « Les sapins du Jura viennent d'Italie. Ils ont mis des milliers d'années à franchir les Alpes. Moi, je mets une matinée. » [À vérifier : origine des sapins du Jura (lignée apennine ?), sur Liepelt et al. 2009 et la fiche du réseau de conservation.]
 
 **(1)** Liepelt S. et al., 2009, *Postglacial range expansion and its genetic imprints in Abies alba*, Review of Palaeobotany and Palynology [12].
