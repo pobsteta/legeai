@@ -155,3 +155,7 @@ Médaillon refait d'après deux photos de l'auteur (`5jdCCMoKxe` puceron noir, `
 Page 15 du livre (30 novembre 2026) : écorce et racines sous le texte ; page de droite : Hugo, *Toute la lyre*, II, vers vérifiés sur Wikisource.
 
 Page 17 du livre (30 novembre 2026) : bulle du Jacques retirée à la demande de l'auteur ; rameau d'août et cime aux cônes sous le texte (185 mm) ; page de droite : Broilliard, « Les Massifs de sapin et la disette du bois d'œuvre », texte vérifié sur Wikisource (date de l'article à relever).
+
+## Page 18 du livre — une sapinière qui souffre (30 novembre 2026)
+
+Demande de l'auteur : une illustration « forêt en souffrance » sur la page de gauche, entre le regard et « Là-haut ». Nouveau marqueur `**[Image dans le texte]**` (clé `18-texte` dans images.json). Retenu `vQnBg77a47` (bloc « Scène », style de `lJvI4Cygv9`, silhouette d'après la photo de l'auteur `huz9I2QvqL`). Écartés : `N2K7DyT6D9`, `Lwm5R1qswO` (branches retombantes d'épicéa, bouleaux), `rg8HRzUxtc`. Image d'étude : à refaire d'après une photographie de l'auteur d'une sapinière dépérissante.

@@ -905,6 +905,9 @@ def build():
                     story += citation_block(rest, W)
             elif mk == "Citation":
                 story += citation_block(rest, W)
+            elif mk == "Image dans le texte":
+                # image posée sur la page de gauche, à l'endroit du marqueur ; images.json : clé « <page>-texte »
+                story += image_zone(cur_page + "-texte", rest, W) if illustre else legende_box(rest, W)
             elif mk.startswith("Page libre"):
                 if ARGS.kdp and ARGS.double:
                     libre.extend(citation_block(rest, W, grand=True) if "Citation" in mk else

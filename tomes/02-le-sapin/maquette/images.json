@@ -71,6 +71,13 @@
    }
   ]
  },
+ "18-texte": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p18-sapiniere-en-souffrance_vQnBg77a47.jpg"
+  ],
+  "hauteur_mm": 128,
+  "note": "image d'étude, générée d'après description (sapins pectinés dépérissants) ; à refaire d'après une photographie de l'auteur"
+ },
  "19": {
   "fichiers": [
    "tomes/02-le-sapin/images/p04-05-p19-graine-et-aile_p897kqDehw.jpg"

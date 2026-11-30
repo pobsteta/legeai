@@ -10,6 +10,8 @@
 
 **[Regard]** *Octobre. La sapinière ne jaunit pas. Seuls les hêtres mêlés aux sapins changent de couleur : des taches rousses, puis cuivrées, dans le vert sombre, comme si la forêt rouillait par endroits. [Hêtres visibles depuis le point de vue fixe, à décrire d'après la visite d'octobre.]*
 
+**[Image dans le texte]** Une sapinière qui souffre, après des étés secs : des cimes dégarnies, des aiguilles qui roussissent par plaques, des sapins morts debout, gris, au milieu des vivants. En France, le volume des arbres qui meurent chaque année est aujourd'hui deux fois et demie celui des années 2005-2013 (page 52).
+
 *Là-haut, il se passe quelque chose qu'on ne voit pas. Les cônes de l'année se défont. Une écaille, puis une autre, tombent en tournoyant. Avec elles, les graines s'en vont au vent. À la fin du mois, il ne reste sur les branches que des tiges nues, droites, comme des bougies éteintes.*
 
 **[Image]** Pleine page : l'arbre suivi en octobre, hêtres roux dans la sapinière.
