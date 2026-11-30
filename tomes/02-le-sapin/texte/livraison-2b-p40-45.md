@@ -104,7 +104,7 @@ Au tome 1, vous avez lu d'où vient le bain de forêt, le *shinrin-yoku* japonai
 
 **Sentir.** Enfin un arbre qui sent : la résine, surtout l'été et quand on froisse un rameau.
 
-**Ne pas goûter.** Rien ici ne se mange cru. Les bourgeons et le miel de sapin ont leurs pages (49), et leurs mises en garde.
+**Ne pas goûter.** Rien ici ne se mange cru. Les bourgeons et le miel de sapin ont leur page (page 49), et leurs mises en garde.
 
 Vingt minutes. Sans téléphone. Le sapin attend depuis cent ans ; vous pouvez bien attendre vingt minutes.
 

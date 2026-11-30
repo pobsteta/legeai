@@ -102,7 +102,7 @@ Je suis un geai des chênes. Ici, en Lorraine, on met l'article devant les prén
 
 **Le gland.** Trapu, ovoïde, plus large à la base, sans pédoncule ou presque : **assis** sur le rameau, en bouquet serré — *sessile* veut dire assis.
 
-**Le bourgeon.** Ovoïde allongé, **pointu**, effilé ; mêmes écailles larges et ciliées ; même bouquet, au bout d'un rameau plus mince.
+**Le bourgeon.** Ovoïde allongé, **pointu**, effilé ; mêmes écailles larges et ciliées ; même bouquet au bout du rameau [épaisseur du rameau : la Flore, p. 715, dessine celui du sessile plus fort que celui du pédonculé ; à vérifier sur un rameau réel avant de l'écrire].
 
 **L'écorce.** Plus mince, plus lisse, gris clair ; fissurée en long en fines lanières, coupées en petites plaquettes carrées (2).
 

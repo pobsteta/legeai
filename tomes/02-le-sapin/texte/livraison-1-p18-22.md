@@ -67,7 +67,7 @@ Ici, le planteur, c'est le vent, et c'est la forêt elle-même. Moi, je suis en 
 
 La graine tombée en octobre passe l'hiver sous la neige. Elle en a besoin : pour germer, la graine du sapin doit avoir connu le froid humide pendant plusieurs semaines (1). Au printemps, elle lève.
 
-La plantule sort de terre en portant au bout de sa tige une petite couronne d'aiguilles en étoile : ses cotylédons, les premières feuilles de la graine [nombre à vérifier sur la Flore et sur une plantule réelle]. Elle ne pousse pas au soleil des friches. Elle veut de l'ombre, de l'humidité, et un sol couvert d'aiguilles et de mousse.
+La plantule sort de terre en portant au bout de sa tige une petite couronne d'aiguilles en étoile : ses cotylédons, les premières feuilles de la graine [nombre à vérifier sur une plantule réelle : la Flore le dessine sans le donner]. Elle ne pousse pas au soleil des friches. Elle veut de l'ombre, de l'humidité, et un sol couvert d'aiguilles et de mousse.
 
 Beaucoup de graines ne lèvent pas : dans les forêts de Croatie, moins d'une graine sur trois germait en moyenne aux essais de laboratoire (2).
 

@@ -81,9 +81,9 @@ Au tome d'avant, je racontais ce qui pousse quand j'oublie. Ici, je vais vous ra
 
 Tout le monde dit « sapin » pour tout ce qui est vert et pointu à Noël. Dans les forêts de France, deux arbres se partagent ce nom : le sapin pectiné et l'épicéa. Ils poussent ensemble, ils se ressemblent de loin, et il suffit de trois gestes pour ne plus jamais les confondre.
 
-**Le sapin pectiné.** Ses aiguilles sont plates, souples, longues de 1,5 à 3 cm, et ne piquent pas. Elles sont vert foncé dessus et portent dessous **deux bandes blanches**. Sur les rameaux à l'ombre, elles se rangent de part et d'autre, en deux rangs, comme les dents d'un peigne : c'est le sens de *pectiné*. Quand une aiguille tombe, elle laisse sur le rameau une **cicatrice ronde et lisse** (1). Ses cônes, longs de 10 à 15 cm, **se dressent** sur les branches du haut, et ne tombent jamais entiers : à maturité, ils se défont sur l'arbre, et il ne reste sur la branche qu'un axe nu, comme une bougie (1)(2). L'écorce du jeune arbre est lisse et claire, piquée de petites poches de résine ; elle se fend avec l'âge [à vérifier sur la Flore : bourgeons, couleur des cônes, écorce du vieil arbre].
+**Le sapin pectiné.** Ses aiguilles sont plates, souples, longues de 1,5 à 3 cm, tronquées ou un peu échancrées au bout, et ne piquent pas (3). Elles sont vert foncé dessus et portent dessous **deux bandes blanches**. Sur les rameaux à l'ombre, elles se rangent de part et d'autre, en deux rangs, dans un même plan, comme les dents d'un peigne : c'est le sens de *pectiné*. Sur les rameaux qui portent des cônes, en haut de l'arbre, elles se dressent en brosse (3). Quand une aiguille tombe, elle laisse sur le rameau une **cicatrice ronde et lisse** (1). Ses cônes, longs de 10 à 15 cm, **se dressent** sur les branches du haut, et ne tombent jamais entiers : à maturité, ils se défont sur l'arbre, et il ne reste sur la branche qu'un axe nu, comme une bougie (1)(2). Entre les écailles du cône dépassent de petites languettes, les bractées (3). Les bourgeons sont brun châtain et ne collent pas : ils ne sont pas résineux. L'écorce du jeune arbre est lisse, gris argenté, piquée de petites poches de résine ; chez l'adulte, elle se fend de crevasses en long (3).
 
-**L'épicéa**, pour comparer — il aura son propre tome. Ses aiguilles piquent, elles sont carrées quand on les roule entre les doigts, et elles poussent tout autour du rameau. Quand elles tombent, elles laissent un petit piquet, et le rameau dénudé râpe comme une lime. Ses cônes pendent, et tombent entiers : ce sont eux que vous ramassez par terre [à vérifier sur la Flore].
+**L'épicéa**, pour comparer — il aura son propre tome. Ses aiguilles piquent, elles sont carrées quand on les roule entre les doigts, et elles poussent tout autour du rameau. Quand elles tombent, elles laissent un petit piquet, et le rameau dénudé râpe comme une lime. Ses cônes pendent, et tombent entiers : ce sont eux que vous ramassez par terre [à vérifier sur la Flore, fiche *Picea abies*].
 
 **[Encadré — Les trois gestes]**
 1. **L'aiguille.** Plate, souple, deux bandes blanches dessous : sapin. Piquante, carrée : épicéa.
@@ -100,6 +100,7 @@ Tout le monde dit « sapin » pour tout ce qui est vert et pointu à Noël. Dans
 
 **(1)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24].
 **(2)** Mastweb (WSL), fiche *Abies alba* [28].
+**(3)** Rameau J.-C., Mansion D., Dumé G. et al., *Flore forestière française*, t. 2, *Montagnes*, IDF, fiche *Abies alba*, p. 345 : aiguilles de 15 à 30 mm, sur deux rangs dans un plan sur les rameaux stériles, en brosse sur les rameaux fertiles, tronquées ou légèrement échancrées, non piquantes, deux raies blanches dessous ; cicatrices foliaires rondes ; bourgeons brun châtain non résineux ; bractées saillantes dépassant des écailles ; écorce lisse, gris argenté, rhytidome à crevasses longitudinales chez l'adulte.
 
 ---
 
@@ -111,15 +112,15 @@ Tout le monde dit « sapin » pour tout ce qui est vert et pointu à Noël. Dans
 
 Dans le Jura et en Savoie, le pays a donné son nom à la forêt. En francoprovençal, la *joux* — on disait *zheù* ou *dzeù* selon les vallées — désignait d'abord un bois de conifères, et les cartes en sont pleines : la Joux, Jougne, la vallée de Joux (2). Le nom même du Jura apparaît en 862 dans une donation de l'empereur, *silvam quae vocatur Juris*, « la forêt qu'on appelle Juris » ; on le rattache à une racine gauloise, mais son sens exact, « forêt de montagne », reste une hypothèse discutée (3).
 
-**La famille.** Les Pinacées, avec les pins, l'épicéa, le mélèze et le douglas. Le sapin pectiné est le plus grand des sapins d'Europe : 500 à 600 ans dans de bonnes conditions, et près de 60 mètres, voire 65 (4). À la Joux, certains approchent cinquante mètres (5).
+**La famille.** Les Pinacées, avec les pins, l'épicéa, le mélèze et le douglas. Le sapin pectiné est le plus grand des sapins d'Europe : il peut atteindre 60 mètres (4)(9). Il vit couramment deux à trois siècles (9), et jusqu'à cinq ou six dans de bonnes conditions (4). À la Joux, certains approchent cinquante mètres (5).
 
-**Où le trouver.** Dans tous les grands massifs : dans les Vosges, il est l'essence forestière par excellence ; dans le Jura, il domine une grande partie des forêts ; il est aussi dans les Alpes, le Massif central et les Pyrénées (6). Il est rare en plaine : il lui faut de l'eau, beaucoup, et un air humide toute l'année (7). En France, il est l'essence principale de plus d'un demi-million d'hectares de forêt (6). Pour récolter ses graines, les forestiers ont choisi et inscrit au registre national 127 peuplements de sapin, sur près de 8 400 hectares, de la Normandie à la Corse ; plus de la moitié de cette surface est dans les Vosges (9).
+**Où le trouver.** Dans tous les grands massifs : dans les Vosges, il est l'essence forestière par excellence ; dans le Jura, il domine une grande partie des forêts ; il est aussi dans les Alpes, le Massif central et les Pyrénées (6). Il est rare en plaine : il lui faut de l'eau, beaucoup, et un air humide toute l'année (7). En France, il est l'essence principale de plus d'un demi-million d'hectares de forêt (6). Pour récolter ses graines, les forestiers ont choisi et inscrit au registre national 127 peuplements de sapin, sur près de 8 400 hectares, de la Normandie à la Corse ; plus de la moitié de cette surface est dans les Vosges (10).
 
 **[Carte]** France « à la Cassini » : les 127 peuplements de sapin pectiné choisis pour leurs graines, chacun à sa place, de la taille de sa surface ; en bleu, les départements qui en comptent au moins un. L'étoile rouge : le sapin Président de la forêt de la Joux.
 
 **Les cousins.** Le sapin que vous achetez à Noël est presque toujours un **sapin de Nordmann**, venu du Caucase, qui garde ses aiguilles au salon. Dans les parcs, vous croiserez le sapin de Céphalonie, venu de Grèce, ou des sapins d'Amérique aux aiguilles bleutées. Le **douglas** porte le nom de sapin sans en être un : ses cônes pendent, et il aura son tome, le quatrième. Les sapins d'Europe et de Méditerranée sont si proches qu'ils se croisent facilement entre eux (8).
 
-**[Légende]** Une aiguille de chaque cousin, à la même échelle : sapin pectiné, Nordmann, Céphalonie, un sapin d'Amérique, et l'aiguille du douglas, pour finir.
+**[Légende]** Un rameau de chaque cousin, vu du dessus : le sapin pectiné, aiguilles en peigne dans un plan ; le Nordmann, aiguilles serrées en demi-cercle sur le dessus du rameau (9) ; le sapin de Céphalonie, aiguilles raides et piquantes tout autour ; le sapin du Colorado, venu d'Amérique, aiguilles longues et recourbées ; le douglas, et son bourgeon pointu.
 
 **[Bulle]** « *Alba*, le blanc. Gardez-le pour la page 57. »
 
@@ -139,13 +140,14 @@ Dans le Jura et en Savoie, le pays a donné son nom à la forêt. En francoprove
 **(6)** Ministère de l'Agriculture, fiche de conseils d'utilisation des MFR, *Abies alba*, version du 7 février 2022 : essence principale sur 557 000 ha, environ 212 millions de m³ sur pied (IGN 2016-2020).
 **(7)** DSF Bourgogne-Franche-Comté, *Information technique sapin pectiné*, mars 2023 [5].
 **(8)** Ministère de l'Agriculture, fiche MFR *Abies pinsapo* : les *Abies* euro-méditerranéens, très proches génétiquement, s'hybrident facilement, y compris avec le sapin pectiné.
-**(9)** Ministère de l'Agriculture, registre national des matériels de base, annexe 2 de l'arrêté du 24 octobre 2003, version du 19 janvier 2026 : 127 peuplements sélectionnés de sapin pectiné, 8 392 ha, dont 4 388 ha dans la région de provenance « Massif vosgien ».
+**(9)** Rameau J.-C., Mansion D., Dumé G. et al., *Flore forestière française*, t. 2, *Montagnes*, IDF, fiche *Abies alba*, p. 345 : arbre pouvant atteindre 60 m ; longévité de 200 à 300 ans ; ne pas confondre avec *A. nordmanniana*, aux aiguilles disposées en demi-cercle autour du rameau.
+**(10)** Ministère de l'Agriculture, registre national des matériels de base, annexe 2 de l'arrêté du 24 octobre 2003, version du 19 janvier 2026 : 127 peuplements sélectionnés de sapin pectiné, 8 392 ha, dont 4 388 ha dans la région de provenance « Massif vosgien ».
 
 ---
 
 ## Annexe — Ce qui reste à relever pour ces pages
 
-- La planche (p. 4-5) passe la liste de contrôle botanique sur la Flore t. 2 : bourgeons, couleur des cônes, écorce du vieil arbre, caractères de l'épicéa.
+- La planche (p. 4-5) : contrôlée le 30 novembre 2026 sur la Flore t. 2, p. 345 (aiguilles, cicatrice, bourgeons, bractées, écorce). Restent la couleur des cônes et les caractères de l'épicéa (fiche *Picea abies*).
 - L'épigraphe de Thomas de Cantimpré (*Hec difficillime cedit putredini, vermibus vero nunquam*, d'après l'édition en ligne du Thomas Project, Kalamazoo College) : vérifier le texte et le numéro du livre sur l'édition Boese (De Gruyter, 1973) ; la source passe en bibliographie (pages 60-61).
 - Jougne : vérifier que le nom se rattache bien à *joux* avant de le citer ; sinon, le retirer.
 - Le nom allemand et l'article de la WSL (note 1, p. 6) : vérifier la référence exacte.

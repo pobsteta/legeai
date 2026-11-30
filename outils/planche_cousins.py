@@ -15,7 +15,7 @@ from scipy import ndimage
 sys.path.insert(0, "outils")
 from compose_planches import piece, INK, F, PIECE_MM  # noqa: E402
 
-SRC = "tomes/01-le-chene/images/p06-07-feuilles-des-cousins_eI767rRdqL.jpg"
+SRC = "tomes/01-le-chene/images/p06-07-feuilles-des-cousins_Eb08gYtuuO.jpg"
 OUT = "tomes/01-le-chene/images/p06-07-feuilles-des-cousins-numerotees.png"
 
 # Ordre de gauche à droite dans le dessin (prompt eI767rRdqL) et longueur typique limbe + pétiole, en cm.

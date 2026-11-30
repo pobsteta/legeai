@@ -116,3 +116,16 @@ Composition provisoire de la planche : `images/p04-05-planche-en-cours.jpg` (ram
 ## Planches des pages 4-5 : la pièce de 1 € (30 novembre 2026)
 
 Ajoutée par `outils/planches_tome2.py`, avec le dessin de pièce du tome 1 (`compose_planches.piece`). Échelle **estimée** d'après les dimensions typiques du texte (aiguille de 1,5 à 3 cm, cône de 10 à 15 cm), comme au tome 1 : rameau dessus 62 px/cm, rameau dessous 105 px/cm, cônes 11,5 px/cm, écorce 20 px/cm ; la graine (280 px/cm, graine de 9 mm environ, [à vérifier sur la Flore]) porte une barre d'un centimètre, la pièce entière ne tenant pas dans le dessin. Une note en pied de chaque planche le dit. À mesurer sur les photographies de l'auteur, une pièce dans le cadre, avant parution.
+
+## Contrôle sur la *Flore forestière française* (30 novembre 2026)
+
+L'auteur a photographié la fiche *Abies alba* (t. 2, p. 345), la planche des sapins et la planche comparative des rameaux d'*Abies*, et, pour le tome 1, les planches des chênes (feuilles et glands, rameaux d'hiver). Conformément à la charte, ces planches ont servi à **vérifier**, jamais de référence au générateur ; les photos ne sont pas versées au dépôt public.
+
+| Page | Constat | Suite donnée |
+|---|---|---|
+| 4-5 | Aiguilles, cicatrice, deux raies blanches, cônes dressés de 10-15 cm : conformes. Les cônes du dessin d'après la photo ne montrent pas les **bractées saillantes** que la Flore donne comme caractère. | Ajout d'un cône en gros plan, bractées dépassant et recourbées (`N2KUp146D9`, d'après le critère écrit), dans la planche II. Reprise du cône d'après la photo (`N2KUMUz6D9`, `1lou9Qlr4r`) : bractées toujours peu lisibles, non retenue. |
+| 6-7 | La planche provisoire d'aiguilles isolées ne montrait pas ce qui distingue les sapins : la **disposition** des aiguilles autour du rameau. | Remplacée par cinq rameaux (`SyfkAFRUb8` ; variante `eINYFRxdqL`) d'après les critères écrits : pectiné dans un plan, Nordmann en demi-cercle sur le dessus (Nota de la Flore), Céphalonie piquant et rayonnant, Colorado long et recourbé, douglas à bourgeon pointu. Toujours sans photo : image d'étude. |
+| 21 | Plantule : couronne de cotylédons en étoile, conforme au dessin de la Flore ; la Flore n'en donne pas le nombre. | Mention corrigée dans le texte. |
+| texte | Longévité : la Flore donne 200 à 300 ans, EUFORGEN 500 à 600 ans. | Le texte donne les deux, sourcés. |
+
+**Tome 1.** Planche des cousins (`eI767rRdqL`) : le chêne-liège était dessiné épineux comme un houx, le tauzin et le chevelu à lobes en soies comme le chêne rouge. Refaite (`Eb08gYtuuO`, variante `rg8QNBtxtc`) d'après les critères écrits : liège à petites dents courtes non épineuses, tauzin à sinus profonds et lobes oblongs arrondis, chevelu à lobes triangulaires terminés par une petite pointe ; recomposée à l'échelle par `outils/planche_cousins.py`. Planche II : la légende du chêne sessile disait « rameau plus mince », alors que la Flore (p. 715) dessine le rameau du sessile plus fort : mention retirée de la planche et du texte, à vérifier sur un rameau réel.

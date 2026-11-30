@@ -268,7 +268,7 @@ def inline(s, flag_brackets=True, superscript_refs=True):
     if flag_brackets:
         s = re.sub(r"\[([^\]]*)\]", r'<font color="#A3392B">[\1]</font>', s)
     if superscript_refs:
-        s = re.sub(r" ?\((\d)\)", _appel, s)
+        s = re.sub(r" ?\((\d{1,2})\)", _appel, s)
     return s
 
 

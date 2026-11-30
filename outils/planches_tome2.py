@@ -20,6 +20,7 @@ ECHELLE = {
     "p04-05-rameau-face-superieure_bxec6Rn5Y2.jpg": (62, "aiguille de 2 cm environ (125 px)"),
     "p04-05-rameau-face-inferieure_bxecdtc5Y2.jpg": (105, "aiguille de 2,5 cm environ (260 px)"),
     "p04-05-cones-dresses-axes-nus_bxeciCH5Y2.jpg": (11.5, "cône de 12 cm environ (140 px)"),
+    "p04-05-cone-bractees_N2KUp146D9.jpg": (55, "cône de 12 cm environ (650 px)"),
     "p04-05-ecorce-vieux-sapin_Eb0AyheuuO.jpg": (20, "pan d'écorce d'environ 30 cm de large"),
 }
 # la graine est trop grossie pour une pièce entière : barre d'un centimètre
@@ -100,12 +101,15 @@ def planche_I():
 
 
 def planche_II():
-    a = avec_piece("p04-05-cones-dresses-axes-nus_bxeciCH5Y2.jpg")
-    b = avec_piece("p04-05-ecorce-vieux-sapin_Eb0AyheuuO.jpg")
+    parts = [avec_piece(f) for f in ("p04-05-cones-dresses-axes-nus_bxeciCH5Y2.jpg", "p04-05-cone-bractees_N2KUp146D9.jpg",
+                                      "p04-05-ecorce-vieux-sapin_Eb0AyheuuO.jpg")]
     g = graine_avec_barre()
     h = 700
-    a = a.resize((int(a.width * h / a.height), h)); b = b.resize((int(b.width * h / b.height), h))
-    top = Image.new("RGB", (a.width + 40 + b.width, h), "white"); top.paste(a, (0, 0)); top.paste(b, (a.width + 40, 0))
+    parts = [x.resize((int(x.width * h / x.height), h)) for x in parts]
+    top = Image.new("RGB", (sum(x.width for x in parts) + 40 * (len(parts) - 1), h), "white")
+    xx = 0
+    for x in parts:
+        top.paste(x, (xx, 0)); xx += x.width + 40
     g = g.resize((top.width, int(g.height * top.width / g.width)))
     c = Image.new("RGB", (top.width, h + 60 + g.height), "white"); c.paste(top, (0, 0)); c.paste(g, (0, h + 60))
     pied(c, NOTE).save(I + "p04-05-planche-II-cone-ecorce-graine.jpg", quality=90)

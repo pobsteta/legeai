@@ -335,7 +335,7 @@ if __name__ == "__main__":
     planche("II", "Bourgeon et écorce — quand il n'y a ni feuilles ni glands",
             [("Le bourgeon",
               ("bourgeon_ped", "Bourgeons ovoïdes globuleux, courts et arrondis, groupés en bouquet au bout du rameau anguleux et noueux (bourgeon terminal dans la loupe)"),
-              ("bourgeon_ses", "Bourgeons ovoïdes pointus, allongés et effilés, groupés eux aussi en bouquet au bout d'un rameau plus mince (même échelle, même loupe)")),
+              ("bourgeon_ses", "Bourgeons ovoïdes pointus, allongés et effilés, groupés eux aussi en bouquet au bout du rameau (même échelle, même loupe)")),
              ("L'écorce",
               ("ecorce_ped", "Grossière, rugueuse : rhytidome épais, crevasses profondes longitudinales et transversales, découpé en plaquettes trapézoïdales anguleuses rangées en colonnes"),
               ("ecorce_ses", "Plus lisse, moins rugueuse : rhytidome mince et gris clair, fines lanières longitudinales coupées en petites plaquettes carrées, fissures peu profondes"))],
