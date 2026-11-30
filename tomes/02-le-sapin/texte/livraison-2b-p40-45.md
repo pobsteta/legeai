@@ -119,7 +119,11 @@ Vingt minutes. Sans téléphone. Le sapin attend depuis cent ans ; vous pouvez b
 
 **[Bulle]** « Vingt minutes ? Le petit sapin à côté de moi attend depuis cent ans. Je me sens pressé. »
 
+**[Bulle]** « Ce qui fait du bien dans la forêt viendrait surtout des résineux. Pour une fois, le sapin marque un point sur mes chênes. » (1)
+
 **[Bulle — page de droite]** « Enfin un arbre qui sent quelque chose. Mes chênes sentent le tonneau. »
+
+**[Bulle — page de droite]** « Un repos, pas un remède. Ça tombe bien : je ne suis pas médecin, je suis geai. » (2)
 
 **(1)** Li Q., 2010, *Effect of forest bathing trips on human immune function*, Environmental Health and Preventive Medicine 15 : 9-17 (tome 1, page 45, note 2).
 **(2)** Antonelli M., Barbieri G., Donelli D., 2019, International Journal of Biometeorology 63 : 1117-1134 (tome 1, page 45, note 3).
