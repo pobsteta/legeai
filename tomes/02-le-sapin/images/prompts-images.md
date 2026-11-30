@@ -276,3 +276,6 @@ Puis recadrage des deux images au format 1,76:1 (p50-grumes-rocher-de-dabo-large
 `Bh3BeezoQR` (Magnific, référence `dt6PCU8XSL`, 2:3) : « Portrait-format version of the reference illustration… A DNA double helix… starts in the northern Apennines (Tuscany), climbs north across the Po plain and over the western Alps, and ends in the Jura mountains… No text. » Retenue contre `79u7SSTJAL` (hélice partant du centre de l'Italie). Corrige le défaut noté (« l'hélice part de l'Italie du Sud »). Reste schématique : l'extrémité nord de l'hélice est un peu à l'ouest du Jura. Pleine page (une_par_page).
 
 ## Page 52 (PDF 102) — le graphique IGN remonte sur la page de texte (sur_la_page) ; page 103 : Page libre, Rousseau.
+
+## Page 53 (PDF 104) — carte des sapinières en largeur
+`p53-carte-sapinieres` (outils/figures_tome2.py) redessinée en 3:2 : l'Atlantique prolongé à l'ouest (xlim −12,6), titre « Les sapinières françaises par massif » et sous-titre posés dans cet espace. Données inchangées. La carte remonte sur la page de texte (sur_la_page, 130 mm) et occupe toute la largeur ; la bulle passe en page 105.

@@ -273,8 +273,10 @@ def fig_sapinieres():
     for r in rows:
         m = MASSIF[r["rp"]]
         tot[m] += float(r["surface_ha"]); pts[m].append((float(r["lon"]), float(r["lat"])))
-    fig, ax = plt.subplots(figsize=(7.2, 7.2))
+    fig, ax = plt.subplots(figsize=(10.8, 7.2))
     _fond_france(ax)
+    # carte en largeur (3:2) : l'Atlantique s'étend à l'ouest, et le titre s'y place sur deux lignes
+    ax.set_xlim(-12.6, 9.8); fv.lignes_d_eau(ax, (-12.6, -5.4), (41.2, 51.4))
     for m, ha in tot.items():
         x = sum(p[0] for p in pts[m]) / len(pts[m]); y = sum(p[1] for p in pts[m]) / len(pts[m])
         ax.add_patch(Circle((x, y), 0.013 * math.sqrt(ha), facecolor=BLEU_NUIT, alpha=0.55, edgecolor=BLEU_NUIT))
@@ -282,8 +284,10 @@ def fig_sapinieres():
                 ha="left", va="center", fontsize=8.5, color=fv.INK,
                 bbox=dict(boxstyle="round,pad=0.15", facecolor=fv.PAPER, edgecolor="none", alpha=0.8))
     ax.plot([JOUX[0]], [JOUX[1]], marker="*", ms=11, color=fv.RED, mec=fv.PAPER)
-    ax.text(-5.3, 51.25, "Les sapinières françaises par massif : surface des peuplements de sapin pectiné choisis pour leurs graines "
-            "(registre national des matériels de base, 19 janvier 2026). " + fv.FOND, **fv.NOTE)
+    ax.text(-12.3, 50.9, "Les sapinières françaises par massif",
+            fontsize=13, color=fv.INK, va="top", style="italic")
+    ax.text(-12.3, 50.2, "Surface des peuplements de sapin pectiné choisis pour leurs graines\n"
+            "(registre national des matériels de base, 19 janvier 2026).\n" + fv.FOND, va="top", **fv.NOTE)
     fv.save(fig, "p53-carte-sapinieres", "carte")
 
 

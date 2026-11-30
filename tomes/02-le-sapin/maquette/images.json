@@ -447,7 +447,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p53-carte-sapinieres.png"
   ],
-  "hauteur_mm": 105
+  "sur_la_page": true,
+  "hauteur_mm": 130
  },
  "28": {
   "fichiers": [
