@@ -121,7 +121,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p13-arbre-suivi-juillet_cp7gB7W0eP.jpg"
   ],
-  "hauteur_mm": 130
+  "hauteur_mm": 185,
+  "sur_la_page": true
  },
  "34": {
   "fichiers": [
@@ -283,7 +284,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p12-jacques-perplexe_6AkqcpuiJO.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 110,
+  "sur_la_page": true
  },
  "20": {
   "fichiers": [

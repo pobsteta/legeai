@@ -145,3 +145,5 @@ Remarque de l'auteur : la pousse de l'année doit allonger le rameau. La planche
 Page 8 : l'arbre de fin avril agrandi (185 mm). Page 10 : la planche des fleurs reste sur la page de gauche, sous le texte (« sur_la_page ») ; la page de droite reçoit une citation d'Élisée Reclus, *Histoire d'une montagne*, chapitre XVI (1880), texte vérifié sur Wikisource.
 
 Page 11 du livre (30 novembre 2026) : l'abeille et le miellat restent sur la page de gauche, sous le texte (« sur_la_page ») ; la page de droite reçoit Virgile, *Géorgiques*, IV, 1, traduction Nisard, texte vérifié sur Wikisource.
+
+Pages 12 et 13 du livre (30 novembre 2026) : la vignette du Jacques (110 mm, pour laisser la page de droite à la citation) et l'arbre de juillet (185 mm) restent sous le texte. Pages de droite : La Fontaine, « Le Geai paré des plumes du Paon », IV, 9 ; Roucher, *Les Mois*, « Juillet » (chant V). Textes vérifiés sur Wikisource ; « Décembre » corrigé en chant X.

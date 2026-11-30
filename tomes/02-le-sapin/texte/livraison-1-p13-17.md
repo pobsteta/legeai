@@ -12,7 +12,9 @@
 
 *Ici, rien ne presse. Les plus gros arbres sont là depuis des siècles, les plus petits attendent à leur pied. C'est la forêt où l'on apprend à patienter.*
 
-**[Image]** Pleine page : l'arbre suivi en juillet, depuis le point de vue fixe.
+**[Image]** L'arbre suivi en juillet, depuis le point de vue fixe.
+
+**[Page libre — Citation]** « …de forêts de sapins au lugubre feuillage, / De terrains éboulés, de rocs minés par l'âge… » — Jean-Antoine Roucher, *Les Mois*, chant V, « Juillet » (1779), orthographe modernisée
 
 ---
 

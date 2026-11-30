@@ -14,7 +14,7 @@
 
 **[Image]** L'arbre suivi, neige au pied, depuis le point de vue fixe [photo de fin avril, date de fonte à relever].
 
-**[Page libre — Citation]** « Vous, sapins, qui des mers devez braver la rage, / Apprenez sur les monts à défier l'orage. » — Jean-Antoine Roucher, *Les Mois*, chant XII, « Décembre » (1779)
+**[Page libre — Citation]** « Vous, sapins, qui des mers devez braver la rage, / Apprenez sur les monts à défier l'orage. » — Jean-Antoine Roucher, *Les Mois*, chant X, « Décembre » (1779)
 
 ---
 
@@ -104,6 +104,8 @@ Je ne suis pas perdu pour autant. Un geai mange de tout : des graines, des baies
 On m'a raconté qu'en montagne, des forestiers posent des graines sur des tables de bois et laissent les geais les emporter, parfois plusieurs centaines de mètres plus haut : ils comptent sur nous pour aider les arbres à monter avec le climat (3). Ici, personne ne m'a rien demandé. Je regarde. »
 
 **[Image]** Vignette : le Jacques perché au bord d'une trouée, perplexe devant un rameau de sapin.
+
+**[Page libre — Citation]** « Un Paon muait ; un Geai prit son plumage ; / Puis après se l'accommoda ; / Puis parmi d'autres Paons tout fier se panada, / Croyant être un beau personnage. » — Jean de La Fontaine, « Le Geai paré des plumes du Paon », *Fables*, IV, 9 (1668), orthographe modernisée
 
 **(1)** Waldwissen (WSL), fiche « Le geai des chênes » : omnivore, principalement végétarien ; graines et fruits, insectes, œufs et oisillons ; retrouve en hiver la plus grande partie de ses caches, même sous la neige [32].
 **(2)** Waldwissen, *ibid.* : niche aussi en forêts pures de résineux, mais seulement près des clairières, des tranchées et des lisières [32].
