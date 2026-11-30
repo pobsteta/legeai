@@ -112,3 +112,7 @@ Composition provisoire de la planche : `images/p04-05-planche-en-cours.jpg` (ram
 | Page | Identifiant | Source | Réserves |
 |---|---|---|---|
 | 3 (remplace `JNQvm7cOq4`) | `fHWXX7bCDY` (variante `TdOZZHlVNR`, cône fermé) | page 3 du tome 1 (`fHZcZSSCDY`, importé `gOa554qSXO`) pour le cadrage, le style et le fond ; rameau de l'auteur (`rg8D2Ztxtc`) | Demande de l'auteur : même dessin que le tome 1, en gros plan sur fond papier. Cône dressé qui se défait par le haut, écailles qui tombent, graine ailée devant le bec : conforme. Aiguilles un peu longues et espacées. Jacques v0. |
+
+## Planches des pages 4-5 : la pièce de 1 € (30 novembre 2026)
+
+Ajoutée par `outils/planches_tome2.py`, avec le dessin de pièce du tome 1 (`compose_planches.piece`). Échelle **estimée** d'après les dimensions typiques du texte (aiguille de 1,5 à 3 cm, cône de 10 à 15 cm), comme au tome 1 : rameau dessus 62 px/cm, rameau dessous 105 px/cm, cônes 11,5 px/cm, écorce 20 px/cm ; la graine (280 px/cm, graine de 9 mm environ, [à vérifier sur la Flore]) porte une barre d'un centimètre, la pièce entière ne tenant pas dans le dessin. Une note en pied de chaque planche le dit. À mesurer sur les photographies de l'auteur, une pièce dans le cadre, avant parution.
