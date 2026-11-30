@@ -283,3 +283,6 @@ Reprise : retour au format carré, la France occupe toute la largeur du cadre (x
 
 ## Page 47 (PDF 92) — carte « France avenir »
 `p47-france-avenir` recadrée comme la carte de la page 53 : la France occupe toute la largeur du cadre (xlim −5,0 → 9,7), le titre-note passe sur deux lignes au nord, sur la carte ; la légende (flèche, départements) remonte dans l'angle sud-ouest. Sur la page : 125 mm, le plus grand qui garde la bulle en page 92.
+
+## Page 55 (PDF 109) — pas-à-pas et trois rameaux, contrôlés sur la *Flore forestière française*
+Constat sur `dt6PC7tXSL` d'après la planche comparative des rameaux d'*Abies* et la fiche *A. alba* (photos de l'auteur, non versées) : graines sans aile ; Nordmann dessiné en peigne comme le pectiné (la Flore : aiguilles couvrant le dessus du rameau en demi-cercle) ; pointes non échancrées ; raies blanches absentes. Refait en deux pièces : semis `JNFy0hmOq4` (référence de style `dt6PC7tXSL`, 2:3 ; graines ailées ; variante `yiq4VaLPW9`) et rameaux `KLB16vhkqp` (sans référence, 3:2, d'après les critères écrits ; variante `UPE7WKPwny`). Montage pleine page `p55-deux-pas-a-pas-portrait.jpg` (0,79), une_par_page. Reste imparfait : les deux raies blanches du dessous restent peu lisibles sur le pectiné et le Nordmann.

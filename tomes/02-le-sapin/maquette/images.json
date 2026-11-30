@@ -375,9 +375,9 @@
  },
  "55": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p55-deux-pas-a-pas_dt6PC7tXSL.jpg"
+   "tomes/02-le-sapin/images/p55-deux-pas-a-pas-portrait.jpg"
   ],
-  "hauteur_mm": 95
+  "une_par_page": true
  },
  "56": {
   "fichiers": [

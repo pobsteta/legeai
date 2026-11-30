@@ -53,9 +53,11 @@ Choisissez un sapin — celui de la forêt où vous marchez, du parc, d'un pâtu
 2. **L'épicéa** — aiguilles courtes et piquantes, tout autour du rameau ; il perd ses aiguilles au chaud plus vite que le Nordmann (5).
 3. **Le sapin pectiné** — plus rare chez le marchand : aiguilles plus fines que celles du Nordmann, rangées en peigne, deux bandes blanches. [À vérifier : vente du sapin pectiné comme sapin de Noël en France, et caractères qui le distinguent du Nordmann.]
 
-**[Légende]** Deux pas-à-pas en six croquis chacun : à gauche, de la graine ailée au semis d'un an dans son pot à l'ombre ; à droite, trois rameaux côte à côte, Nordmann, épicéa, sapin pectiné, vus dessus et dessous.
+**[Légende]** En haut, en six croquis, de la graine ailée au semis d'un an dans son pot, à l'ombre. En bas, trois rameaux, de gauche à droite : le Nordmann, aiguilles serrées couvrant le dessus du rameau en demi-cercle ; l'épicéa, aiguilles piquantes tout autour, chacune sur un petit piquet ; le sapin pectiné, aiguilles en peigne dans un plan, à pointe échancrée. Dessus en haut, dessous en bas.
 
 **[Bulle]** « Six semaines au réfrigérateur. Moi, je ne mets rien au froid : j'enterre. »
+
+**[Bulle]** « Moins d'une graine sur trois qui lève. Semez-en beaucoup, et ne comptez pas trop. » (3)
 
 **(1)** Wolf H., fiche technique EUFORGEN, *Abies alba* : une période froide et humide d'environ six semaines pour germer [21].
 **(2)** Ministère de l'Agriculture, fiche MFR *Abies alba*, 2022 ; CREA Mont-Blanc, Phénoclim [24].
