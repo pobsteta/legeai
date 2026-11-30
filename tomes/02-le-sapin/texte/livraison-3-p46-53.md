@@ -135,7 +135,7 @@ Chaque année, après le 11 novembre, les ayants droit se retrouvent dans la sal
 
 Un héritage de quatre siècles a ses règles, et elles font débat. Le droit passe aux descendants mâles. En 2024, une question posée au gouvernement à l'Assemblée nationale demande si cela reste compatible avec l'égalité entre les femmes et les hommes (4). Le ministère a répondu que ce droit d'usage, survivance du droit féodal, reste reconnu par le code forestier (9).
 
-**[Légende]** Des grumes de sapin au pied du rocher de Dabo, d'après une photographie de l'auteur ; dans l'encadré, des schlitteurs devant leurs piles de bois, d'après une carte postale ancienne.
+**[Légende]** En haut, des grumes de sapin au pied du rocher de Dabo, d'après une photographie de l'auteur. En bas, des schlitteurs devant leurs piles de bois, d'après une carte postale ancienne.
 
 **[Bulle]** « Huit sapins par an et par famille en 1863. Un héritage qui repousse tout seul. »
 

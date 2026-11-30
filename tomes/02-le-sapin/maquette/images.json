@@ -15,9 +15,10 @@
  },
  "50": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p50-dabo-deux-images.jpg"
+   "tomes/02-le-sapin/images/p50-grumes-rocher-de-dabo-v2_YMUxmblWeC.jpg",
+   "tomes/02-le-sapin/images/p50-schlitteurs-bois-bourgeois_8aZyac6IrU.jpg"
   ],
-  "hauteur_mm": 80
+  "empiler": true
  },
  "58": {
   "fichiers": [

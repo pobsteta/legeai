@@ -267,3 +267,6 @@ Les trois dessins de `79uaREdJAL` (chevreuil et semis, pousse gelée, sol craque
 | Page | Retenu | Source | Format | Sujet | Contrôle |
 |---|---|---|---|---|---|
 | 49 (pleine page, sous la planche) | `9Z59skHNYZ` (variante `p89pA6Kehw` rejetée : cônes pendants) | style `If2iHJhtvE` ; témoignage de l'auteur | 4:3 | Grosse fourmilière de fourmis rousses au pied d'un vieux sapin, bouteille garnie de miel de sapin posée sur le dôme, fourmis qui y entrent. | Conforme à la description. Un petit cône dressé sur une branche haute : correct pour un sapin. |
+
+## Page 50 (PDF 99) — mise en page
+Les deux illustrations (grumes au pied du rocher de Dabo, v2 YMUxmblWeC ; schlitteurs, 8aZyac6IrU) sont empilées l'une sous l'autre au lieu du montage côte à côte p50-dabo-deux-images.jpg. Légende : « En haut… En bas… ».
