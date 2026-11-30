@@ -241,6 +241,10 @@ Et dans le bois mort lui-même, des insectes, des champignons, des mousses, qui 
 
 **[Bulle]** « Le pic creuse, la chouette emménage. Chez les oiseaux aussi, on hérite. »
 
+**[Bulle]** « Plus de la moitié des chouettes de Tengmalm du Jura parties en vingt ans. Un vieux sapin creux, ça ne se remplace pas en un printemps. » (3)
+
+**[Bulle]** « Au Massacre, le grand tétras a perdu sept des siens sur dix en dix ans. Avec un nom pareil, la forêt aurait pu prévenir. » (6)
+
 **[Bulle — page de droite]** « Quatre-vingt-dix pour cent d'aiguilles en hiver. Je préfère encore mes glands. »
 
 **(1)** DREAL Grand Est, fiche « La chouette de Tengmalm » : hêtraies-sapinières, vieux peuplements riches en cavités ; nid souvent dans une ancienne loge de pic noir [55].
