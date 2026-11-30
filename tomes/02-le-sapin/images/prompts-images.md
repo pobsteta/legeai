@@ -153,3 +153,5 @@ Pages 12 et 13 du livre (30 novembre 2026) : la vignette du Jacques (110 mm, pou
 Médaillon refait d'après deux photos de l'auteur (`5jdCCMoKxe` puceron noir, `1loQQB6r4r` puceron et goutte de miellat), le reste de l'image `Eb0nrxUuuO` gardé : retenu `5jdCCCbKxe` (variante `WDwRRZLcXe`). Écartés : `u5TtIljQLD` et `s7h5bihl8e` (d'après description seule, silhouette d'araignée). Une photo INRA (*Acyrthosiphon pisum*, puceron du pois) proposée d'abord n'a été ni donnée au générateur ni enregistrée : autre espèce et droits d'un tiers. Réserve : espèce du puceron à préciser.
 
 Page 15 du livre (30 novembre 2026) : écorce et racines sous le texte ; page de droite : Hugo, *Toute la lyre*, II, vers vérifiés sur Wikisource.
+
+Page 17 du livre (30 novembre 2026) : bulle du Jacques retirée à la demande de l'auteur ; rameau d'août et cime aux cônes sous le texte (185 mm) ; page de droite : Broilliard, « Les Massifs de sapin et la disette du bois d'œuvre », texte vérifié sur Wikisource (date de l'article à relever).

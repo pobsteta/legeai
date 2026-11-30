@@ -200,7 +200,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p17-rameau-aout-cones_xSIXO3fjfW.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 185,
+  "sur_la_page": true
  },
  "21": {
   "fichiers": [

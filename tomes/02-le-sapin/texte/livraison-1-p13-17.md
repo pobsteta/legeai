@@ -106,7 +106,7 @@ Sur la branche basse que vous suivez depuis mai, la pousse de l'année a pris sa
 
 **[Légende]** Le rameau de la page 9, fin août ; en haut de la page, la cime de l'arbre suivi et ses cônes dressés, vus aux jumelles. [Couleur des cônes à relever sur place et à vérifier sur la Flore.]
 
-**[Bulle]** « Fin août, je cherche encore des glands. Il n'y en a toujours pas. Je commence à comprendre. »
+**[Page libre — Citation]** « Les sapins ont les aiguilles planes, et le cône, qui est leur fruit, dressé sur les rameaux ; les épicéas ont les aiguilles quadrangulaires et le cône pendant, vers la terre. » — Charles Broilliard, « Les Massifs de sapin et la disette du bois d'œuvre », *Revue des Deux Mondes* [date à relever, vers 1876]
 
 **(1)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24].
 **(2)** Mastweb (WSL), *Silver fir* [34].
@@ -128,4 +128,4 @@ Sur la branche basse que vous suivez depuis mai, la pousse de l'année a pris sa
 - Page 14 : l'encadré sur l'épicéa (source) ; la référence complète de la thèse tchèque.
 - Page 15 : les poches de résine (source).
 - Page 16 : le chaudron sur le sapin pectiné (source européenne).
-- Page 17 : la couleur des cônes.
+- Page 17 : la couleur des cônes ; la date de l'article de Broilliard dans la *Revue des Deux Mondes* et ses dates de vie (domaine public à confirmer).
