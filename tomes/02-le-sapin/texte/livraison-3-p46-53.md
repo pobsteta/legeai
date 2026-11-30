@@ -89,13 +89,23 @@ Le sapin a longtemps été une pharmacie et une épicerie. Les pousses de printe
 **[Encadré — Hildegarde dit]**
 [Le chapitre de la *Physica* consacré au sapin (livre III, « De abiete ») n'a pas encore été relevé dans la *Patrologie latine*, tome 197. Encadré à écrire au gabarit du tome 1 dès que le texte latin est en main : une citation courte, traduite, et la ligne « Aujourd'hui » qui dit ce que la science en pense.]
 
-**Aujourd'hui.** Ce livre ne donne pas de remède. Les bourgeons de sapin se cueillent avec l'accord du propriétaire de la forêt, et avec modération : chaque bourgeon pris est une pousse de moins.
+**[Encadré — L'esprit de fourmis]**
+
+Au pied des sapins des Vosges, on trouve souvent de grosses fourmilières de fourmis rousses. Leurs dômes peuvent mesurer un à deux mètres de diamètre (2). Les fourmis des bois y rapportent des grains de résine de conifères, jusqu'à vingt kilos dans un grand dôme : avec l'acide formique qu'elles y ajoutent, la résine protège le nid des microbes et des champignons (3).
+
+Les Vosgiens en tiraient un remède, le *meisengecht*, l'« esprit de fourmis ». On posait sur la fourmilière une bouteille garnie de miel de sapin ; quand elle était à moitié pleine de fourmis, on la complétait d'eau-de-vie, et l'on s'en servait contre les rhumatismes (4). La même eau-de-vie aux fourmis rousses existait en Suède, où on la croyait très efficace contre la goutte et les rhumatismes, sans que rien ne l'ait jamais prouvé (5).
+
+**Aujourd'hui.** Ce livre ne donne pas de remède. Une fourmilière se regarde sans se fouiller. Les bourgeons de sapin se cueillent avec l'accord du propriétaire de la forêt, et avec modération : chaque bourgeon pris est une pousse de moins.
 
 **[Légende]** Une poche de résine percée sur une jeune écorce ; une pousse de printemps vert tendre ; un pot de miel de sapin, presque noir ; et le grimoire de la collection, ouvert.
 
 **[Bulle]** « Le pot de la page 11, le voilà. Vous pouvez l'ouvrir. »
 
 **(1)** Waldwissen, « Le sapin pectiné ou sapin blanc » : pousses cueillies au printemps et transformées en tisane, sirop « maison » ou bonbons, vieux remède contre les affections respiratoires [36].
+**(2)** Torossian C., Humbert P., 1982, « Les fourmis rousses des bois et leur rôle dans l'écosystème forestier », *Revue forestière française* 34 (1) : groupe *Formica rufa*, dômes de 1 à 2 m de diamètre et de 60 cm à 1 m de haut [79].
+**(3)** Passera L., 2019, « Comment les fourmis se défendent contre les infections microbiennes ou fongiques », *Bull. Soc. Hist. nat. Toulouse* 155 : 65-88 : jusqu'à 20 kg de résine dans un dôme de *Formica paralugubris* ; action antimicrobienne de la résine renforcée par l'acide formique [80].
+**(4)** Témoignage de l'auteur, Vosges. [Lieu, époque, usage interne ou en friction, orthographe du nom alsacien : à préciser.]
+**(5)** Svanberg I., Berggren Å., 2019, « Ant schnapps for health and pleasure: the use of *Formica rufa* L. to flavour aquavit », *Journal of Ethnobiology and Ethnomedicine* 15 : 68 : eau-de-vie aux fourmis tenue pour très efficace contre la goutte et les rhumatismes ; aucune preuve d'efficacité [81].
 
 ---
 
@@ -193,5 +203,8 @@ Pour le sapin seul, la ressource française représente environ 212 millions de 
 
 [65] Plas G., Valadon A., Fady B., 2008, « Conserver les ressources génétiques du sapin pectiné en France : pourquoi, comment ? », Rendez-vous techniques de l'ONF 19 : 55-63 (fiche CRGF du ministère de l'Agriculture).
 [66] Mosca E. et al., 2019, G3 : Genes, Genomes, Genetics 9 (7) : 2039-2049.
+[79] Torossian C., Humbert P., 1982, *Revue forestière française* 34 (1).
+[80] Passera L., 2019, *Bulletin de la Société d'histoire naturelle de Toulouse* 155 : 65-88.
+[81] Svanberg I., Berggren Å., 2019, *Journal of Ethnobiology and Ethnomedicine* 15 : 68.
 
 À vérifier : origine des sapins du Jura (p. 46) ; données de dépérissement par région (p. 47) ; itinéraire des mâts et usages actuels du bois (p. 48) ; térébenthine et chapitre de la *Physica* (p. 49) ; toponymes et délivrance actuelle du bois bourgeois (p. 50) ; génome du geai (bulle p. 51) ; chiffres IGN par essence (p. 52).
