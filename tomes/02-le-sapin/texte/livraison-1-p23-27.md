@@ -25,7 +25,7 @@
 
 Avant d'être dans les salons, l'arbre de Noël a été dans les comptes d'une ville.
 
-À **Sélestat**, en Alsace, le livre de comptes de la ville porte, à la date du 21 décembre 1521, jour de la Saint-Thomas, une dépense de quatre schillings : le salaire des gardes forestiers chargés de surveiller les *meyen*, les arbres que l'on allait couper pour la fête (1). C'est la plus ancienne mention écrite connue de cette tradition. Le registre est conservé aux Archives municipales de Sélestat, et non à la Bibliothèque humaniste, comme on le lit souvent (2). D'autres mentions suivent : en 1546, la ville paie deux ouvriers pour ouvrir un chemin jusqu'aux arbres avant de les couper ; en 1600, Balthazar Beck, l'échanson de la ville, décrit l'arbre dressé dans la salle de l'hôtel de ville (3). On le garnissait de pommes et d'hosties (3).
+À **Sélestat**, en Alsace, le livre de comptes de la ville porte, à la date du 21 décembre 1521, jour de la Saint-Thomas, une dépense de quatre schillings : le salaire des gardes forestiers chargés de surveiller les *meyen*, les arbres que l'on allait couper pour la fête (1). La ligne est écrite en allemand, la langue de la ville, qui appartient alors au Saint-Empire : *item 4 schillings den förstern die meygen an sanct thomas tag zu hieten* (2). Le schilling n'est pas une monnaie anglaise égarée : c'est une unité de compte des pays allemands, l'équivalent de notre sou [valeur à Sélestat en 1521 à vérifier sur une source numismatique, par exemple Engel et Lehr, *Numismatique de l'Alsace*, 1887]. C'est la plus ancienne mention écrite connue de cette tradition. Le registre est conservé aux Archives municipales de Sélestat, et non à la Bibliothèque humaniste, comme on le lit souvent (2). D'autres mentions suivent : en 1546, la ville paie deux ouvriers pour ouvrir un chemin jusqu'aux arbres avant de les couper ; en 1600, Balthazar Beck, l'échanson de la ville, décrit l'arbre dressé dans la salle de l'hôtel de ville (3). On le garnissait de pommes et d'hosties (3).
 
 Quel arbre était-ce ? Les comptes ne le disent pas. Dans les forêts autour de Sélestat, le sapin pectiné était sans doute le plus courant, et c'est l'hypothèse que retient la ville elle-même (4). [Formulation à garder prudente tant qu'aucune source ne nomme l'essence.]
 
@@ -38,7 +38,7 @@ Le sapin de vos salons est presque toujours un autre arbre. En 2023, le **sapin 
 **[Bulle — page de droite]** « Quatre schillings pour garder des sapins. Personne n'a jamais payé quelqu'un pour garder mes glands. »
 
 **(1)** Office de tourisme de Sélestat-Haut-Kœnigsbourg, exposition « 1521, la tradition de l'arbre de Noël » : livre de comptes de 1521, paiement de 4 schillings aux gardes forestiers le jour de la Saint-Thomas [29].
-**(2)** Geneawiki, « Sélestat, la ville du sapin de Noël » : registre conservé aux Archives municipales, et non à la Bibliothèque humaniste [29].
+**(2)** Geneawiki, « Sélestat, la ville du sapin de Noël » : transcription de la ligne de 1521 ; registre conservé aux Archives municipales, et non à la Bibliothèque humaniste [29].
 **(3)** Office de tourisme de Sélestat, *Histoire de l'arbre de Noël* : mentions de 1546 et de 1600 ; pommes et hosties [29].
 **(4)** Ville de Sélestat, podcast « Sélestat au fil des histoires », « Les origines de la tradition de l'arbre de Noël » : « sans doute un sapin », essence très présente dans la forêt voisine de Kintzheim [47].
 **(5)** Terre-net, « Pas de sapins de Noël sans logistique au cordeau » : en France, en 2023, le Nordmann représente 78 % du marché en volume et 83 % en valeur [48].
@@ -109,6 +109,6 @@ Je rentre chez mes chênes. Mais je reviendrai : on m'a dit qu'il y a, pas loin 
 ## À vérifier avant le texte définitif
 
 - Page 23 : saison du débardage dans le Jura ; conditions de réutilisation des plaques Coutemoine ; éditeur et date de la carte 982.
-- Page 24 : l'essence de l'arbre de 1521 (formulation prudente) ; gravure ancienne pour le dessin ; bandes blanches du Nordmann ; source professionnelle pour le Nordmann.
+- Page 24 : la valeur du schilling à Sélestat en 1521 ; l'essence de l'arbre de 1521 (formulation prudente) ; gravure ancienne pour le dessin ; bandes blanches du Nordmann ; source professionnelle pour le Nordmann.
 - Page 26 : effet de l'abroutissement sur le renouvellement (source française).
 - Page 27 : la dernière phrase du Jacques annonce l'épicéa, tome 3. Vérifier qu'elle colle au teaser de la page 63.
