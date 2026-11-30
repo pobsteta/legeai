@@ -270,3 +270,4 @@ Les trois dessins de `79uaREdJAL` (chevreuil et semis, pousse gelée, sol craque
 
 ## Page 50 (PDF 99) — mise en page
 Les deux illustrations (grumes au pied du rocher de Dabo, v2 YMUxmblWeC ; schlitteurs, 8aZyac6IrU) sont empilées l'une sous l'autre au lieu du montage côte à côte p50-dabo-deux-images.jpg. Légende : « En haut… En bas… ».
+Puis recadrage des deux images au format 1,76:1 (p50-grumes-rocher-de-dabo-large.jpg, haut coupé de 30 px ; p50-schlitteurs-bois-bourgeois-large.jpg, haut coupé de 170 px), pour qu'empilées elles remplissent la largeur du texte.
