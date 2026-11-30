@@ -34,6 +34,8 @@ C'est le métier d'un lieu caché dans la forêt de la Joux : la **sécherie**. 
 
 **[Bulle]** « Une maison entière pour garder des graines. Moi, j'ai un gosier et une mauvaise mémoire. »
 
+**[Page libre — Citation]** « Tels, sans les soins de l'art, d'elle-même autrefois / La nature enfanta les vergers et les bois, / Et les humbles taillis, et les forêts sacrées. / Depuis, l'art, se frayant des routes ignorées, / Par des moyens nouveaux créa de nouveaux plants. » — Virgile, *Géorgiques*, II (vers 29 av. J.-C.), traduction en vers de Jacques Delille (Michaud, 1819)
+
 **(1)** Wolf H., fiche EUFORGEN [21].
 **(2)** Mastweb (WSL), fiche *Abies alba* [28].
 **(3)** Jura Tourisme et Geotrek CD39, fiche « Forêt de la Joux » [3].

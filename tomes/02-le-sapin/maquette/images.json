@@ -254,7 +254,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p29-secherie-generique_8aZ6Q7kIrU.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 95,
+  "sur_la_page": true
  },
  "31": {
   "fichiers": [

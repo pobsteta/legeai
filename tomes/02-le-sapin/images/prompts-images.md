@@ -192,3 +192,6 @@ Page 26 du livre (30 novembre 2026) : abroutissement et cage sous le texte (115 
 
 ## Page 28 (PDF 56-57) — graine en coupe remontée
 - `p28-graine-coupe-ecaille_3zr5Ds1REY.jpg` posée sur la page de gauche (sur_la_page, 85 mm) ; page de droite : Page libre, La Fontaine IX, 4 « Le Gland et la Citrouille » (texte vérifié sur l'éd. Garnier 1868, Project Gutenberg 56327).
+
+## Page 29 (PDF 58-59) — sécherie remontée
+- `p29-secherie-generique_8aZ6Q7kIrU.jpg` posée sur la page de gauche (sur_la_page, 95 mm) ; page de droite : Page libre, Virgile, Géorgiques II, trad. Delille (Michaud, 1819), texte relevé sur Wikisource.
