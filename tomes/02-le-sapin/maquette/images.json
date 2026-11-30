@@ -240,7 +240,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p26-abroutissement-cage_Eb0nr4ZuuO.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 115,
+  "sur_la_page": true
  },
  "29": {
   "fichiers": [

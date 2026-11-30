@@ -80,6 +80,8 @@ Un semis dont on mange la pousse de tête chaque hiver ne grandit plus. Il reste
 
 **[Bulle]** « Je vole par-dessus, eux mangent tout ce qui dépasse. Chacun sa façon de traverser l'hiver. »
 
+**[Page libre — Citation]** « Il faut aussi environner d'une haie un jeune plant, et empêcher que les troupeaux n'en approchent, surtout quand la feuille encore tendre n'est pas faite à leurs outrages. » — Virgile, *Géorgiques*, II (vers 29 av. J.-C.), traduction sous la direction de Charles Nisard (Firmin-Didot, 1868)
+
 **(1)** Mauri A., de Rigo D., Caudullo G., *Abies alba in Europe*, European Atlas of Forest Tree Species, JRC, 2016 : l'essence commerciale la plus abroutie [22].
 
 ---
