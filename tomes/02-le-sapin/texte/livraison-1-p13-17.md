@@ -85,6 +85,8 @@ Plus rare, le **chaudron**, qu'on appelle aussi **balai de sorcière** : sur une
 
 **[Bulle — page de droite]** « Un balai de sorcière dans un sapin. Je n'ai vu passer personne. »
 
+**[Bulle — page de droite]** « La grive mange les baies du gui et sème les graines plus loin. Celui-là, c'est sans doute elle qui l'a planté. » (2)
+
 **(1)** Waldwissen (WSL), « Biologie du gui » : trois sous-espèces selon l'hôte, dont le gui du sapin, sur les sapins blancs uniquement [37].
 **(2)** DSF, « Dépérissement et gui sur sapin en Auvergne », colloque Santé des forêts, 2009 : hémiparasite spécifique au sapin pectiné ; dissémination efficace par la grive draine [38].
 **(3)** Mouly A., 2025, Chrono-environnement : dispersion du gui par la grive draine [6].
