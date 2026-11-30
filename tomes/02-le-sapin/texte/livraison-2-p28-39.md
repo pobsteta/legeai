@@ -149,14 +149,22 @@ Le plus grand qu'on y montre aujourd'hui est le **sapin Président**. Élu le 17
 
 [L'arbre suivi : hauteur, tour à 1,30 m, âge estimé — mesures de l'auteur.]
 
+Puis, très vieux, le sapin cesse de monter. Sa flèche ralentit, s'arrête ou se courbe, et le sommet s'aplatit : les forestiers disent qu'il fait la **table** (5). Il ne meurt pas pour autant. Des bourgeons restés endormis parfois plus de trente ans se réveillent et donnent de nouvelles pousses, qui regarnissent la cime (5). Les botanistes appellent cela la **réitération**. Francis Hallé, qui a passé sa vie à étudier l'architecture des arbres, la décrit ainsi : un bourgeon dormant se réveille sur un arbre âgé et refait, en petit, un arbre de son espèce ; l'arbre qui le porte devient une colonie (6). Le vieux sapin à table n'est plus tout à fait un arbre : c'est plusieurs sapins sur un même tronc. Sa silhouette, en « nid de cigogne », revient page 37.
+
+**[Image dans le texte]** La table d'un vieux sapin : la flèche s'est arrêtée (au centre, il n'en reste qu'un chicot sec), la cime s'est aplatie, et sur le dessus, des pousses redressées refont chacune un petit sapin.
+
 **[Image]** Pleine page : l'arbre suivi en été, un adulte au pied pour l'échelle.
 
 **[Bulle]** « Quarante-cinq mètres. Je suis monté tout en haut. On voit le Jura entier, et pas un chêne. » [Bulle de fantaisie : le Jura entier n'est pas visible ; à garder comme exagération du Jacques ou à reformuler.]
+
+**[Bulle]** « Un jeune arbre qui pousse sur un vieux. Chez nous, on appelle ça rester vivre chez ses parents. » (6)
 
 **(1)** Häne K., Kaennel Dobbertin M., WSL [36].
 **(2)** Wolf H., fiche EUFORGEN [21].
 **(3)** Jura Tourisme et Geotrek CD39, fiche « Forêt de la Joux » [3] ; Montagnes du Jura [7].
 **(4)** Jura Tourisme, « Je suis partie à la rencontre des arbres remarquables du Jura », d'après Piers F., *Arbres exceptionnels du Jura* [54].
+**(5)** Drénou C., Giraud F., Gravier H., Sabatier S., Caraglio Y., 2013, « Le diagnostic architectural : un outil d'évaluation des sapinières dépérissantes », *Forêt méditerranéenne* XXXIV (2) : 87-98 : à la sénescence, la flèche s'arrête ou se courbe et la cime s'aplatit en « table » ; réitérations retardées à partir de bourgeons latents jusqu'à 35 ans au moins [75].
+**(6)** Hallé F., 2017, « Des données récentes sur les arbres », *Bull. Acad. Sc. Lett. Montpellier* 48, suppl. 1 : 1-9 : la réitération, bourgeon dormant qui se réveille sur un arbre plus âgé et en reproduit le modèle architectural ; l'arbre porteur devient une colonie [76].
 
 ---
 
@@ -262,6 +270,8 @@ Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition
 [72] WSL, Protection de la forêt suisse, Diagnostic en ligne : fiches « Chevreuil (dégâts de frayure et d'estocade) » et « Cerf (frayure et estocade) ».
 [73] Fransylva, fiches techniques « Dégâts de gibier » (frottis, écorçage).
 [74] Daburon H., 1963, « Les dégâts de cerf et de chevreuil en forêt », *Revue forestière française* 11 : 860-874 (HAL hal-03386115).
+[75] Drénou C. et al., 2013, *Forêt méditerranéenne* XXXIV (2) : 87-98.
+[76] Hallé F., 2017, « Des données récentes sur les arbres », *Bull. Acad. Sc. Lett. Montpellier* 48, suppl. 1.
 [67] Vaillot B., « L'empreinte écologique de la frontière franco-allemande (1871-1914) », *Revue du Rhin supérieur*, 3, 2021, p. 21-40 (en ligne sur ouvroir.fr).
 
 ## À vérifier avant le texte définitif

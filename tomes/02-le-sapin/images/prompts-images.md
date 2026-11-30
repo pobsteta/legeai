@@ -235,3 +235,8 @@ La planche des dangers (79uaREdJAL) quitte le texte et revient en pleine page ; 
 
 ### 30 novembre 2026 — p. 32 : planche des dangers en pleine page
 Les trois dessins de `79uaREdJAL` (chevreuil et semis, pousse gelée, sol craquelé) recomposés en hauteur par Claude, agrandis, pour remplir la page de droite (`p32-dangers-pleine-page.jpg`). Essai d'agrandissement Magnific `xSIrRKPjfW` écarté : il n'ajoutait que du blanc. Aucun dessin nouveau.
+
+### 30 novembre 2026 — p. 34 : la table du vieux sapin
+| Page | Retenu | Source | Format | Sujet | Contrôle |
+|---|---|---|---|---|---|
+| 34 (dans le texte) | `Do4Msj0pcl` (variante `CqcfiNNEEy`) | style `TdOUIyuVNR` ; écorce d'après la contre-plongée de l'auteur `huz9I2QvqL` | 4:3 | Cime d'un vieux sapin en table : chicot sec de l'ancienne flèche au centre, pousses redressées (réitérations) sur le dessus. | Conforme à Drénou et al. 2013 (flèche arrêtée, cime aplatie en table). Le bout des branches basses retombe un peu : à surveiller. |
