@@ -111,6 +111,8 @@ La grille est la vôtre : douze glands, un par tome. Le premier porte déjà sa 
 
 **[Bulle]** « Deux lettres sur douze. Le sapin m'a appris la patience. »
 
+**[Bulle]** « Douze glands, douze lettres. La réponse attend au tome 12 ; moi, j'attends au bout de la ligne. »
+
 ---
 
 ## REPÈRES
@@ -131,6 +133,10 @@ La grille est la vôtre : douze glands, un par tome. Le premier porte déjà sa 
 
 **[Bulle]** « Le Président de la Joux reçoit des visites. Saluez-le de ma part : il ne m'a pas répondu. »
 
+**[Bulle]** « Celui des Fourgs a perdu sa cime dans un orage, en 2003. On l'a coiffé d'un chapeau de cuivre. Moi, j'aurais mis des plumes. » (3)
+
+**[Bulle]** « Au Massacre, le grand tétras ne reçoit pas en hiver ni au printemps. Restez sur les sentiers ; moi aussi, je me tais. » (4)
+
 **(1)** Jura Tourisme, d'après Piers F., *Arbres exceptionnels du Jura* [54].
 **(2)** Parc naturel régional du Haut-Jura, randonnée « La maison forestière du Chevreuil » : variante au sapin Président, boucle de 1,5 km vers le belvédère des Chérards.
 **(3)** Montagnes du Jura et macommune.info, « Sapin Président des Fourgs » [9].
@@ -144,6 +150,10 @@ La grille est la vôtre : douze glands, un par tome. Le premier porte déjà sa 
 **Abroutissement** — le fait, pour un chevreuil ou un cerf, de brouter les pousses d'un jeune arbre. **Axe du cône** — la tige centrale du cône de sapin, qui reste dressée sur la branche quand les écailles sont tombées. **Banque de semis** — les jeunes sapins qui attendent à l'ombre, parfois un siècle. **Bractée** — la petite languette sous chaque écaille du cône. **Chaudron** — balai de sorcière, touffe de rameaux déformés par un champignon. **Chermès** — puceron couvert de laine blanche, qui pique l'écorce. **Cicatrice foliaire** — la marque ronde et lisse laissée sur le rameau par une aiguille tombée. **Cône dressé** — le cône du sapin, debout sur la branche. **Cotylédons** — les premières feuilles de la plantule, en étoile. **Curvidenté** — le scolyte du sapin. **Futaie jardinée** — forêt où des arbres de tous les âges vivent mêlés, et où l'on prélève les plus gros un par un. **Hêtraie-sapinière** — forêt de montagne mêlée de hêtres et de sapins. **Joux** — en francoprovençal, un bois de conifères. **Miellat** — les gouttelettes sucrées rejetées par les pucerons. **Pectiné** — rangé en peigne. **Sapin Président** — le plus beau sapin d'une forêt, élu et protégé jusqu'à sa mort. **Schlitte** — traîneau à cornes des Vosges, pour descendre le bois. **Sécherie** — l'atelier où l'on sèche et conserve les graines. **Tempérament d'ombre** — se dit d'un arbre qui grandit à l'ombre des autres.
 
 **[Bulle]** « Dix-neuf mots. Le plus beau : joux. Le plus long à vivre : banque de semis. »
+
+**[Bulle]** « Un balai de sorcière dans un sapin, c'est un champignon, pas une sorcière. J'ai vérifié. »
+
+**[Bulle]** « L'axe du cône reste debout sur la branche quand les écailles sont tombées. Une bougie sans flamme. »
 
 **[Page libre — Citation]** « Qu'y a-t-il de plus grand que le sapin, et quel autre végétal pourrait vivre dans le même lieu ? » — Pline l'Ancien, *Histoire naturelle*, XVII, 3 (vers 77), traduction d'Émile Littré (1848)
 
@@ -171,6 +181,10 @@ Les notes donnent, à chaque chiffre, son auteur et son année ; voici les réf�
 
 **[Bulle]** « Deux pages de sources. Et pas un gland cité. »
 
+**[Bulle]** « Chaque aiguille de ce livre a été vérifiée dans la Flore forestière française. Moi, je vérifie les glands. »
+
+**[Bulle]** « Chaque dessin part d'une photo de l'auteur ou d'un document ancien. Le dessin vient après, jamais avant. »
+
 ---
 
 ## LE COURRIER
@@ -187,6 +201,10 @@ Le courrier du Jacques commence au tome 3. D'ici là, il lit tout.
 
 **[Bulle]** « N'envoyez pas de graines de sapin. Elles s'envolent quand j'ouvre l'enveloppe. »
 
+**[Bulle]** « Les erreurs de ce livre m'intéressent plus que les compliments. Envoyez-les : je les range avec soin. »
+
+**[Bulle]** « Les enfants écrivent avec un adulte. Moi, j'écris avec une aiguille de sapin. »
+
 ---
 
 ## LA SUITE
@@ -202,6 +220,10 @@ L'autre « sapin » : celui dont les aiguilles piquent, dont les cônes pendent 
 **[Légende]** Un rameau d'épicéa : les aiguilles tout autour, et, au bout, un cône qui pend.
 
 **[Bulle]** « Un arbre qui laisse tomber ses cônes. Enfin quelque chose à ramasser. »
+
+**[Bulle]** « Cônes debout, cônes pendants : vous savez déjà les reconnaître. Le tome 3 commence là. »
+
+**[Bulle]** « Planté partout, tué par les scolytes par millions de mètres cubes. Pourquoi lui ? Je mène l'enquête. »
 
 ---
 
@@ -220,6 +242,10 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 **[Légende]** Les vingt-cinq dos alignés sur une étagère, chacun à la couleur de son tome ; le tome 2 en bleu nuit, sorti d'un cran, à côté du tome 1 en vert bouteille. Le Jacques perché sur la tranche.
 
 **[Bulle]** « Deux tomes sur vingt-cinq. Je n'ai pas encore planté un sapin. »
+
+**[Bulle]** « Après les douze arbres, douze arbustes, et une seconde énigme. Les haies m'attendent. »
+
+**[Bulle]** « Trois tomes reliés par saison, pour ceux qui veulent lire tout l'automne d'un coup. »
 
 ---
 
