@@ -27,8 +27,12 @@ def fig_carte_peuplements():
         rows = list(csv.DictReader(fh, delimiter=";"))
     depts = {r["dept"] for r in rows}
     deps = fv.geoms(os.path.join(fv.GEO, "departements.geojson"), "code")
-    fig, ax = plt.subplots(figsize=(7.2, 7.2))
-    fv.france_axes(ax)
+    # Page 13 du PDF : carte presque carrée pour occuper la largeur et la hauteur de la page ; la note en deux lignes.
+    fig, ax = plt.subplots(figsize=(7.2, 7.5))
+    X, Y = (-5.4, 9.8), (41.1, 52.1)
+    ax.set_xlim(*X); ax.set_ylim(*Y); ax.set_aspect(1 / math.cos(math.radians(46.5))); ax.axis("off")
+    fv.lignes_d_eau(ax, X, Y)
+    fv.rose_des_vents(ax, 9.05, 50.4)
     for code, g in deps.items():
         if code.startswith("97"):
             continue
@@ -43,12 +47,13 @@ def fig_carte_peuplements():
     for nom, x, y in (("Vosges", 8.35, 48.75), ("Jura", 6.95, 46.95), ("Alpes", 6.9, 45.2), ("Massif central", 2.2, 45.65),
                       ("Pyrénées", 0.9, 42.45), ("Normandie", -0.4, 49.15), ("Corse", 8.0, 42.0)):
         ax.text(x, y, nom, fontsize=9.5, style="italic", color=fv.INK, ha="center", va="center", zorder=7)
-    ax.plot([-5.0], [42.17], marker="o", ms=4, color=BLEU_NUIT, alpha=0.75)
-    ax.text(-4.75, 42.17, "un peuplement choisi pour ses graines (taille : surface)", fontsize=8.5, va="center")
-    ax.add_patch(plt.Rectangle((-5.15, 41.55), 0.3, 0.3, facecolor=BLEU_L))
-    ax.text(-4.75, 41.7, "département qui en compte au moins un", fontsize=8.5, va="center")
-    ax.text(-5.3, 51.25, "Les %d peuplements de sapin pectiné du registre national des matériels de base (arrêté du 24 octobre 2003, "
-            "annexe 2, version du 19 janvier 2026). " % len(rows) + fv.FOND, **fv.NOTE)
+    ax.plot([-5.0], [42.07], marker="o", ms=4, color=BLEU_NUIT, alpha=0.75)
+    ax.text(-4.75, 42.07, "un peuplement choisi pour ses graines (taille : surface)", fontsize=8.5, va="center")
+    ax.add_patch(plt.Rectangle((-5.15, 41.45), 0.3, 0.3, facecolor=BLEU_L))
+    ax.text(-4.75, 41.6, "département qui en compte au moins un", fontsize=8.5, va="center")
+    ax.text(-5.3, 52.0, "Les %d peuplements de sapin pectiné du registre national des matériels de base\n(arrêté du 24 octobre 2003, "
+            "annexe 2, version du 19 janvier 2026). " % len(rows) + fv.FOND, va="top", linespacing=1.4, zorder=8,
+            bbox=dict(boxstyle="square,pad=0.3", facecolor=fv.PAPER, edgecolor="none", alpha=0.85), **fv.NOTE)
     fv.save(fig, "p06-07-carte-peuplements-sapin", "carte")
 
 
