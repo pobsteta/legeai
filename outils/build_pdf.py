@@ -394,7 +394,7 @@ class JacquesBulle(Flowable):
         self.vw = self.vh * iw / ih
         self.gap, self.tail, self.pad = 4 * mm, 6 * mm, 4 * mm
         txt = text.strip()
-        txt = re.sub(r"^«\s*", "", txt); txt = re.sub(r"\s*»$", "", txt)
+        txt = re.sub(r"^«\s*", "", txt); txt = re.sub(r"\s*»((?:\s*\(\d+\))*)$", r"\1", txt)
         self.para = Paragraph(inline(txt), bulle_style if kind == "Bulle" else parole_style)
         self.bw = self.W - self.vw - self.gap - self.tail
         _, ph = self.para.wrap(self.bw - 2 * self.pad, 10000)
@@ -910,6 +910,16 @@ def build():
             elif mk == "Image dans le texte":
                 # image posée sur la page de gauche, à l'endroit du marqueur ; images.json : clé « <page>-texte »
                 story += image_zone(cur_page + "-texte", rest, W) if illustre else legende_box(rest, W)
+            elif mk == "Page libre — Image":
+                # une image en pleine page sur la page de droite laissée libre ; images.json : clé « <page>-libre »
+                if ARGS.kdp and ARGS.double and illustre:
+                    libre.extend(image_zone(cur_page + "-libre", rest, W, max_h=(PAGE_H - TM - BM) - 45 * mm, pleine=True))
+                    if bulles_droite:  # les « bulles de droite » de la page accompagnent l'image libre
+                        libre.extend([Spacer(1, 6)] + bulles_de_droite())
+                elif illustre:
+                    story += image_zone(cur_page + "-libre", rest, W)
+                else:
+                    story += legende_box(rest, W)
             elif mk.startswith("Page libre"):
                 if ARGS.kdp and ARGS.double:
                     libre.extend(citation_block(rest, W, grand=True) if "Citation" in mk else

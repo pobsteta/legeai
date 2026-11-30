@@ -37,6 +37,12 @@
   "hauteur_mm": 200,
   "note": "seule sur la page de droite, en pleine page"
  },
+ "26-libre": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p26-plan-de-chasse.png"
+  ],
+  "note": "outils/figures_tome2.py, fig_plan_de_chasse ; données tomes/02-le-sapin/donnees/tableaux-chasse-cerf-chevreuil.csv"
+ },
  "39": {
   "fichiers": [
    "tomes/02-le-sapin/images/p39-ancien-president-52m_79umn0wJAL.jpg",
@@ -240,7 +246,7 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p26-abroutissement-cage_Eb0nr4ZuuO.jpg"
   ],
-  "hauteur_mm": 115,
+  "hauteur_mm": 85,
   "sur_la_page": true
  },
  "29": {

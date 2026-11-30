@@ -57,6 +57,51 @@ def fig_carte_peuplements():
     fv.save(fig, "p06-07-carte-peuplements-sapin", "carte")
 
 
+def fig_plan_de_chasse():
+    """Tableaux de chasse nationaux du chevreuil et du cerf depuis 1973 (réseau Ongulés sauvages)."""
+    rows = list(csv.DictReader(open(os.path.join(TOME, "donnees", "tableaux-chasse-cerf-chevreuil.csv"), encoding="utf-8"), delimiter=";"))
+    def serie(esp, col):
+        pts = [(int(r["saison"]), int(r[col])) for r in rows if r["espece"] == esp and r[col]]
+        return zip(*pts) if pts else ([], [])
+    fig, (a1, a2) = plt.subplots(2, 1, figsize=(7.4, 9.6), gridspec_kw=dict(hspace=0.55))
+    x, y = serie("chevreuil", "realisations")
+    x, y = list(x), [v / 1000 for v in y]
+    cont = [(a, b) for a, b in zip(x, y) if a <= 2001]
+    a1.plot([a for a, _ in cont], [b for _, b in cont], color=BLEU_NUIT, lw=2)
+    a1.plot([a for a, _ in cont][-1:] + [2005, 2011], [cont[-1][1], 505.333, 530.805], color=BLEU_NUIT, lw=1.4, ls=(0, (3, 3)))
+    a1.plot([2005, 2011], [505.333, 530.805], "o", color=BLEU_NUIT, ms=5)
+    for an, v in ((1973, 51), (2011, 531)):
+        a1.text(an, v + 25, "%d 000" % v if v < 100 else "%d 000" % v, ha="center", fontsize=9.5, color=fv.DARK)
+    a1.axvline(1979, color=fv.RED, lw=1)
+    a1.text(1979.6, 560, "1979 : le plan de chasse\ndevient obligatoire", fontsize=9.5, color=fv.RED, va="top")
+    a1.set_xlim(1971, 2027); a1.set_ylim(0, 620)
+    a1.set_title("Chevreuils tués à la chasse chaque année en France (milliers)", fontsize=11.5, color=fv.DARK, loc="left")
+    xa, ya = serie("cerf", "attributions"); xr, yr = serie("cerf", "realisations")
+    xa, ya, xr, yr = list(xa), [v / 1000 for v in ya], list(xr), [v / 1000 for v in yr]
+    def trace(ax, xs, ys, couleur, lw, label):
+        for i in range(len(xs) - 1):  # trait plein d'une saison à la suivante, pointillé sur les années non reportées
+            ax.plot(xs[i:i + 2], ys[i:i + 2], color=couleur, lw=lw if xs[i + 1] - xs[i] == 1 else lw * 0.7,
+                    ls="-" if xs[i + 1] - xs[i] == 1 else (0, (3, 3)))
+        ax.plot(xs, ys, "o", color=couleur, ms=3.5, label=label)
+    trace(a2, xa, ya, fv.GREY, 1.4, "cerfs que le plan de chasse autorise à tirer")
+    trace(a2, xr, yr, BLEU_NUIT, 2, "cerfs réellement tirés")
+    a2.axvline(1979, color=fv.RED, lw=1)
+    a2.text(2025, 132.3 + 6, "132 000", ha="center", fontsize=9.5, color=fv.GREY)
+    a2.text(2025, 97.8 - 14, "98 000", ha="center", fontsize=9.5, color=BLEU_NUIT)
+    a2.text(1974, 6 + 7, "6 000", ha="center", fontsize=9.5, color=BLEU_NUIT)
+    a2.set_xlim(1971, 2027); a2.set_ylim(0, 150)
+    a2.set_title("Cerfs : ce que le plan autorise, ce qui est tiré (milliers)", fontsize=11.5, color=fv.DARK, loc="left")
+    a2.legend(loc="upper left", bbox_to_anchor=(0.2, 1.0), fontsize=9.5, frameon=False)
+    for a in (a1, a2):
+        for sp in ("top", "right"):
+            a.spines[sp].set_visible(False)
+        a.tick_params(labelsize=9.5)
+    fig.text(0.125, 0.035, "Tableaux de chasse nationaux hors parcs et enclos, réseau Ongulés sauvages OFB-FNC-FDC "
+             "(Observatoire des forêts françaises ; ONCFS ; CNPF ; Le brame du cerf, 2026). Pointillés : années non reportées. "
+             "1974 : tableau estimé (Sénat, 1978).", wrap=True, **fv.NOTE)
+    fv.save(fig, "p26-plan-de-chasse", "graphique")
+
+
 from matplotlib.patches import Ellipse, Wedge, Arc, FancyArrowPatch, Circle  # noqa: E402
 from shapely.geometry import Polygon, box  # noqa: E402
 from collections import defaultdict  # noqa: E402
@@ -334,10 +379,10 @@ def fig_collection_dos():
 if __name__ == "__main__":
     seul = set(sys.argv[1:])
     for f in (fig_carte_peuplements, fig_trois_cercles, fig_echelle_des_vies, fig_europe_refuges, fig_france_avenir,
-              fig_graphique_ign, fig_sapinieres, fig_fiche_mon_sapin, fig_grille_enigme, fig_collection_dos):
+              fig_graphique_ign, fig_sapinieres, fig_fiche_mon_sapin, fig_grille_enigme, fig_collection_dos, fig_plan_de_chasse):
         if seul and f.__name__ not in seul:
             continue
-        rc = fv.TRAIT_MAIN if f in (fig_echelle_des_vies, fig_graphique_ign, fig_collection_dos) else \
+        rc = fv.TRAIT_MAIN if f in (fig_echelle_des_vies, fig_graphique_ign, fig_collection_dos, fig_plan_de_chasse) else \
             (fv.PLUME_RC if f in (fig_fiche_mon_sapin, fig_grille_enigme) else {})
         with plt.rc_context(rc):
             f()

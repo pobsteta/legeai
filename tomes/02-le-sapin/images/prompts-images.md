@@ -181,3 +181,8 @@ Page 23 du livre (30 novembre 2026) : l'arbre de janvier sous le regard (170 mm,
 Page 25 du livre (30 novembre 2026) : à la demande de l'auteur, dates de l'histoire de France posées sur la rondelle (outils/rondelle_dates_tome2.py → p25-rondelle-dates-histoire.png). Schéma : sapin supposé germé vers 1800, libéré vers 1900, abattu en 2025 ; rayons interpolés, pas mesurés. Deux bulles ajoutées en page de gauche.
 
 Page 26 du livre (30 novembre 2026) : abroutissement et cage sous le texte (115 mm) ; page de droite : Virgile, *Géorgiques*, II, la haie autour du jeune plant, traduction Nisard (1868), vérifiée sur Wikisource.
+
+## Page 26 (PDF 53) — graphique du plan de chasse
+- `p26-plan-de-chasse.png` : graphique vectoriel (outils/figures_tome2.py, `fig_plan_de_chasse`), aucune génération. Données : `donnees/tableaux-chasse-cerf-chevreuil.csv` (réseau Ongulés sauvages OFB-FNC-FDC, via Observatoire des forêts françaises, ONCFS, CNPF, Le brame du cerf ; 1974 estimé, Sénat 1978).
+- Posé en pleine page à droite (« Page libre — Image », clé `26-libre`), avec la bulle du Jacques ; la citation de Virgile (haie) est mise de côté.
+- À reprendre sur la série complète OFB (data.gouv.fr) : les années manquantes sont en pointillé.
