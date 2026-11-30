@@ -289,3 +289,11 @@ Constat sur `dt6PC7tXSL` d'après la planche comparative des rameaux d'*Abies* e
 
 ## Page 56 (PDF 111) — les trois gestes, pointe échancrée
 `ksBp7Mj16B` : l'aiguille avait la pointe arrondie (la Flore : extrémité tronquée ou légèrement échancrée). Refait en pleine page : aiguille et gros plan de la pointe échancrée tirés de `ksorAGs16B` (référence de style `ksBp7Mj16B` ; variante `gOfUTTaSXO`) ; loupe et cônes tirés de `4R5N8VB9Aa` (sans référence ; variante `MB4p1uXDCm`), parce que les deux premières versions montraient des piquets d'épicéa sous la loupe et un rameau de sapin à aiguilles tout autour. Montage `p56-trois-gestes-portrait.jpg` (0,79), une_par_page. Les codes QR de la légende ne sont plus dessinés : à ajouter avant impression.
+
+## 30 novembre 2026 — tous les dessins et figures repris à 300 ppp pour l'impression KDP
+Aucun dessin nouveau, aucune génération : les mêmes images, reprises en haute définition.
+- **46 dessins Magnific** : retéléchargés depuis les originaux du compte (2 000 à 3 000 px), ramenés par Magnific (redimensionnement simple, sans IA) à la taille qui donne 300 ppp une fois posés dans la page, puis récupérés par tuiles et recollés au pixel près. Les cadrages publiés sont conservés (p. 35 volis, p. 37 cime plate recadrés comme avant ; p. 19 : écaille et bractée de `fHWvZSNCDY` et gland de `Lwm5aYIswO` remontés à la même place).
+- **9 planches montées** (p. 28 quadriptyque N&B, p. 32 dangers et dégâts du gibier, p. 42-43 sept portraits, p. 48, p. 50 ×2, p. 55, p. 56) : chaque pièce retéléchargée en haute définition et recalée exactement sur son emplacement dans le montage d'origine (appariement de points), teintes ajustées sur le montage (fonds blanchis, niveaux de gris), titres, pointillés et blancs du montage gardés tels quels.
+- **Figures de données** (cartes, graphiques, fiches, grille, dos de collection) : régénérées par `outils/figures_tome2.py` à 330 ppp (`fv.DPI`), cadres et papiers mis à l'échelle ; p. 9 (quatre stades) et p. 25 (rondelle datée) refaites depuis leur source en 2 048 et 1 600 px.
+- Cinq dessins dont l'original Magnific ne fait que 1 536 × 2 048 px (p. 3, 23, 35, 58, 63) : agrandis de 13 % (Lanczos) pour atteindre 300 ppp ; pas de détail ajouté.
+- Mise en page : le PDF KDP ne réduit plus les PNG (plafond porté de 1 600 à 5 000 px) ; vignettes du Jacques à 480 px.

@@ -80,6 +80,7 @@ plt.rcParams["xtick.color"] = INK
 plt.rcParams["ytick.color"] = INK
 plt.rcParams["hatch.color"] = GREY
 
+DPI = 150  # résolution des PNG ; le tome 2 la monte à 330 pour l'impression (300 ppp)
 GENRES = {}  # nom de figure -> 'carte' | 'graphique' | 'tableau'
 
 
@@ -93,13 +94,17 @@ def _bruit(h, w, echelle, graine):
     return np.asarray(im).astype(float) / 255.0
 
 
-def _texture(genre, w, h, graine=7):
+def _texture(genre, w, h, graine=7, S=1.0):
     """Papier de Cassini, peau de chèvre ou registre : une texture tirée au sort mais reproductible."""
     import numpy as np
     from PIL import Image
     base = {"carte": (239, 227, 198), "graphique": (233, 212, 166), "tableau": (242, 233, 210)}[genre]
-    taches = _bruit(h, w, 60, graine)
+    taches = _bruit(h, w, int(round(60 * S)), graine)
     grain = np.random.default_rng(graine + 1).normal(0, 1, (h, w))
+    if S > 1:  # grain à la même taille apparente qu'à 150 ppp
+        from PIL import Image as _I
+        g0 = np.random.default_rng(graine + 1).normal(0, 1, (max(2, int(h / S)), max(2, int(w / S))))
+        grain = np.asarray(_I.fromarray(g0.astype("float32"), "F").resize((w, h), _I.BILINEAR))
     fort = {"carte": 10, "graphique": 26, "tableau": 8}[genre]
     lum = (taches - 0.5) * fort + grain * 3.0
     if genre == "graphique":  # la peau fonce vers les bords
@@ -115,42 +120,44 @@ def _habiller(png, genre):
     import numpy as np
     from PIL import Image, ImageDraw
     fig_im = Image.open(png).convert("RGBA")
-    m = {"carte": 70, "graphique": 80, "tableau": 70}[genre]
+    S = DPI / 150.0
+    p = lambda v: int(round(v * S))
+    m = p({"carte": 70, "graphique": 80, "tableau": 70}[genre])
     W, H = fig_im.width + 2 * m, fig_im.height + 2 * m
-    fond = _texture(genre, W, H, graine=W * 7 + H).convert("RGBA")
+    fond = _texture(genre, W, H, graine=W * 7 + H, S=S).convert("RGBA")
     d = ImageDraw.Draw(fond)
     ink = (43, 36, 24, 255)
     if genre == "carte":  # double filet et bordure graduée, comme les feuilles de Cassini
-        o, i2 = 18, 34
-        d.rectangle([o, o, W - o, H - o], outline=ink, width=5)
-        d.rectangle([i2, i2, W - i2, H - i2], outline=ink, width=2)
-        pas, k = 46, 0
+        o, i2 = p(18), p(34)
+        d.rectangle([o, o, W - o, H - o], outline=ink, width=p(5))
+        d.rectangle([i2, i2, W - i2, H - i2], outline=ink, width=p(2))
+        pas, k = p(46), 0
         for x in range(i2, W - i2, pas):
             if k % 2 == 0:
-                d.rectangle([x, o + 3, min(x + pas, W - i2), i2 - 3], fill=ink)
-                d.rectangle([x, H - i2 + 3, min(x + pas, W - i2), H - o - 3], fill=ink)
+                d.rectangle([x, o + p(3), min(x + pas, W - i2), i2 - p(3)], fill=ink)
+                d.rectangle([x, H - i2 + p(3), min(x + pas, W - i2), H - o - p(3)], fill=ink)
             k += 1
         k = 0
         for y in range(i2, H - i2, pas):
             if k % 2 == 0:
-                d.rectangle([o + 3, y, i2 - 3, min(y + pas, H - i2)], fill=ink)
-                d.rectangle([W - i2 + 3, y, W - o - 3, min(y + pas, H - i2)], fill=ink)
+                d.rectangle([o + p(3), y, i2 - p(3), min(y + pas, H - i2)], fill=ink)
+                d.rectangle([W - i2 + p(3), y, W - o - p(3), min(y + pas, H - i2)], fill=ink)
             k += 1
     elif genre == "tableau":  # registre : lignes réglées, marge rouge, double filet à la plume
-        for y in list(range(40, m - 8, 22)) + list(range(H - m + 14, H - 36, 22)):  # réglure dans les marges haute et basse
-            d.line([(40, y), (W - 40, y)], fill=(120, 140, 160, 60), width=2)
-        for x in (m - 22, m - 14):
-            d.line([(x, 30), (x, H - 30)], fill=(160, 50, 40, 150), width=2)
-        d.rectangle([22, 22, W - 22, H - 22], outline=ink, width=3)
-        d.rectangle([30, 30, W - 30, H - 30], outline=ink, width=1)
+        for y in list(range(p(40), m - p(8), p(22))) + list(range(H - m + p(14), H - p(36), p(22))):  # réglure dans les marges haute et basse
+            d.line([(p(40), y), (W - p(40), y)], fill=(120, 140, 160, 60), width=p(2))
+        for x in (m - p(22), m - p(14)):
+            d.line([(x, p(30)), (x, H - p(30))], fill=(160, 50, 40, 150), width=p(2))
+        d.rectangle([p(22), p(22), W - p(22), H - p(22)], outline=ink, width=p(3))
+        d.rectangle([p(30), p(30), W - p(30), H - p(30)], outline=ink, width=max(1, p(1)))
     fond.alpha_composite(fig_im, (m, m))
     out = fond.convert("RGB")
     if genre == "graphique":  # bord irrégulier d'une peau, sur page blanche
         h, w = out.height, out.width
         yy, xx = np.mgrid[0:h, 0:w]
-        r = _bruit(h, w, 90, 3) * 26 + _bruit(h, w, 18, 4) * 8
+        r = _bruit(h, w, p(90), 3) * 26 * S + _bruit(h, w, p(18), 4) * 8 * S
         dist = np.minimum.reduce([xx, w - 1 - xx, yy, h - 1 - yy]).astype(float)
-        masque = (dist > 10 + r).astype("uint8") * 255
+        masque = (dist > p(10) + r).astype("uint8") * 255
         blanc = Image.new("RGB", out.size, "white")
         out = Image.composite(out, blanc, Image.fromarray(masque, "L"))
     out.save(png, optimize=True)
@@ -161,7 +168,7 @@ def save(fig, name, genre=None):
     for ext in ("png", "pdf"):
         path = os.path.join(OUT, name + "." + ext)
         if ext == "png":
-            fig.savefig(path, dpi=150, bbox_inches="tight", transparent=True)
+            fig.savefig(path, dpi=DPI, bbox_inches="tight", transparent=True)
             _habiller(path, genre)
         else:
             fig.savefig(path, bbox_inches="tight", facecolor=PAPER)

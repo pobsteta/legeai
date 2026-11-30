@@ -345,7 +345,7 @@ note_image = ParagraphStyle("note_image", parent=legende, textColor=OCHRE, fontN
 _VIGNETTES = {}
 
 
-def vignette_reader(pose, max_h_px=420, miroir=False):
+def vignette_reader(pose, max_h_px=480, miroir=False):
     """Un seul ImageReader par attitude (copie réduite, PNG à transparence), réutilisé pour toutes les bulles :
     une image dans le PDF par attitude au lieu d'une par bulle."""
     cle = (pose, miroir)
@@ -462,7 +462,7 @@ def jacques_illustre(text, W, kind, page_key, counter, pose_force=None, cote_vou
 _CACHE = os.path.join(tempfile.gettempdir(), "legeai_maquette_cache")
 
 
-def _leger(f, max_px=1600):
+def _leger(f, max_px=None):
     """Copie JPEG allégée d'un PNG opaque (planches, figures) pour la maquette de relecture ; les PNG à transparence
     et les JPEG sont pris tels quels. Le fichier d'origine n'est jamais modifié."""
     if not f.lower().endswith(".png"):
@@ -476,6 +476,7 @@ def _leger(f, max_px=1600):
         out = os.path.join(_CACHE, os.path.basename(f)[:-4] + "_%d.jpg" % os.path.getmtime(f))
         if not os.path.exists(out):
             im = im.convert("RGB")
+            max_px = max_px or (5000 if ARGS.kdp else 1600)
             if max(im.size) > max_px:
                 im.thumbnail((max_px, max_px), PILImage.LANCZOS)
             im.save(out, "JPEG", quality=88, optimize=True)

@@ -59,21 +59,25 @@ def etirer_pointe(p, xc, f):
 
 
 def main():
+    global AXE, BANDE
     src = Image.open(SRC).convert("RGB")
+    K = src.width / 1024.0  # constantes réglées sur la version 1024 px ; la source est maintenant en 2048 px
+    q = lambda v: int(round(v * K))
+    AXE, BANDE = q(AXE), q(BANDE)
     a = np.asarray(src).copy(); a[a.min(2) > 238] = 255   # papier ramené au blanc : pas de raccord visible
     src = Image.fromarray(a)
     H = src.height
-    bornes = [(4, 245), (249, 495), (495, 752), (752, 1016)]
+    bornes = [(q(4), q(245)), (q(249), q(495)), (q(495), q(752)), (q(752), q(1016))]
     p = [src.crop((a, 0, b, H)) for a, b in bornes]
-    p[2] = etirer_pointe(p[2], 82, 1.9)          # la pousse sort, molle, en pinceau
-    p[3] = allonger(p[3], 55, 120)              # la pousse de l'année, entièrement allongée
-    slot = max(x.width for x in p) + 14
+    p[2] = etirer_pointe(p[2], q(82), 1.9)          # la pousse sort, molle, en pinceau
+    p[3] = allonger(p[3], q(55), q(120))              # la pousse de l'année, entièrement allongée
+    slot = max(x.width for x in p) + q(14)
     out = Image.new("RGB", (slot * 4, H), "white")
     for i, x in enumerate(p):                     # alignés sur la branche (à droite) : les pointes se comparent
-        out.paste(x, (slot * (i + 1) - x.width - 7, 0))
+        out.paste(x, (slot * (i + 1) - x.width - q(7), 0))
     a = np.asarray(out.convert("L")) < 235          # rogner le blanc autour
     ys, xs = np.where(a)
-    out = out.crop((max(xs.min() - 20, 0), max(ys.min() - 20, 0), min(xs.max() + 20, out.width), min(ys.max() + 20, out.height)))
+    out = out.crop((max(xs.min() - q(20), 0), max(ys.min() - q(20), 0), min(xs.max() + q(20), out.width), min(ys.max() + q(20), out.height)))
     out.save(OUT, optimize=True)
     print(OUT, out.size, [x.width for x in p])
 

@@ -61,7 +61,7 @@ def main():
                 fontsize=15, color=fv.INK, linespacing=1.05)
     ax.text(400, 875, "Schéma : un sapin supposé germé vers 1800 et abattu en 2025 ;\nles dates sont placées à l'échelle du dessin, pas mesurées.",
             ha="center", fontsize=11, color=fv.GREY, style="italic")
-    fig.savefig(OUT, dpi=170, bbox_inches="tight", facecolor="white")
+    fig.savefig(OUT, dpi=330, bbox_inches="tight", facecolor="white")
     print(OUT)
 
 

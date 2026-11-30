@@ -18,6 +18,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 
 TOME = os.path.join(fv.REPO, "tomes", "02-le-sapin")
 fv.OUT = os.path.join(TOME, "images")
+fv.DPI = 330  # impression KDP : 300 ppp à la taille posée
 BLEU_NUIT, BLEU_L = "#1F3352", "#c9cfd6"
 JOUX = (6.0152, 46.859612)  # Sapin Président de la Joux, Supt (39), géocodeur IGN, 29 novembre 2026
 
