@@ -34,6 +34,10 @@ C'est ce talent qui fait la forêt de la Joux : des arbres de tous les âges mê
 
 **[Bulle]** « Cent ans à l'ombre sans grandir. Moi, j'attends le printemps et je trouve ça long. »
 
+**[Bulle]** « Des décennies sous les grands, presque sans grandir. Les forestiers appellent ça une banque de semis. » (1)
+
+**[Bulle]** « Qu'un grand arbre tombe, et la lumière arrive jusqu'aux petits. Ils n'attendaient que ça pour repartir. » (2)
+
 **[Bulle — page de droite]** « Ne marchez pas sur les petits. Ils sont peut-être plus vieux que vous. »
 
 **(1)** Wolf H., fiche technique EUFORGEN, *Abies alba* : très tolérant à l'ombrage, peut demeurer des décennies à l'état de « banque de semis » sous le couvert d'arbres plus âgés [21].
