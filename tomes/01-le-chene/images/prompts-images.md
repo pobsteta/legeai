@@ -96,3 +96,10 @@ Pour le Jacques, on ajoute la référence `JNhfAn4Oq4` (type image) et la formul
 - `dtJiPnvXSL` (p. 27) : semis à tige ondulée — un petit chêne pousse droit ; remplacée à la demande de l'auteur.
 
 Les quatre sont conservés dans `images/ecartes/`.
+
+## 30 novembre 2026 — tous les dessins et figures repris à 300 ppp pour l'impression KDP
+Aucun dessin nouveau, aucune génération : les mêmes images, reprises en haute définition.
+- **44 dessins Magnific** : repris depuis les originaux du compte. Les 17 pleines pages en 1 792 × 2 400 px (taille d'origine) ; les 24 paysages ramenés par Magnific (redimensionnement simple, sans IA) à 1 760 px de large ; p. 32 en 1 760 × 1 760 ; p. 23 (janvier) et p. 45 en 960 × 1 286. Récupérés par tuiles de 1 024 × 800 px au plus et recollés par `outils/assembler_tuiles_tome1.py`, qui replace chaque tuile en la comparant à l'ancienne image et mesure l'écart final (1 à 3 niveaux de gris sur 255 : c'est la même image).
+- **Figures de données** (cartes, graphiques, fiche, grille, dos de collection) : régénérées à 330 ppp par `outils/figures_tome1_330.py`.
+- Inchangés, déjà à 300 ppp ou plus : les trois planches d'identification, la planche des cousins, le montage de la p. 48, les deux pas-à-pas de la p. 55.
+- Les versions 1 024 px ne sont plus dans le dossier ; elles restent dans l'historique du dépôt.

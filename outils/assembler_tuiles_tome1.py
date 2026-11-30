@@ -1,7 +1,6 @@
 import glob, os, sys, json
 import numpy as np
 from PIL import Image
-D = glob.glob('/tmp/claude-tool-results/*/')[0]
 I = '/home/claude/legeai/tomes/01-le-chene/images/'
 def grid(W, H, cols, rows):
     xs = [(i * (W // cols), W // cols if i < cols - 1 else W - (cols - 1) * (W // cols)) for i in range(cols)]
@@ -48,7 +47,7 @@ for f, (W, H, tiles) in SPEC.items():
         x, y, w, h = t
         r = ref[int(round(y * ph / H)):int(round((y + h) * ph / H)), int(round(x * pw / W)):int(round((x + w) * pw / W))]
         cands.setdefault((w, h), []).append((f, t, r))
-blobs = sorted(glob.glob(D + 'mcp-Magnific-blob-*'))
+blobs = sorted(glob.glob('/tmp/claude-tool-results/**/mcp-Magnific-blob-*', recursive=True))
 pairs = []
 for b in blobs:
     im = Image.open(b)
