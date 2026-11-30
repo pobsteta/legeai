@@ -91,6 +91,10 @@ Le troisième est la sécheresse, de l'air comme du sol (4), qui tue les semis a
 
 **[Bulle]** « Un sabot, une gelée, un été sec. Trois façons de ne jamais devenir un grand sapin. »
 
+**[Bulle]** « Cerfs, chevreuils, chamois : tout le monde passe à table chez les petits sapins. Moi, je ne fais que regarder. » (1)
+
+**[Bulle]** « Une gelée en mai, et toute la pousse de l'année roussit. Et plus on descend dans la vallée, pire c'est. » (3)(4)
+
 **(1)** CREA Mont-Blanc, Phénoclim, fiche « Sapin pectiné » [24].
 **(2)** Mauri A. et al., JRC, 2016 [22].
 **(3)** Wolf H., fiche EUFORGEN [21].
