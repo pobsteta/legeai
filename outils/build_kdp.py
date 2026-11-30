@@ -76,7 +76,8 @@ total = page - 1
 w = PdfWriter()
 for f in fichiers:
     w.append(str(f))  # garde les destinations nommées : liens des appels de note vers les notes de fin
-pdf = sortie / f"interieur-kdp-{SUFFIXE}.pdf"
+NUM = re.search(r"\d+", A.tome).group(0).zfill(2)  # "Tome 2" -> "02"
+pdf = sortie / f"Tome-{NUM}_interieur-kdp-{SUFFIXE}.pdf"
 with open(pdf, "wb") as fh:
     w.write(fh)
 
