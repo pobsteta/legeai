@@ -171,3 +171,5 @@ Page 19 du livre (30 novembre 2026) : la graine et son aile (`p897kqDehw`, déj�
 Page 20 du livre (30 novembre 2026) : le Jacques planteur (J3) enterrait un gland, alors que le texte parle d'une graine de sapin. Nouvelle vignette `collection/jacques/vignettes/Jacques_J03s_planteur-graine-de-sapin_v0.png` (attitude J3S), tirée de `P3qS7w342C` : même dessin que J3 (`bxeCuX05Y2`), la graine ailée d'après la photo de l'auteur `ovR4LHZ829` ; fond détouré. Écartés : `fHW8ttnCDY`, `aFYoItJfSh` (graine invisible), `xSIqK50jfW`.
 
 Page 20 du livre (30 novembre 2026) : le Jacques au bord de la trouée sous la parole (105 mm : au-delà, la page de gauche déborde et la page libre se perd) ; page de droite : Virgile, *Géorgiques*, II, 9-11, traduction Nisard (Firmin-Didot, 1868), vérifiée sur Wikisource.
+
+Page 21 du livre (30 novembre 2026) : la plantule sous le texte (125 mm) ; page de droite : Virgile, *Géorgiques*, II, traduction Nisard (1868), vérifiée sur Wikisource.

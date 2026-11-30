@@ -83,6 +83,8 @@ Beaucoup de graines ne lèvent pas : dans les forêts de Croatie, moins d'une gr
 
 **[Bulle]** « Un hiver au froid avant de partir. Ça, je connais : c'est pareil pour mes caches. »
 
+**[Page libre — Citation]** « Les arbres qui s'élèvent d'eux-mêmes dans la lumière des airs sont, il est vrai, stériles ; mais ils poussent plus beaux et plus forts : c'est que la nature nourrit mieux le fonds où ils viennent. » — Virgile, *Géorgiques*, II (vers 29 av. J.-C.), traduction sous la direction de Charles Nisard (Firmin-Didot, 1868)
+
 **(1)** Wolf H., fiche technique EUFORGEN, *Abies alba* : la graine a besoin d'une période froide et humide d'environ six semaines pour germer ; un semis d'automne donne aussi des taux convenables [21].
 **(2)** Gradečki-Poštenjak M., Ćelepirović N., étude des graines de sapin des hêtraies-sapinières dinariques, Periodicum Biologorum : faculté germinative moyenne de 27,9 % [41b].
 

@@ -221,7 +221,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p21-plantule_s7h84G9l8e.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 125,
+  "sur_la_page": true
  },
  "24": {
   "fichiers": [
