@@ -65,6 +65,8 @@ Ici, le planteur, c'est le vent, et c'est la forêt elle-même. Moi, je suis en 
 
 **[Image]** Le Jacques au bord de la trouée, une graine ailée qui s'échappe de son bec.
 
+**[Page libre — Citation]** « D'abord les arbres naissent d'une manière très diverse. Les uns, sans y être forcés par la main des hommes, viennent d'eux-mêmes… » — Virgile, *Géorgiques*, II, 9-11 (vers 29 av. J.-C.), traduction sous la direction de Charles Nisard (Firmin-Didot, 1868)
+
 **(1)** Cremer E. et al., 2012 [42] ; Wolf H., fiche EUFORGEN : semis sous le couvert des arbres âgés [21].
 
 ---

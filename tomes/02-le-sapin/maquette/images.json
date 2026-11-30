@@ -307,7 +307,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p20-jacques-graine-echappe_6AkqcdFiJO.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 105,
+  "sur_la_page": true
  },
  "49": {
   "fichiers": [

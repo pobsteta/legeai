@@ -86,7 +86,7 @@ Les abeilles le récoltent comme du nectar. Le miel qu'elles en font ne vient do
 
 **[Bulle — page de droite]** « Le pot de la page 49, c'est celui-là. Ne l'ouvrez pas avant. » [À garder si la page 49 montre bien le pot de miel.]
 
-**[Page libre — Citation]** « Maintenant je vais chanter ce doux présent des cieux, le miel, qui vient des rosées de l'air. » — Virgile, *Géorgiques*, IV, 1 (vers 29 av. J.-C.), traduction sous la direction de Charles Nisard (Firmin-Didot)
+**[Page libre — Citation]** « Maintenant je vais chanter ce doux présent des cieux, le miel, qui vient des rosées de l'air. » — Virgile, *Géorgiques*, IV, 1 (vers 29 av. J.-C.), traduction sous la direction de Charles Nisard (Firmin-Didot, 1868)
 
 **(1)** INAO, fiche « Miel de sapin des Vosges » : miel liquide, de couleur foncée presque noire, avec parfois des nuances de vert, au pouvoir sucrant peu élevé ; premier miel reconnu en appellation d'origine, en 1996 [31].
 **(2)** INAO, document unique de l'AOP « Miel de sapin des Vosges » (2019) : la sève des sapins est extraite par des pucerons qui la transforment en miellat ; le développement des populations de pucerons reste mal caractérisé [31].
