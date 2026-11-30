@@ -369,9 +369,9 @@
  },
  "51": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p51-adn-europe_dt6PCU8XSL.jpg"
+   "tomes/02-le-sapin/images/p51-adn-europe-portrait_Bh3BeezoQR.jpg"
   ],
-  "hauteur_mm": 95
+  "une_par_page": true
  },
  "55": {
   "fichiers": [
@@ -422,7 +422,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p52-graphique-ign.png"
   ],
-  "hauteur_mm": 80
+  "hauteur_mm": 80,
+  "sur_la_page": true
  },
  "54": {
   "fichiers": [

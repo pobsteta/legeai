@@ -271,3 +271,8 @@ Les trois dessins de `79uaREdJAL` (chevreuil et semis, pousse gelée, sol craque
 ## Page 50 (PDF 99) — mise en page
 Les deux illustrations (grumes au pied du rocher de Dabo, v2 YMUxmblWeC ; schlitteurs, 8aZyac6IrU) sont empilées l'une sous l'autre au lieu du montage côte à côte p50-dabo-deux-images.jpg. Légende : « En haut… En bas… ».
 Puis recadrage des deux images au format 1,76:1 (p50-grumes-rocher-de-dabo-large.jpg, haut coupé de 30 px ; p50-schlitteurs-bois-bourgeois-large.jpg, haut coupé de 170 px), pour qu'empilées elles remplissent la largeur du texte.
+
+## Page 51 (PDF 101) — carte ADN refaite en portrait
+`Bh3BeezoQR` (Magnific, référence `dt6PCU8XSL`, 2:3) : « Portrait-format version of the reference illustration… A DNA double helix… starts in the northern Apennines (Tuscany), climbs north across the Po plain and over the western Alps, and ends in the Jura mountains… No text. » Retenue contre `79u7SSTJAL` (hélice partant du centre de l'Italie). Corrige le défaut noté (« l'hélice part de l'Italie du Sud »). Reste schématique : l'extrémité nord de l'hélice est un peu à l'ouest du Jura. Pleine page (une_par_page).
+
+## Page 52 (PDF 102) — le graphique IGN remonte sur la page de texte (sur_la_page) ; page 103 : Page libre, Rousseau.

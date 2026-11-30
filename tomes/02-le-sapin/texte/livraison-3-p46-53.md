@@ -163,9 +163,13 @@ Un héritage de quatre siècles a ses règles, et elles font débat. Le droit pa
 
 **Le sapin, recours après l'épicéa (2025).** Après la crise des scolytes de l'épicéa, les forestiers du massif jurassien misent sur les mélanges où le sapin est déjà présent (4). *Statut : orientation de gestion, à confirmer par le suivi des prochaines années.*
 
-**[Légende]** Schéma redessiné : une double hélice d'ADN qui se déroule sur une carte de l'Europe, de l'Apennin au Jura.
+**[Légende]** Schéma redessiné : une double hélice d'ADN qui se déroule sur une carte de l'Europe, de l'Apennin du Nord vers le Jura, à travers les Alpes.
 
 **[Bulle]** « Dix-huit milliards de lettres pour écrire un sapin. Pour un geai, je ne sais pas, personne n'a compté. » [À vérifier : génome du geai des chênes séquencé ou non.]
+
+**[Bulle]** « Trois refuges au moins, retrouvés à la fois dans le pollen fossile et dans l'ADN. Le sapin garde son voyage écrit en lui. » (2)
+
+**[Bulle]** « Le gui de sapin voyage dans le ventre de la grive draine, de forêt en forêt. Chacun son oiseau jardinier. » (3)
 
 **(1)** Mosca E. et al., 2019, *A Reference Genome Sequence for the European Silver Fir (Abies alba Mill.): A Community-Generated Genomic Resource*, G3 9 (7) : 2039-2049 — assemblage de 18,16 Gb [66].
 **(2)** Liepelt S. et al., 2009 [12].
@@ -188,6 +192,8 @@ Pour le sapin seul, la ressource française représente environ 212 millions de 
 **[Légende]** Graphique « sur peau de chèvre » : la mortalité annuelle des arbres en France, 2005-2013 et 2016-2024 ; la part de l'épicéa et du sapin dans le volume des conifères, 2015 et 2026.
 
 **[Bulle]** « Dix-huit millions de mètres cubes d'arbres morts par an. Je n'ose pas compter en glands. »
+
+**[Page libre — Citation]** « De noirs sapins entremêlés de hêtres prodigieux, dont plusieurs tombés de vieillesse et entrelacés les uns dans les autres, fermaient ce réduit de barrières impénétrables… » — Jean-Jacques Rousseau, *Les Rêveries du promeneur solitaire*, Septième promenade (1782)
 
 **(1)** IGN, *Inventaire forestier national*, résultats 2026, d'après Vie-publique.fr, 2026 [17].
 **(2)** Ministère de l'Agriculture, fiche MFR *Abies alba*, 2022 (IGN 2016-2020).
