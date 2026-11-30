@@ -243,3 +243,9 @@ Les trois dessins de `79uaREdJAL` (chevreuil et semis, pousse gelée, sol craque
 | 34 (v2, remplace `Do4Msj0pcl`) | `huzm61RvqL` (variante `vQnhixqa47`) | retouche de `Do4Msj0pcl` | 4:3 | Tronc qui s'amincit dans la cime ; l'ancienne flèche, sèche, dépasse au centre de la table. | Demande de l'auteur : le tronc se terminait trop gros. Conforme. |
 | 34 (v3, remplace `huzm61RvqL`) | `VXyTJtQMMU` (variante `ksBKdwo16B` ; essais `huzm37cvqL`, `8aZo9SHIrU` non retenus) | retouche de `Do4Msj0pcl` | 4:3 | Table descendue au niveau des branches hautes, tronc épais jusqu'à elle, vieille flèche sèche et trapue au centre, pousses redressées autour. | Demandes de l'auteur : la v2 avait une cime trop fine sous la table ; table à descendre. Conforme. |
 | 34 (v4, remplace `VXyTJtQMMU`) | `UPCSKozwny` (variante `5jdbvWhKxe`) | retouche de `huzm61RvqL` | 4:3, recadrée en bas | Version v2 choisie par l'auteur (son recadrage envoyé le 30 novembre), tronc un peu plus épais, flèche sèche fine au centre. | Conforme au modèle de l'auteur. |
+
+### 30 novembre 2026 — p. 35 : le volis, et la coupe en pleine page
+| Page | Retenu | Source | Format | Sujet | Contrôle |
+|---|---|---|---|---|---|
+| 35 (dans le texte) | `VXyTzz3MMU` (variante `gOal11zSXO` rejetée : tronçon tombé scié net) | style `TdOUIyuVNR` | 16:9 | Volis : sapin cassé par le vent au tiers, chicot debout à cassure en échardes, cime verte au sol, racines en place. | Conforme à la définition (OQLF). Quelques sapins du fond ont un port un peu conique. |
+| 35 (pleine page, remplace `eINya3QdqL`) | `Do4McUJpcl` (variante `4RbP7CG9Aa` ; agrandissement `xSIrblOjfW` rejeté) | `eINya3QdqL` redessinée en hauteur | 3:4 | Pivot du sapin dans la coupe de sol, galette de l'épicéa renversé. | Pivot net et profond. Le sapin debout reste un peu conique, comme dans `eINya3QdqL` : à surveiller. |

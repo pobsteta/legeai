@@ -305,9 +305,10 @@
  },
  "35": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p35-racines-sapin-epicea_eINya3QdqL.jpg"
+   "tomes/02-le-sapin/images/p35-racines-sapin-epicea-portrait_Do4McUJpcl.jpg"
   ],
-  "hauteur_mm": 95
+  "une_par_page": true,
+  "note": "Magnific Do4McUJpcl : la coupe eINya3QdqL redessinée en hauteur pour la pleine page (agrandissement xSIrblOjfW rejeté : bande de sol détachée)"
  },
  "38": {
   "fichiers": [
@@ -445,5 +446,12 @@
   ],
   "hauteur_mm": 45,
   "note": "Magnific UPCSKozwny (retouche de huzm61RvqL : tronc un peu plus épais), recadrée en bas comme le modèle de l'auteur, style TdOUIyuVNR"
+ },
+ "35-texte": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p35-volis-sapin_VXyTzz3MMU.jpg"
+  ],
+  "hauteur_mm": 55,
+  "note": "Magnific VXyTzz3MMU (variante gOal11zSXO rejetée : tronçon scié), style TdOUIyuVNR"
  }
 }

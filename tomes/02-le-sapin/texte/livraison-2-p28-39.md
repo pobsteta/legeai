@@ -172,6 +172,10 @@ Puis, très vieux, le sapin cesse de monter. Sa flèche ralentit, s'arrête ou s
 
 Le sapin enfonce une racine pivotante, profonde, qui s'accommode des sols humides et lourds et les retient ; elle le rend beaucoup moins vulnérable que l'épicéa aux coups de vent qui déracinent (1). Dans les forêts de montagne, c'est un atout : quand une tempête passe, les sapins restent plus souvent debout.
 
+Debout, mais pas toujours entiers. Quand le vent ne peut pas arracher un arbre, il peut le casser. Les forestiers appellent **volis** la partie haute du tronc rompu, tombée au sol ou restée accrochée dans les arbres voisins ; ce qui reste debout est un **chicot**. Le **chablis**, lui, est l'arbre entier, déraciné ou rompu (2).
+
+**[Image dans le texte]** Un volis : le vent a cassé le sapin au tiers de sa hauteur. Le chicot est resté debout, la cassure en échardes ; la cime gît à côté, encore verte. Les racines, elles, n'ont pas bougé.
+
 Sous terre, ses racines vivent aussi avec des champignons, qui les prolongent et l'aident à puiser l'eau et les sels minéraux. [À sourcer : mycorhizes du sapin pectiné et champignons associés, par exemple fiche Waldwissen ou INRAE ; sinon, réduire à la phrase sur la racine.]
 
 **[Légende]** Coupe sol-arbre : la racine pivotante du sapin, à côté de la galette de racines plates d'un épicéa renversé par le vent.
@@ -179,6 +183,7 @@ Sous terre, ses racines vivent aussi avec des champignons, qui les prolongent et
 **[Bulle]** « Lui, il plante sa racine comme je plante un gland : droit et profond. »
 
 **(1)** Häne K., Kaennel Dobbertin M., WSL [36].
+**(2)** Office québécois de la langue française, *Grand dictionnaire terminologique*, fiches « volis » et « chablis » (Vocabulaire de l'aménagement durable des forêts) : le volis, partie supérieure du tronc rompu, au sol ou encrouée, souvent par le vent ; la partie restée debout est un chicot ; le chablis est un arbre entier, déraciné ou rompu [77].
 
 ---
 
@@ -272,6 +277,7 @@ Même les arbres qu'on protège meurent. Dans le Jura et le Doubs, une tradition
 [74] Daburon H., 1963, « Les dégâts de cerf et de chevreuil en forêt », *Revue forestière française* 11 : 860-874 (HAL hal-03386115).
 [75] Drénou C. et al., 2013, *Forêt méditerranéenne* XXXIV (2) : 87-98.
 [76] Hallé F., 2017, « Des données récentes sur les arbres », *Bull. Acad. Sc. Lett. Montpellier* 48, suppl. 1.
+[77] Office québécois de la langue française, *Grand dictionnaire terminologique*, fiches « volis » et « chablis ».
 [67] Vaillot B., « L'empreinte écologique de la frontière franco-allemande (1871-1914) », *Revue du Rhin supérieur*, 3, 2021, p. 21-40 (en ligne sur ouvroir.fr).
 
 ## À vérifier avant le texte définitif
