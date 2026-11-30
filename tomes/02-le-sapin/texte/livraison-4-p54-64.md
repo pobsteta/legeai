@@ -85,7 +85,7 @@ L'hiver, rien ne change : le sapin garde ses aiguilles, et les axes nus de ses c
 
 **Envoyez votre observation au Jacques.** Votre fiche de la page 54, une photo de votre sapin, une question, une erreur trouvée dans ce livre : [adresse web à fixer]. Le Jacques répond à partir du tome 3 (page 62).
 
-**[Légende]** Trois croquis-gestes en bandeau — l'aiguille retournée sur le doigt, le rameau dénudé sous la loupe, le cône debout et le cône pendant — et trois codes QR dessinés comme des cônes stylisés. Les codes sont testés avant impression.
+**[Légende]** Les trois gestes. En haut, l'aiguille du sapin pectiné tenue entre deux doigts, vue dessous : deux bandes blanches, et la pointe échancrée, en gros plan. Au milieu, le rameau sous la loupe : à la place des aiguilles tombées, des cicatrices rondes, plates et lisses. En bas, le cône debout du sapin, bractées dépassant entre les écailles, et le cône pendant de l'épicéa. [Les trois codes QR seront ajoutés et testés avant impression.]
 
 **[Bulle]** « Trois gestes, une poche. Même en hiver, ils marchent. »
 

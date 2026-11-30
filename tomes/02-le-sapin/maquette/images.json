@@ -381,9 +381,9 @@
  },
  "56": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p56-trois-gestes_ksBp7Mj16B.jpg"
+   "tomes/02-le-sapin/images/p56-trois-gestes-portrait.jpg"
   ],
-  "hauteur_mm": 95
+  "une_par_page": true
  },
  "63": {
   "fichiers": [
