@@ -81,6 +81,8 @@ Plus rare, le **chaudron**, qu'on appelle aussi **balai de sorcière** : sur une
 
 **[Bulle]** « Ce gui-là ne pousse que sur le sapin blanc. Même le gui a ses habitudes. » (1)
 
+**[Bulle]** « Le gui fatigue le sapin, il pousse moins bien. Mais pour l'abattre, il faut encore la sécheresse. » (4)(7)
+
 **[Bulle — page de droite]** « Un balai de sorcière dans un sapin. Je n'ai vu passer personne. »
 
 **(1)** Waldwissen (WSL), « Biologie du gui » : trois sous-espèces selon l'hôte, dont le gui du sapin, sur les sapins blancs uniquement [37].
