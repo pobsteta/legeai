@@ -89,6 +89,10 @@ L'hiver, rien ne change : le sapin garde ses aiguilles, et les axes nus de ses c
 
 **[Bulle]** « Trois gestes, une poche. Même en hiver, ils marchent. »
 
+**[Bulle]** « Passez le doigt sur un rameau sans aiguilles. Lisse, c'est un sapin. Ça râpe, c'est un épicéa. »
+
+**[Bulle]** « Un cône de sapin par terre, vous n'en trouverez pas : il se défait là-haut, écaille par écaille. Ramassez plutôt les écailles. »
+
 ---
 
 ## L'ÉNIGME DU JACQUES
