@@ -170,6 +170,16 @@ def citation_block(text, W, grand=False):
     """« Citation » — Auteur, œuvre : la citation centrée, l'attribution dessous ; « / » marque la fin d'un vers."""
     m = re.match(r"^(.*?»)\s*—\s*(.+)$", text.strip())
     corps, auteur = (m.group(1), m.group(2)) if m else (text, "")
+    if grand and " / " not in corps and "*" not in corps:
+        # épigraphe en prose trop longue pour une ligne : deux lignes équilibrées, coupées de préférence après une virgule
+        st = cit_grand
+        if pdfmetrics.stringWidth(corps, st.fontName, st.fontSize) > W:
+            coupes = [i for i, ch in enumerate(corps) if ch == " " and 3 < i < len(corps) - 3 and corps[i + 1] not in "»?!;:"
+                      and corps[i - 1] != "«"]
+            if coupes:
+                cout = lambda i: abs(i - len(corps) / 2) - (len(corps) * 0.12 if corps[i - 1] in ",;:" else 0)
+                i = min(coupes, key=cout)
+                corps = corps[:i] + " / " + corps[i + 1:]
     corps = inline(corps, superscript_refs=False).replace(" / ", "<br/>")
     out = [Spacer(1, 8), Paragraph(corps, cit_grand if grand else cit_style)]
     if auteur:
