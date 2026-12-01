@@ -10,6 +10,8 @@
 
 **[Épigraphe]** « Il cède très difficilement à la pourriture, et jamais aux vers. » — Thomas de Cantimpré, *De natura rerum*, livre X, « De abiete » (vers 1240), traduit du latin
 
+**[Auteur]** Pascal Obstetar
+
 **LE SAPIN PECTINÉ**
 Le vrai sapin des forêts de montagne
 *le reconnaître, le planter, l'observer*

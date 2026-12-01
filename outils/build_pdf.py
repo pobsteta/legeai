@@ -189,6 +189,82 @@ def cadre_centre(flowables, W, H):
     return t
 
 
+def _nu(t):
+    """Le texte sans les marques ** et * du manuscrit."""
+    return re.sub(r"\*+", "", t).strip()
+
+
+def cartouche_collection(tome):
+    """Le cartouche « Le Geai » : le Jacques, le nom de la collection entre deux filets, le numéro du tome."""
+    t1 = Paragraph("L E &nbsp; G E A I", ParagraphStyle("ct1", fontName="Carlito-Bold", fontSize=15, leading=18,
+                                                        textColor=GREEN, alignment=TA_CENTER))
+    t2 = Paragraph("Arbres &amp; arbustes de France &nbsp;·&nbsp; " + esc(tome),
+                   ParagraphStyle("ct2", fontName="Carlito", fontSize=9, leading=12, textColor=GREY, alignment=TA_CENTER))
+    cellule = [t1, Spacer(1, 2), t2]
+    vig = os.path.join(JACQUES_DIR, "Jacques_J01_guetteur_v0.png")
+    if os.path.exists(vig):
+        from reportlab.lib.utils import ImageReader
+        iw, ih = ImageReader(vig).getSize()
+        h = 17 * mm
+        t = Table([[RLImage(vig, width=h * iw / ih, height=h), cellule]], colWidths=[h * iw / ih + 4 * mm, 62 * mm])
+    else:
+        t = Table([[cellule]], colWidths=[66 * mm])
+    t.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("LINEABOVE", (0, 0), (-1, 0), 0.8, GREEN),
+                           ("LINEBELOW", (0, -1), (-1, -1), 0.8, GREEN), ("TOPPADDING", (0, 0), (-1, -1), 5),
+                           ("BOTTOMPADDING", (0, 0), (-1, -1), 5), ("LEFTPADDING", (0, 0), (-1, -1), 4),
+                           ("RIGHTPADDING", (0, 0), (-1, -1), 4)]))
+    t.hAlign = "CENTER"
+    return t
+
+
+def faux_titre(titre, W, H):
+    """Page 1 du livre imprimé : le titre seul, et la collection dessous."""
+    return cadre_centre([Paragraph(esc(titre), ParagraphStyle("ft1", fontName="Caladea-Bold", fontSize=20, leading=25,
+                                                               textColor=GREEN, alignment=TA_CENTER)),
+                         Spacer(1, 6),
+                         Paragraph("Le Geai — Arbres &amp; arbustes de France",
+                                   ParagraphStyle("ft2", fontName="Carlito", fontSize=9.5, leading=12, textColor=GREY,
+                                                  alignment=TA_CENTER))], W, H)
+
+
+def page_de_titre(lignes, auteur, image, tome, W, H):
+    """La page de titre (belle page) : cartouche, auteur, titre en grand, sous-titres, gravure, noms latins, narrateur.
+    lignes = les lignes de la « Page 1 — Titre » du manuscrit, dans l'ordre : titre, sous-titre, promesse,
+    noms latins, collection, narrateur."""
+    L = list(lignes) + [""] * 6
+    c = lambda n, **k: ParagraphStyle(n, alignment=TA_CENTER, **k)
+    titre = _nu(L[0])
+    corps = min(46.0, 46.0 * 0.97 * W / pdfmetrics.stringWidth(titre, "Caladea-Bold", 46)) if titre else 46.0
+    haut = [cartouche_collection(tome), Spacer(1, 13 * mm)]
+    if auteur:
+        haut += [Paragraph(esc(auteur), c("pt_a", fontName="Carlito", fontSize=13, leading=16, textColor=DARK)), Spacer(1, 5 * mm)]
+    haut += [Paragraph(esc(titre), c("pt_t", fontName="Caladea-Bold", fontSize=corps, leading=corps * 1.12, textColor=GREEN)),
+             Spacer(1, 3 * mm)]
+    if L[1]:
+        haut.append(Paragraph(inline(L[1], superscript_refs=False), c("pt_s", fontName="Caladea", fontSize=16, leading=20, textColor=DARK)))
+    if L[2]:
+        haut += [Spacer(1, 2), Paragraph(esc(_nu(L[2])), c("pt_p", fontName="Caladea-Italic", fontSize=12, leading=15, textColor=GREY))]
+    bas = []
+    if L[3]:
+        bas.append(Paragraph(inline(L[3], superscript_refs=False), c("pt_l", fontName="Caladea", fontSize=10.5, leading=14, textColor=DARK)))
+    if L[5]:
+        bas += [Spacer(1, 4 * mm), Paragraph(esc(_nu(L[5])), c("pt_j", fontName="PatrickHand", fontSize=13, leading=16, textColor=GREEN))]
+    def hauteur(fl):
+        return sum(f.wrap(W, H)[1] + getattr(f, "spaceBefore", 0) + getattr(f, "spaceAfter", 0) for f in fl)
+    milieu = []
+    if image and os.path.exists(image):
+        from reportlab.lib.utils import ImageReader
+        iw, ih = ImageReader(image).getSize()
+        h = min(H - hauteur(haut) - hauteur(bas) - 22 * mm, 105 * mm)
+        w = h * iw / ih
+        if w > W * 0.8:
+            w = W * 0.8; h = w * ih / iw
+        im = RLImage(image, width=w, height=h); im.hAlign = "CENTER"
+        milieu = [im]
+    reste = max(0, H - 6 - hauteur(haut) - hauteur(bas) - hauteur(milieu))
+    return haut + [Spacer(1, reste * 0.5)] + milieu + [Spacer(1, reste * 0.5)] + bas
+
+
 h_sub = ParagraphStyle("h_sub", fontName="Caladea-Bold", fontSize=12, leading=15, textColor=DARK,
                        spaceBefore=8, spaceAfter=4)
 season = ParagraphStyle("season", fontName="Carlito-Bold", fontSize=9.5, leading=12, textColor=colors.white)
@@ -729,6 +805,9 @@ def build():
         canv.saveState()
         if ARGS.kdp:
             n = doc.page + ARGS.premiere_page - 1
+            if ARGS.double and n <= 3:  # faux-titre, épigraphe, page de titre : sans folio
+                canv.restoreState()
+                return
             canv.setFont("Carlito", 9); canv.setFillColor(GREY)
             if n % 2:  # page impaire = belle page, à droite : folio à l'extérieur droit
                 canv.drawRightString(PAGE_W - OUT_M, 9 * mm, str(n))
@@ -795,6 +874,7 @@ def build():
     in_annexe = False
     SPREAD = ARGS.double and ARGS.kdp and ARGS.illustre
     droite = []  # emplacements d'image de la page courante, posés en pleine page à droite (mode double)
+    titre_lignes, titre_auteur = [], []  # « Page 1 — Titre » : composée en page de titre sur la belle page (page 3)
 
     def sur_la_page(key):
         spec = IMAGES.get(key)
@@ -813,6 +893,14 @@ def build():
 
     def poser_droite():
         """Page de droite : les images de la page du livre, en pleine page, avec leurs légendes."""
+        if cur_page == "1" and titre_lignes:
+            spec = IMAGES.get("1")
+            fichiers = (spec.get("fichiers") or [spec.get("fichier")]) if isinstance(spec, dict) else []
+            img = os.path.join(REPO, fichiers[0]) if fichiers and fichiers[0] else None
+            story.append(PageBreak())
+            story.extend(page_de_titre(titre_lignes, titre_auteur[0] if titre_auteur else "", img, ARGS.tome, W, PAGE_H - TM - BM))
+            titre_lignes.clear(); droite.clear(); bulles_droite.clear()
+            return
         if not droite:
             if bulles_droite:
                 story.extend(bulles_de_droite())
@@ -890,8 +978,8 @@ def build():
                 if first_page_done:
                     story.append(PageBreak())
                 blanc = [PageBreak()]
-                if not first_page_done and EPIGRAPHE:
-                    blanc = [cadre_centre(citation_block(EPIGRAPHE, W, grand=True), W, H_utile), PageBreak()]
+                if not first_page_done and ARGS.premiere_page == 1:
+                    blanc = [faux_titre(ARGS.titre, W, H_utile), PageBreak()]
                 story.append(DocIf("(doc.page + %d) %% 2 == 1" % (ARGS.premiere_page - 1), blanc))
             elif first_page_done:
                 story.append(PageBreak())
@@ -915,6 +1003,9 @@ def build():
         if kind == "sub":
             story.append(Paragraph(inline(data), h_sub))
             continue
+        if kind == "titleline" and SPREAD and cur_page == "1":
+            titre_lignes.append(data)
+            continue
         if kind == "titleline":
             story.append(Paragraph(inline(data), ParagraphStyle("tl", parent=body_center, fontSize=12, leading=17)))
             continue
@@ -927,8 +1018,15 @@ def build():
         if kind == "marker":
             mk, rest = data
             illustre = ARGS.illustre and cur_page is not None
-            if mk == "Épigraphe":
-                if not (ARGS.kdp and ARGS.double):
+            if mk == "Auteur":
+                if SPREAD and cur_page == "1":
+                    titre_auteur.append(rest)
+                else:
+                    story.append(Paragraph(esc(rest), body_center))
+            elif mk == "Épigraphe":
+                if SPREAD and cur_page == "1":  # page 2 du livre imprimé, en regard du titre
+                    story.append(cadre_centre(citation_block(rest, W, grand=True), W, PAGE_H - TM - BM))
+                elif not (ARGS.kdp and ARGS.double):
                     story += citation_block(rest, W)
             elif mk == "Citation":
                 story += citation_block(rest, W)

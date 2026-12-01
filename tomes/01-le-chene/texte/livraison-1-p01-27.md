@@ -10,6 +10,8 @@
 
 **[Épigraphe]** « Celui de qui la tête au ciel était voisine, / Et dont les pieds touchaient à l'empire des morts. » — Jean de La Fontaine, *Le Chêne et le Roseau*, Fables, livre I, 22 (1668)
 
+**[Auteur]** Pascal Obstetar
+
 **LE CHÊNE**
 La vie secrète du roi de nos forêts
 *le reconnaître, le planter, l'observer*
