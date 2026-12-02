@@ -19,7 +19,8 @@
    "tomes/01-le-chene/planches/planche-II-bourgeon-ecorce.png",
    "tomes/01-le-chene/planches/planche-III-port-fleur.png"
   ],
-  "une_par_page": true
+  "une_par_page": true,
+  "pleine_hauteur": true
  },
  "6-7": {
   "zones": [

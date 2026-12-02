@@ -267,59 +267,77 @@ def pied(avec_piece, avec_loupe):
     return foot + "Maquette d'étude pour Le Geai, tome 1, pages 4-5 — 8 et 9 novembre 2026."
 
 
-def planche(num, titre, rows, out_name, note=None):
-    W = 1400; M = 60; G = 80; CW = 600
-    IH = 800; CAP_H = 150; ROW_LBL = 70
-    cles = [k for _, l, r in rows for k, _ in (l, r) if k]
-    avec_piece = any(k in ECHELLE for k in cles)
-    avec_loupe = any(k in LOUPE for k in cles)
-    n_foot = len(wrap(ImageDraw.Draw(Image.new("RGB", (W, 10))), pied(avec_piece, avec_loupe), f_foot, W - 2 * M - 40))
-    FOOT_H = 40 + n_foot * 28
-    H = 330 + len(rows) * (ROW_LBL + IH + CAP_H) + FOOT_H + 40 + (40 if note else 0)
-    im = Image.new("RGB", (W, H), "white")
+S = 1.35          # échelle de rendu : 1 400 unités de large -> 1 890 px, soit 325 ppp sur 148 mm
+LARGEUR_MM = 147.8  # largeur utile de la page 7 × 10 po : la planche l'occupe en entier
+
+
+def _f(path, size):
+    return ImageFont.truetype(F + path, int(round(size * S)))
+
+
+def _contenu(cell):
+    """Boîte du dessin dans la case virtuelle 600 × 800 (pièce et loupe comprises), avec une petite marge."""
+    b = ImageOps.invert(cell.convert("L").point(lambda v: 255 if v >= 245 else v)).getbbox() or (0, 0) + cell.size
+    m = 14
+    return (max(0, b[0] - m), max(0, b[1] - m), min(cell.width, b[2] + m), min(cell.height, b[3] + m))
+
+
+def planche(num, titre, rows, out_name, hauteur_mm=221):
+    """Planche à la largeur de la page (LARGEUR_MM) et à la hauteur donnée : la hauteur des cases s'en déduit.
+    Chaque case est d'abord composée comme avant (600 × 800, zoom, loupe, pièce), puis son dessin, débarrassé du
+    blanc qui l'entoure, est agrandi dans la case réelle — à la même échelle pour les deux colonnes d'une ligne."""
+    W = 1400; H = int(round(W * hauteur_mm / LARGEUR_MM)); M = 50; G = 60; CW = (W - 2 * M - G) // 2
+    ROW_LBL = 56
+    u = lambda v: int(round(v * S))
+    ft, fs, fc, fl = _f("google-fonts/Lora-Variable.ttf", 54), _f("google-fonts/Lora-Italic-Variable.ttf", 30), _f("crosextra/Carlito-Bold.ttf", 36), _f("google-fonts/Lora-Italic-Variable.ttf", 28)
+    fr, fcap = _f("crosextra/Carlito-Bold.ttf", 30), _f("crosextra/Caladea-Regular.ttf", 27)
+    im = Image.new("RGB", (u(W), u(H)), "white")
     d = ImageDraw.Draw(im)
-    d.rectangle([M - 24, M - 24, W - M + 24, H - M + 24], outline=INK, width=3)
-    d.rectangle([M - 16, M - 16, W - M + 16, H - M + 16], outline=INK, width=1)
-    y = M + 20
-    d.text((W / 2, y), "LE CHÊNE — PLANCHE COMPARATIVE %s" % num, font=f_title, fill=INK, anchor="mt")
-    y += 70
-    d.text((W / 2, y), titre, font=f_sub, fill=GREY, anchor="mt")
-    y += 60
-    cols = [("CHÊNE PÉDONCULÉ", "Quercus robur L.", M), ("CHÊNE SESSILE", "Quercus petraea (Matt.) Liebl.", M + CW + G)]
-    for name, lat, x in cols:
-        d.text((x + CW / 2, y), name, font=f_col, fill=INK, anchor="mt")
-        d.text((x + CW / 2, y + 42), lat, font=f_lat, fill=GREY, anchor="mt")
-    y += 95
-    d.line([M, y, W - M, y], fill=INK, width=2)
-    y += 20
-    for label, left, right in rows:
-        d.text((W / 2, y + 8), label.upper(), font=f_row, fill=INK, anchor="mt")
-        tw = d.textlength(label.upper(), font=f_row)
-        d.line([M, y + 26, W / 2 - tw / 2 - 20, y + 26], fill=GREY, width=1)
-        d.line([W / 2 + tw / 2 + 20, y + 26, W - M, y + 26], fill=GREY, width=1)
+    caps = [[wrap(d, cap, fcap, u(CW - 8)) for _, cap in (l, r)] for _, l, r in rows]
+    cap_h = [max(len(c) for c in pair) * 33 + 26 for pair in caps]
+    HEAD = M + 14 + 64 + 46 + 84 + 16
+    IH = (H - HEAD - M - 6 - len(rows) * ROW_LBL - sum(cap_h)) // len(rows)
+    d.rectangle([u(M - 24), u(M - 24), u(W - M + 24), u(H - M + 24)], outline=INK, width=u(3))
+    d.rectangle([u(M - 16), u(M - 16), u(W - M + 16), u(H - M + 16)], outline=INK, width=max(1, u(1)))
+    y = M + 14
+    d.text((u(W / 2), u(y)), "LE CHÊNE — PLANCHE COMPARATIVE %s" % num, font=ft, fill=INK, anchor="mt")
+    y += 64
+    d.text((u(W / 2), u(y)), titre, font=fs, fill=GREY, anchor="mt")
+    y += 46
+    for name, lat, x in (("CHÊNE PÉDONCULÉ", "Quercus robur L.", M), ("CHÊNE SESSILE", "Quercus petraea (Matt.) Liebl.", M + CW + G)):
+        d.text((u(x + CW / 2), u(y)), name, font=fc, fill=INK, anchor="mt")
+        d.text((u(x + CW / 2), u(y + 42)), lat, font=fl, fill=GREY, anchor="mt")
+    y += 84
+    d.line([u(M), u(y), u(W - M), u(y)], fill=INK, width=u(2))
+    y += 16
+    for (label, left, right), pair, ch in zip(rows, caps, cap_h):
+        d.text((u(W / 2), u(y + 4)), label.upper(), font=fr, fill=INK, anchor="mt")
+        tw = d.textlength(label.upper(), font=fr) / S
+        d.line([u(M), u(y + 22), u(W / 2 - tw / 2 - 20), u(y + 22)], fill=GREY, width=max(1, u(1)))
+        d.line([u(W / 2 + tw / 2 + 20), u(y + 22), u(W - M), u(y + 22)], fill=GREY, width=max(1, u(1)))
         y += ROW_LBL
-        for (key, cap), x in zip((left, right), (M, M + CW + G)):
-            if key is None:
-                d.rectangle([x, y, x + CW, y + IH], outline=GREY, width=1)
-                for i, ln in enumerate(wrap(d, cap, f_cap, CW - 60)):
-                    d.text((x + CW / 2, y + IH / 2 - 40 + i * 34), ln, font=f_cap, fill=GREY, anchor="mt")
-                continue
-            cell, transfo = prep(key, CW, IH)
+        cells = []
+        for key, _ in (left, right):
+            cell, transfo = prep(key, 600, 800)
             poser_loupe(cell, key, transfo)
             poser_piece(cell, key, transfo)
-            im.paste(cell, (x, y))
-            d.rectangle([x, y, x + CW, y + IH], outline=(200, 196, 186), width=1)
-            for i, ln in enumerate(wrap(d, cap, f_cap, CW - 10)):
-                d.text((x + CW / 2, y + IH + 16 + i * 32), ln, font=f_cap, fill=INK, anchor="mt")
-        y += IH + CAP_H
-    if note:
-        for i, ln in enumerate(wrap(d, note, f_note, W - 2 * M - 40)):
-            d.text((W / 2, y - 30 + i * 30), ln, font=f_note, fill=INK, anchor="mt")
-    for i, ln in enumerate(wrap(d, pied(avec_piece, avec_loupe), f_foot, W - 2 * M - 40)):
-        d.text((W / 2, H - M - FOOT_H + 20 + i * 28), ln, font=f_foot, fill=GREY, anchor="mt")
-    im.save(OUT + out_name + ".png", dpi=(200, 200))
-    im.save(OUT + out_name + ".pdf", resolution=200.0)
-    print(out_name, im.size)
+            if ECHELLE.get(key, (0, ""))[1] == "sur":   # écorce : la texture remplit la case, rognée par le haut
+                hh = int(round(600 * IH / CW))
+                cells.append((cell, (0, 800 - hh, 600, 800)))
+            else:
+                cells.append((cell, _contenu(cell)))
+        k = min(min(CW / (b[2] - b[0]), IH / (b[3] - b[1])) for _, b in cells)   # même échelle sur la ligne
+        for (cell, b), lines, x in zip(cells, pair, (M, M + CW + G)):
+            part = cell.crop(b)
+            part = part.resize((max(1, u(part.width * k)), max(1, u(part.height * k))), Image.LANCZOS)
+            im.paste(part, (u(x) + (u(CW) - part.width) // 2, u(y) + (u(IH) - part.height) // 2))
+            d.rectangle([u(x), u(y), u(x + CW), u(y + IH)], outline=(200, 196, 186), width=max(1, u(1)))
+            for i, ln in enumerate(lines):
+                d.text((u(x + CW / 2), u(y + IH + 14 + i * 33)), ln, font=fcap, fill=INK, anchor="mt")
+        y += IH + ch
+    im.save(OUT + out_name + ".png", dpi=(325, 325))
+    im.save(OUT + out_name + ".pdf", resolution=325.0)
+    print(out_name, im.size, "case", CW, "x", IH)
 
 
 if __name__ == "__main__":
@@ -348,4 +366,4 @@ if __name__ == "__main__":
              ("La fleur",
               ("fleur_ped", "Floraison en avril-mai, avec les feuilles · fleurs mâles en longs chatons grêles et pendants à la base de la pousse · fleurs femelles minuscules, par 1 à 5, au bout d'un long pédoncule dressé, le futur pédoncule des glands (loupe)"),
               ("fleur_ses", "Floraison une à deux semaines plus tard · mêmes chatons mâles pendants à la base de la pousse · fleurs femelles minuscules, par 2 à 5, sessiles à l'aisselle des feuilles supérieures de la pousse (loupe)"))],
-            "planche-III-port-fleur")
+            "planche-III-port-fleur", hauteur_mm=201)   # la légende de la page tient dessous

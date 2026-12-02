@@ -616,7 +616,11 @@ def image_zone(page_key, legende_text, W, max_h=None, zone=0, pleine=False):
         flow = []
         for i, f in enumerate(files):
             flow.append(PageBreak())
-            img = _fit(f, W, ((186 * KDP_ECHELLE if i == len(files) - 1 else 205 * KDP_ECHELLE) if ARGS.kdp else (228 if i == len(files) - 1 else 252)) * mm)
+            if ARGS.kdp and spec.get("pleine_hauteur"):   # planche composée à la largeur de la page : toute la hauteur utile
+                hmax = KDP_H * 72 - 30 * mm - (23 * mm if i == len(files) - 1 else 2 * mm)   # 30 mm = marges haute et basse
+            else:
+                hmax = ((186 * KDP_ECHELLE if i == len(files) - 1 else 205 * KDP_ECHELLE) if ARGS.kdp else (228 if i == len(files) - 1 else 252)) * mm
+            img = _fit(f, W, hmax)
             img.hAlign = "CENTER"
             flow.append(img)
         if note:
