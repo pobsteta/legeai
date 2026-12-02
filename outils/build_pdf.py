@@ -895,13 +895,15 @@ def build():
         spec = IMAGES.get(key)
         return isinstance(spec, dict) and bool(spec.get("sur_la_page"))
 
-    def bulles_de_droite():
-        """Les bulles placées sous l'image, sur la page de droite : alternées gauche, droite (miroir), gauche."""
+    def bulles_de_droite(decalage=0):
+        """Les bulles placées sous l'image, sur la page de droite : alternées gauche, droite (miroir), gauche.
+        « decalage » : nombre de Jacques déjà posés juste au-dessus, quand ces bulles suivent celles du texte
+        (pas d'image à droite) — l'alternance continue au lieu de recommencer à gauche."""
         out, pose0 = [], None
         for i, (txt, petite) in enumerate(bulles_droite):
             fl, pose = jacques_illustre(txt, W, "Bulle", "droite", jacques_count + 3 + i,
-                                        pose_force=pose0, cote_voulu="d" if i % 2 == 0 else "g", rendre_pose=True,
-                                        petite=petite)
+                                        pose_force=pose0, cote_voulu="d" if (i + decalage) % 2 == 0 else "g",
+                                        rendre_pose=True, petite=petite)
             pose0 = pose0 or pose
             out.extend(fl)
         bulles_droite.clear()
@@ -919,7 +921,7 @@ def build():
             return
         if not droite:
             if bulles_droite:
-                story.extend(bulles_de_droite())
+                story.extend(bulles_de_droite(decalage=len(bulles_page) + paroles_page))
             return
         H = PAGE_H - TM - BM
         def _une_par_page(k, z):

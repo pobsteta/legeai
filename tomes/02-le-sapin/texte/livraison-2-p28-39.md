@@ -18,6 +18,8 @@ Coupez une graine en deux. Sous une enveloppe dure, une réserve blanche entoure
 
 **[Bulle]** « Un gland, c'est un fruit avec une graine dedans. Ici, la graine est toute nue, posée sur une écaille. Je trouve ça un peu léger. »
 
+**[Bulle]** « Des huiles qui sentent la térébenthine tiennent la graine endormie tout un hiver. Je connaissais les odeurs qui réveillent, pas celles qui endorment. »
+
 **[Page libre — Image]** De la fleur à la graine, en quatre images. En haut à gauche, au printemps : la bractée, grande feuille dentée, domine encore la petite écaille qu'elle porte à sa base, avec ses deux ovules (vue de face, puis de dos). En haut à droite, à l'automne : l'écaille a grossi et durci ; vue de face, la place de ses deux graines ; vue de dos, la bractée, restée petite, collée en étroite languette. En bas à gauche : la graine et sa grande aile, puis la graine coupée en long, avec sa réserve et, au centre, l'embryon. En bas à droite, les trois pièces écartées les unes des autres : derrière, la bractée ; au milieu, l'écaille, posée sur elle ; devant, les deux graines, chacune dans son creux. Les deux pièces existent toujours : la bractée ne devient pas l'écaille. Les images ne sont pas à la même échelle. D'après la planche *Abies alba* d'Otto Wilhelm Thomé, *Flora von Deutschland*, 1885, fig. 3 à 8.
 
 **(1)** Wolf H., fiche technique EUFORGEN, *Abies alba* : la dormance des semences, causée par les huiles essentielles (terpènes) stockées dans le tégument, dure généralement un hiver ; les graines conservées en sécherie exigent une stratification froide [21].
@@ -33,6 +35,8 @@ C'est le métier d'un lieu caché dans la forêt de la Joux : la **sécherie**. 
 **[Légende]** Une sécherie de graines forestières, image d'illustration : ce n'est pas le bâtiment de la Joux.
 
 **[Bulle]** « Une maison entière pour garder des graines. Moi, j'ai un gosier et une mauvaise mémoire. »
+
+**[Bulle]** « Les bonnes années ne reviennent que tous les un à trois ans. Il faut les attendre, puis tout ramasser. Je connais : chez moi, ça s'appelle la glandée. »
 
 **[Page libre — Citation]** « Tels, sans les soins de l'art, d'elle-même autrefois / La nature enfanta les vergers et les bois, / Et les humbles taillis, et les forêts sacrées. / Depuis, l'art, se frayant des routes ignorées, / Par des moyens nouveaux créa de nouveaux plants. » — Virgile, *Géorgiques*, II (vers 29 av. J.-C.), traduction en vers de Jacques Delille (Michaud, 1819)
 
@@ -50,7 +54,7 @@ Pour le sapin, le premier cercle est le même : la graine qui tombe sous sa mèr
 
 C'est pour cela que le sapin a avancé si lentement après la dernière glaciation (pages 46-47). Et c'est pour cela qu'une sapinière se renouvelle sur place : qui sème une forêt de sapins ? La forêt elle-même.
 
-**[Légende]** Les trois cercles, au gabarit du tome 1, posés sur une sapinière vue du ciel : la gravité, quelques mètres autour du sapin du centre ; le vent, la moitié des graines à moins de trente et un mètres ; et le troisième, en pointillé, vide. La photographie couvre environ cent vingt mètres de côté (image générée).
+**[Légende]** Les trois cercles, au gabarit du tome 1, posés sur une sapinière vue du ciel : la gravité, quelques mètres autour du sapin du centre ; le vent, la moitié des graines à moins de trente et un mètres ; et le troisième, en pointillé, vide. L'image couvre environ cent vingt mètres de large (image générée).
 
 **[Bulle]** « Au tome 1, le troisième cercle, c'était moi. Ici, il est vide. »
 
@@ -98,6 +102,8 @@ Le troisième est la sécheresse, de l'air comme du sol (8), qui tue les semis a
 **[Bulle]** « Un sabot, une gelée, un été sec. Trois façons de ne jamais devenir un grand sapin. »
 
 **[Bulle]** « De tous les arbres d'Europe, c'est lui le plus brouté. Être appétissant, ça a ses inconvénients. » (2)
+
+**[Bulle]** « Le chevreuil frotte ses bois sur les jeunes tiges, et l'écorce pend en lambeaux. Moi, quand ça me démange, je change de plumes. »
 
 **[Page libre — Citation]** « Ils les rappellent donc. Le cerf, hors de danger, / Broute sa bienfaitrice : ingratitude extrême ! » — La Fontaine, *Fables*, V, 15, « Le Cerf et la Vigne » (1668), éd. Bernardin-Béchet, 1874
 
@@ -194,6 +200,8 @@ La frise de la collection. Le chêne y est déjà en couleur, avec ses première
 
 **[Bulle]** « Soixante ans avant ses premières graines, en forêt. Il n'est pas pressé, même pour ça. »
 
+**[Bulle]** « Trois siècles couramment, six pour les plus vieux. Le chêne fait mieux, mais ne le lui dites pas. »
+
 **[Page libre — Citation]** « Escoute, Bûcheron, arreste un peu le bras : / Ce ne sont pas des bois que tu jettes à bas … » — Ronsard, *Élégies*, « Contre les bucherons de la forest de Gastine » (1584), éd. E. Crépet, *Les Poëtes français*, Gide, t. II, orthographe de l'édition
 
 **(1)** Wolf H., fiche EUFORGEN : floraison à 25-35 ans hors forêt, à 60-70 ans en forêt [21].
@@ -236,6 +244,8 @@ Le **grand tétras**, le grand coq de bruyère, vit en hiver presque entièremen
 **[Bulle]** « Plus de la moitié des chouettes de Tengmalm du Jura parties en vingt ans. Un vieux sapin creux, ça ne se remplace pas en un printemps. » (3)
 
 **[Bulle]** « Au Massacre, le grand tétras a perdu sept des siens sur dix en dix ans. Avec un nom pareil, la forêt aurait pu prévenir. » (6)
+
+**[Bulle]** « La chouette de Tengmalm niche dans les anciennes loges du pic noir. Elle a de grands yeux jaunes, et pas un outil. »
 
 **[Bulle — page de droite]** « Quatre-vingt-dix pour cent d'aiguilles en hiver. Je préfère encore mes glands. »
 

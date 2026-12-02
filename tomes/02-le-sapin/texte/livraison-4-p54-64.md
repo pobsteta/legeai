@@ -87,6 +87,10 @@ L'hiver, rien ne change : le sapin garde ses aiguilles, et les axes nus de ses c
 
 **[Bulle]** « Un cône de sapin par terre, vous n'en trouverez pas : il se défait là-haut, écaille par écaille. Ramassez plutôt les écailles. »
 
+**[Bulle]** « Retournez l'aiguille : deux bandes blanches dessous, c'est un sapin. C'est écrit au dos, en somme. »
+
+**[Bulle — petite]** « L'hiver, les axes nus des cônes restent dressés dans la cime. On dirait des bougies éteintes. »
+
 ---
 
 ## L'ÉNIGME DU JACQUES
@@ -106,6 +110,8 @@ La grille est la vôtre : douze glands, un par tome. Le premier porte déjà sa 
 **[Bulle]** « Deux lettres sur douze. Le sapin m'a appris la patience. »
 
 **[Bulle]** « Douze glands, douze lettres. La réponse attend au tome 12 ; moi, j'attends au bout de la ligne. »
+
+**[Bulle]** « Il y a quinze mille ans, presque aucun de ces arbres ne vivait ici. Douze tomes pour dire comment ils sont venus. »
 
 ---
 
@@ -128,6 +134,8 @@ La grille est la vôtre : douze glands, un par tome. Le premier porte déjà sa 
 **[Bulle]** « Celui des Fourgs a perdu sa cime dans un orage, en 2003. On l'a coiffé d'un chapeau de cuivre. Moi, j'aurais mis des plumes. » (3)
 
 **[Bulle]** « Au Massacre, le grand tétras ne reçoit pas en hiver ni au printemps. Restez sur les sentiers ; moi aussi, je me tais. » (4)
+
+**[Bulle]** « Le Président de la Joux a été élu le 17 juin 1964. Pas de nouvelle élection depuis : chez les sapins, les mandats sont longs. » (1)
 
 **(1)** Jura Tourisme, d'après Piers F., *Arbres exceptionnels du Jura* [54].
 **(2)** Parc naturel régional du Haut-Jura, randonnée « La maison forestière du Chevreuil » : variante au sapin Président, boucle de 1,5 km vers le belvédère des Chérards.
@@ -177,6 +185,10 @@ Les notes donnent, à chaque chiffre, son auteur et son année ; voici les réf�
 
 **[Bulle]** « Chaque dessin part d'une photo de l'auteur ou d'un document ancien. Le dessin vient après, jamais avant. »
 
+**[Bulle]** « Des cartes postales anciennes, des plaques de verre, une enquête à Dabo. L'auteur a fouillé ; moi, j'ai regardé. »
+
+**[Bulle — petite]** « À chaque chiffre son auteur et son année. S'il en manque un, écrivez-moi. »
+
 ---
 
 ## LE COURRIER
@@ -196,6 +208,10 @@ Le courrier du Jacques commence au tome 3. D'ici là, il lit tout.
 **[Bulle]** « Les erreurs de ce livre m'intéressent plus que les compliments. Envoyez-les : je les range avec soin. »
 
 **[Bulle]** « Les enfants écrivent avec un adulte. Moi, j'écris avec une aiguille de sapin. »
+
+**[Bulle]** « La date où les bourgeons s'ouvrent près de chez vous : voilà une lettre que j'attends. Je comparerai avec la Joux. »
+
+**[Bulle]** « D'ici le tome 3, je lis tout. Lentement : je tourne les pages avec le bec. »
 
 ---
 
@@ -238,6 +254,14 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 **[Bulle]** « Après les douze arbres, douze arbustes, et une seconde énigme. Les haies m'attendent. »
 
 **[Bulle]** « Trois tomes reliés par saison, pour ceux qui veulent lire tout l'automne d'un coup. »
+
+**[Bulle]** « Chaque tome paraîtra quand il sera prêt. C'est la méthode du sapin : attendre son heure. »
+
+**[Bulle — page de droite]** « Le tome 2 est en bleu nuit, à côté du 1 en vert bouteille. Moi, j'ai choisi ma place : perché sur la tranche. »
+
+**[Bulle — page de droite]** « Vingt-cinq dos sur l'étagère, et un hors-série sur la ronce et le lierre. Il faudra une étagère plus longue. »
+
+**[Bulle — page de droite]** « Quatre recueils, un par saison. L'hiver, je le lirai au chaud, dans un sapin. »
 
 ---
 

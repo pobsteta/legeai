@@ -134,25 +134,26 @@ def fig_trois_cercles():
     a = np.asarray(fond).astype(float) / 255.0
     lo, hi = np.percentile(a, (1, 99.5))
     a = np.clip((a - lo) / (hi - lo), 0, 1) * 0.9 + 0.05  # étire le contraste
-    fig, ax = plt.subplots(figsize=(7.2, 7.2))
+    YL = 39.0   # cadre large : la figure tient la largeur de la page, la hauteur est rognée en haut et en bas
+    fig, ax = plt.subplots(figsize=(9.4, 9.4 * YL / 60))
     # 800 px pour 120 m ; l'arbre central est au pixel (395, 395)
     c = 395 * 120 / 800 - 60
     ax.imshow(a, cmap="gray", vmin=0, vmax=1, extent=(-60 - c, 60 - c, -60 + c, 60 + c), interpolation="lanczos")
-    ax.set_xlim(-60, 60); ax.set_ylim(-60, 60); ax.set_aspect(1); ax.axis("off")
+    ax.set_xlim(-60, 60); ax.set_ylim(-YL, YL); ax.set_aspect(1); ax.axis("off")
     halo = [pe.withStroke(linewidth=3.2, foreground="black")]
     ax.add_patch(Circle((0, 0), 5, facecolor=(1, 1, 1, 0.18), edgecolor="white", lw=2.4, path_effects=halo))
     ax.add_patch(Circle((0, 0), 31, facecolor="none", edgecolor="white", lw=2.4, path_effects=halo))
-    ax.add_patch(Circle((0, 0), 52, facecolor="none", edgecolor="white", lw=2, ls=(0, (3, 3))))
-    st = dict(ha="center", va="center", fontsize=10.5, color=fv.INK,
+    ax.add_patch(Circle((0, 0), 37, facecolor="none", edgecolor="white", lw=2, ls=(0, (3, 3))))   # sans échelle
+    st = dict(ha="center", va="center", fontsize=12, color=fv.INK,
               bbox=dict(boxstyle="round,pad=0.35", facecolor="white", edgecolor="none", alpha=0.92))
     ax.text(0, -9.5, "la gravité : quelques mètres", **st)
     ax.text(0, 31, "le vent : la moitié des graines à moins de 31 m", **st)
-    ax.text(0, 52, "le troisième cercle : vide — aucun oiseau ne porte ni n'enterre la graine", style="italic", **dict(st, fontsize=10, color=fv.GREY))
+    ax.text(0, -33.6, "le troisième cercle : vide — aucun oiseau ne porte ni n'enterre la graine", style="italic", **dict(st, fontsize=11.5, color=fv.GREY))
     import textwrap
-    note = ("Rayons des deux premiers cercles à l'échelle de la photographie (environ 120 m de côté) ; le troisième, "
+    note = ("Rayons des deux premiers cercles à l'échelle de la photographie (environ 120 m de large) ; le troisième, "
             "sans échelle, pour mémoire (tome 1 : le geai). Distance de dispersion : Cremer et al., 2012. "
             "Fond : sapinière vue du ciel, image générée.")
-    ax.text(0, -62.5, "\n".join(textwrap.wrap(note, 128)), ha="center", va="top", multialignment="center", clip_on=False, **fv.NOTE)
+    ax.text(0, -YL - 2.5, "\n".join(textwrap.wrap(note, 150)), ha="center", va="top", multialignment="center", clip_on=False, **fv.NOTE)
     fv.save(fig, "p30-trois-cercles", "carte")
 
 

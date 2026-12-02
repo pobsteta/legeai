@@ -41,6 +41,8 @@ Vous trouverez aussi : la planche pour ne plus jamais confondre le sapin et l'é
 
 **[Bulle]** « Lisez dans l'ordre ou dans le désordre. Ici, je ne connais pas le chemin : je vous suis. »
 
+**[Bulle]** « Au tome 1, je plantais des chênes en oubliant mes glands. Ici, pas un gland : je suis en vacances forcées. »
+
 **[Page libre — Citation]** « De noirs sapins entremêlés de hêtres prodigieux, dont plusieurs tombés de vieillesse et entrelacés les uns dans les autres, fermaient ce réduit de barrières impénétrables. » — Jean-Jacques Rousseau, *Les Rêveries du promeneur solitaire*, Septième promenade (1782), orthographe modernisée
 
 ---
@@ -62,6 +64,14 @@ J'avance le bec. Le vent passe. La graine glisse sur la neige, se soulève, tour
 Personne ne l'a portée. Personne ne la cachera. Personne n'oubliera de venir la reprendre.
 
 Au tome d'avant, je racontais ce qui pousse quand j'oublie. Ici, je vais vous raconter ce qui pousse sans moi.
+
+**[Bulle]** « Des colonnes grises, droites, serrées. Chez moi, les arbres ont des coudes. »
+
+**[Bulle]** « Une graine à peine plus grosse qu'une puce, avec une aile. J'ai avancé le bec ; le vent a été plus rapide. »
+
+**[Bulle]** « Personne ne l'a portée, personne ne la cachera. On peut donc se passer de moi. Je prends note. »
+
+**[Bulle — petite]** « Je cherche des glands, par habitude. Il n'y en a pas. On ne se refait pas. »
 
 **[Légende]** Le geai des chênes, en visite dans la forêt de la Joux, en décembre, sur une branche de sapin : une graine ailée lui échappe et s'en va avec le vent. Le sapin pectiné, *Abies alba*, ne laisse jamais tomber ses cônes entiers : ils se défont sur la branche, écaille par écaille, et lâchent leurs graines ailées au vent (1).
 
@@ -87,6 +97,8 @@ Tout le monde dit « sapin » pour tout ce qui est vert et pointu à Noël. Dans
 **[Légende]** Planche d'identification, échelle en centimètres et pièce de 1 € : rameau de sapin recto et verso, cicatrice, bourgeon, cône dressé et axe nu, graine ailée, écorces jeune et vieille, silhouette. En encart, le rameau d'épicéa, son piquet et son cône pendant.
 
 **[Bulle]** « Un sapin qui pique, c'est un épicéa. Un cône par terre aussi. J'ai appris ça le premier jour. »
+
+**[Bulle]** « Des aiguilles rangées comme les dents d'un peigne : voilà pourquoi on dit pectiné. Moi, je me coiffe au bec. »
 
 **[Bulle — page de droite]** « Un cône entier par terre, sous un “sapin” ? Levez les yeux : c'est un épicéa. »
 

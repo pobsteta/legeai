@@ -36,6 +36,8 @@ C'est ce talent qui fait la forêt de la Joux : des arbres de tous les âges mê
 
 **[Bulle]** « Qu'un grand arbre tombe, et la lumière arrive jusqu'aux petits. Ils n'attendaient que ça pour repartir. » (2)
 
+**[Bulle]** « À la Joux, on n'abat que les plus gros, un par un, et les jeunes prennent la place. Chez les geais, personne ne cède sa branche. »
+
 **[Bulle — page de droite]** « Ne marchez pas sur les petits. Ils sont peut-être plus vieux que vous. »
 
 **(1)** Wolf H., fiche technique EUFORGEN, *Abies alba* : très tolérant à l'ombrage, peut demeurer des décennies à l'état de « banque de semis » sous le couvert d'arbres plus âgés [21].
@@ -55,6 +57,8 @@ Sur l'écorce lisse du jeune sapin, vous verrez de petites bosses : des poches d
 **[Légende]** À gauche, une jeune écorce et ses poches de résine, l'une percée ; à droite, la racine pivotante d'un sapin à côté de la galette de racines d'un épicéa, à la même échelle.
 
 **[Bulle]** « Plus de mille millimètres de pluie par an. Je comprends mieux pourquoi j'ai les plumes mouillées. »
+
+**[Bulle]** « Une racine en pivot le tient debout quand le vent couche les épicéas. Lui s'accroche ; moi, je m'envole. »
 
 **[Page libre — Citation]** « …pleure dans les sapins ; pas de soleil levant ; / Tout frissonne ; le ciel, de teinte grise et mate, / Nous verse tristement un jour de casemate. » — Victor Hugo, *Toute la lyre*, II (1888)
 

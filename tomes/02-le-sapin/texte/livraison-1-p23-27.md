@@ -37,6 +37,10 @@ Le sapin de vos salons est presque toujours un autre arbre. En 2023, le **sapin 
 
 **[Bulle]** « Schilling, pas shilling : rien à voir avec les Anglais. C'était une monnaie de compte des pays allemands. »
 
+**[Bulle]** « 21 décembre 1521 : la plus ancienne mention écrite de l'arbre de Noël est une ligne de comptes. Les fêtes commencent par une facture. »
+
+**[Bulle — petite]** « Quel arbre était-ce ? Les comptes ne le disent pas. Les comptables ne regardent jamais les aiguilles. »
+
 **[Bulle — page de droite]** « Quatre schillings pour garder des sapins. Mes glands, eux, se gardent tout seuls : je les oublie. »
 
 **(1)** Office de tourisme de Sélestat-Haut-Kœnigsbourg, exposition « 1521, la tradition de l'arbre de Noël » : livre de comptes de 1521, paiement de 4 schillings aux gardes forestiers le jour de la Saint-Thomas [29].
@@ -64,6 +68,8 @@ Et les sapins d'ombre de la page 14 ? Leurs premiers cernes sont si serrés qu'o
 **[Bulle]** « Des centaines de sapins carottés, et dans les Vosges, aucun ne poussait moins qu'au début du siècle. Ils jaunissaient, mais ils grandissaient. » (1)
 
 **[Bulle]** « Un cerne large, une année mouillée ; un cerne étroit, une année sèche. Il note la météo mieux que moi. »
+
+**[Bulle]** « Les sapins d'ombre écrivent des décennies d'attente en quelques millimètres. Il faut une loupe pour les lire. »
 
 **(1)** Becker M., 1987, « Bilan de santé actuel et rétrospectif du sapin (*Abies alba* Mill.) dans les Vosges. Étude écologique et dendrochronologique », Annales des sciences forestières 44 (4) : 379-402 [50].
 **(2)** Bert G. D., Becker M., Schipfer R., 1990, « Vitalité actuelle et passée du sapin (*Abies alba* Mill.) dans le Jura. Étude dendroécologique », Annales des sciences forestières 47 (5) [51].

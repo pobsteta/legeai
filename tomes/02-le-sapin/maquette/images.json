@@ -246,9 +246,10 @@
  },
  "25": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p25-rondelle-dates-histoire.png"
+   "tomes/02-le-sapin/images/p25-rondelle-dates-histoire.jpg"
   ],
-  "hauteur_mm": 120,
+  "hauteur_mm": 250,
+  "reserve_legende_mm": 26,
   "note": "outils/rondelle_dates_tome2.py : dates de l'histoire de France posées sur la rondelle tCA3Hg7mZJ (schéma, pas mesure)"
  },
  "26": {
@@ -395,7 +396,7 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p30-trois-cercles.png"
   ],
-  "hauteur_mm": 120,
+  "hauteur_mm": 142,
   "sur_la_page": true
  },
  "36": {

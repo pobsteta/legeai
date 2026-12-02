@@ -74,6 +74,10 @@ La **schlitte** est un traîneau de bois aux deux longues cornes recourbées. Su
 
 **[Bulle]** « Un traîneau qu'on retient avec son dos. Moi, quand je descends une pente, j'ouvre les ailes. »
 
+**[Bulle]** « Des mâts pour la marine, tirés du Jura dès le XVIIe siècle. Un arbre de montagne qui finit en mer : il a vu du pays. »
+
+**[Bulle]** « Deux ou quatre bœufs pour tirer un seul sapin de quarante mètres. Moi, je porte trois glands, et je m'en vante. »
+
 **(1)** Montagnes du Jura, fiche « Forêt de la Joux » [7] ; Jura Tourisme et Geotrek CD39 [3].
 **(2)** TourMaG, « Dans le Jura, la forêt de la Joux » [8].
 **(3)** Pariset, *Bûcheron usager de l'ancien comté de Dabo (Lorraine allemande)*, enquête de 1863, *Les Ouvriers des deux mondes*, n° 45, p. 399 [18].
@@ -169,6 +173,8 @@ Un héritage de quatre siècles a ses règles, et elles font débat. Le droit pa
 
 **[Bulle]** « Le gui de sapin voyage dans le ventre de la grive draine, de forêt en forêt. Chacun son oiseau jardinier. » (3)
 
+**[Bulle]** « Après l'épicéa et ses scolytes, les forestiers du Jura misent sur les mélanges où le sapin est déjà là. Pour une fois, on compte sur celui qui attend. » (4)
+
 **(1)** Mosca E. et al., 2019, *A Reference Genome Sequence for the European Silver Fir (Abies alba Mill.): A Community-Generated Genomic Resource*, G3 9 (7) : 2039-2049 — assemblage de 18,16 Gb [66].
 **(2)** Liepelt S. et al., 2009 [12].
 **(3)** Mouly A., 2025, Chrono-environnement [6].
@@ -190,6 +196,8 @@ Pour le sapin seul, la ressource française représente environ 212 millions de 
 **[Légende]** Graphique « sur peau de chèvre » : la mortalité annuelle des arbres en France, 2005-2013 et 2016-2024 ; la part de l'épicéa et du sapin dans le volume des conifères, 2015 et 2026.
 
 **[Bulle]** « Dix-huit millions de mètres cubes d'arbres morts par an. Je n'ose pas compter en glands. »
+
+**[Bulle]** « L'épicéa et le sapin ne font plus que 39 % du volume des conifères, contre 43 % en 2015. Je compte mal les pour-cent, mais je vois que ça descend. »
 
 **[Page libre — Citation]** « Mes pins, mes sapins, mes mélèzes, mes cèdres tenant jamais ce qu'ils promettent, la Vallée-aux-Loups deviendra une véritable chartreuse. » — Chateaubriand, *Mémoires d'outre-tombe*, livre premier (La Vallée-aux-Loups, 4 octobre 1811)
 
