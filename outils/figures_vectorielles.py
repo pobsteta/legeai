@@ -338,9 +338,9 @@ def fig_echelle_des_vies():
 
 def fig_europe():
     countries = geoms(os.path.join(GEO, "ne_50m_admin_0_countries.geojson"))
-    fig, ax = plt.subplots(figsize=(8.4, 7.4))
-    ax.set_xlim(-12, 36); ax.set_ylim(34, 66); ax.set_aspect(1 / math.cos(math.radians(50))); ax.axis("off")
-    win = box(-12, 34, 36, 66)
+    fig, ax = plt.subplots(figsize=(8.4, 4.95))
+    ax.set_xlim(-12, 36); ax.set_ylim(36.0, 54.2); ax.set_aspect(1 / math.cos(math.radians(50))); ax.axis("off")
+    win = box(-12, 35.2, 36, 56.6)   # cadre large et bas : la carte tient sur toute la largeur de la page
     land = None
     for g in countries.values():
         try:
@@ -350,18 +350,18 @@ def fig_europe():
         if c.is_empty:
             continue
         land = c if land is None else land.union(c)
-    lignes_d_eau(ax, (-12, 36), (34, 66), n=4, pas=0.22)
+    lignes_d_eau(ax, (-12, 36), (36.0, 54.2), n=4, pas=0.22)
     rose_des_vents(ax, 33.0, 37.2, r=1.1)
     # steppe froide : toute la terre émergée en ocre très pâle
     draw_geom(ax, land, facecolor=PAPER_D, edgecolor=INK, linewidth=0.5)
     # calotte glaciaire du dernier maximum (tracé schématique)
-    ice = Polygon([(-12, 51.5), (-5.5, 51.3), (0.5, 52.8), (8, 53.4), (13, 52.4), (20, 51.8), (28, 52.5), (36, 56), (36, 66), (-12, 66)])
-    draw_geom(ax, ice.intersection(box(-12, 34, 36, 66)), facecolor=ICE, edgecolor=BLUE, linewidth=0.9, alpha=0.95)
-    ax.text(10, 60, "glace", fontsize=11, color=BLUE, ha="center", style="italic")
+    ice = Polygon([(-12, 51.5), (-5.5, 51.3), (0.5, 52.8), (8, 53.4), (13, 52.4), (20, 51.8), (28, 52.5), (36, 56), (36, 57), (-12, 57)])
+    draw_geom(ax, ice.intersection(win), facecolor=ICE, edgecolor=BLUE, linewidth=0.9, alpha=0.95)
+    ax.text(26, 53.1, "glace", fontsize=11, color=BLUE, ha="center", style="italic")
     ax.text(2, 46.2, "steppe froide", fontsize=10, color=GREY, ha="center", style="italic")
     # refuges
-    for (x, y, lab, dx, ha) in [(-3.5, 37.3, "refuge ibérique", 2.2, "left"), (16.2, 39.6, "refuge italien", -2.2, "right"),
-                                (21.5, 39.8, "refuge balkanique", 2.2, "left")]:
+    for (x, y, lab, dx, ha) in [(-3.5, 37.3, "refuge ibérique", 2.9, "left"), (16.2, 39.6, "refuge italien", -2.9, "right"),
+                                (21.5, 39.8, "refuge balkanique", 2.9, "left")]:
         ax.plot([x], [y], marker="o", ms=26, color=GREEN, alpha=0.9, mec="none")
         ax.text(x + dx, y, lab, fontsize=8.5, color=GREEN, ha=ha, va="center")
     # flèches de la remontée (deux temps)
@@ -381,7 +381,7 @@ def fig_europe():
     # le lieu
     ax.plot([LIEU[0]], [LIEU[1]], marker="o", ms=9, mfc="none", mec=RED, mew=2)
     ax.text(7.3, 48.7, "Pange", fontsize=9, color=RED)
-    ax.text(-11.5, 65.2, "Schéma d'après Brewer et al. 2002 et Petit et al. 2002 (pollen fossile, ADN des chloroplastes) ; limite des glaces simplifiée.", **NOTE)
+    # la mention « schéma, limite des glaces simplifiée » est dans la légende de la page ; les sources, dans les notes
     save(fig, "p46-europe-refuges")
 
 

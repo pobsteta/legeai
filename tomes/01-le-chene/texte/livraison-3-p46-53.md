@@ -21,7 +21,7 @@ Les deux chênes n'ont d'ailleurs pas voyagé de la même façon. Le pédonculé
 
 Reste la vitesse. Le pollen la mesure : cinq cents mètres par an en moyenne, jusqu'à mille certaines années (1). Un gland tombe au pied de l'arbre ; un mulot le porte à trente mètres (page 30). En 1899, le géologue anglais Clement Reid fit le calcul : à ce rythme, le chêne aurait mis près d'un million d'années pour remonter jusqu'en Écosse. Il y est arrivé en quelques milliers. C'est le **paradoxe de Reid**, et sa solution la plus probable porte des plumes bleues : un oiseau qui emporte les glands à des centaines de mètres, parfois à un kilomètre, et en oublie quelques-uns au bon endroit (3). Il suffit d'un voyage lointain sur dix mille pour que la forêt avance au pas de l'oiseau, pas à celui du gland.
 
-**[Légende]** L'Europe il y a vingt mille ans : la glace en blanc, la steppe en ocre, les trois refuges en vert sombre ; les flèches datées de la remontée, avec leur vitesse. Le cercle rouge : Pange.
+**[Légende]** L'Europe il y a vingt mille ans : la glace en blanc, la steppe en ocre, les trois refuges en vert sombre ; les flèches datées de la remontée, avec leur vitesse. Le cercle rouge : Pange. Schéma : limite des glaces simplifiée.
 
 **[Bulle]** « Cinq cents mètres par an. À mon rythme. »
 
