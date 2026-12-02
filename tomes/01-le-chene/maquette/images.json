@@ -156,9 +156,9 @@
  ],
  "30": {
   "fichiers": [
-   "tomes/01-le-chene/images/p30-village-vue-aerienne_UPIEaNjwny.jpg"
+   "tomes/01-le-chene/images/p30-chateau-trois-cercles.jpg"
   ],
-  "note": "les trois cercles (dix mètres, trente mètres, trois cents mètres à un kilomètre) à poser en vectoriel sur la vue"
+  "note": "outils/cercles_p30_tome1.py : les trois cercles posés sur la vue hun20y1vqL (le troisième hors échelle)"
  },
  "31": [
   "tomes/01-le-chene/images/p31-gland-plantule_yiaqQnJPW9.jpg"

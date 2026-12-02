@@ -18,7 +18,7 @@ SPEC = {
  'p17-rameau-fin-aout_mE6ziQThJQ.jpg': L32(), 'p19-six-glands-six-signatures_79mQhG1JAL.jpg': L169(),
  'p20-jacques-planteur_1lM8Digr4r.jpg': L43(), 'p22-friche-novembre_TdlyUrAVNR.jpg': L32(), 'p23-parc-vers-1900_p8wp5mKehw.jpg': L32(),
  'p26-abroutissement_gOoftQtSXO.jpg': L32(), 'p28-gland-en-coupe_vQ3Y2B6a47.jpg': L32(), 'p29-nature-morte-glands_s7Xvtwml8e.jpg': L32(),
- 'p30-village-vue-aerienne_UPIEaNjwny.jpg': L43(), 'p31-gland-plantule_yiaqQnJPW9.jpg': L169(), 'p33-quatre-ages_jUem8GELD0.jpg': L169(),
+ 'p31-gland-plantule_yiaqQnJPW9.jpg': L169(), 'p33-quatre-ages_jUem8GELD0.jpg': L169(),
  'p39-mort-debout-couche_bxcdeK15Y2.jpg': L169(), 'p42-43-cinq-a-connaitre_3zHxrVyREY.jpg': L169(),
  'p44-trois-chenes-trois-vies_fHZ079WCDY.jpg': (1760, 982, grid(1760, 982, 2, [491, 491])),
  'p49-grimoire-ecorce-galles_tCNGnybmZJ.jpg': L32(), 'p50-frise-chene-et-pouvoir_9ZEK5KCNYZ.jpg': L169(),

@@ -90,7 +90,7 @@ Mesurez les trois distances.
 
 **[Bulle — page de droite]** « La réponse est aux pages 46-47, et la question revient page 57. Je ne dis rien de plus. »
 
-**[Légende]** Les trois distances à l'échelle de Pange : le cercle de la gravité (dix mètres), celui du mulot (trente mètres), celui du geai (trois cents mètres à un kilomètre). Le château et le clocher, pour l'échelle.
+**[Légende]** Les trois distances autour du chêne de Pange : le cercle de la gravité (quelques mètres), celui du mulot (une trentaine de mètres), celui du geai (plusieurs centaines de mètres, parfois plus d'un kilomètre). Le troisième, en tirets, n'est pas à l'échelle : il sortirait de l'image.
 
 **(1)** Mise en réserve des glands par les mulots (*Apodemus sylvaticus*) et distances de transport, quelques dizaines de mètres, sous couvert : den Ouden J., Jansen P.A., Smit R., 2005, *Jays, mice and oaks: predation and dispersal of Quercus robur and Q. petraea in north-western Europe*, dans Forget P.-M., Lambert J.E., Hulme P.E., Vander Wall S.B. (dir.), *Seed Fate: Predation, Dispersal and Seedling Establishment*, CABI, p. 223-239 ; *Flore forestière française*, t. 1.
 **(2)** Bossema I., 1979, *Jays and oaks*, Behaviour 70 ; Gómez J.M., 2003, Ecography 26 : dispersion au-delà de 250 m, jusqu'à 1 km ; Pons J., Pausas J.G., 2007, Oecologia 153 : suivi radio de glands transportés par des geais.
