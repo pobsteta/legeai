@@ -171,9 +171,7 @@ Le **chêne pubescent** (feuille 1), du Sud et des coteaux calcaires, au duvet s
 
 **[Bulle]** « Un quart du bois de France. Devinez qui l'a planté. »
 
-**[Bulle]** « Les deux presque partout, sauf autour de la Méditerranée. Là-bas, ce sont les cousins qui gardent la maison. »
-
-**[Bulle]** « Pange, c'est le point rouge. Moi, je ne figure pas sur la carte : trop petit. »
+**[Bulle — page de droite]** « Les deux presque partout, sauf autour de la Méditerranée. Là-bas, ce sont les cousins qui gardent la maison. »
 
 **[Bulle — page de droite]** « Sept cousins, du petit kermès des garrigues au chêne rouge d'Amérique. Je les connais tous, mais je plante d'abord les nôtres. »
 

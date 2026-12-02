@@ -262,8 +262,14 @@ PUBESCENT_PRESENT = MEDITERRANEE | {"04", "05", "26", "07", "48", "12", "81", "8
 
 def fig_carte_deux_chenes():
     deps = geoms(os.path.join(GEO, "departements.geojson"), "code")
+    # cadre serré sur la France : elle occupe toute la largeur de la carte ; titre et légende sont dans la carte
+    X, Y = (-5.22, 9.64), (41.25, 51.2)
     fig, ax = plt.subplots(figsize=(7.2, 7.2))
-    france_axes(ax)
+    ax.set_xlim(*X); ax.set_ylim(*Y)
+    ax.set_aspect(1 / math.cos(math.radians(46.5)))
+    ax.axis("off")
+    lignes_d_eau(ax, X, Y)
+    rose_des_vents(ax, 8.95, 50.35)
     for code, g in deps.items():
         if code.startswith("97"):
             continue
@@ -278,12 +284,16 @@ def fig_carte_deux_chenes():
         else:
             draw_geom(ax, g, facecolor=PAPER_D, edgecolor=PAPER, linewidth=0.4)
     ax.plot([LIEU[0]], [LIEU[1]], marker="o", ms=7, color=RED, mec=PAPER, mew=1.2)
-    ax.text(LIEU[0], LIEU[1] - 0.3, "Pange (Moselle), l'individu suivi", fontsize=8.5, color=RED, ha="center", va="top",
+    ax.text(LIEU[0], LIEU[1] - 0.3, "Pange (Moselle), notre chêne", fontsize=8.5, color=RED, ha="center", va="top",
             bbox=dict(boxstyle="round,pad=0.2", facecolor=PAPER, edgecolor="none", alpha=0.9))
-    ax.add_patch(plt.Rectangle((-5.1, 42.0), 0.45, 0.32, facecolor=GREEN_L)); ax.text(-4.5, 42.16, "pédonculé seul", fontsize=9, va="center")
-    ax.add_patch(plt.Rectangle((-5.1, 41.55), 0.45, 0.32, facecolor=GREEN, alpha=0.85)); ax.text(-4.5, 41.71, "pédonculé et sessile", fontsize=9, va="center")
-    ax.add_patch(plt.Rectangle((-1.9, 42.0), 0.45, 0.32, facecolor=PAPER_D, edgecolor=GREY_L)); ax.text(-1.3, 42.16, "ni l'un ni l'autre (ou rares)", fontsize=9, va="center")
-    ax.text(-5.3, 51.25, "Schéma indicatif par département, d'après les cartes de l'inventaire forestier — à vérifier avant maquette finale. " + FOND, **NOTE)
+    # titre sur deux lignes, en haut à gauche, sur la Manche
+    ax.text(-5.1, 51.05, "Schéma indicatif par département,\nd'après les cartes de l'inventaire forestier.",
+            ha="left", va="top", linespacing=1.35, **dict(NOTE, fontsize=9.5))
+    # légende en bas à gauche, sur le golfe de Gascogne
+    ax.add_patch(plt.Rectangle((-5.1, 42.55), 0.45, 0.32, facecolor=GREEN_L)); ax.text(-4.5, 42.71, "pédonculé seul", fontsize=9, va="center")
+    ax.add_patch(plt.Rectangle((-5.1, 42.1), 0.45, 0.32, facecolor=GREEN, alpha=0.85)); ax.text(-4.5, 42.26, "pédonculé et sessile", fontsize=9, va="center")
+    ax.add_patch(plt.Rectangle((-5.1, 41.65), 0.45, 0.32, facecolor=PAPER_D, edgecolor=GREY_L)); ax.text(-4.5, 41.81, "ni l'un ni l'autre (ou rares)", fontsize=9, va="center")
+    ax.text(8.2, 41.42, FOND, ha="right", va="bottom", **dict(NOTE, fontsize=6.5))
     save(fig, "p06-07-carte-deux-chenes")
 
 
