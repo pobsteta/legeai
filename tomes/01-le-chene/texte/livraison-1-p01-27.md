@@ -635,7 +635,7 @@ Mis bout à bout, les cernes de milliers de chênes, vivants et morts, forment u
 
 Et le gui ? Vous en voyez sur les pommiers, les peupliers, les aubépines — presque jamais sur le chêne. C'est précisément pour cela qu'il était sacré : Pline l'Ancien raconte que les druides ne tenaient rien pour plus sacré que le gui et l'arbre qui le portait, pourvu que ce fût un rouvre, et qu'ils le cueillaient en grande cérémonie, à la faucille d'or (3). Une rareté fait toujours une relique.
 
-**[Légende]** Une rondelle de chêne : un cerne par année, large les bonnes années, étroit les années de sécheresse ou de défoliation. En bas : la tarière et sa carotte.
+**[Légende]** Une rondelle de chêne : un cerne par année, large les bonnes années, étroit les années de sécheresse ou de défoliation. En bas : la tarière de Pressler, son extracteur et la carotte.
 
 **[Bulle]** « Quatre-vingts cernes, et pas un pour dire qui a planté le gland. »
 
