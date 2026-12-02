@@ -935,7 +935,11 @@ def build():
             droite.clear()
             return
         n = len(droite)
-        h_zone = (H - n * 30 * mm) / n  # 30 mm par légende et espacement
+        # 30 mm par légende et espacement ; images.json peut en demander moins (« reserve_legende_mm ») pour
+        # une illustration qui doit tenir toute la page
+        _sp = IMAGES.get(cur_page)
+        _res = _sp.get("reserve_legende_mm", 30) if isinstance(_sp, dict) else 30
+        h_zone = (H - n * _res * mm) / n
         bloc = []
         courante = []
         for key, leg, z in droite:

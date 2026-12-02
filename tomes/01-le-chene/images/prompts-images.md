@@ -106,4 +106,4 @@ Aucun dessin nouveau, aucune génération : les mêmes images, reprises en haute
 
 ## 2 décembre 2026 — page 25 : dates de la République sur la rondelle
 
-`p25-rondelle-dates-republique.png`, produit par `outils/rondelle_dates_tome1.py` à partir du dessin `dti47DvXSL` (même principe que la rondelle du tome 2) : neuf repères rouges, de 1945 à 2025, pour un chêne supposé de quatre-vingts ans. Schéma, pas mesure. C'est ce fichier que la maquette place ; le dessin seul reste dans le dossier comme source.
+`p25-rondelle-dates-republique.jpg` (pleine page, étiquettes dans les blancs du dessin), produit par `outils/rondelle_dates_tome1.py` à partir du dessin `dti47DvXSL` (même principe que la rondelle du tome 2) : neuf repères rouges, de 1945 à 2025, pour un chêne supposé de quatre-vingts ans. Schéma, pas mesure. C'est ce fichier que la maquette place ; le dessin seul reste dans le dossier comme source.

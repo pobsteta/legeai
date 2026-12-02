@@ -128,9 +128,10 @@
  },
  "25": {
   "fichiers": [
-   "tomes/01-le-chene/images/p25-rondelle-dates-republique.png"
+   "tomes/01-le-chene/images/p25-rondelle-dates-republique.jpg"
   ],
-  "hauteur_mm": 155,
+  "hauteur_mm": 250,
+  "reserve_legende_mm": 22,
   "note": "outils/rondelle_dates_tome1.py : dates de la République posées sur la rondelle dti47DvXSL (schéma, pas mesure)"
  },
  "26": {
