@@ -216,7 +216,7 @@ Mais les radicelles ne travaillent pas seules. Presque toutes sont enveloppées 
 
 Ces filaments relient-ils les arbres entre eux ? Un même champignon peut s'attacher aux racines de plusieurs arbres voisins, et l'on a parlé d'un « internet des arbres » par lequel circuleraient eau, sucres et signaux d'alerte. Ce qui circule vraiment, et dans quelle mesure, est discuté : une relecture récente des expériences montre que les résultats ont souvent été surinterprétés (2). Il est sûr que les champignons nourrissent le chêne ; il n'est pas sûr qu'ils le fassent parler.
 
-**[Légende]** Coupe du sol sous le chêne : le pivot, les traçantes jusqu'au-delà du houppier, les radicelles gainées de mycorhizes, et au-dessus, en octobre, les champignons qui en sortent — cèpe, russule, amanite tue-mouches. Au Sud, la truffe.
+**[Légende]** Coupe du sol sous le chêne : le pivot, les traçantes jusqu'au-delà du houppier, les radicelles gainées de mycorhizes, et au-dessus, en octobre, les champignons qui en sortent — cèpe, russule, amanite tue-mouches — et la truffe, restée sous terre entre les racines.
 
 **[Bulle]** « Sous mes glands, il y a tout un internet. Enfin, c'est ce qu'on dit. »
 

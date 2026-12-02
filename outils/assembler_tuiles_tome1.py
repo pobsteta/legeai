@@ -30,7 +30,7 @@ SPEC = {
 for f in ['p01-gland-germe_TdlylfPVNR', 'p03-jacques-porteur_fHZcZSSCDY', 'p08-chene-fin-avril_fHZcZ44CDY', 'p11-chenille-mesange_u5GVGWBQLD',
           'p13-canopee-vue-d-en-bas_fHZcZBBCDY', 'p15-cerne-agrandi_mE6z6tAhJQ', 'p18-chene-octobre-glandee_0esOlItTfW',
           'p21-gland-sous-la-litiere_iGFrbhR3uK', 'p24-ecorce-habitee_lJBaItBgv9',
-          'p27-friche-fin-mars_8a4GANaIrU', 'p34-chene-ete-adulte_6AQ15hhiJO', 'p35-sous-terre_MBS4OsnDCm',
+          'p27-friche-fin-mars_8a4GANaIrU', 'p34-chene-ete-adulte_6AQ15hhiJO',
           'p37-vieux-chene-senescent_s7Xvto4l8e', 'p38-hotes-du-vieux-bois_1lM8te4r4r', 'p40-41-immeuble_XmO3iv5Bfo',
           'p63-branche-de-sapin_If9zwbYtvE']:
     SPEC[f + '.jpg'] = P()
