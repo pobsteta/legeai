@@ -84,6 +84,8 @@ Mesurez les trois distances.
 
 **[Bulle]** « Trois cercles autour d'un village : le pied de l'arbre, le champ d'à côté, l'autre bout de la commune. Le troisième, c'est moi. »
 
+**[Bulle — petite]** « Tomber au pied de sa mère, c'est y mourir à l'ombre. Je rends service en volant. »
+
 **[Bulle — page de droite]** « Il ne vole pas, il ne flotte pas, il ne se conserve pas. Il fallait bien que quelqu'un ait des ailes. »
 
 **[Bulle — page de droite]** « La France entière en quelques milliers d'années. Pas tout seul. »
@@ -147,6 +149,8 @@ Sur mille glands tombés, quelques dizaines lèvent ; sur ces quelques dizaines,
 **[Bulle]** « La ronce, c'est compliqué. On en reparle dans le hors-série. »
 
 **[Bulle]** « L'oïdium est arrivé en 1907, d'un coup. Personne ne sait d'où. Pas moi, en tout cas. »
+
+**[Bulle]** « Une nuit à moins deux en mai, et tout est noir. L'adulte recommence ; le petit, pas toujours. »
 
 **[Bulle — page de droite]** « Sur mille glands tombés, un ou deux arbres. Je ne me décourage pas : je plante plus. »
 
@@ -222,6 +226,8 @@ Ces filaments relient-ils les arbres entre eux ? Un même champignon peut s'atta
 
 **[Bulle]** « Le cèpe, la russule, la truffe : des champignons qui travaillent pour le chêne. Moi aussi, et sans salaire. »
 
+**[Bulle]** « Il donne du sucre, le champignon rend de l'eau. Chacun paie son loyer. »
+
 **(1)** Mycorhizes des chênes et champignons associés : *Flore forestière française*, t. 1 ; Mitchell R.J. et al., 2019, OakEcol (champignons associés aux chênes, Royaume-Uni) ; hôtes de la truffe noire *Tuber melanosporum* (chênes pubescent et vert, noisetier, sols calcaires) : Le Tacon F., 2017, *Les truffes. Biologie, écologie et domestication*, AgroParisTech, Nancy, 304 p.
 **(2)** Karst J., Jones M.D., Hoeksema J.D., 2023, *Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests*, Nature Ecology & Evolution 7 : 501-511.
 
@@ -268,6 +274,8 @@ Et c'est là que la forêt commence à vivre de lui. Cavités, fissures, branche
 **[Bulle]** « Il perd sa tête et il continue. J'aimerais bien. »
 
 **[Bulle]** « Près d'un quart des espèces de la forêt vivent du bois mort ou des vieux arbres. Ne rangez pas trop. »
+
+**[Bulle]** « Creux comme un tube, et il donne encore des glands. Je ne regarde pas dedans : je regarde dessous. »
 
 **(1)** Descente de cime et sénescence des chênes : Raimbault P., Tanguy M., 1993, *La gestion des arbres d'ornement. 1re partie : une méthode d'analyse et de diagnostic de la partie aérienne*, Revue forestière française 45 (2) : 97-117 — dix stades de développement, le neuvième étant la descente de cime, le dixième la dislocation ; Drénou C., Bouvier M., Lemaire J., 2011 et 2012 (méthode ARCHI, voir page 44) ; Drénou C., 2016, *L'arbre : au-delà des idées reçues*, IDF.
 **(2)** Part des espèces forestières dépendantes du bois mort et des vieux arbres, « près d'un quart » : Vallauri D., André J., Dodelin B., Eynard-Machet R., Rambaud D. (coord.), 2005, *Bois mort et à cavités, une clé pour des forêts vivantes*, Lavoisier ; repris par l'ONF (fiche *Arbres bio*, instruction 09-T-71) et l'Office fédéral suisse de l'environnement (« environ un quart des espèces vivant en forêt »).
@@ -317,6 +325,8 @@ Disons-le clairement : ces âges sont revendiqués, rarement mesurés. On ne peu
 
 **[Bulle]** « Une chandelle reste debout vingt ou trente ans, et les pics y creusent. Bruyants, les pics. »
 
+**[Bulle]** « Un siècle pour qu'un gros tronc disparaisse. Même mort, il prend son temps. »
+
 **[Bulle — page de droite]** « La motte arrachée laisse un trou qui se remplit d'eau, et d'autres graines y germent. Rien ne se perd. »
 
 **[Bulle — page de droite]** « Un chêne couché, c'est un sol en train de se faire. Des semis de chêne y poussent comme sur une plate-bande. »
@@ -350,6 +360,8 @@ Un chêne de quatre-vingts ans, en juillet, coupé de haut en bas comme une mais
 
 **[Bulle]** « Je suis au troisième. Avec vue sur la Nied. »
 
+**[Bulle — petite]** « Le lierre monte sans rien prendre à l'arbre : un locataire qui tient le mur. J'en connais de pires. »
+
 ---
 
 ### Pages 42-43 — Cinq à connaître, et qui dépend de qui
@@ -370,9 +382,9 @@ Cinq habitants, grandeur nature, à retenir avant tous les autres.
 
 **[Encadré — Chez le sessile]** Les hôtes sont les mêmes, à peu d'exceptions près : les listes anglaises ne séparent pas les deux chênes, et les insectes non plus. L'oïdium et la processionnaire frappent un peu plus le pédonculé ; le pique-prune se moque de l'espèce et ne regarde que l'âge de la cavité.
 
-**[Parole du Jacques]** « Cinq à connaître, et un seul qui plante. Le cynips construit, la processionnaire démolit, le lucane recycle, le balanin perce. Moi, je sème. Je ne dis pas ça pour me vanter — un peu, si. Mais regardez le réseau sous les portraits : toutes les flèches vont vers le chêne, et une seule en part. Devinez laquelle (3). »
+**[Parole du Jacques]** « Cinq à connaître, et un seul qui plante. Le cynips construit, la processionnaire démolit, le lucane recycle, le balanin perce. Moi, je sème. Je ne dis pas ça pour me vanter — un peu, si. Mais relisez « Qui dépend de qui » : le chêne nourrit tout le monde, et un seul le replante plus loin. Devinez lequel (3). »
 
-**[Légende]** Cinq portraits grandeur nature avec leur échelle ; dessous, le réseau : le chêne au centre, les flèches « nourrit » vers ses hôtes, la flèche « plante » du geai vers un jeune chêne, plus loin.
+**[Légende]** Les cinq à connaître, côte à côte et non à la même échelle : le geai des chênes, le cynips et sa galle, la chenille processionnaire, le lucane cerf-volant, le balanin des glands. Leurs tailles réelles sont dans le texte.
 
 **[Bulle]** « Les processionnaires ? Je les laisse au coucou. »
 
@@ -399,6 +411,8 @@ Le même gland, selon l'endroit où le Jacques l'a laissé tomber, donne trois a
 **[Légende]** Le même chêne adulte à la même échelle : seul (tronc court, houppier en dôme), accompagné (fût élancé ; celui-ci en descente de cime : la cime morte dépasse en chandelles, un houppier neuf s'est refait plus bas), en futaie pure (colonne parmi les colonnes). Un adulte au pied de chacun.
 
 **[Bulle]** « Mes glands de friche font des chênes de pré. Mes glands de sous-bois font des colonnes. Je ne choisis pas, je pose. »
+
+**[Bulle — petite]** « Presque tous les chênes de plus de cinq siècles ont poussé seuls. La solitude conserve. »
 
 **[Bulle — page de droite]** « Seul, il s'étale ; accompagné, il monte ; en peuplement pur, il fait la colonne. Même gland, trois arbres. »
 

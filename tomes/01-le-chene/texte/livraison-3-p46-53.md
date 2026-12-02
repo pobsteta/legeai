@@ -88,6 +88,8 @@ Le reste est partout : parquets, traverses de chemin de fer, piquets de vigne, m
 
 **[Bulle]** « Un demi-mètre cube d'arbre par barrique. Je compte en glands, c'est plus simple. »
 
+**[Bulle — page de droite]** « Deux mille chênes pour refaire une charpente. Il a bien fallu que quelqu'un les plante. »
+
 **(1)** Epaud F., 2019, *Charpente de Notre-Dame : stop aux idées reçues !*, CNRS Le journal (environ 1 000 chênes au XIIIe siècle) ; France Bois Forêt, *Lettre d'information Notre-Dame de Paris* n° 3, juin 2021, et Fransylva, *État des lieux au 22 septembre 2021* : environ 1 000 chênes pour la flèche et les travées adjacentes, 1 000 pour la nef et le chœur, soit 2 000 chênes et 4 000 m³, 0,2 % de la récolte annuelle de chêne.
 **(2)** Musée national de la Marine, *La construction navale en bois aux XVIIe et XVIIIe siècles*, dossier pédagogique, 2023 : environ 2 500 chênes centenaires pour un vaisseau de 74 canons ; Gay J., 1990, *À propos du 74 canons : des nombres surprenants à retenir*, Neptunia 177 : 20-25 (jusqu'à 2 900 chênes de 80 à 100 ans) ; ordonnance des Eaux et Forêts d'août 1669.
 **(3)** ITV France, *L'élevage des vins en fûts neufs de chêne*, Itinéraires n° 6, 2003, d'après la Fédération française de la tonnellerie : 5 m³ de grume pour 1 m³ de merrain, 10 à 11 fûts de 225 l par m³ de merrain ; Syndicat des Mérandiers de France, communiqué du 1er septembre 2025 (55 000 m³ de merrains en 2021) ; Fédération des Tonneliers de France, exercice 2022-2023 (685 000 fûts).
@@ -119,6 +121,8 @@ Rien de tendre en lui, dit-elle, et son fruit n'est pas fait pour l'homme : il e
 **[Bulle]** « Ce livre aurait pu être écrit à l'encre de chêne. Il l'est presque. »
 
 **[Bulle — page de droite]** « Au Moyen Âge, une forêt se comptait en cochons. Pas en geais. C'est injuste. »
+
+**[Bulle — page de droite]** « Froid, dur et amer, dit Hildegarde, et bon à rien comme remède. Elle ne l'a pas connu en octobre. »
 
 **(1)** *Dictionnaire historique de la Suisse*, art. « Glandage, glandée » (droit de récolter glands et faînes pour les porcs, distinct de la paisson ; cens en argent ou en avoine ; nombre de porcs proportionnel au domaine) ; Pastoureau M., *Symbolique médiévale et moderne*, Annuaire de l'EPHE 143, 2010-2011 (le porcher communal) ; Jones M., 2016, *La forêt dans les comptes ducaux bretons, vers 1260-vers 1360*, Mémoires de la Société d'histoire et d'archéologie de Bretagne 94 (panage des porcs étrangers, porcs enfermés la nuit) ; *Très Riches Heures du duc de Berry*, Novembre (Jean Colombe, v. 1485), musée Condé, Chantilly ; polyptyque d'Irminon, abbaye de Saint-Germain-des-Prés, vers 823-828 (éd. Guérard B., 1844) : « de silva, sicut aestimatur per totum in giro leuva I, ubi possunt saginari porci L » ; polyptyque de l'abbaye de Montier-en-Der, milieu du IXe siècle (éd. Droste C.-D., 1988) : « silvam, ubi possunt saginari porci mille ».
 **(2)** El Alaoui N., 2014, *Le chêne, le cheval, le bûcheron. Une collection d'écorçoirs des XIXe et XXe siècles au MuCEM*, Revue d'ethnoécologie 5 ; Bastard L., *Les tanneurs et corroyeurs*, Fragments d'histoire du compagnonnage 7, Musée du Compagnonnage, Tours, 2004 ; Perrin C., 2011, *De sale à durable ? Le tannage du XIXe au XXIe siècle* ; Agence régionale de la biodiversité Nouvelle-Aquitaine, fiche *Forêt de l'Adour*, 2022 (écorçage au printemps, moulins à tan, extraits de châtaignier au XIXe siècle, chrome après 1945).
@@ -204,6 +208,8 @@ Les causes se superposent, et c'est leur accumulation qui tue : les étés secs 
 **[Bulle]** « Dix sur cent. Dans mon parc, c'est le deuxième à gauche. »
 
 **[Bulle]** « Six millions et demi d'hectares de chênaies, plus du tiers de la forêt. J'ai du travail. »
+
+**[Bulle]** « La forêt s'étend toujours, mais elle pousse moins vite. Moi, je plante au même rythme. »
 
 **[Bulle — page de droite]** « 670 000 hectares en dépérissement, un vingtième de la forêt. Cette fois, je n'arrondis pas. »
 

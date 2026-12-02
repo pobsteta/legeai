@@ -91,6 +91,10 @@ Trois sur quatre : un hybride est possible, et vous avez le droit d'hésiter (pa
 
 **[Bulle]** « Quatre gestes, une poche. Pas besoin de livre dans le parc. Emportez-le quand même. »
 
+**[Bulle]** « Deux oreillettes ou un coin net : retournez la feuille, la réponse est à sa base. »
+
+**[Bulle]** « Comptez les nervures qui s'arrêtent en route. Trois ou plus : pédonculé. Moi, je compte mieux les glands. »
+
 **[Bulle — page de droite]** « L'hiver, plus de feuille ni de gland : il reste le bourgeon et l'écorce. Ils suffisent. »
 
 **[Bulle — page de droite]** « Trois gestes sur quatre, et vous hésitez ? Moi aussi. C'est peut-être un métis. »

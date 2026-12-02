@@ -476,7 +476,7 @@ class JacquesBulle(Flowable):
     """Le Jacques détouré et sa bulle vectorielle (Patrick Hand), côte à côte sur la largeur du texte.
     La bulle n'est jamais générée dans l'image : elle est dessinée ici, à la mise en page."""
 
-    def __init__(self, text, pose, W, kind="Bulle", cote_voulu=None):
+    def __init__(self, text, pose, W, kind="Bulle", cote_voulu=None, petite=False):
         Flowable.__init__(self)
         fichier, cote = JACQUES_POSES[pose]
         # cote_voulu : 'd' = oiseau à gauche (bec vers la droite), 'g' = oiseau à droite ; image retournée au besoin
@@ -487,7 +487,8 @@ class JacquesBulle(Flowable):
         self.cote = cote  # bec à droite ('d') : oiseau à gauche, bulle à droite ; 'g' : l'inverse
         self.W = W
         self.kind = kind
-        self.vh = (30 if kind == "Bulle" else 38) * mm
+        # « petite » : vignette réduite, pour glisser une bulle dans un bas de page un peu court
+        self.vh = (23 if petite else 30 if kind == "Bulle" else 38) * mm
         iw, ih = self.img.getSize()
         self.vw = self.vh * iw / ih
         self.gap, self.tail, self.pad = 4 * mm, 6 * mm, 4 * mm
@@ -530,7 +531,7 @@ class JacquesBulle(Flowable):
         self.para.drawOn(c, xb + self.pad, yb + self.pad)
 
 
-def jacques_illustre(text, W, kind, page_key, counter, pose_force=None, cote_voulu=None, rendre_pose=False):
+def jacques_illustre(text, W, kind, page_key, counter, pose_force=None, cote_voulu=None, rendre_pose=False, petite=False):
     """Choisit l'attitude (poses.json, sinon cycle) et renvoie le flowable composite.
     Deux bulles sur une page : la première a l'oiseau à gauche, la seconde reprend la même attitude
     en miroir, l'oiseau à droite (décision de l'auteur, 29 novembre 2026)."""
@@ -544,7 +545,7 @@ def jacques_illustre(text, W, kind, page_key, counter, pose_force=None, cote_vou
     if pose not in JACQUES_POSES:
         pose = POSE_CYCLE[counter % len(POSE_CYCLE)]
     # pas d'étiquette « PAROLE DU JACQUES » au-dessus : le geai dessiné à côté dit assez qui parle
-    out = [JacquesBulle(text, pose, W, kind, cote_voulu), Spacer(1, 7)]
+    out = [JacquesBulle(text, pose, W, kind, cote_voulu, petite=petite), Spacer(1, 7)]
     res = [KeepTogether(out)]
     return (res, pose) if rendre_pose else res
 
@@ -881,6 +882,7 @@ def build():
     intro_skipped = 0
     cur_page = None       # clé de page courante ('28', '4-5') pour la maquette illustrée
     bulles_page = []
+    paroles_page = 0
     bulles_droite = []
     jacques_count = 0     # compteur pour le cycle d'attitudes par défaut
     zone_idx = 0          # rang de l'emplacement d'image dans la page courante
@@ -1005,6 +1007,7 @@ def build():
             LIENS["page"] = cur_page
             zone_idx = 0
             bulles_page = []
+            paroles_page = 0
             if ARGS.kdp and m:
                 story.append(MarquePage(m.group(1).split(" ", 1)[1]))
             elif m:
@@ -1068,20 +1071,24 @@ def build():
                 bulles_droite.append(rest)
             elif mk.startswith("Bulle"):
                 if illustre:
+                    # l'oiseau alterne gauche, droite, gauche… en comptant aussi la Parole de la page
+                    cote = "g" if (len(bulles_page) + paroles_page) % 2 else "d"
                     if not bulles_page:
                         fl, pose = jacques_illustre(rest, W, "Bulle", cur_page, jacques_count,
-                                                    cote_voulu="d", rendre_pose=True)
-                    else:  # 2e à droite en miroir, 3e de nouveau à gauche (même attitude)
+                                                    cote_voulu=cote, rendre_pose=True, petite="petite" in mk)
+                    else:  # même attitude que la première bulle de la page
                         fl, pose = jacques_illustre(rest, W, "Bulle", cur_page, jacques_count,
-                                                    pose_force=bulles_page[0],
-                                                    cote_voulu="g" if len(bulles_page) % 2 else "d", rendre_pose=True)
+                                                    pose_force=bulles_page[0], cote_voulu=cote, rendre_pose=True,
+                                                    petite="petite" in mk)
                     bulles_page.append(pose)
                     story += fl; jacques_count += 1
                 else:
                     story += jacques_box(rest, W, "Bulle")
             elif mk == "Parole du Jacques":
                 if illustre:
-                    story += jacques_illustre(rest, W, "Parole", cur_page, jacques_count); jacques_count += 1
+                    story += jacques_illustre(rest, W, "Parole", cur_page, jacques_count,
+                                              cote_voulu="g" if (len(bulles_page) + paroles_page) % 2 else "d")
+                    jacques_count += 1; paroles_page += 1
                 else:
                     story += jacques_box(rest, W, "Parole")
             elif mk == "Légende":

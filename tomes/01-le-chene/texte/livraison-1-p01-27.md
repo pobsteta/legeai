@@ -39,6 +39,8 @@ Vous trouverez aussi : la planche pour reconnaître les deux chênes (p. 4-5) ; 
 
 **[Bulle]** « Lisez dans l'ordre ou dans le désordre. Moi, je range mes glands n'importe où, et ça finit en forêt. »
 
+**[Bulle]** « Deux horloges : une année pour un arbre, dix siècles pour l'espèce. Moi, je n'ai qu'une saison en tête : l'automne. »
+
 **[Page libre — Citation]** « Maintes fois il advint qu'en été il allait s'asseoir au bois de Vincennes après sa messe, s'adossait à un chêne et nous faisait asseoir autour de lui. » — Jean de Joinville, *Vie de saint Louis*, § 59 (vers 1309), orthographe modernisée
 
 ---
@@ -62,6 +64,10 @@ Celui-là, je l'oublierai. Je ne le sais pas encore, mais c'est ainsi. Au printe
 Ce sera moi.
 
 Je suis un geai des chênes. Ici, en Lorraine, on met l'article devant les prénoms : je suis donc le Jacques. Ce livre raconte ce qui pousse quand j'oublie.
+
+**[Bulle]** « Trois glands par voyage : deux dans le gosier, un au bout du bec. Ne me demandez pas de parler en même temps. »
+
+**[Bulle]** « Je me souviens de presque tout. Retenez ce “presque” : tout le livre tient dedans. »
 
 **[Légende]** Le geai des chênes, *Garrulus glandarius* — « le bavard aux glands ». Il transporte plusieurs glands à la fois dans son gosier, plus un dans le bec. On l'a longtemps appelé Jacques, ou Jacquot, comme les autres oiseaux bavards (2).
 
@@ -118,6 +124,10 @@ Quatre gestes d'accord : vous savez. Trois sur quatre : lisez l'encadré. Et l'h
 **[Bulle]** « L'un met son pied au gland, l'autre à la feuille. C'est tout ce qu'il faut retenir. »
 
 **[Bulle]** « Un métis sur plusieurs, dans une haie. Moi, je plante les glands des deux sans demander les papiers. »
+
+**[Bulle]** « Le pédonculé s'étale, plus large que haut ; le sessile file droit. De là-haut, je les reconnais à leur ombre. »
+
+**[Bulle]** « L'écorce en plaquettes profondes, ou en fines lanières. En hiver, je lis l'arbre avec les pattes. »
 
 **(1)** CNPF Bretagne – Pays de la Loire, *Distinguer les chênes sessile et pédonculé*, 2018 ; CNPF Bourgogne-Franche-Comté, *Chêne sessile, chêne pédonculé : comment les reconnaître ?* — pétiole, oreillettes, nervures intercalaires, pilosité.
 
@@ -196,6 +206,8 @@ Et puis un matin, sans prévenir, les écailles des bourgeons s'écartent.
 
 **[Bulle]** « Débourrer parmi les derniers du parc, c'est de la prudence. Moi, j'appelle ça traîner au lit. »
 
+**[Bulle — petite]** « Seul le frêne sortira ses feuilles après lui. Il y a toujours plus lent que soi. »
+
 ---
 
 ### Page 9 — Quinze jours pour verdir
@@ -213,6 +225,8 @@ Le vrai danger est ailleurs. Une gelée tardive, début mai, et les jeunes feuil
 **[Bulle]** « Les feuilles rouges, c'est de la crème solaire. Moi, j'ai des plumes. Chacun ses solutions. »
 
 **[Bulle]** « Rouges en avril, rouges en novembre : ce sont les mêmes pigments. Il recycle ses couleurs. »
+
+**[Bulle]** « Molles comme du papier de soie, pliées en éventail. À cet âge, je n'avais pas encore de plumes. »
 
 **[Bulle — page de droite]** « Une semaine pour s'étaler, deux pour verdir, trois pour prendre sa forme. Je compte les jours avec lui. »
 
@@ -294,6 +308,8 @@ Mais l'été qui vient a d'autres projets pour lui.
 
 **[Bulle]** « La pousse de la Saint-Jean : des feuilles neuves, rouges d'abord. Il recommence le printemps en juin. »
 
+**[Bulle]** « Des papillons qui ne vivent que le temps de pondre. Je trouve mes journées longues, soudain. »
+
 **[Bulle — page de droite]** « Les chenilles deviennent des papillons grands comme un ongle. Je les préférais en chenilles. »
 
 **[Bulle — page de droite]** « Fin juin, une deuxième pousse. Il a un plan de secours. Moi aussi : mes caches. »
@@ -324,6 +340,8 @@ Que font-ils là ? Ils mangent les feuilles, le bois, les glands, les champignon
 **[Bulle]** « Deux mille trois cents espèces et personne ne m'a demandé mon avis pour les loyers. »
 
 **[Bulle]** « Trois cent vingt-six espèces qui ne vivent que sur un chêne. Sans lui, elles n'ont plus d'adresse. »
+
+**[Bulle]** « En juillet, il fait plus frais sous lui que sur la pelouse. Je le sais : j'y fais la sieste. »
 
 **(1)** Mitchell R.J., Bellamy P.E., Ellis C.J. et al., 2019, *OakEcol: a database of oak-associated biodiversity within the UK*, Data in Brief 25 — 2 300 espèces, dont 326 obligatoires et 229 fortement associées.
 
@@ -376,6 +394,8 @@ Quand le sol se vide, en août, le chêne doit choisir. Fermer ses stomates pour
 
 **[Bulle]** « Un cerne large, une bonne année. Mes bonnes années à moi ne laissent aucune trace. »
 
+**[Bulle]** « Fermer ses pores pour garder l'eau, ou les ouvrir pour grandir. En août, il n'a que de mauvais choix. »
+
 **(1)** Anatomie du bois de chêne (bois à zone poreuse) : *Flore forestière française*, t. 1 ; dendrochronologie, voir p. 25.
 **(2)** « Un arbre, c'est une colonne d'eau, qui peut prélever jusqu'à 200 litres par jour » — Manuel Nicolas, ONF, réseau Renecofor, forêt de Fontainebleau, 2019 ; études de flux de sève sur chênaies pédonculées : Vincke C. et al., 2001, Annals of Forest Science.
 
@@ -401,6 +421,8 @@ Et dans les bois du domaine, pas loin — Gonvaux, la Bouclière —, les sangli
 
 **[Bulle]** « Un trou rond de deux millimètres : c'est la porte de sortie du balanin. Ceux-là, je les laisse. »
 
+**[Bulle]** « En juillet, les glands ont la taille d'un grain de café. Trop petits pour moi, juste bien pour lui. »
+
 **[Bulle — page de droite]** « Un gland sur dix, un sur trois les mauvaises années. Il se sert avant tout le monde, et sans trier. »
 
 **[Bulle — page de droite]** « La larve passe un an ou deux sous terre. Elle aussi enterre des choses, à sa façon. »
@@ -424,6 +446,8 @@ Dans le parc, un oiseau criard commence à faire des réserves.
 **[Bulle]** « Criard, criard… Sentinelle, on dit. »
 
 **[Bulle]** « Fin août, je compte déjà. Un, deux, trois… Je perds le fil vers quatre mille. »
+
+**[Bulle]** « Les premiers glands tombent la nuit, sur l'allée. J'entends tout : je dors léger. »
 
 **[Parole du Jacques]** « Fin août, je fais le tour du parc. Les glands sont pleins, encore verts, et la cupule ne les tient plus qu'à peine : une nuit fraîche, et les premiers tombent sur l'allée. Je ne les ramasse pas encore. Je regarde lesquels sont lourds, lesquels portent déjà le petit trou du balanin, sous quel arbre ils seront les plus nombreux. Les galles en cerise rougissent, les pommes de chêne ont séché, les chatons de mai sont loin. On m'appelle criard ; je préfère sentinelle. Dans quelques semaines, je serai trop occupé pour crier. »
 
@@ -453,6 +477,8 @@ Ce qui déclenche la glandée se décide dix-huit mois plus tôt : un printemps 
 **[Bulle]** « Cent mille glands. Je ne peux pas tout prendre. Je fais ce que je peux. »
 
 **[Bulle]** « L'année qui suit une grande glandée, deux fois plus de sangliers. Je préfère les années creuses. Non : je préfère les glands. »
+
+**[Bulle]** « Glandée partout, ou nulle part : les chênes se sont donné le mot. À moi, personne ne l'a donné. »
 
 **(1)** Production de glands d'un chêne adulte : ONF, *Rendez-vous techniques* n° 13, 2006 (fructification des chênes) ; Crawley M.J., Long C.R., 1995, *Alternate bearing, predator satiation and seedling recruitment in Quercus robur L.*, Journal of Ecology 83 : 683-696 — quinze ans de comptages sur trente pédonculés du sud de l'Angleterre, récoltes variant de plus de cent fois d'une année à l'autre, avec une synchronie marquée entre arbres ; les « dizaines de milliers » et le « presque rien » sont des ordres de grandeur, l'arbre, l'année et la station faisant tout varier.
 **(2)** Synchronisation de la fructification et hypothèse de la satiété des prédateurs : Kelly D., Sork V.L., 2002, *Mast seeding in perennial plants: why, how, where?*, Annual Review of Ecology and Systematics 33 : 427-447 ; Crawley & Long 1995 (ci-dessus) : chez le pédonculé, les petites récoltes perdent aux insectes une part plus forte de leurs glands que les grandes, ce qui va dans le sens de la satiété, sans permettre de trancher entre stratégie évoluée et simple contrainte de ressources ; *Flore forestière française*, t. 1.
@@ -541,6 +567,8 @@ En novembre, les feuilles du chêne brunissent — pas de rouge, pas d'or : un b
 
 **[Bulle]** « Marcescentes : des feuilles mortes qui refusent de tomber. Je connais des oiseaux comme ça. »
 
+**[Bulle]** « Un brun de tanin, sec, qui bruit au vent. Pas d'or, pas de rouge : il ne fait pas de manières. »
+
 **[Bulle — page de droite]** « Qu'il perde un cinquième de son eau, et il meurt. Je l'enterre vite : c'est un service. »
 
 **(1)** Graines récalcitrantes (sans dormance, sensibles à la dessiccation) : *Flore forestière française*, t. 1 ; ONF, *Rendez-vous techniques* n° 13, 2006, sur la conservation des glands.
@@ -561,6 +589,8 @@ L'hiver peut venir : le chêne a déjà commencé.
 **[Bulle]** « Quatre mille. J'arrondis. »
 
 **[Bulle]** « Rien à voir, dit la légende. Moi, je sais ce qu'il y a dessous. Enfin, presque. »
+
+**[Bulle]** « Les sangliers sont passés deux fois sous les arbres du fond. Ils labourent ; moi, je sème. »
 
 **[Parole du Jacques]** « Fin novembre, je repasse par l'allée. Cupules vides, glands troués, coques entaillées : le balanin, le mulot, les sangliers, tout le monde a signé. Sous les arbres du fond, le sol est retourné comme un champ ; on croirait qu'il ne reste rien. Mais sous les feuilles mortes, dans la friche, dans la mousse de la berge, au pied de la clôture, il y a mes caches. Une partie, je la mangerai cet hiver. L'autre a déjà une racine. Le chêne a l'air de ne plus rien faire ; il a déjà commencé. »
 
@@ -612,6 +642,8 @@ Rien de tout cela ne dérange le chêne. L'écorce est morte en surface ; ce qui
 **[Bulle]** « Lichens, mousses, araignées, une chouette, et maintenant des lecteurs. Ce tronc est trop fréquenté. »
 
 **[Bulle]** « Le grimpereau monte en spirale, la sittelle descend la tête en bas. Moi, je reste sur la branche, comme tout le monde. »
+
+**[Bulle]** « Plus il y a de lichens, plus l'air est propre. Sur ce tronc, il y en a des dizaines : je respire. »
 
 **(1)** Lichens corticoles comme indicateurs de la qualité de l'air : LeBlanc F., De Sloover J., 1970, *Relation between industrialization and the distribution and growth of epiphytic lichens and mosses in Montreal*, Canadian Journal of Botany 48 : 1485-1496 (indice de pureté atmosphérique) ; Van Haluwyn C., Lerond M., 1993, *Guide des lichens*, Lechevalier ; AFNOR, norme NF X43-903 (2008), *Biosurveillance de l'environnement — détermination d'un indice biologique de lichens épiphytes*.
 
@@ -683,6 +715,8 @@ Comment un gland devient un chêne, et combien de temps cela prend : c'est tout 
 **[Bulle]** « Celui-là ? Jamais vu. »
 
 **[Bulle]** « Un chevreuil, un mulot et moi, on regarde tous la même tige rouge. Elle ne le sait pas. »
+
+**[Bulle]** « Dans dix ans, un arbre. Dans cent, de l'ombre sur la route. Je ne serai plus là pour dire que c'était mon idée. »
 
 **[Parole du Jacques]** « Mars. Les bourgeons ont gonflé, ils ne bougent pas encore. Dans la friche aux ronces, à trois cents mètres, il y a un gland que j'ai posé un matin d'octobre. Je ne m'en souviens pas. Lui a une racine de trente centimètres et pas encore une feuille. Au printemps, il lèvera : quatre à six feuilles, rouges d'abord, sur une tige de la taille d'un crayon. Le chevreuil s'en souviendra peut-être mieux que moi. Dans dix ans, si tout va bien, ce sera un arbre ; dans cent, il fera de l'ombre à la route. »
 
