@@ -133,6 +133,22 @@
    "lon": 4.015325,
    "lat": 43.794154,
    "kind": "municipality"
+  },
+  {
+   "nom": "Sainte-Marie-aux-Chênes",
+   "commune": "Sainte-Marie-aux-Chênes (57)",
+   "racine": "cassanos",
+   "lon": 6.005965,
+   "lat": 49.192627,
+   "kind": "administratif"
+  },
+  {
+   "nom": "Bouxières-aux-Chênes",
+   "commune": "Bouxières-aux-Chênes (54)",
+   "racine": "cassanos",
+   "lon": 6.273665,
+   "lat": 48.76921,
+   "kind": "administratif"
   }
  ],
  "forets_page_47": [

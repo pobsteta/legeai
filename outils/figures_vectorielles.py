@@ -241,11 +241,13 @@ def draw_geom(ax, geom, **kw):
             ax.add_patch(MplPolygon(list(ring.coords), closed=True, facecolor="white", edgecolor="none"))
 
 
-def france_axes(ax, rose=True):
-    ax.set_xlim(-5.4, 9.8); ax.set_ylim(41.2, 51.4)
+def france_axes(ax, rose=True, ouest=-5.4):
+    """Cadre de la France. « ouest » repousse le bord gauche dans l'Atlantique : la carte s'élargit jusqu'à la
+    largeur de la page sans grandir en hauteur, et la marge de mer reçoit titre et légende."""
+    ax.set_xlim(ouest, 9.8); ax.set_ylim(41.2, 51.4)
     ax.set_aspect(1 / math.cos(math.radians(46.5)))
     ax.axis("off")
-    lignes_d_eau(ax, (-5.4, 9.8), (41.2, 51.4))
+    lignes_d_eau(ax, (ouest, 9.8), (41.2, 51.4))
     if rose:
         rose_des_vents(ax, 9.05, 50.3)
 
@@ -435,8 +437,9 @@ def fig_france_trois_chenes():
 
 def fig_toponymes():
     regs = geoms(os.path.join(GEO, "regions.geojson"), "code")
-    fig, ax = plt.subplots(figsize=(7.2, 7.0))
-    france_axes(ax)
+    OUEST = -15.2   # cadre large : 148 × 95 mm sous la frise
+    fig, ax = plt.subplots(figsize=(11.7, 7.0))
+    france_axes(ax, ouest=OUEST)
     for code, g in regs.items():
         if code in ("01", "02", "03", "04", "06"):
             continue
@@ -446,18 +449,19 @@ def fig_toponymes():
     col = {"cassanos": GREEN, "robur": "#6b4a1e", "garric": OCHRE}
     decal = {("Rouvray", "robur"): (-0.14, -0.3), ("Rouvres-en-Plaine", "robur"): (0.14, 0.14), ("Chenay", "cassanos"): (0.14, 0.12),
              ("Chassagne-Montrachet", "cassanos"): (-0.14, -0.3), ("Rouvres", "robur"): (-0.14, 0.05), ("Garrigues", "garric"): (0.14, -0.22),
-             ("Saint-Étienne-du-Rouvray", "robur"): (-0.14, 0.05)}
+             ("Saint-Étienne-du-Rouvray", "robur"): (-0.14, 0.05),
+             ("Sainte-Marie-aux-Chênes", "cassanos"): (-0.14, 0.12), ("Bouxières-aux-Chênes", "cassanos"): (0.14, -0.3)}
     for nom, x, y, r in villes:
         ax.plot([x], [y], marker="o", ms=6.5, color=col[r], mec=PAPER, mew=0.8)
         dx, dy = decal.get((nom, r), (0.14, 0.05))
         ax.text(x + dx, y + dy, nom, fontsize=7.8, color=col[r], ha="right" if dx < 0 else "left")
     ax.text(3.5, 43.97, "la garrigue", fontsize=8.5, color=OCHRE, style="italic", ha="center")
-    for i, (r, lab) in enumerate([("cassanos", "cassanos, le gaulois → chêne, chesne, casse"), ("robur", "robur, le latin → rouvre"), ("garric", "garric, le mot du Midi → garrigue")]):
-        ax.plot([-5.0], [42.3 - 0.42 * i], marker="o", ms=7, color=col[r], mec=PAPER)
-        ax.text(-4.7, 42.3 - 0.42 * i, lab, fontsize=9, va="center", color=col[r])
-    ax.text(6.0, 48.7, "[noms lorrains : à fournir]", fontsize=8.5, color=RED)
-    ax.text(-5.3, 51.25, "Quelques exemples parmi des centaines (Dauzat & Rostaing ; Nègre) — carte d'illustration, à compléter avec les noms de la région.\n"
-            "Communes positionnées par le géocodeur de l'IGN (Géoplateforme, 9 novembre 2026). " + FOND, **NOTE)
+    ax.text(OUEST + 0.35, 50.9, "Les noms du chêne", fontsize=15, color=DARK, va="top")
+    for i, (r, lab) in enumerate([("cassanos", "cassanos, le gaulois\n→ chêne, chesne, casse"), ("robur", "robur, le latin\n→ rouvre"), ("garric", "garric, le mot du Midi\n→ garrigue")]):
+        ax.plot([OUEST + 0.6], [49.55 - 1.15 * i], marker="o", ms=9, color=col[r], mec=PAPER)
+        ax.text(OUEST + 1.0, 49.55 - 1.15 * i, lab, fontsize=11.5, va="center", color=col[r], linespacing=1.15)
+    ax.text(OUEST + 0.35, 45.6, "Quelques exemples parmi\ndes centaines (Dauzat &\nRostaing ; Nègre ; Zéliqzon\npour la Lorraine).\n\nCommunes positionnées par\nle géocodeur de l'IGN.", va="top", linespacing=1.3, **dict(NOTE, fontsize=9.5))
+    ax.text(OUEST + 0.35, 41.45, FOND, **dict(NOTE, fontsize=7.5))
     save(fig, "p50-carte-toponymes")
 
 
@@ -535,8 +539,9 @@ def fig_petits_bois():
                 return i
         return 4
 
-    fig, ax = plt.subplots(figsize=(7.4, 7.4))
-    france_axes(ax)
+    OUEST = -19.6   # cadre large : 148 × 82 mm, au-dessus du dessin de la haie
+    fig, ax = plt.subplots(figsize=(13.6, 7.0))
+    france_axes(ax, ouest=OUEST)
     effectifs = [0] * 5
     for code, g in deps.items():
         if code.startswith("97"):
@@ -551,23 +556,25 @@ def fig_petits_bois():
         draw_geom(ax, g, facecolor=palette[k], edgecolor=PAPER, linewidth=0.45)
         if not r.get("complet"):
             draw_geom(ax, g, facecolor="none", edgecolor=GREY, linewidth=0.5, hatch="\\\\\\\\\\\\", alpha=0.6)
-    # légende, à l'est (hors de l'hexagone, au-dessus de la Corse)
-    x0, y0 = 7.05, 46.3
+    # titre et légende à l'ouest, dans la marge de mer
+    x0 = OUEST + 0.5
+    ax.text(x0, 50.9, "La France des petits bois", fontsize=16, color=DARK, va="top")
+    ax.text(x0, 49.75, "Bois et forêts fermés de feuillus\npour 100 km², par département", fontsize=11.5, color=DARK, va="top", linespacing=1.2)
+    y0 = 47.75
     for i, lab in enumerate(labels[::-1]):
         k = 4 - i
-        ax.add_patch(plt.Rectangle((x0, y0 - 0.38 * i), 0.5, 0.3, facecolor=palette[k], edgecolor=GREY_L, linewidth=0.4))
-        ax.text(x0 + 0.65, y0 - 0.38 * i + 0.15, lab, fontsize=8.5, va="center", color=DARK)
-    ax.text(x0, y0 + 0.55, "bois et forêts fermés de feuillus\npour 100 km²", fontsize=9, color=DARK, va="bottom")
-    ax.add_patch(plt.Rectangle((x0, y0 - 0.38 * 5 - 0.1), 0.5, 0.3, facecolor="none", edgecolor=GREY, linewidth=0.5, hatch="\\\\\\\\\\\\"))
-    ax.text(x0 + 0.65, y0 - 0.38 * 5 + 0.05, "compte incomplet (Finistère, Var)", fontsize=8, va="center", color=GREY)
-    ax.add_patch(plt.Rectangle((x0, y0 - 0.38 * 6 - 0.1), 0.5, 0.3, facecolor=PAPER, edgecolor=GREY, linewidth=0.5, hatch="////"))
-    ax.text(x0 + 0.65, y0 - 0.38 * 6 + 0.05, "non calculé (Corse-du-Sud)", fontsize=8, va="center", color=GREY)
+        ax.add_patch(plt.Rectangle((x0, y0 - 0.55 * i), 0.75, 0.42, facecolor=palette[k], edgecolor=GREY_L, linewidth=0.4))
+        ax.text(x0 + 1.0, y0 - 0.55 * i + 0.21, lab, fontsize=11, va="center", color=DARK)
+    ax.add_patch(plt.Rectangle((x0, y0 - 0.55 * 5 - 0.1), 0.75, 0.42, facecolor="none", edgecolor=GREY, linewidth=0.5, hatch="\\\\\\\\\\\\"))
+    ax.text(x0 + 1.0, y0 - 0.55 * 5 + 0.11, "compte incomplet (Finistère, Var)", fontsize=9.5, va="center", color=GREY)
+    ax.add_patch(plt.Rectangle((x0, y0 - 0.55 * 6 - 0.1), 0.75, 0.42, facecolor=PAPER, edgecolor=GREY, linewidth=0.5, hatch="////"))
+    ax.text(x0 + 1.0, y0 - 0.55 * 6 + 0.11, "non calculé (Corse-du-Sud)", fontsize=9.5, va="center", color=GREY)
     # le lieu
     ax.plot([LIEU[0]], [LIEU[1]], marker="o", ms=8, mfc="none", mec=RED, mew=1.8)
     ax.text(LIEU[0] + 0.35, LIEU[1], "Pange", fontsize=8.5, color=RED, va="center")
-    ax.text(-5.3, 51.3, "Nombre d'objets « forêt fermée de feuillus » de la BD TOPO (IGN) dont le contour touche le département, rapporté à sa surface : "
-            "un compte de bois distincts,\npas une surface boisée. Relevé par le service WFS de la Géoplateforme le 9 novembre 2026 ; "
-            "départements côtiers sommés par arrondissement ou canton. " + FOND, **NOTE)
+    ax.text(x0, 43.55, "Nombre de bois distincts de la BD TOPO (IGN)\ndont le contour touche le département,\nrapporté à sa surface : un compte,\npas une surface boisée.",
+            va="top", linespacing=1.3, **dict(NOTE, fontsize=9.5))
+    ax.text(x0, 41.45, FOND, **dict(NOTE, fontsize=7.5))
     save(fig, "p53-carte-petits-bois")
     print("  effectifs par classe :", effectifs, "| Paris et petite couronne :", round(fus["densite_100km2"]), "/100 km²")
 
@@ -663,8 +670,9 @@ def fig_chenes_a_visiter():
     """Les six chênes de la page 58, positionnés par le géocodeur de l'IGN."""
     deps = geoms(os.path.join(GEO, "departements.geojson"), "code")
     pts = [c for c in donnees("ign-geocodage.json")["chenes_page_58"] if c["n"] != "réserve"]
-    fig, ax = plt.subplots(figsize=(7.4, 7.2))
-    france_axes(ax)
+    OUEST = -9.4   # un peu de mer à gauche pour le titre et la liste : la France tient presque toute la largeur
+    fig, ax = plt.subplots(figsize=(9.3, 7.2))
+    france_axes(ax, ouest=OUEST)
     for code, g in deps.items():
         if code.startswith("97"):
             continue
@@ -679,15 +687,17 @@ def fig_chenes_a_visiter():
                 bbox=dict(boxstyle="round,pad=0.15", facecolor=PAPER, edgecolor="none", alpha=0.85))
     ax.plot([LIEU[0]], [LIEU[1]], marker="o", ms=9, mfc="none", mec=RED, mew=1.8)
     ax.text(LIEU[0] + 0.35, LIEU[1], "Pange", fontsize=8.5, color=RED, va="center")
-    lignes = ["1  Allouville-Bellefosse (76) — le chêne aux deux chapelles",
-              "2  Tronçais (03) — le chêne Stebbing, parcelle 227",
-              "3  Bercé (72) — la Futaie des Clos, le chêne Boppe",
-              "4  Concoret (56) — le chêne à Guillotin",
-              "5  Plassay (17) — le vieux chêne de la Jacqueterie",
-              "6  Montmédy (55) — le chêne de l'Attaque"]
-    for i, l in enumerate(lignes):
-        ax.text(-5.2, 43.1 - 0.42 * i, l, fontsize=8.5, color=DARK, va="center")
-    ax.text(-5.3, 51.25, "Six chênes à aller voir ; positions relevées par le géocodeur de l'IGN (9 novembre 2026), les chênes de Tronçais, de Concoret et de Montmédy comme objets « arbre ». " + FOND, **NOTE)
+    lignes = [("1  Allouville-Bellefosse (76)", "le chêne aux deux chapelles"),
+              ("2  Tronçais (03)", "le chêne Stebbing, parcelle 227"),
+              ("3  Bercé (72)", "la Futaie des Clos, le chêne Boppe"),
+              ("4  Concoret (56)", "le chêne à Guillotin"),
+              ("5  Plassay (17)", "le vieux chêne de la Jacqueterie"),
+              ("6  Montmédy (55)", "le chêne de l'Attaque")]
+    for i, (a, b_) in enumerate(lignes):   # dans la marge de mer, sur deux lignes chacun
+        ax.text(OUEST + 0.3, 46.75 - 0.86 * i, a, fontsize=9, color=DARK, va="center")
+        ax.text(OUEST + 0.72, 46.75 - 0.86 * i - 0.36, b_, fontsize=8.5, color=DARK, va="center", style="italic")
+    ax.text(OUEST + 0.3, 51.15, "Six chênes à aller voir,\npositionnés par le géocodeur de l'IGN.", va="top", linespacing=1.3, **dict(NOTE, fontsize=10.5))
+    ax.text(OUEST + 0.3, 41.42, FOND, **dict(NOTE, fontsize=7))
     save(fig, "p58-carte-six-chenes")
 
 

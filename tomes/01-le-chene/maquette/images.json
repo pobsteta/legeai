@@ -257,7 +257,7 @@
   ],
   "empiler": true,
   "hauteur_mm": 95,
-  "note": "la carte des noms est une illustration à compléter avec les noms lorrains ; communes positionnées par le géocodeur IGN"
+  "note": "frise et carte des noms empilées, pleine largeur ; communes positionnées par le géocodeur IGN"
  },
  "51": {
   "fichiers": [
@@ -320,7 +320,7 @@
   "fichiers": [
    "tomes/01-le-chene/images/p58-carte-six-chenes.png"
   ],
-  "hauteur_mm": 125,
+  "hauteur_mm": 146,
   "note": "carte exacte (géocodeur IGN) ; les six vignettes attendent les photographies de l'auteur sur place"
  },
  "62": {
