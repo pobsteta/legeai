@@ -65,8 +65,6 @@ Ce sera moi.
 
 Je suis un geai des chênes. Ici, en Lorraine, on met l'article devant les prénoms : je suis donc le Jacques. Ce livre raconte ce qui pousse quand j'oublie.
 
-*Parole du Jacques.*
-
 **[Citation]** « Je sais déjà regarder les nuages qui passent. / Je sais aussi rester en place. / Et je sais presque me taire. » — Jules Renard, « Une famille d'arbres », *Histoires naturelles* (1896)
 
 **[Légende]** Le geai des chênes, *Garrulus glandarius* — « le bavard aux glands ». Il transporte plusieurs glands à la fois dans son gosier, plus un dans le bec. On l'a longtemps appelé Jacques, ou Jacquot, comme les autres oiseaux bavards (2).

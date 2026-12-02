@@ -65,8 +65,6 @@ Personne ne l'a portée. Personne ne la cachera. Personne n'oubliera de venir la
 
 Au tome d'avant, je racontais ce qui pousse quand j'oublie. Ici, je vais vous raconter ce qui pousse sans moi.
 
-*Parole du Jacques.*
-
 **[Citation]** « Du reste les arbres de cette forêt de mes rêves n'étaient ni des sapins, ni des ormes, ni des chênes ; c'étaient des arbres. » — Victor Hugo, « La Forêt-Noire », *En voyage*, Voyages et excursions, 1840
 
 **[Légende]** Le geai des chênes, en visite dans la forêt de la Joux, en décembre, sur une branche de sapin : une graine ailée lui échappe et s'en va avec le vent. Le sapin pectiné, *Abies alba*, ne laisse jamais tomber ses cônes entiers : ils se défont sur la branche, écaille par écaille, et lâchent leurs graines ailées au vent (1).

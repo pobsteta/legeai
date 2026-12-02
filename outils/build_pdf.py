@@ -543,9 +543,8 @@ def jacques_illustre(text, W, kind, page_key, counter, pose_force=None, cote_vou
             pose = spec
     if pose not in JACQUES_POSES:
         pose = POSE_CYCLE[counter % len(POSE_CYCLE)]
-    lab = Paragraph("PAROLE DU JACQUES", label_ochre) if kind == "Parole" else None
-    out = [lab] if lab else []
-    out += [JacquesBulle(text, pose, W, kind, cote_voulu), Spacer(1, 7)]
+    # pas d'étiquette « PAROLE DU JACQUES » au-dessus : le geai dessiné à côté dit assez qui parle
+    out = [JacquesBulle(text, pose, W, kind, cote_voulu), Spacer(1, 7)]
     res = [KeepTogether(out)]
     return (res, pose) if rendre_pose else res
 
