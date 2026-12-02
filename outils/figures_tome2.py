@@ -67,15 +67,16 @@ def fig_plan_de_chasse():
     fig, (a1, a2) = plt.subplots(2, 1, figsize=(7.4, 9.6), gridspec_kw=dict(hspace=0.55))
     x, y = serie("chevreuil", "realisations")
     x, y = list(x), [v / 1000 for v in y]
-    cont = [(a, b) for a, b in zip(x, y) if a <= 2001]
-    a1.plot([a for a, _ in cont], [b for _, b in cont], color=BLEU_NUIT, lw=2)
-    a1.plot([a for a, _ in cont][-1:] + [2005, 2011], [cont[-1][1], 505.333, 530.805], color=BLEU_NUIT, lw=1.4, ls=(0, (3, 3)))
-    a1.plot([2005, 2011], [505.333, 530.805], "o", color=BLEU_NUIT, ms=5)
-    for an, v in ((1973, 51), (2011, 531)):
-        a1.text(an, v + 25, "%d 000" % v if v < 100 else "%d 000" % v, ha="center", fontsize=9.5, color=fv.DARK)
+    for i in range(len(x) - 1):  # trait plein d'une saison à la suivante, pointillé sur les années non relevées
+        suite = x[i + 1] - x[i] == 1
+        a1.plot(x[i:i + 2], y[i:i + 2], color=BLEU_NUIT, lw=2 if suite else 1.4, ls="-" if suite else (0, (3, 3)))
+    a1.plot([a for a in x if a > 2001], [b for a, b in zip(x, y) if a > 2001], "o", color=BLEU_NUIT, ms=4)
+    a1.text(1973, 51 + 25, "51 000", ha="center", fontsize=9.5, color=fv.DARK)
+    a1.text(2021.3, 606 + 22, "606 000 en 2023", ha="right", fontsize=9.5, color=fv.DARK)
+    a1.text(2025.4, 563 - 48, "563 000", ha="center", fontsize=9.5, color=fv.DARK)
     a1.axvline(1979, color=fv.RED, lw=1)
-    a1.text(1979.6, 560, "1979 : le plan de chasse\ndevient obligatoire", fontsize=9.5, color=fv.RED, va="top")
-    a1.set_xlim(1971, 2027); a1.set_ylim(0, 620)
+    a1.text(1979.6, 640, "1979 : le plan de chasse\ndevient obligatoire", fontsize=9.5, color=fv.RED, va="top")
+    a1.set_xlim(1971, 2027); a1.set_ylim(0, 680)
     a1.set_title("Chevreuils tués à la chasse chaque année en France (milliers)", fontsize=11.5, color=fv.DARK, loc="left")
     xa, ya = serie("cerf", "attributions"); xr, yr = serie("cerf", "realisations")
     xa, ya, xr, yr = list(xa), [v / 1000 for v in ya], list(xr), [v / 1000 for v in yr]
@@ -99,7 +100,7 @@ def fig_plan_de_chasse():
         a.tick_params(labelsize=9.5)
     fig.text(0.125, 0.035, "Tableaux de chasse nationaux hors parcs et enclos, réseau Ongulés sauvages OFB-FNC-FDC. "
              "Cerf : série OFB complète, 1973-2025 (data.gouv.fr). Chevreuil : Observatoire des forêts françaises (1973-2001), "
-             "ONCFS (2005), CNPF (2011) ; pointillés : années non reportées. Ce sont des animaux tués, pas des effectifs.", wrap=True, **fv.NOTE)
+             "puis bilans annuels ONCFS et OFB (dix saisons de 2005 à 2025) ; pointillés : années non relevées. Ce sont des animaux tués, pas des effectifs.", wrap=True, **fv.NOTE)
     fv.save(fig, "p26-plan-de-chasse", "graphique")
 
 

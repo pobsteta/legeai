@@ -28,8 +28,16 @@ chevreuil;1998;;395657;idem
 chevreuil;1999;;408592;idem
 chevreuil;2000;;430262;idem
 chevreuil;2001;;445248;idem
-chevreuil;2005;574237;505333;ONCFS, Faune sauvage n° 276 (2007), tableaux de chasse 2005-2006
-chevreuil;2011;;530805;CNPF, « Progression du gibier » (réalisations 2011-2012)
+chevreuil;2005;574237;505433;ONCFS, Faune sauvage n° 276 (2007), tableaux de chasse 2005-2006 (réalisations hors parcs et enclos ; corrigé le 2 décembre 2026 : 505 433 et non 505 333)
+chevreuil;2011;613300;530805;ONCFS, Faune sauvage n° 296 (2012), saison 2011-2012 ; repris par le CNPF, « Progression du gibier »
+chevreuil;2012;585803;544960;ONCFS, Faune sauvage n° 301 (2013), saison 2012-2013
+chevreuil;2013;615757;553083;ONCFS, Faune sauvage n° 304 (2014), supplément, saison 2013-2014
+chevreuil;2015;681111;561982;ONCFS, Faune sauvage n° 312 (2016), saison 2015-2016
+chevreuil;2019;697690;586797;OFB, Faune sauvage n° 327 (2020), supplément « Prélèvements ongulés sauvages, saison 2019-2020 »
+chevreuil;2021;753056;602490;OFB, « Prélèvements ongulés sauvages, saison 2021-2022 » (réalisations ; prélèvements totaux 602 866)
+chevreuil;2023;775727;605903;OFB, « Prélèvements ongulés sauvages, saison 2023-2024 » (réalisations ; prélèvements totaux 606 339)
+chevreuil;2024;746259;568786;OFB, « Prélèvements ongulés sauvages, saison 2024-2025 » (réalisations ; prélèvements totaux 569 183)
+chevreuil;2025;737171;563108;OFB, « Prélèvements ongulés sauvages, saison 2025-2026 », octobre 2026 (réalisations ; prélèvements totaux 563 746, dont 638 par mesure administrative)
 cerf;1973;2339;5395;OFB, réseau Ongulés sauvages OFB-FNC-FDC, « Évolution des tableaux de chasse départementaux du grand gibier en France (données depuis 1973) », fichier cerf_elaphe_national, data.gouv.fr (lu via tabular-api.data.gouv.fr le 30 novembre 2026), hors parcs et enclos
 cerf;1974;8267;6573;idem
 cerf;1975;8603;6709;idem
