@@ -86,8 +86,6 @@ Le reste est partout : parquets, traverses de chemin de fer, piquets de vigne, m
 
 **[Légende]** Quatre images. En haut, le fendeur de merrain, qui ouvre au coutre et au maillet une bille de chêne debout, à côté des merrains empilés ; le tonnelier, qui chasse les cercles de fer au marteau et au chasse-cercle pour serrer les douelles. En bas, une ferme de charpente ancienne ; devant l'atelier, un fût « en rose », douelles réunies en haut par les cercles et encore ouvertes en bas, avant d'être cintrées. Les trois scènes de métier d'après des cartes postales anciennes : « Types bordelais — Tonnelier » (n° 12), un fendeur en forêt et un atelier de tonnellerie.
 
-**[Citation]** « Le bois sous le coutre éclate. / Voici pour nos toits la latte, / Pour nos ceps les échalas / Et le merrain pour la Tonne. » — Achille Millien, vers pour la carte postale *Printemps VIII — Fendeurs au travail*, série *La Forêt en Nivernais* (vers 1905)
-
 **[Bulle]** « Un demi-mètre cube d'arbre par barrique. Je compte en glands, c'est plus simple. »
 
 **(1)** Epaud F., 2019, *Charpente de Notre-Dame : stop aux idées reçues !*, CNRS Le journal (environ 1 000 chênes au XIIIe siècle) ; France Bois Forêt, *Lettre d'information Notre-Dame de Paris* n° 3, juin 2021, et Fransylva, *État des lieux au 22 septembre 2021* : environ 1 000 chênes pour la flèche et les travées adjacentes, 1 000 pour la nef et le chœur, soit 2 000 chênes et 4 000 m³, 0,2 % de la récolte annuelle de chêne.

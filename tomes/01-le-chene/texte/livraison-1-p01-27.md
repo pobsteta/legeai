@@ -45,8 +45,6 @@ Vous trouverez aussi : la planche pour reconnaître les deux chênes (p. 4-5) ; 
 
 ## Page 3 — Ouverture par le Jacques
 
-**[Citation]** « Les grands fleuves naissent de petites sources, et les grands chênes de petits glands. » — David Everett, *The Columbian Orator* (1797), traduit de l'anglais
-
 ### Octobre, sept heures
 
 Il fait à peine jour. La brume traîne sur la Nied, et le grand chêne du parc n'a plus que la moitié de ses feuilles. Sous lui, le sol craque : des milliers de glands, tombés cette nuit.
@@ -64,8 +62,6 @@ Celui-là, je l'oublierai. Je ne le sais pas encore, mais c'est ainsi. Au printe
 Ce sera moi.
 
 Je suis un geai des chênes. Ici, en Lorraine, on met l'article devant les prénoms : je suis donc le Jacques. Ce livre raconte ce qui pousse quand j'oublie.
-
-**[Citation]** « Je sais déjà regarder les nuages qui passent. / Je sais aussi rester en place. / Et je sais presque me taire. » — Jules Renard, « Une famille d'arbres », *Histoires naturelles* (1896)
 
 **[Légende]** Le geai des chênes, *Garrulus glandarius* — « le bavard aux glands ». Il transporte plusieurs glands à la fois dans son gosier, plus un dans le bec. On l'a longtemps appelé Jacques, ou Jacquot, comme les autres oiseaux bavards (2).
 
@@ -118,8 +114,6 @@ Quatre gestes d'accord : vous savez. Trois sur quatre : lisez l'encadré. Et l'h
 **[Encadré — Quand les gestes ne s'accordent pas]** Les deux chênes se croisent volontiers ; leurs hybrides, qu'on nomme *Quercus × rosacea*, portent des caractères mêlés — un pétiole moyen, des oreillettes à peine marquées, des glands à court pédoncule. Dans une haie où les deux voisinent, un arbre sur plusieurs peut être un métis. Quand on hésite longtemps, ce n'est pas qu'on regarde mal (3).
 
 **[Légende]** Chaque ligne de la planche a son échelle ; la pièce de un euro donne la mesure, et la loupe grossit le bourgeon et la fleur femelle une dizaine de fois. Silhouettes : arbres adultes, un homme au pied.
-
-**[Citation]** « Sous un chêne aussitôt il va prendre son somme. / Un gland tombe : le nez du dormeur en pâtit. » — Jean de La Fontaine, *Le Gland et la Citrouille*, Fables, livre IX, 4 (1679)
 
 **[Bulle]** « L'un met son pied au gland, l'autre à la feuille. C'est tout ce qu'il faut retenir. »
 

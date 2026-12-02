@@ -70,8 +70,6 @@ Un sapin de quarante mètres ne se porte pas. Dans le Jura, on l'a longtemps tir
 
 La **schlitte** est un traîneau de bois aux deux longues cornes recourbées. Sur les pentes, on posait des rondins en travers, comme les barreaux d'une échelle couchée : c'était le chemin de schlitte. Le schlitteur chargeait ses bûches, se plaçait devant, une corne dans chaque main, et descendait en freinant des pieds sur les traverses. En 1863, un enquêteur venu étudier les bûcherons du comté de Dabo note que le bûcheron, après avoir abattu et écorcé ses sapins, les amène « à bras ou en schlitte » jusqu'aux chemins (3).
 
-**[Citation]** « …et le sapin naît, qui verra les hasards de la mer. » — Virgile, *Géorgiques*, II, 68 (vers 29 av. J.-C.), traduit du latin
-
 **[Légende]** En haut, la grume arrivant à la scierie Bouvet de Salins, d'après une carte postale Figuet, et le fardier sous la neige, d'après la carte « Exploitation des sapins ». En bas, le schlitteur, d'après une carte de l'imprimerie Weick de Saint-Dié et une photographie de l'auteur à Dabo.
 
 **[Bulle]** « Un traîneau qu'on retient avec son dos. Moi, quand je descends une pente, j'ouvre les ailes. »

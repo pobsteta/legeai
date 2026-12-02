@@ -47,8 +47,6 @@ Vous trouverez aussi : la planche pour ne plus jamais confondre le sapin et l'é
 
 ## Page 3 — Ouverture par le Jacques
 
-**[Citation]** « Le frêne est le plus beau dans les forêts, le pin dans les jardins, le peuplier au bord des fleuves, le sapin sur les hautes montagnes. » — Virgile, *Bucoliques*, VII, 65-66 (vers 40 av. J.-C.), traduit du latin
-
 ### Décembre, la Joux
 
 J'ai suivi le froid vers l'est, et le froid m'a mené ici.
@@ -64,8 +62,6 @@ J'avance le bec. Le vent passe. La graine glisse sur la neige, se soulève, tour
 Personne ne l'a portée. Personne ne la cachera. Personne n'oubliera de venir la reprendre.
 
 Au tome d'avant, je racontais ce qui pousse quand j'oublie. Ici, je vais vous raconter ce qui pousse sans moi.
-
-**[Citation]** « Du reste les arbres de cette forêt de mes rêves n'étaient ni des sapins, ni des ormes, ni des chênes ; c'étaient des arbres. » — Victor Hugo, « La Forêt-Noire », *En voyage*, Voyages et excursions, 1840
 
 **[Légende]** Le geai des chênes, en visite dans la forêt de la Joux, en décembre, sur une branche de sapin : une graine ailée lui échappe et s'en va avec le vent. Le sapin pectiné, *Abies alba*, ne laisse jamais tomber ses cônes entiers : ils se défont sur la branche, écaille par écaille, et lâchent leurs graines ailées au vent (1).
 
@@ -89,8 +85,6 @@ Tout le monde dit « sapin » pour tout ce qui est vert et pointu à Noël. Dans
 3. **Le cône.** Debout sur la branche, jamais par terre : sapin. Pendant, puis au sol : épicéa.
 
 **[Légende]** Planche d'identification, échelle en centimètres et pièce de 1 € : rameau de sapin recto et verso, cicatrice, bourgeon, cône dressé et axe nu, graine ailée, écorces jeune et vieille, silhouette. En encart, le rameau d'épicéa, son piquet et son cône pendant.
-
-**[Citation]** « Le sapin habite le haut des monts, comme s'il fuyait les mers ; la forme n'en est pas différente de celle du picea. » — Pline l'Ancien, *Histoire naturelle*, XVI, 18 (vers 77), traduction d'Émile Littré (1848)
 
 **[Bulle]** « Un sapin qui pique, c'est un épicéa. Un cône par terre aussi. J'ai appris ça le premier jour. »
 
