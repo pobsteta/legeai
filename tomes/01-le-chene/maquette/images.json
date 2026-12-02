@@ -128,10 +128,10 @@
  },
  "25": {
   "fichiers": [
-   "tomes/01-le-chene/images/p25-rondelle-tariere_dti47DvXSL.jpg"
+   "tomes/01-le-chene/images/p25-rondelle-dates-republique.png"
   ],
-  "hauteur_mm": 118,
-  "note": "cernes à légender en vectoriel ([année] sécheresse, défoliation, bonne année)"
+  "hauteur_mm": 155,
+  "note": "outils/rondelle_dates_tome1.py : dates de la République posées sur la rondelle dti47DvXSL (schéma, pas mesure)"
  },
  "26": {
   "fichiers": [

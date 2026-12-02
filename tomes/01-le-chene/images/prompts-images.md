@@ -103,3 +103,7 @@ Aucun dessin nouveau, aucune génération : les mêmes images, reprises en haute
 - **Figures de données** (cartes, graphiques, fiche, grille, dos de collection) : régénérées à 330 ppp par `outils/figures_tome1_330.py`.
 - Inchangés, déjà à 300 ppp ou plus : les trois planches d'identification, la planche des cousins, le montage de la p. 48, les deux pas-à-pas de la p. 55.
 - Les versions 1 024 px ne sont plus dans le dossier ; elles restent dans l'historique du dépôt.
+
+## 2 décembre 2026 — page 25 : dates de la République sur la rondelle
+
+`p25-rondelle-dates-republique.png`, produit par `outils/rondelle_dates_tome1.py` à partir du dessin `dti47DvXSL` (même principe que la rondelle du tome 2) : neuf repères rouges, de 1945 à 2025, pour un chêne supposé de quatre-vingts ans. Schéma, pas mesure. C'est ce fichier que la maquette place ; le dessin seul reste dans le dossier comme source.
