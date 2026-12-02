@@ -898,9 +898,10 @@ def build():
     def bulles_de_droite():
         """Les bulles placées sous l'image, sur la page de droite : alternées gauche, droite (miroir), gauche."""
         out, pose0 = [], None
-        for i, txt in enumerate(bulles_droite):
+        for i, (txt, petite) in enumerate(bulles_droite):
             fl, pose = jacques_illustre(txt, W, "Bulle", "droite", jacques_count + 3 + i,
-                                        pose_force=pose0, cote_voulu="d" if i % 2 == 0 else "g", rendre_pose=True)
+                                        pose_force=pose0, cote_voulu="d" if i % 2 == 0 else "g", rendre_pose=True,
+                                        petite=petite)
             pose0 = pose0 or pose
             out.extend(fl)
         bulles_droite.clear()
@@ -1071,8 +1072,8 @@ def build():
                     jacques_count += 0 if "Citation" in mk else 1
                 else:
                     story += citation_block(rest, W) if "Citation" in mk else jacques_box(rest, W, "Bulle")
-            elif mk == "Bulle — page de droite" and illustre and SPREAD:
-                bulles_droite.append(rest)
+            elif mk.startswith("Bulle — page de droite") and illustre and SPREAD:
+                bulles_droite.append((rest, "petite" in mk))   # « Bulle — page de droite, petite » : vignette réduite
             elif mk.startswith("Bulle"):
                 if illustre:
                     # l'oiseau alterne gauche, droite, gauche… en comptant aussi la Parole de la page

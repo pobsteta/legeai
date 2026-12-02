@@ -69,6 +69,8 @@ Je suis un geai des chênes. Ici, en Lorraine, on met l'article devant les prén
 
 **[Bulle]** « Je me souviens de presque tout. Retenez ce “presque” : tout le livre tient dedans. »
 
+**[Bulle]** « Avant de cacher, je regarde autour de moi : on ne sait jamais qui regarde. Vous, par exemple. »
+
 **[Légende]** Le geai des chênes, *Garrulus glandarius* — « le bavard aux glands ». Il transporte plusieurs glands à la fois dans son gosier, plus un dans le bec. On l'a longtemps appelé Jacques, ou Jacquot, comme les autres oiseaux bavards (2).
 
 **(1)** Bossema I., 1979, *Jays and oaks: an eco-ethological study of a symbiosis*, Behaviour 70 : plusieurs milliers de glands cachés par geai et par saison.
@@ -178,6 +180,8 @@ Le **chêne pubescent** (feuille 1), du Sud et des coteaux calcaires, au duvet s
 **[Bulle — page de droite]** « Sept cousins, du petit kermès des garrigues au chêne rouge d'Amérique. Je les connais tous, mais je plante d'abord les nôtres. »
 
 **[Bulle — page de droite]** « Une pièce d'un euro pour l'échelle. Je n'en ai jamais trouvé sous un chêne. Des glands, si. »
+
+**[Bulle — page de droite, petite]** « Le chêne-liège fait des bouchons, le kermès pique. Dans la famille, chacun son métier. »
 
 **(1)** Patois messin : Zéliqzon L., *Dictionnaire des patois romans de la Moselle*, 1924, art. « Chḗne », « Chḗnat ».
 **(2)** IGN, *Mémento de l'inventaire forestier*, édition 2024, tableaux « Principaux chiffres sur les essences » — volumes de bois vivant et surfaces de présence par essence ; volume total 2 827 millions de m³.
