@@ -59,7 +59,8 @@ def fig_carte_peuplements():
 
 
 def fig_plan_de_chasse():
-    """Tableaux de chasse nationaux du chevreuil et du cerf depuis 1973 (réseau Ongulés sauvages)."""
+    """Tableaux de chasse nationaux du chevreuil et du cerf depuis 1973 (réseau Ongulés sauvages) :
+    pour les deux, ce que le plan de chasse autorise (attributions) et ce qui est tiré (réalisations)."""
     rows = list(csv.DictReader(open(os.path.join(TOME, "donnees", "tableaux-chasse-cerf-chevreuil.csv"), encoding="utf-8"), delimiter=";"))
     def serie(esp, col):
         pts = [(int(r["saison"]), int(r[col])) for r in rows if r["espece"] == esp and r[col]]
@@ -67,17 +68,25 @@ def fig_plan_de_chasse():
     fig, (a1, a2) = plt.subplots(2, 1, figsize=(7.4, 9.6), gridspec_kw=dict(hspace=0.55))
     x, y = serie("chevreuil", "realisations")
     x, y = list(x), [v / 1000 for v in y]
-    for i in range(len(x) - 1):  # trait plein d'une saison à la suivante, pointillé sur les années non relevées
-        suite = x[i + 1] - x[i] == 1
-        a1.plot(x[i:i + 2], y[i:i + 2], color=BLEU_NUIT, lw=2 if suite else 1.4, ls="-" if suite else (0, (3, 3)))
-    a1.plot([a for a in x if a > 2001], [b for a, b in zip(x, y) if a > 2001], "o", color=BLEU_NUIT, ms=4)
-    a1.text(1973, 51 + 25, "51 000", ha="center", fontsize=9.5, color=fv.DARK)
-    a1.text(2021.3, 606 + 22, "606 000 en 2023", ha="right", fontsize=9.5, color=fv.DARK)
-    a1.text(2025.4, 563 - 48, "563 000", ha="center", fontsize=9.5, color=fv.DARK)
+    xat, yat = serie("chevreuil", "attributions")
+    xat, yat = list(xat), [v / 1000 for v in yat]
+
+    def trace1(xs, ys, couleur, lw, label):
+        for i in range(len(xs) - 1):  # trait plein d'une saison à la suivante, pointillé sur les années non relevées
+            suite = xs[i + 1] - xs[i] == 1
+            a1.plot(xs[i:i + 2], ys[i:i + 2], color=couleur, lw=lw if suite else lw * 0.7, ls="-" if suite else (0, (3, 3)))
+        a1.plot([a for a in xs if a > 2001], [b for a, b in zip(xs, ys) if a > 2001], "o", color=couleur, ms=4)
+        a1.plot([], [], "o-", color=couleur, lw=lw, ms=3, label=label)
+    trace1(xat, yat, fv.GREY, 1.4, "chevreuils que le plan de chasse autorise à tirer (relevé depuis 2005)")
+    trace1(x, y, BLEU_NUIT, 2, "chevreuils réellement tirés")
+    a1.text(1973, 51 + 30, "51 000", ha="center", fontsize=9.5, color=fv.DARK)
+    a1.text(2025.2, 737 - 52, "737 000", ha="center", fontsize=9.5, color=fv.GREY)
+    a1.text(2025.2, 563 - 60, "563 000", ha="center", fontsize=9.5, color=BLEU_NUIT)
     a1.axvline(1979, color=fv.RED, lw=1)
-    a1.text(1979.6, 640, "1979 : le plan de chasse\ndevient obligatoire", fontsize=9.5, color=fv.RED, va="top")
-    a1.set_xlim(1971, 2027); a1.set_ylim(0, 680)
-    a1.set_title("Chevreuils tués à la chasse chaque année en France (milliers)", fontsize=11.5, color=fv.DARK, loc="left")
+    a1.text(1979.6, 590, "1979 : le plan de chasse\ndevient obligatoire", fontsize=9.5, color=fv.RED, va="top")
+    a1.set_xlim(1971, 2027); a1.set_ylim(0, 860)
+    a1.set_title("Chevreuils : ce que le plan autorise, ce qui est tiré (milliers)", fontsize=11.5, color=fv.DARK, loc="left")
+    a1.legend(loc="upper left", bbox_to_anchor=(0.03, 1.0), fontsize=9.5, frameon=False)
     xa, ya = serie("cerf", "attributions"); xr, yr = serie("cerf", "realisations")
     xa, ya, xr, yr = list(xa), [v / 1000 for v in ya], list(xr), [v / 1000 for v in yr]
     def trace(ax, xs, ys, couleur, lw, label):

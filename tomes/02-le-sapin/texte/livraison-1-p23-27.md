@@ -82,7 +82,7 @@ En hiver, quand la neige couvre l'herbe, le chevreuil et le cerf mangent ce qui 
 
 Un semis dont on mange la pousse de tête chaque hiver ne grandit plus. Il reste un petit buisson rond, taillé par les dents, pendant des années. Là où les cerfs et les chevreuils sont trop nombreux, les petits sapins ont du mal à passer, et la forêt où tous les âges se mêlent (page 33) peut manquer de jeunes pour prendre la relève.
 
-Pourquoi tant de cerfs et de chevreuils ? En France, le nombre de grands animaux que l'on peut tirer est fixé chaque année par un **plan de chasse**, créé par une loi de 1963 et rendu obligatoire pour le cerf et le chevreuil par la loi de 1978 (2)(3). Il a été conçu pour faire revenir le gibier, et le gibier est revenu : en 2025-2026, on a tué 563 108 chevreuils, onze fois plus qu'en 1973, et 97 810 cerfs, dix-huit fois plus (4). Pour le chevreuil, le sommet est passé : 605 903 en 2023-2024, et deux saisons de baisse depuis (4). Mais le plan fixe surtout ce que l'on a le droit de tirer : en 2025-2026, sur 132 339 cerfs autorisés, 97 810 ont été tirés, moins de trois sur quatre (4). Et les effectifs continuent d'augmenter, malgré des autorisations en hausse chaque année (5).
+Pourquoi tant de cerfs et de chevreuils ? En France, le nombre de grands animaux que l'on peut tirer est fixé chaque année par un **plan de chasse**, créé par une loi de 1963 et rendu obligatoire pour le cerf et le chevreuil par la loi de 1978 (2)(3). Il a été conçu pour faire revenir le gibier, et le gibier est revenu : en 2025-2026, on a tué 563 108 chevreuils, onze fois plus qu'en 1973, et 97 810 cerfs, dix-huit fois plus (4). Pour le chevreuil, le sommet est passé : 605 903 en 2023-2024, et deux saisons de baisse depuis (4). Mais le plan fixe surtout ce que l'on a le droit de tirer : en 2025-2026, sur 132 339 cerfs autorisés, 97 810 ont été tirés, moins de trois sur quatre ; et sur 737 171 chevreuils autorisés, 563 108, à peine plus de trois sur quatre (4). Et les effectifs continuent d'augmenter, malgré des autorisations en hausse chaque année (5).
 
 **[Légende]** Un jeune sapin abrouti, la pousse de tête coupée net ; à côté, un semis protégé par une cage de grillage, deux fois plus haut.
 
@@ -90,7 +90,7 @@ Pourquoi tant de cerfs et de chevreuils ? En France, le nombre de grands animaux
 
 **[Bulle — page de droite]** « Pour faire revenir le gibier, le plan de chasse a été parfait. Pour le faire baisser, il ne suffit pas : on ne tire que trois cerfs autorisés sur quatre, et les cerfs continuent d'augmenter. » (4)(5)
 
-**[Page libre — Image]** Graphique : les chevreuils et les cerfs tués à la chasse chaque année en France depuis 1973 ; pour le cerf, ce que le plan de chasse autorisait à tirer, et ce qui a été tiré (4).
+**[Page libre — Image]** Graphique : les chevreuils et les cerfs tués à la chasse chaque année en France depuis 1973, avec ce que le plan de chasse autorisait à tirer — depuis 1973 pour le cerf, depuis 2005 pour le chevreuil (4).
 
 **(1)** Mauri A., de Rigo D., Caudullo G., *Abies alba in Europe*, European Atlas of Forest Tree Species, JRC, 2016 : l'essence commerciale la plus abroutie [22].
 **(2)** Vie-publique.fr, « Les lois sur la chasse : chronologie » : loi du 30 juillet 1963 sur le plan de chasse ; 1978, obligation d'un plan de chasse pour le cerf, le chevreuil, le daim et le mouflon [69].
