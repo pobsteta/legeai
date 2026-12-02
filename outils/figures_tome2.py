@@ -80,7 +80,7 @@ def fig_plan_de_chasse():
     trace1(xat, yat, fv.GREY, 1.4, "chevreuils que le plan de chasse autorise à tirer (relevé depuis 2005)")
     trace1(x, y, BLEU_NUIT, 2, "chevreuils réellement tirés")
     a1.text(1973, 51 + 30, "51 000", ha="center", fontsize=9.5, color=fv.DARK)
-    a1.text(2019.5, 611 - 62, "sommet : 611 000\nen 2022", ha="right", va="top", fontsize=9.5, color=BLEU_NUIT, linespacing=1.1)
+    a1.text(2021.6, 611 - 130, "sommet : 611 000\nen 2022", ha="right", va="top", fontsize=9.5, color=BLEU_NUIT, linespacing=1.1)
     a1.text(2025.2, 737 - 52, "737 000", ha="center", fontsize=9.5, color=fv.GREY)
     a1.text(2025.2, 563 - 60, "563 000", ha="center", fontsize=9.5, color=BLEU_NUIT)
     a1.axvline(1979, color=fv.RED, lw=1)
