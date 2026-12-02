@@ -386,43 +386,50 @@ def fig_europe():
 
 
 def fig_france_trois_chenes():
+    """Trois France sur deux rangs (pédonculé et sessile en haut, pubescent en bas) : la figure occupe toute la
+    largeur de la page et une bonne part de sa hauteur ; les explications sont de part et d'autre de la troisième."""
     deps = geoms(os.path.join(GEO, "departements.geojson"), "code")
-    fig, axes = plt.subplots(1, 3, figsize=(12.6, 4.9))
+    fig = plt.figure(figsize=(12.6, 10.0))
+    axes = [fig.add_axes(r) for r in ([0.015, 0.50, 0.48, 0.455], [0.505, 0.50, 0.48, 0.455], [0.26, 0.015, 0.48, 0.455])]
     specs = [("Chêne pédonculé", lambda c: c not in PEDONCULE_ABSENT, GREEN_L),
              ("Chêne sessile", lambda c: c not in SESSILE_ABSENT, GREEN),
              ("Chêne pubescent", lambda c: c in PUBESCENT_PRESENT, OCHRE_L)]
     for ax, (titre, test, col) in zip(axes, specs):
-        france_axes(ax, rose=(titre == "Chêne pubescent"))
+        france_axes(ax, rose=(titre == "Chêne sessile"))
         for code, g in deps.items():
             if code.startswith("97"):
                 continue
-            draw_geom(ax, g, facecolor=col if test(code) else PAPER_D, edgecolor=PAPER, linewidth=0.35,
+            draw_geom(ax, g, facecolor=col if test(code) else PAPER_D, edgecolor=PAPER, linewidth=0.5,
                       alpha=0.9 if test(code) else 1)
-        ax.set_title(titre, fontsize=12, color=DARK, pad=4)
+        ax.set_title(titre, fontsize=21, color=DARK, pad=2)
     # flèches du déplacement attendu (pubescent vers le nord ; pédonculé qui recule au sud-ouest)
     ax = axes[2]
     for x in (1.5, 4.0, 6.5):
-        ax.add_patch(FancyArrowPatch((x, 45.2), (x, 48.3), arrowstyle="-|>,head_length=7,head_width=3.5", color=OCHRE, lw=1.8))
-    ax.text(2.0, 49.3, "attendu plus au nord", fontsize=9, color=OCHRE, ha="center")
+        ax.add_patch(FancyArrowPatch((x, 45.2), (x, 48.3), arrowstyle="-|>,head_length=11,head_width=5.5", color=OCHRE, lw=2.6))
+    ax.text(2.0, 49.75, "attendu plus au nord", fontsize=15, color=OCHRE, ha="center",
+            bbox=dict(boxstyle="round,pad=0.15", facecolor=PAPER, edgecolor="none", alpha=0.85))
     forets = {f["nom"]: f for f in donnees("ign-geocodage.json")["forets_page_47"]}
     for nom in ("Verdun", "Tronçais"):
         f = forets[nom]
-        ax.plot([f["lon"]], [f["lat"]], marker="o", ms=6, color=GREEN, mec=PAPER, mew=1)
-        ax.text(f["lon"] + 0.25, f["lat"], nom, fontsize=8.5, color=GREEN, va="center")
-    ax.text(-5.2, 41.5, "points : essais de migration assistée (ONF)", fontsize=8.5, color=GREEN)
+        ax.plot([f["lon"]], [f["lat"]], marker="o", ms=10, color=GREEN, mec=PAPER, mew=1.4)
+        ax.text(f["lon"] + 0.3, f["lat"], nom, fontsize=14.5, color=GREEN, va="center")
     # panneau du sessile : les trois forêts où l'INRAE a lu l'évolution des chênes depuis 1680 (Saleh et al. 2022)
     ax = axes[1]
     for nom, dx, dy in (("Tronçais", 0.3, 0), ("Bercé", -0.3, -0.3), ("Réno-Valdieu", 0.3, 0.1)):
         f = forets[nom]
-        ax.plot([f["lon"]], [f["lat"]], marker="s", ms=6.5, color=OCHRE, mec=PAPER, mew=1)
-        ax.text(f["lon"] + dx, f["lat"] + dy, nom, fontsize=8.5, color=OCHRE, va="center", ha="left" if dx > 0 else "right",
+        ax.plot([f["lon"]], [f["lat"]], marker="s", ms=10.5, color=OCHRE, mec=PAPER, mew=1.4)
+        ax.text(f["lon"] + dx, f["lat"] + dy, nom, fontsize=14.5, color=OCHRE, va="center", ha="left" if dx > 0 else "right",
                 bbox=dict(boxstyle="round,pad=0.15", facecolor=PAPER, edgecolor="none", alpha=0.85))
-    ax.text(-5.2, 41.5, "carrés : les trois forêts où l'on a lu\nl'évolution du sessile depuis 1680 (INRAE)", fontsize=8.5, color=OCHRE, va="bottom")
     ax = axes[0]
-    ax.add_patch(FancyArrowPatch((0.5, 44.0), (-0.5, 46.5), arrowstyle="-|>,head_length=7,head_width=3.5", color=RED, lw=1.6))
-    ax.text(-4.9, 43.0, "recul attendu\nau sud-ouest", fontsize=8.5, color=RED)
-    fig.text(0.5, 0.02, "Aires de présence indicatives par département, transcrites des cartes de l'inventaire forestier et des fiches MFR — à vérifier avant maquette finale ; "
-             "les flèches donnent le sens, pas la date. Forêts positionnées par le géocodeur IGN. " + FOND, ha="center", **NOTE)
+    ax.add_patch(FancyArrowPatch((0.5, 44.0), (-0.5, 46.5), arrowstyle="-|>,head_length=11,head_width=5.5", color=RED, lw=2.4))
+    ax.text(-5.0, 42.6, "recul attendu\nau sud-ouest", fontsize=15, color=RED, linespacing=1.1)
+    # de part et d'autre de la troisième carte : ce que disent les points, les carrés et les flèches
+    fig.text(0.035, 0.34, "Carrés : les trois forêts\noù l'on a lu l'évolution\ndu sessile depuis 1680\n(INRAE).", fontsize=15, color=OCHRE,
+             va="top", linespacing=1.25)
+    fig.text(0.035, 0.19, "Points : essais de\nmigration assistée\n(ONF).", fontsize=15, color=GREEN, va="top", linespacing=1.25)
+    fig.text(0.765, 0.34, "Aires de présence\nindicatives par département,\nd'après les cartes de\nl'inventaire forestier\net les fiches MFR.\n\n"
+             "Les flèches donnent\nle sens, pas la date.", va="top", linespacing=1.3, **dict(NOTE, fontsize=13.5))
+    fig.text(0.765, 0.035, FOND.replace(" — ", "\n").replace(" (", "\n("), va="bottom", linespacing=1.2, **dict(NOTE, fontsize=9.5))
     save(fig, "p47-france-trois-chenes")
 
 

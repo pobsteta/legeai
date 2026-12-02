@@ -241,7 +241,8 @@
   "fichiers": [
    "tomes/01-le-chene/images/p47-france-trois-chenes.png"
   ],
-  "note": "figure vectorielle ; aires par département indicatives, à vérifier ; forêts positionnées par le géocodeur IGN"
+  "hauteur_mm": 175,
+  "note": "figure vectorielle sur deux rangs, pleine largeur ; aires par département indicatives ; forêts positionnées par le géocodeur IGN"
  },
  "48": [
   "tomes/01-le-chene/images/p48-bois-quatre-images.jpg"

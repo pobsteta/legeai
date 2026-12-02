@@ -53,8 +53,6 @@ Les forestiers n'attendent pas. Depuis 2011, l'ONF plante des hêtres et des ch�
 
 **[Bulle]** « Je ne peux pas aller plus vite. Vous, si. »
 
-**[Bulle — page de droite]** « Un degré de plus, c'est le climat de deux cents kilomètres plus au sud. Je ne déménage pas. »
-
 **(1)** Dupouey J.-L., Bodin J., 2007, *Déplacements déjà observés des espèces végétales : quelques cas emblématiques mais pas de migrations massives*, Rendez-vous techniques de l'ONF, hors-série n° 3 : 34-39 — déplacement des isothermes de température moyenne de 18 km par décennie vers le nord en plaine, 15 m par décennie en altitude, au XXe siècle ; gradient de 0,5 °C pour 100 km de latitude.
 **(2)** Lenoir J. et al., 2008, *A significant upward shift in plant species optimum elevation during the 20th century*, Science 320 : 1768-1771 ; Bertrand R. et al., 2011, *Changes in plant community composition lag behind climate warming in lowland forests*, Nature 479 : 517-520.
 **(3)** IGN, *Inventaire forestier national*, résultats 2025 (14 octobre 2025) : 10 % des chênes pédonculés avec symptômes de dépérissement (26 % des frênes, 21 % des châtaigniers) ; Département de la santé des forêts, pôle Bourgogne-Franche-Comté, *Bilan de l'état sanitaire des chênes sessile et pédonculé*, août 2025 — mortalité de branches en hausse depuis 2018, pic en 2023.
