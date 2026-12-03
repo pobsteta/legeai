@@ -296,8 +296,9 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 
 **Décision de l'auteur du 3 décembre 2026 — page 58.** Les arbres remarquables seront ceux de Levier (Doubs), à relever sur carte.arbres.org ; le bois de résonance sera montré par les peuplements du Risoux. Les épicéas « des Vosges et des Alpes » sont abandonnés. Une photographie reçue avec la décision — une futaie de grands fûts droits le long d'un chemin herbeux, hêtres en sous-étage — est notée pour cette page [lieu exact et auteur à préciser : Levier ou Risoux ?].
 
+**Décisions de l'auteur du 3 décembre 2026, 19 h 50.** La couleur du tome est validée : roux de cône, #8A4A22. La couverture, l'ISBN et le dépôt légal sont pris en charge par l'auteur. L'arbre suivi (Levier) : 55 m, 1,15 m de diamètre.
+
 **Décisions de l'auteur en attente**
-- La couleur du tome (proposition : roux de cône).
 - Le Jacques en enquêteur et l'ouverture en fin d'hiver : tout le texte est écrit dessus ; ils n'ont pas été refusés, mais pas validés en toutes lettres.
 - Page 53 : le conseil « dites-le au propriétaire ou à la mairie ».
 - Page 63 : le teaser du douglas dit qu'on l'a « planté à la place de l'épicéa » — vrai en gros, à sourcer au tome 4.
@@ -426,5 +427,4 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 - 4, pages 60-61 : à compléter
 - 4, page 63 : ISBN, dépôt légal.
 - 4, page 63 : Les trois pointes de chaque langue ne se lisent pas sur ce dessin : à reprendre au tome 4.
-- 4, page 64 : couleur provisoire
 - Solution de la charade de la page 57, retirée des pages (elle s'imprimait) : [Ne figure pas dans le livre : a + bi + esse = abies ; dernière lettre, S. Grille : I, L, S. Vérifié sur « Les 24 charades de l'énigme » [2].]
