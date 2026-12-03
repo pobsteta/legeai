@@ -300,24 +300,28 @@ Mais l'épicéa connaît une autre façon de durer. Tout en haut des montagnes, 
 
 En Suède, sur le mont Fulufjället, pousse un épicéa de cinq mètres de haut qui n'a l'air de rien. Sous lui, des chercheurs ont daté des restes de bois de la même plante : 9 550 ans (2). Son tronc n'a que quelques siècles. Ce n'est pas un vieillard : c'est un arbre qui se recommence.
 
+Cet arbre a un nom : **Old Tjikko**. Le géologue Leif Kullman, de l'université d'Umeå, l'a trouvé en 2004, seul sur sa pente, à 910 mètres d'altitude ; il lui a donné le nom de son chien mort (3). La graine aurait germé vers 7550 avant notre ère, peu après le retrait des glaces (3). Le bois mort ramassé sous l'arbre porte les mêmes gènes que les branches vivantes : c'est bien une seule plante, et non une suite d'arbres nés au même endroit (3).
+
 **[Légende]** Le même épicéa mort, deux fois. En haut : debout, sec. En bas : cassé, le haut couché sous la mousse, de jeunes épicéas autour.
 
 **[Bulle]** « Neuf mille ans, et il fait cinq mètres. »
 
 **[Bulle]** « Mourir debout, ou ne pas mourir du tout. Je ne savais pas qu'on avait le choix. »
 
-**[Bulle]** « Neuf mille cinq cent cinquante ans sous cinq mètres de branches. Il ne paie pas de mine. »
+**[Bulle]** « Il porte le nom d'un chien. Aucun arbre ne porte encore celui d'un geai. Je note. »
 
 **[Bulle]** « L'écorce tombe, les aiguilles roussissent, le bois bleuit. Puis les champignons, puis le vent. »
 
 **(1)** Nageleisen L.-M., Grégoire J.-C., 2021 [24].
 **(2)** Öberg L., Kullman L., 2011, *Arctic* 64 (2) [17].
+**(3)** Wikipédia, « Old Tjikko », consulté le 3 décembre 2026, d'après un communiqué de l'université d'Umeå et *National Geographic*, 2008 [70]. L'article donne quatre mètres de haut ; Öberg et Kullman en donnent cinq [17] : le livre garde leur mesure.
 
 ---
 
 ## Sources nouvelles de cette livraison (à reporter dans le chemin de fer)
 
 [45] Parc naturel régional du Haut-Jura, note d'enjeux « Biodiversité » du comité scientifique et prospectif, 23 novembre 2023 : les pâturages boisés ou prés-bois, élément emblématique de la montagne jurassienne. Canton de Vaud, « Le pâturage boisé » : les groupes d'arbres y sont appelés « chottes » (côté suisse).
+[70] Wikipédia, « Old Tjikko » (fr.wikipedia.org/wiki/Old_Tjikko), consulté le 3 décembre 2026 : découvert en 2004 par Leif Kullman (université d'Umeå), Fulufjället, Dalécarlie, 910 m ; nommé d'après son chien ; germination vers 7550 av. J.-C. ; bois mort de même matériel génétique que la partie vivante ; 4 m de haut. Sources de l'article : communiqué de l'université d'Umeå ; Owen J., « Oldest Living Tree Found in Sweden », *National Geographic*, 2008 ; *Aftenposten*. Source de troisième main, à doubler par le communiqué.
 [46] Département de la santé des forêts, enquête fomès / épicéa, 2016-2019 (337 plantations pures) : *Heterobasidion* non létal, altérations du bois de cœur, sévérité hors de l'aire naturelle.
 
 ## À vérifier avant le texte définitif
