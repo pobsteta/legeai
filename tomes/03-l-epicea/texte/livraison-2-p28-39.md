@@ -14,7 +14,7 @@ L'épicéa ne fait pas de fruit. Il fait un cône : des écailles de bois rangé
 
 La graine est petite, brune, pointue d'un bout. Elle tient dans le creux de son aile comme dans une cuillère. L'aile est mince, translucide, trois ou quatre fois plus longue que la graine. Quand le cône s'ouvre, la graine tombe, l'aile la fait tourner, et le vent a le temps de la prendre.
 
-**[Légende]** Une écaille vue de dessous, ses deux graines en place ; une graine dans son aile, grossie ; un cône coupé en long.
+**[Légende]** Une écaille vue de dessous, ses deux graines en place ; une graine dans son aile, grossie ; un cône coupé en long, tel qu'il pend, le pédoncule en haut : les graines sont au pied des écailles, contre l'axe.
 
 **[Bulle]** « Une graine dans une cuillère. Chez les chênes, on fait plus simple : on tombe. »
 
