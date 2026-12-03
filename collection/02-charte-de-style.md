@@ -74,6 +74,8 @@ Le texte d'un tome est écrit dans trois registres, qui ne se mélangent jamais 
 
 **Les citations d'auteurs** (décidé le 29 novembre 2026) : une page de texte trop courte ou une page restée blanche peut recevoir une citation d'un auteur du domaine public (La Fontaine, Ronsard, Joinville, Ovide…), vérifiée sur une édition de référence, avec l'auteur, l'œuvre et la date ; texte ancien en orthographe modernisée ou traduit, et dit tel. Elle est inscrite à la bibliographie. Une citation n'apporte jamais un fait que l'enquête ne porte pas. La page 1 reçoit l'épigraphe du tome.
 
+**Une citation, une page** (décidé par l'auteur le 3 décembre 2026) : une citation d'auteur est toujours seule sur sa page, centrée, sans texte, sans bulle et sans image autour ; deux citations prévues pour la même page du chemin de fer occupent deux pages. Elle se place à la fin de la double page à laquelle elle appartient. L'outil de mise en page l'applique à tous les tomes (`outils/build_pdf.py`). Conséquence à surveiller : quand la double page est déjà pleine, la citation ajoute une page, et la page d'en face doit recevoir une image pleine page ou une « Parole du Jacques » pour ne pas rester blanche.
+
 Le **grimoire** d'Hildegarde est une citation, pas un quatrième registre : la voix est la sienne, datée, entre guillemets, dans son cadre de parchemin ; autour d'elle, l'enquête reprend la parole pour dire « Aujourd'hui ».
 
 Les trois voix se répondent sur la même double page : le regard dit que la haie est sur la carte de Cassini ; l'enquête explique pourquoi un chêne de haie vit plus vieux qu'un chêne de futaie ; le Jacques conclut qu'il y a planté ses glands avant le cadastre.
@@ -161,6 +163,7 @@ Les trois voix se répondent sur la même double page : le regard dit que la hai
 - [ ] Les bulles du Jacques retirées, le tome reste complet.
 - [ ] Pas plus de trois vignettes du Jacques par page ; chacune s'appuie sur un fait de sa page.
 - [ ] Aucune page blanche ; chaque citation d'auteur vérifiée sur son édition et inscrite à la bibliographie.
+- [ ] Chaque citation d'auteur est seule sur sa page.
 - [ ] Couverture lisible en miniature sur un téléphone.
 - [ ] Colophon : mention des outils d'IA et des photos de l'auteur ; déclaration faite à KDP.
 - [ ] QR codes testés.
