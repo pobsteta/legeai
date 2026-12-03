@@ -1,0 +1,21 @@
+{
+ "_doc": "Positions relevées le 3 décembre 2026 par le géocodeur de la Géoplateforme (IGN), via le MCP geocontext. lon/lat WGS84. 'kind' est le type renvoyé par le service.",
+ "arbres": [
+  {"nom": "Épicéas du Roi de Rome", "commune": "Gevresin", "lon": 6.06248, "lat": 46.961126, "kind": "arbre", "essence": "épicéa"},
+  {"nom": "Sapin Président", "commune": "Levier", "lon": 6.094207, "lat": 46.920148, "kind": "arbre", "essence": "sapin"},
+  {"nom": "Sapin Président de Levier", "commune": "Villers-sous-Chalamont", "lon": 6.075876, "lat": 46.923846, "kind": "arbre", "essence": "sapin"}
+ ],
+ "lieux": [
+  {"nom": "Levier", "lon": 6.121437, "lat": 46.95576, "kind": "lieu-dit habité"},
+  {"nom": "Gevresin", "lon": 6.043933, "lat": 46.966768, "kind": "administratif"},
+  {"nom": "Villeneuve-d'Amont", "lon": 6.027643, "lat": 46.936269, "kind": "administratif"},
+  {"nom": "Arc-sous-Montenot", "lon": 6.007619, "lat": 46.918416, "kind": "administratif"},
+  {"nom": "Villers-sous-Chalamont", "lon": 6.045454, "lat": 46.893564, "kind": "administratif"},
+  {"nom": "Chapelle-d'Huin", "lon": 6.175556, "lat": 46.935036, "kind": "administratif"}
+ ],
+ "forets": [
+  {"nom": "Forêt domaniale de Levier", "commune": "Levier", "lon": 6.10211, "lat": 46.916298, "kind": "bois"},
+  {"nom": "Forêt domaniale de Levier", "commune": "Arc-sous-Montenot", "lon": 6.005083, "lat": 46.901789, "kind": "bois"}
+ ],
+ "bdtopo_forets_domaniales": ["Forêt Domaniale de Levier Scay", "Forêt Domaniale de Levier Jura", "Forêt Domaniale de Levier Arc", "Forêt Domaniale de la-Joux"]
+}
