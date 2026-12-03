@@ -38,10 +38,9 @@
  },
  "16": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p16-galle-chermes_huYFFygvqL.jpg",
-   "tomes/03-l-epicea/images/p16-tronc-attaque-signes_vQWxmJHa47.jpg"
+   "tomes/03-l-epicea/images/p16-galle-et-epicea-attaque_montage.jpg"
   ],
-  "empiler": true
+  "une_par_page": true
  },
  "19": {
   "fichiers": [
