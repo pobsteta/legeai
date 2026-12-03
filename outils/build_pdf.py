@@ -794,6 +794,14 @@ def build():
     _p = None
     EPIGRAPHE = next((d[1] for k, d in blocks if k == "marker" and d[0] == "Épigraphe"), None)
     libre = []  # « Page libre » de l'unité courante : remplit la page blanche qui la suit, s'il y en a une
+    cits = []   # citations d'auteurs de l'unité courante : chacune seule sur sa page (règle du 3 décembre 2026)
+
+    def poser_citations():
+        """Chaque citation d'auteur occupe seule une page, centrée, à la fin de son unité."""
+        for c in cits:
+            story.append(PageBreak())
+            story.append(cadre_centre(list(c), W, PAGE_H - TM - BM))
+        cits.clear()
     for _k, _d in blocks:  # notes existantes, pour ne lier que les appels qui ont leur note
         if _k == "page":
             _m = re.match(r"^Pages? ([\d\-]+) — ", _d)
@@ -971,13 +979,15 @@ def build():
             continue
         if kind == "page" and ARGS.kdp:
             in_annexe = data.startswith("Annexe")
-            if in_annexe and libre and ARGS.double:
+            if in_annexe and (libre or cits) and ARGS.double:
                 # la « page libre » de la dernière page avant l'annexe ne doit pas se perdre
                 if SPREAD:
                     poser_droite()
-                story.append(DocIf("(doc.page + %d) %% 2 == 0" % (ARGS.premiere_page - 1),
-                                   [PageBreak(), cadre_centre(list(libre), W, PAGE_H - TM - BM)]))
-                libre.clear()
+                if libre:
+                    story.append(DocIf("(doc.page + %d) %% 2 == 0" % (ARGS.premiere_page - 1),
+                                       [PageBreak(), cadre_centre(list(libre), W, PAGE_H - TM - BM)]))
+                    libre.clear()
+                poser_citations()
         if in_annexe:
             continue
         if kind == "para" and intro_skipped < 2 and not first_page_done:
@@ -996,13 +1006,16 @@ def build():
                     story.append(DocIf("(doc.page + %d) %% 2 == 0" % (ARGS.premiere_page - 1),
                                        [PageBreak(), cadre_centre(list(libre), W, H_utile)]))
                     libre.clear()
+                poser_citations()
                 # commencer sur une page paire : saut de page, puis un second si l'on tombe sur une impaire
                 if first_page_done:
                     story.append(PageBreak())
                 blanc = [PageBreak()]
                 if not first_page_done and ARGS.premiere_page == 1:
                     blanc = [faux_titre(ARGS.titre, W, H_utile), PageBreak()]
-                story.append(DocIf("(doc.page + %d) %% 2 == 1" % (ARGS.premiere_page - 1), blanc))
+                # LEGEAI_SANS_BLANCHES=1 : pas de page blanche de calage (l'unité peut alors commencer à droite)
+                if not os.environ.get("LEGEAI_SANS_BLANCHES") or blanc[0].__class__.__name__ != "PageBreak":
+                    story.append(DocIf("(doc.page + %d) %% 2 == 1" % (ARGS.premiere_page - 1), blanc))
             elif first_page_done:
                 story.append(PageBreak())
             first_page_done = True
@@ -1052,7 +1065,10 @@ def build():
                 elif not (ARGS.kdp and ARGS.double):
                     story += citation_block(rest, W)
             elif mk == "Citation":
-                story += citation_block(rest, W)
+                if ARGS.kdp and ARGS.double:
+                    cits.append(citation_block(rest, W, grand=True))
+                else:
+                    story += citation_block(rest, W)
             elif mk == "Image dans le texte":
                 # image posée sur la page de gauche, à l'endroit du marqueur ; images.json : clé « <page>-texte »
                 story += image_zone(cur_page + "-texte", rest, W) if illustre else legende_box(rest, W)
@@ -1067,11 +1083,12 @@ def build():
                 else:
                     story += legende_box(rest, W)
             elif mk.startswith("Page libre"):
-                if ARGS.kdp and ARGS.double:
-                    libre.extend(citation_block(rest, W, grand=True) if "Citation" in mk else
-                                 (jacques_illustre(rest, W, "Parole", cur_page, jacques_count) if illustre
-                                  else jacques_box(rest, W, "Parole")))
-                    jacques_count += 0 if "Citation" in mk else 1
+                if ARGS.kdp and ARGS.double and "Citation" in mk:
+                    cits.append(citation_block(rest, W, grand=True))
+                elif ARGS.kdp and ARGS.double:
+                    libre.extend(jacques_illustre(rest, W, "Parole", cur_page, jacques_count) if illustre
+                                 else jacques_box(rest, W, "Parole"))
+                    jacques_count += 1
                 else:
                     story += citation_block(rest, W) if "Citation" in mk else jacques_box(rest, W, "Bulle")
             elif mk.startswith("Bulle — page de droite") and illustre and SPREAD:
