@@ -8,7 +8,7 @@
 
 ## Page 1 — Titre
 
-**[Épigraphe]** « Le picea aime les montagnes et le froid. » — Pline l'Ancien, *Histoire naturelle*, XVI, 18 (Ier siècle), traduction d'Émile Littré (1848)
+**[Épigraphe]** « Le picea aime les montagnes et le froid […] arbre funèbre qu'on met aux portes comme emblème de mort, et qui verdoie pour les bûchers. » — Pline l'Ancien, *Histoire naturelle*, XVI, 18 (Ier siècle), traduction d'Émile Littré (1848)
 
 **[Auteur]** Pascal Obstetar
 
@@ -75,8 +75,6 @@ Au tome 1, je vous ai raconté ce qui pousse quand j'oublie. Au tome 2, ce qui p
 
 **[Citation]** « Elle était toute noire ; mais elle a passé l'hiver dernier aux champs et il lui reste de la neige. » — Jules Renard, « La Pie », *Histoires naturelles* (1896)
 
-**[Citation]** « …arbre funèbre qu'on met aux portes comme emblème de mort, et qui verdoie pour les bûchers. » — Pline l'Ancien, *Histoire naturelle*, XVI, 18 (Ier siècle), traduction d'Émile Littré (1848) [suite de la phrase de l'épigraphe : à garder ici ou à réunir page 1]
-
 **[Légende]** Le geai des chênes dans la forêt du Risoux, en fin d'hiver, un cône d'épicéa dans le bec, devant un tronc écorcé ; des plaques d'écorce sur la neige ; au fond, des épicéas chargés de cônes pendants. L'épicéa commun, *Picea abies*, porte des cônes pendants qui s'ouvrent par temps sec, de janvier à avril, puis tombent entiers (1). Les traits gravés sous l'écorce sont les galeries d'un insecte, le typographe : une galerie droite dans le sens du tronc, creusée par la femelle, et les galeries de ses larves, qui s'en écartent à angle droit et s'élargissent à mesure que la larve grossit (2).
 
 **(1)** *Flore forestière française*, t. 2, p. 391 : cônes de 10 à 16 cm, pendants à maturité, tombant sans se désarticuler [1]. Ouverture à la fin de l'hiver : Mastweb [42]. Le geai des chênes mesure 34 cm (waldwissen.net, WSL, fiche « Le geai des chênes » ; tome 2, source [32]).
@@ -121,6 +119,8 @@ De loin, un quatrième signe : le tronc. Roux et écailleux, c'est un épicéa ;
 
 Dans le Jura et en Savoie, on disait la **pesse** — le même mot que *picea*, usé par les siècles. Une forêt d'épicéas s'appelle encore une *pessière* (1). Un village du Haut-Jura porte ce nom : La Pesse (2). En Suisse romande, on l'appelle le sapin rouge, pour son écorce (3). La *Flore forestière* lui connaît une douzaine de noms : sapin de Norvège, sapin du Nord, sapin à poix, sérente, pin pleureur, sapinette, gentil sapin (8).
 
+**[Bulle]** « Sapin de Norvège, sapin du Nord, sapin à poix, gentil sapin. Douze noms, et pas un de juste : ce n'est pas un sapin. »
+
 **La famille.** Les Pinacées, avec les sapins, les pins, le mélèze et le douglas. Il atteint 50 mètres de haut et vit jusqu'à 300 ans en montagne (8).
 
 **Où le trouver.** Partout, et c'est le sujet de ce livre. En Europe, l'épicéa a trois domaines séparés : les Alpes et les massifs voisins ; les Carpates et leurs abords ; le Nord, de la Scandinavie à la Russie (4). En France, il n'est chez lui que dans le Jura et les Alpes, entre 700 et 2 000 mètres d'altitude (8), et sur de petites surfaces dans les Vosges (4). Il lui faut plus de mille millimètres de pluie par an, bien répartis, et une température moyenne de 5 à 8 °C sur l'année (4).
@@ -139,12 +139,6 @@ Tout le reste a été planté : le Massif central, le Nord-Est, les Pyrénées, 
 
 **[Bulle]** « L'étoile rouge, c'est le Risoux. Un cran plus haut que l'an dernier. »
 
-**[Bulle — page de droite]** « Chez lui dans deux massifs, planté partout ailleurs, et payé par une caisse de l'État. Je note : la victime n'était pas chez elle. »
-
-**[Bulle — page de droite]** « Mille millimètres de pluie par an, et du frais. Retenez ça pour la suite. »
-
-**[Bulle — page de droite]** « La pesse, la pessière, La Pesse. On peut habiter un arbre. »
-
 **(1)** Office québécois de la langue française, fiche « pessière » : *pesse*, ancien nom franc-comtois et savoyard de l'épicéa [21] ; étymologie par *picea* et *pix* [à asseoir sur un dictionnaire étymologique].
 **(2)** Parc naturel régional du Haut-Jura, fiche « Les crêtes du Nerbier » [21].
 **(3)** ForêtSuisse, communiqué du 26 novembre 2024 [22].
@@ -158,7 +152,7 @@ Tout le reste a été planté : le Massif central, le Nord-Est, les Pyrénées, 
 
 ## Annexe — Ce qui reste à relever pour ces pages
 
-- **Citations, relevées en ligne le 3 décembre 2026, à collationner sur une édition imprimée avant parution.** Pline XVI, 18, traduction Littré (remacle.org) : épigraphe et pages 4-5 ; l'épigraphe omet la parenthèse de Littré « (faux sapin, abies excelsa, DC.) » ; une coquille de la page en ligne (« dè la racine ») est corrigée en « dès ». **Vérifier que l'épigraphe ne double pas la citation de Pline XVI, 18 du tome 2.** Renard, *Histoires naturelles*, éd. Flammarion (Projet Gutenberg n° 44255) : pages 2 et 3. Virgile, *Géorgiques* II, traduction Nisard (Wikisource) : page 6-7, relevée en fragment, à collationner. **Reste à trouver** : la seconde citation de la page 3. Ramuz n'est pas encore dans le domaine public en France.
+- **Citations, relevées en ligne le 3 décembre 2026, à collationner sur une édition imprimée avant parution.** Pline XVI, 18, traduction Littré (remacle.org) : épigraphe et pages 4-5 ; depuis le 3 décembre 2026, l'épigraphe réunit le début et la fin de la phrase de Pline, la coupure marquée par […] (ponctuation de Littré à ce point : à collationner) ; l'épigraphe omet la parenthèse de Littré « (faux sapin, abies excelsa, DC.) » ; une coquille de la page en ligne (« dè la racine ») est corrigée en « dès ». **Vérifier que l'épigraphe ne double pas la citation de Pline XVI, 18 du tome 2.** Renard, *Histoires naturelles*, éd. Flammarion (Projet Gutenberg n° 44255) : pages 2 et 3. Virgile, *Géorgiques* II, traduction Nisard (Wikisource) : page 6-7, relevée en fragment, à collationner. **Reste à trouver** : la seconde citation de la page 3. Ramuz n'est pas encore dans le domaine public en France.
 - **La planche** (p. 4-5) : contrôlée sur la *Flore*, t. 2, p. 390-391, le 3 décembre 2026. Restent à constater en main : l'aiguille qui pique et qui roule, les écailles du cône.
 - **Les noms** (p. 6-7) : dates des noms latins ; « fuve » et autres noms jurassiens. Taille, longévité et étymologie : faits sur la *Flore*.
 - **Les cousins** (p. 6-7) : la *Flore* figure l'épicéa d'Engelmann, pas celui de Serbie.

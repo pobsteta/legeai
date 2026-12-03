@@ -41,4 +41,4 @@ bande("p04-05-rameau-cone_IfGEEbjtvE.jpg", 36.3, 10)          # cône : 580 px p
 bande("p15-galeries_WDJoSURcXe.jpg", 38.0, 10)                # galerie maternelle : environ 340 px, soit 9 cm (fourchette 8-15 cm)
 bande("p19-trois-cones-manges_WDJmnbFcXe.jpg", 48.0, 10)        # cône du pic : environ 660 px, soit près de 14 cm (Flore : 10 à 16 cm)
 bande("p26-cone-sec-mouille_ks8ggAV16B.jpg", 37.8, 10)        # cône fermé : 492 px pour 13 cm
-bande("p11-typographe-resine_nVwDDh8YQD.jpg", 135, mm=True, avec_piece=False)   # corps : 676 px pour 5 mm
+bande("p11-typographe-d-apres-photo.jpg", 243, mm=True, avec_piece=False)   # corps : environ 1 215 px, posé à 5 mm (4,5 à 6 mm)

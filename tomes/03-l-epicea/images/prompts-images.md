@@ -87,3 +87,7 @@ Figures et cartes : `p47-carte-crise-scolytes` (schéma par régions, chiffres d
 ## Reprise du 3 décembre 2026, soir — ouverture (page 3)
 
 `p03-jacques-cone-tronc-grave_KLo4gGEkqp` remplace `BhZaaEDoQR`, à la demande de l'auteur : sur le tronc écorcé, les galeries des larves partent fines de la galerie centrale et s'élargissent en s'en écartant, jusqu'à une loge. Trois essais (`KLo4gGEkqp`, `fH0l59UCDY`, `LwvROTtswO`), le premier retenu. Le Jacques est conforme à sa planche ; le cône tenu fait à peu près la moitié de l'oiseau. Réserve : les systèmes de galeries sont dessinés très gros par rapport au tronc. 405 crédits.
+
+## Reprise du 3 décembre 2026, soir — le typographe (page 11)
+
+`p11-typographe-d-apres-photo` remplace `nVwDDh8YQD` (dents en trop). Ce n'est pas une image générée : c'est un dessin au trait tiré, par traitement d'image local (`PIL`, trait par « dodge » et hachures), d'une macrophotographie fournie par l'auteur le 3 décembre 2026 ; l'envoi de la photo à Magnific n'a pas été possible depuis la session. La morphologie est donc celle de la photo : dents de la déclivité, pronotum en capuchon, pilosité. Barre : 243 px pour 1 mm, le corps posé à 5 mm (4,5 à 6 mm). **Auteur et droits de la photographie à confirmer : tant que ce n'est pas fait, l'image et le PDF qui la contient ne sont pas déposés sur le dépôt public.**

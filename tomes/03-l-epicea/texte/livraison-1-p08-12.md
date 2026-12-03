@@ -14,6 +14,16 @@
 
 *La neige s'en va tard, par le pied des troncs d'abord. Les derniers cônes de l'an passé pendent encore, ouverts, vides, la pointe en bas. L'épicéa n'a rien changé de tout l'hiver. Au bout de chaque rameau, un bourgeon brun, fermé, attend sous sa coiffe.*
 
+**[Bulle]** « Bout du royaume, dit la carte. Moi, je passe d'un côté à l'autre sans montrer mes plumes. »
+
+**[Bulle]** « Des noms gravés dans la roche depuis la Révolution. Ici, tout le monde signe. Même sous l'écorce. »
+
+**[Bulle]** « La neige s'en va par le pied des troncs. C'est là que je cherche en premier. »
+
+**[Bulle]** « Des cônes ouverts, vides, la pointe en bas. Je suis arrivé après la distribution. »
+
+**[Bulle]** « Rien n'a changé de tout l'hiver ? Regardez le bout des rameaux : ça attend. »
+
 **[Légende]** Un grand épicéa à la fonte des neiges : la neige ne tient plus qu'en plaques, de vieux cônes pendent sous les branches hautes ; à droite, un hêtre encore nu. [Dessin d'après description : à remplacer par la photographie de l'arbre suivi, depuis le point de vue fixe.]
 
 **[Page libre — Citation]** « Le pin et le picea bourgeonnent environ quinze jours avant le sapin. » — Pline l'Ancien, *Histoire naturelle*, XVI, 43 (Ier siècle), traduction d'Émile Littré (1848) [opinion d'un auteur ancien : le suivi d'aujourd'hui donne deux jours d'écart, page 9]
@@ -24,11 +34,11 @@
 
 L'épicéa est vert toute l'année, et pourtant il a un printemps. Il tient dans un bourgeon.
 
-Le bourgeon est coiffé d'un petit capuchon d'écailles brunes. Quand la pousse grossit dessous, elle le soulève et le porte un moment sur sa tête, puis il tombe [la *Flore* dit seulement : bourgeons ovoïdes, non résineux ; la coiffe reste à sourcer]. La pousse qui sort est vert clair, molle, ses aiguilles serrées en pinceau. En quelques semaines elle s'allonge, ses aiguilles s'écartent tout autour du rameau, durcissent et foncent.
+Le bourgeon est coiffé d'un petit capuchon d'écailles brunes. Quand la pousse grossit dessous, elle le soulève et le porte un moment sur sa tête, puis il tombe (4). La pousse qui sort est vert clair, molle, ses aiguilles serrées en pinceau. En quelques semaines elle s'allonge, ses aiguilles s'écartent tout autour du rameau, durcissent et foncent.
 
-Quand ? En montagne, de la mi-avril à la mi-juin, selon l'altitude et l'année (1). Dans les forêts françaises suivies par l'Office national des forêts de 1997 à 2003, les bourgeons de l'épicéa se sont ouverts en moyenne autour du **10 mai** (2). Au Risoux, à plus de 1 200 mètres, comptez plus tard [date à observer sur l'arbre suivi].
+Quand ? En montagne, de la mi-avril à la mi-juin, selon l'altitude et l'année (1). Dans les forêts françaises suivies par l'Office national des forêts de 1997 à 2003, les bourgeons de l'épicéa se sont ouverts en moyenne autour du **10 mai** (2). Au Risoux, à plus de 1 200 mètres, comptez plus tard : en montagne, le débourrement peut attendre la mi-juin (1).
 
-L'épicéa ne refait pas tout son feuillage chaque année. Il garde ses aiguilles plusieurs années [durée à sourcer], et chaque printemps n'ajoute qu'une pousse au bout de chaque rameau. Il supporte les très grands froids de l'hiver et souffre peu des gelées de printemps (3).
+L'épicéa ne refait pas tout son feuillage chaque année. Il garde ses aiguilles environ six ans (5), et chaque printemps n'ajoute qu'une pousse au bout de chaque rameau. Il supporte les très grands froids de l'hiver et souffre peu des gelées de printemps (3).
 
 **[Encadré — Chez le sapin]** Il ouvre ses bourgeons deux jours plus tard en moyenne, le 12 mai, dans le même réseau de suivi (2). Et lui craint les gelées de mai (tome 2, page 9). Même calendrier, deux tempéraments.
 
@@ -40,9 +50,15 @@ L'épicéa ne refait pas tout son feuillage chaque année. Il garde ses aiguille
 
 **[Bulle — page de droite]** « Une pousse par rameau et par an. Comptez les étages : vous avez l'âge de la branche. »
 
+**[Bulle — page de droite]** « Vert clair d'abord, sombre ensuite. La pousse de l'année se voit de loin. »
+
+**[Bulle — page de droite]** « Six ans sur la branche, puis elle tombe. Une aiguille a le temps de voir venir. »
+
 **(1)** CREA Mont-Blanc, Phénoclim, fiche « Épicéa » : débourrement de la mi-avril à la mi-juin [32].
 **(2)** Lebourgeois F. et al., réseau RENECOFOR, phénologie 1997-2003 (tome 2, source [23]) : débourrement moyen de l'épicéa le 10 mai, du sapin pectiné le 12 mai.
 **(3)** Ministère de l'Agriculture, fiche *Picea abies*, 2020 : très résistant au froid, peu touché par les gelées de printemps [27] ; *Flore forestière française*, t. 2, p. 391 : très résistante au froid, peu sensible aux gelées de printemps, débourrement tardif [1].
+**(4)** Le capuchon d'écailles se voit sur les photographies de bourgeons en débourrement reçues le 3 décembre 2026 ; la *Flore forestière française*, t. 2, p. 391, dit seulement : bourgeons ovoïdes, non résineux [1]. Description d'observation, sans source écrite.
+**(5)** CREA Mont-Blanc, Phénoclim, fiche « Épicéa » : les aiguilles restent environ six ans sur les branches [32].
 
 ---
 
@@ -61,6 +77,10 @@ Un épicéa ne fleurit pas avant vingt ou trente ans quand il a de la place, et 
 **[Bulle]** « Elle se dresse pour le pollen, puis elle se couche. Je n'aurais pas fait autrement. »
 
 **[Bulle]** « De la poudre jaune partout. Ce n'est pas moi. »
+
+**[Bulle]** « Deux sortes de fleurs sur le même arbre. Il fait les questions et les réponses. »
+
+**[Bulle]** « Vingt ou trente ans avant la première fleur. Moi, à cet âge-là… non, je n'ai jamais eu cet âge-là. »
 
 **[Page libre — Citation]** « Le sapin porte vers le solstice d'été des fleurs couleur de safran, et la graine est mûre après le coucher des Pléiades. » — Pline l'Ancien, *Histoire naturelle*, XVI, 43 (Ier siècle), traduction d'Émile Littré (1848) [Pline parle ici du sapin ; à garder pour la couleur du pollen, ou à remplacer]
 
@@ -84,11 +104,15 @@ L'arbre répond. À l'endroit de la morsure, il envoie de la résine, qui englue
 
 Alors pourquoi tant d'arbres morts ? Parce que cette défense a deux conditions. Il faut que l'arbre ait de quoi la payer. Et il faut que les attaquants ne soient pas trop nombreux. La suite de l'enquête tient dans ces deux phrases.
 
-**[Légende]** Le typographe de profil, très grossi : la barre mesure un millimètre. L'arrière des élytres est creusé et bordé de quatre dents de chaque côté (2) [le dessin en montre davantage ; un second essai en donne sept : le générateur ne sait pas les compter, la planche est à faire dessiner à la main]. À droite, une goutte de résine sur l'écorce. [Reste à dessiner : l'insecte grandeur nature, à côté d'un grain de riz.]
+**[Légende]** Le typographe de profil, très grossi, dessiné d'après une photographie : la barre mesure un millimètre. Le corps est couvert de longs poils ; la tête se cache sous le pronotum, bombé comme un capuchon ; à l'arrière, les élytres sont creusés et bordés de dents, quatre de chaque côté (2) — on voit ici celles d'un côté. [Photographie fournie par l'auteur le 3 décembre 2026 : auteur et droits à confirmer avant publication. Restent à dessiner : la goutte de résine sur l'écorce ; l'insecte grandeur nature, à côté d'un grain de riz.]
 
 **[Bulle]** « Un coupable de cinq millimètres. J'attendais mieux. »
 
 **[Bulle]** « Seize degrés et demi. En dessous, il reste couché. Je le comprends. »
+
+**[Bulle]** « Il se pose au hasard, puis il goûte. Je connais des gourmets plus pressés. »
+
+**[Bulle]** « Le mâle entre le premier et prépare la chambre. Je note : il y a préméditation. »
 
 **[Bulle — page de droite]** « L'arbre se défend avec de la résine. Je note : la victime n'était pas sans armes. »
 
@@ -133,7 +157,7 @@ En attendant, je mange. Un geai mange de tout : des graines, des baies, des inse
 ## À vérifier avant le texte définitif
 
 - Page 8 : la phrase entre crochets dépend de la feuille de Cassini ; « au temps de François Ier » repose sur « début du XVIe siècle » [5], à resserrer sur une date ; le Livre d'or, à voir sur place.
-- Page 9 : la coiffe du bourgeon ; la durée de vie des aiguilles ; la date au Risoux.
+- Page 9 : la coiffe du bourgeon reste sans source écrite (note 4) ; la date exacte au Risoux, à observer sur l'arbre suivi.
 - Page 10 : couleur et position des fleurs ; le basculement du cône (tout le dessin en dépend). Modèle de dessin fourni par l'auteur le 3 décembre 2026 : planche « 25. Picea excelsa Link », signée WM, que j'attribue à Walter Müller dans la *Flora von Deutschland, Österreich und der Schweiz* d'O. W. Thomé, 1885 [attribution, date et domaine public à vérifier]. Elle montre le chaton mâle, les jeunes cônes femelles rouges et dressés au bout des rameaux, un cône rose qui s'incline, le cône mûr pendant. Une planche ancienne guide le dessin ; elle ne remplace pas une source pour les couleurs.
 - Page 11 : une à deux ou deux à trois femelles ; la comparaison « grain de riz ».
 - EUFORGEN [33] dit l'épicéa tolérant à l'ombre, la fiche du ministère [27] dit qu'il lui faut de la lumière pour se régénérer : à régler avant la page 31.
