@@ -196,19 +196,11 @@ Cinq découvertes ou usages nouveaux de moins de quinze ans, chacun avec son sta
 
 **La question qui reste.** L'épicéa a sa place dans le Jura depuis six ou sept mille ans. L'aura-t-il encore dans cent ans ?
 
-**[Légende]** Cinq blocs : l'année en grand, la pastille de statut, la découverte en deux lignes.
-
 **[Bulle]** « On lit son ADN dans la vase et ses malheurs depuis l'espace. Moi, je le regarde d'une branche. Chacun sa méthode. »
 
 **[Bulle]** « Vingt milliards de lettres pour un seul arbre. Et moi qui trouvais ce livre long. »
 
 **[Bulle]** « Depuis l'espace, on voit les arbres changer de couleur. D'ici aussi, mais plus tard. »
-
-**[Bulle — page de droite]** « Cinq cases, trois couleurs. Le vert, c'est ce qu'on sait. »
-
-**[Bulle — page de droite]** « Le roux, c'est ce qu'on essaie. Le gris, ce qu'on cherche encore. »
-
-**[Bulle — page de droite]** « Cinq nouvelles en quinze ans. L'arbre est vieux, la science moins. »
 
 **(1)** Nystedt B. et al., 2013, *Nature* 497 : 579-584 [13].
 **(2)** Nota K. et al., 2022, *Nature Communications* 13 : 1333 [18].
