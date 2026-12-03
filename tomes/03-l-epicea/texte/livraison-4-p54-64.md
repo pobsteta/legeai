@@ -198,7 +198,7 @@ Les notes, en fin de volume, donnent à chaque chiffre son auteur et son année 
 
 **Documents anciens et photographies.** Photographies de référence réunies par l'auteur.
 
-**Images.** Les illustrations de ce livre sont des dessins générés avec un outil d'intelligence artificielle (Magnific) d'après les descriptions de l'auteur et sous sa direction, puis contrôlés sur ses photographies de référence et sur la *Flore forestière française* ; le typographe de la page 11 est dessiné d'après une photographie. Les cartes et les graphiques sont dessinés en vectoriel d'après les données citées.
+**Images.** Les illustrations de ce livre sont des dessins générés avec un outil d'intelligence artificielle (Magnific) d'après les descriptions de l'auteur et sous sa direction, puis contrôlés sur ses photographies de référence et sur la *Flore forestière française*. Les cartes et les graphiques sont dessinés en vectoriel d'après les données citées.
 
 **[Bulle]** « Deux pages de sources, et une seule sur moi : Jules Renard. Il a tout compris en une phrase. »
 

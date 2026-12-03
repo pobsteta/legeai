@@ -116,3 +116,7 @@ Page 16, 3 décembre 2026, 19 h : `p16-epicea-attaque-trois-signes_LwvZdAzswO` r
 Page 21, 3 décembre 2026, 19 h : le cône coupé (`SyE2lehUb8`) était dessiné dressé, pédoncule en bas, comme un cône de sapin. Il est retourné : pédoncule en haut, pointe en bas, écailles couchées vers la pointe. Réserves : graines dessinées trop grosses, écailles trop épaisses et trop courbes pour un cône fermé ; c'est un schéma.
 
 Page 11, 3 décembre 2026, 19 h : le dessin au trait tiré de la photo était peu lisible. Remplacé par la photographie elle-même, détourée sur fond blanc, ombres éclaircies, contours renforcés (traitement local, `PIL`). Ce n'est plus un dessin : c'est la photo retouchée. Auteur et droits toujours à confirmer ; toujours hors du dépôt public.
+
+## Page 11, 3 décembre 2026, 19 h — le typographe, planche d'entomologiste
+
+`p11-typographe-planche_4RKMqV89Aa` remplace toutes les versions précédentes, dont celles tirées de la photographie (retirées, jamais déposées). Dessin généré d'après une description écrite de l'insecte, dans le style d'une planche d'entomologiste ; la photographie reçue n'a pas été donnée au générateur, elle a servi au contrôle. Quatre essais (`5jB4ey5Kxe`, `4RKMqV89Aa`, `huYLGjDvqL`, `eIiq9HedqL`), le deuxième retenu : quatre dents au bord de la déclivité, la troisième la plus grosse, conforme à la fiche du DSF. Réserves : élytres un peu plus longs que sur la photo, massue de l'antenne portée trop loin de la tête. Barre : 187 px pour 1 mm, corps posé à 5 mm. 540 crédits.
