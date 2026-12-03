@@ -83,8 +83,6 @@ On entend dire qu'un bon hiver les tuera. C'est faux. L'adulte résiste à moins
 
 **[Bulle]** « Ce n'est pas le froid qui l'arrête, c'est la longueur des jours. Il lit le calendrier mieux que moi. »
 
-**[Page libre — Citation]** [à choisir et à vérifier]
-
 **(1)** Nageleisen L.-M., Grégoire J.-C., « Une vie de typographe », *Revue forestière française*, 2021 [24].
 
 ---

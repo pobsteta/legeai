@@ -191,8 +191,6 @@ Presque tout cela s'est passé là où l'épicéa avait été planté. De 1946 �
 
 **[Bulle]** « Planté par millions, mort par millions. Entre les deux, cinquante ans. »
 
-**[Page libre — Citation]** [à choisir et à vérifier]
-
 **(1)** Ministère de l'Agriculture, fiche *Picea abies*, 2020 [27].
 **(2)** IGN, inventaire forestier national, résultats 2026 [11].
 **(3)** Ministère de l'Agriculture, plan scolytes [8].
@@ -217,8 +215,6 @@ Après, on replante. Les forestiers du Jura misent sur le mélange : le sapin, l
 **[Légende]** Une coupe, quelques années après : des souches, et entre elles de jeunes arbres mêlés, feuillus et résineux ; au fond, la forêt restée debout et trois épicéas morts laissés sur pied.
 
 **[Bulle]** « Moins de dix ans, d'ordinaire. J'ai noté "d'ordinaire". »
-
-**[Page libre — Citation]** [à choisir et à vérifier]
 
 **(1)** Nageleisen L.-M., Grégoire J.-C., « Une vie de typographe », 2021 [24].
 **(2)** DSF, rencontres franco-allemandes du massif jurassien, juin 2025 [10].
