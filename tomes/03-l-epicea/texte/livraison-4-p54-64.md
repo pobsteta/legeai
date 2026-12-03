@@ -133,9 +133,9 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 
 **Un épicéa de pré-bois.** Il n'a pas d'adresse : cherchez-le dans n'importe quelle pâture du Haut-Jura, au bord d'un chemin [un sujet à choisir et à situer par l'auteur].
 
-**Ailleurs** : [un épicéa remarquable des Vosges, un des Alpes : à choisir sur les inventaires d'arbres remarquables ; positions par le géocodeur de l'IGN].
+**Les épicéas du Roi de Rome** (Levier, Doubs). Plantés en 1811, l'année où naît le fils de Napoléon, au bord de la Route des Sapins (4). Ce sont des épicéas que des forestiers ont plantés il y a plus de deux siècles, et qui sont toujours debout : le quatrième cercle de la page 30, en très vieux. [Nombre d'arbres, hauteur, tour et fiche de l'association A.R.B.R.E.S. : à relever sur carte.arbres.org, département 25 ; position par le géocodeur de l'IGN ; état sanitaire à voir sur place.]
 
-**[Légende]** Carte « à la Cassini » : le Risoux, Bois-d'Amont, La Pesse, la vallée de Joux ; en médaillon, la France, avec les épicéas choisis ailleurs.
+**[Légende]** Carte « à la Cassini » : le Risoux, Bois-d'Amont, La Pesse, la vallée de Joux, et plus au nord Levier et sa Route des Sapins.
 
 **[Bulle]** « Le Risoux d'un côté, le Risoud de l'autre. Les arbres ne font pas la différence. »
 
@@ -144,6 +144,7 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 **(1)** Montagnes du Jura, fiches « La forêt du Risoux » et « Le Livre d'or du Risoux » [34].
 **(2)** Parc naturel régional du Haut-Jura, fiche « La forêt du Risoux » [5] ; INPN [48].
 **(3)** Vallée de Joux Tourisme, « Sentier didactique du bois de résonance du Risoud » [à vérifier sur le site de l'office].
+**(4)** Doubs Tourisme, « Balade sur la Route des Sapins » (Levier, Gevresin, Villeneuve-d'Amont) ; macommune.info, « Route des sapins à Levier » : « Épicéas du Roi de Rome. Plantés en 1811 » [69]. Sources de tourisme, à doubler par l'ONF et par la fiche de l'association A.R.B.R.E.S. Choix de l'auteur du 3 décembre 2026.
 
 ---
 
@@ -266,6 +267,8 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 ---
 
 ## Annexe — Ce qui reste à faire sur le tome 3
+
+**Décision de l'auteur du 3 décembre 2026 — page 58.** Les arbres remarquables seront ceux de Levier (Doubs), à relever sur carte.arbres.org ; le bois de résonance sera montré par les peuplements du Risoux. Les épicéas « des Vosges et des Alpes » sont abandonnés. Une photographie reçue avec la décision — une futaie de grands fûts droits le long d'un chemin herbeux, hêtres en sous-étage — est notée pour cette page [lieu exact et auteur à préciser : Levier ou Risoux ?].
 
 **Décisions de l'auteur en attente**
 - La couleur du tome (proposition : roux de cône).

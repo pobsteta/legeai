@@ -233,5 +233,6 @@ Voir la fiche de terrain du Haut-Jura.
 [66] Cahier de Noël Buffard, fondateur du Musée de la Boissellerie (numérisé en 2019) et ses coupures de presse (page 48).
 [67] INPN, fiche *Thanasimus formicarius* : couleurs du clairon (pages 42-43).
 [68] waldwissen.net (WSL), « Le pic tridactyle » ; Bütler R., Wermelinger B., 2015, *La Forêt* 9/15 (pages 40-41).
+[69] Doubs Tourisme, « Balade sur la Route des Sapins » ; macommune.info, « Route des sapins à Levier » : épicéas du Roi de Rome, plantés en 1811 (page 58, choix de l'auteur du 3 décembre 2026 : arbres remarquables de Levier, à relever sur carte.arbres.org ; bois de résonance : peuplements du Risoux).
 Contrôle sur la *Flore forestière française*, t. 2, p. 390-391 [1], fait le 3 décembre 2026 sur les pages photographiées par l'auteur : planche, noms, taille, longévité, lumière, enracinement, usages. Détail dans l'annexe de la livraison 4.
 [26] Reporterre, « Avec la futaie jardinée… » (Lajoux, Bois-d'Amont) : épicéas de 1 000 à 1 300 m, jusqu'à 200 ans ; boîtes du mont-d'or. À doubler d'une source forestière.
