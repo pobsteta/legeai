@@ -36,9 +36,7 @@ o.append(f'<g stroke="{SEP}" stroke-width="3.5">' + "".join(g) + '</g>')
 # repère de travail : position du géocodeur de l'IGN
 x, y = px(6.06248, 46.961126)
 o.append(f'<g><circle cx="{x:.0f}" cy="{y:.0f}" r="95" fill="none" stroke="{ROUGE}" stroke-width="7" stroke-dasharray="22 14"/>'
-         f'<circle cx="{x:.0f}" cy="{y:.0f}" r="9" fill="{ROUGE}"/>'
-         f'<rect x="{x-520:.0f}" y="{y-205:.0f}" width="1040" height="92" rx="8" fill="{PAP}" fill-opacity=".88" stroke="{ROUGE}" stroke-width="3"/>'
-         f'<text x="{x:.0f}" y="{y-143:.0f}" {F} font-size="50" font-style="italic" fill="{ROUGE}" text-anchor="middle">position donnée par l\'IGN (calage approché)</text></g>')
+         f'<circle cx="{x:.0f}" cy="{y:.0f}" r="9" fill="{ROUGE}"/></g>')
 # rose des vents
 cx, cy = M + IW - 300, M + 330
 o.append(f'<g transform="translate({cx} {cy})" stroke="{SEP}" stroke-width="5" fill="{SEP}"><circle r="150" fill="{PAP}" fill-opacity=".8"/><circle r="104" fill="none" stroke-width="3"/>'
