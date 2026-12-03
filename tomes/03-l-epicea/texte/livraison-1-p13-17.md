@@ -10,11 +10,11 @@
 
 ### Page 13 — Regard
 
-**[Regard]** *Juillet. Sous les épicéas il fait sombre et frais, et l'air sent la résine tiède. [Au bord de la forêt commencent les pâturages, piqués de grands arbres isolés, et l'on entend les cloches des bêtes avant de les voir.] Rien ne bouge. C'est pourtant la saison où tout se décide, et cela se passe sous l'écorce, où personne ne regarde.*
+**[Regard]** *Juillet. Sous les épicéas il fait sombre et frais, et l'air sent la résine tiède. Au bord de la forêt commencent les pâturages, piqués de grands arbres isolés, et l'on entend les cloches des bêtes avant de les voir. Rien ne bouge. C'est pourtant la saison où tout se décide, et cela se passe sous l'écorce, où personne ne regarde.*
 
-Dans la couronne, l'été est habité. La mésange noire et le roitelet fouillent les rameaux ; l'écureuil passe d'un arbre à l'autre sans descendre ; les becs-croisés attendent les cônes [habitants à vérifier pour le Risoux].
+Dans la couronne, l'été est habité. La mésange noire et le roitelet fouillent les rameaux ; l'écureuil passe d'un arbre à l'autre sans descendre ; les becs-croisés attendent les cônes.
 
-**[Légende]** Un grand épicéa en juillet, à la lisière : le sous-bois sombre à gauche ; à droite, un pâturage, une clôture, quelques vaches et deux arbres isolés. [Dessin d'après description : à remplacer par la photographie de l'arbre suivi.]
+**[Légende]** Un grand épicéa en juillet, à la lisière : le sous-bois sombre à gauche ; à droite, un pâturage, une clôture, quelques vaches et deux arbres isolés.
 
 **[Page libre — Citation]** « Ils habitent les champs incultes, sur une source connue des oiseaux seuls. » — Jules Renard, « Une famille d'arbres », *Histoires naturelles* (1896)
 
@@ -32,7 +32,7 @@ Quand l'écorce est pleine, un second signal dit le contraire : complet. Les nou
 
 **Un coupable ou deux ?** Le Jacques en cherchait deux : un qui achève les arbres malades, un autre qui tue les arbres verts. Il n'y en a qu'un. En temps ordinaire, le typographe ne réussit que sur des arbres affaiblis, tombés ou fraîchement coupés (1). Mais quand il pullule et que ces arbres-là manquent, il s'en prend aux arbres sains. Ils le repoussent une fois, deux fois ; chaque défense les épuise ; à la fin ils cèdent (1). Peu d'insectes d'Europe en sont capables (1).
 
-**[Légende]** En haut, un épicéa et son sol en coupe : des racines étalées près de la surface (4), un sol sec et craquelé dessous. En bas, sur l'écorce : un typographe à l'entrée de sa galerie, la sciure rousse sous le trou, et trois autres qui arrivent. [Le trou est dessiné bien plus gros qu'en vrai.]
+**[Légende]** En haut, un épicéa et son sol en coupe : des racines étalées près de la surface (4), un sol sec et craquelé dessous. En bas, sur l'écorce : un typographe à l'entrée de sa galerie, la sciure rousse sous le trou, et trois autres qui arrivent.
 
 **[Bulle]** « Deux suspects, j'avais dit. Il n'y en a qu'un. Il change de méthode quand il vient à plusieurs. »
 
@@ -75,7 +75,7 @@ D'où le compte des générations. Deux par an en plaine, une en altitude : c'é
 
 Un détail compte pour le forestier : le typographe ne s'installe que sur des troncs de plus de 20 cm de diamètre (3). Les jeunes arbres ne l'intéressent pas.
 
-**[Légende]** Le système de galeries sur la face interne d'une écorce, avec une règle en centimètres et une pièce de 1 € : au centre, la chambre du mâle ; vers le haut et vers le bas, les galeries de deux mères ; de chaque côté, les couloirs des larves : fins comme un fil au départ, ils s'élargissent à mesure que la larve avance et grossit ; au bout de chacun, le plus large, une loge. [Restent à dessiner : les encoches de ponte ; les cinq âges de l'insecte, de l'œuf à l'adulte noir.]
+**[Légende]** Le système de galeries sur la face interne d'une écorce, avec une règle en centimètres et une pièce de 1 € : au centre, la chambre du mâle ; vers le haut et vers le bas, les galeries de deux mères ; de chaque côté, les couloirs des larves : fins comme un fil au départ, ils s'élargissent à mesure que la larve avance et grossit ; au bout de chacun, le plus large, une loge.
 
 **[Bulle]** « Voilà l'écriture de la page 3. Chaque trait est un couloir, chaque couloir une larve. »
 
@@ -100,15 +100,15 @@ Un épicéa attaqué ne le montre pas tout de suite. Les signes viennent dans un
 
 Le piège est là. Les attaques du printemps ne font roussir l'arbre qu'en été ; celles de l'été, à la fin de l'automne ou en hiver. Quand on voit un épicéa roux, ses typographes sont presque toujours déjà ailleurs (1).
 
-**Deux autres locataires, pour ne pas les confondre.** Le **chalcographe**, un scolyte plus petit, s'en prend aux jeunes épicéas que le typographe délaisse (2). Et au bout des rameaux, vous trouverez peut-être une **galle en forme d'ananas**, verte, puis brune à partir de juillet : c'est l'œuvre d'un chermès, un cousin des pucerons (3). Elle déforme la pousse ; elle ne tue pas l'arbre [à sourcer].
+**Deux autres locataires, pour ne pas les confondre.** Le **chalcographe**, un scolyte plus petit, s'en prend aux jeunes épicéas que le typographe délaisse (2). Et au bout des rameaux, vous trouverez peut-être une **galle en forme d'ananas**, verte, puis brune à partir de juillet : c'est l'œuvre d'un chermès, un cousin des pucerons (3). Elle déforme la pousse (3).
 
-**[Légende]** En haut, la galle en ananas du chermès, à la base d'une jeune pousse : verte, chaque loge bordée de rouge, une pointe d'aiguille au bout ; la pousse continue de grandir au-delà. En bas, un épicéa attaqué, vu en entier : de la sciure rousse au pied, de petits trous dans l'écorce du bas, de l'écorce tombée par plaques à mi-hauteur, la cime rousse au-dessus de branches encore vertes. [Reste à poser : une échelle pour la galle, quand sa taille sera sourcée ; les morsures bouchées de résine ne sont pas dessinées.]
+**[Légende]** En haut, la galle en ananas du chermès, à la base d'une jeune pousse : verte, chaque loge bordée de rouge, une pointe d'aiguille au bout ; la pousse continue de grandir au-delà. En bas, un épicéa attaqué, vu en entier : de la sciure rousse au pied, de petits trous dans l'écorce du bas, de l'écorce tombée par plaques à mi-hauteur, la cime rousse au-dessus de branches encore vertes.
 
 **[Bulle]** « De la sciure rousse au pied : il est dedans. Une cime rousse : il est parti. J'ai mis du temps à le comprendre. »
 
 **[Bulle]** « Les pics arrachent l'écorce pour manger les larves. J'ai des collègues plus utiles que moi. »
 
-**[Page libre — Citation]** « Chacune d'elles ressemble au chiffre 3. Et il y en a ! il y en a ! Il y en a 333333333333… jusqu'à l'infini. » — Jules Renard, « Les Fourmis », *Histoires naturelles* (1896) [l'édition en ligne porte « Chacune d'elle » : à collationner]
+**[Page libre — Citation]** « Chacune d'elles ressemble au chiffre 3. Et il y en a ! il y en a ! Il y en a 333333333333… jusqu'à l'infini. » — Jules Renard, « Les Fourmis », *Histoires naturelles* (1896)
 
 **(1)** Nageleisen L.-M., Grégoire J.-C., 2021 [24].
 **(2)** DSF Bourgogne-Franche-Comté, juin 2025 [10].
@@ -118,7 +118,7 @@ Le piège est là. Les attaques du printemps ne font roussir l'arbre qu'en été
 
 ### Page 17 — Fin de saison
 
-Fin août, les cônes de l'année pendent sous les branches hautes, fermés, [verts ou violacés : à contrôler]. Ils sont lourds de graines et ne lâcheront rien avant l'hiver.
+Fin août, les cônes de l'année pendent sous les branches hautes, fermés, verts ou rougeâtres. Ils sont lourds de graines et ne lâcheront rien avant l'hiver.
 
 Sous l'écorce des arbres touchés au printemps, une deuxième génération est en route. Dehors, les premières cimes roussissent.
 

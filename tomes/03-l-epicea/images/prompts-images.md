@@ -95,3 +95,18 @@ Figures et cartes : `p47-carte-crise-scolytes` (schéma par régions, chiffres d
 ## Mise en page du 3 décembre 2026, soir
 
 Page 26 : `p26-cone-sec-mouille_ks8ggAV16B-recadre` (les marges latérales coupées) pour que la planche occupe toute la hauteur de la page ; même calage de la règle (37,8 px/cm). Bas de page : 121 bulles du Jacques ajoutées pour combler les pages, sujet par sujet ; chacune reprend un fait déjà écrit et sourcé sur sa page.
+
+## Reprises du 3 décembre 2026, 18 h 30 — pleines pages, sangles, carte
+
+| Page | Fichier | Ce qui change |
+|---|---|---|
+| 33 | p33-plantation-et-foret-melee_gOCGyE3SXO | Refait en hauteur (plantation en haut, forêt mêlée en bas) pour occuper la page. L'extension automatique de l'ancien dessin (`N21pZl16D9`) donnait trois bandes séparées : écartée. |
+| 35 | p35-chablis-galette_s7a2JCkl8e | Refait en hauteur. Extension `XmR5tcmBfo` écartée. |
+| 37 | p37-epicea-de-pre-bois_dt3bI0EXSL | Même dessin, étendu en hauteur (ciel, pâture, muret). |
+| 39 | p39-mort-debout-vingt-ans_SyE4Ek4Ub8-vertical | Même dessin, les deux arbres remontés l'un au-dessus de l'autre. |
+| 42-43 | p42-43-cinq-a-connaitre_mEnjCI3hJQ | Refait en hauteur ; clairon conforme à la description de l'INPN. |
+| 45 | p45-sous-les-epiceas_SyEzPHFUb8 | Refait en hauteur, vu par un promeneur adossé à un tronc. Extension `5jB4xQ7Kxe` écartée. |
+| 49 | p49-sanglier-sangles_ks8NsWt16B | Refait d'après la description des photographies de sangles reçues (aucune n'a été donnée au générateur : elles viennent de sites) : sangles courtes posées en travers du tronc ; fromages cerclés d'une sangle brun-rouge fermée par une cheville. Deux essais. |
+| 50 | p50-carte-cassini-haut-jura | Frontière tracée d'après les limites des communes françaises (france-geojson, IGN Admin Express) ; forêt du Risoux en hachures, emprise approchée (ellipse autour du point de l'IGN). |
+
+Crédits : 4 extensions (520) et 6 générations (810).

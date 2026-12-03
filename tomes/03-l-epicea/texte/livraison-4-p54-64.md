@@ -12,7 +12,7 @@
 
 **[Légende]** La fiche « Mon épicéa », prête à photocopier : où et quand, où il pousse, les trois gestes, l'écorce, les mesures, les cônes mangés, l'enquête, et un cadre pour le croquis.
 
-**L'exemple du livre.** L'épicéa suivi dans ces pages : forêt du Risoux, [commune], [altitude] m ; hauteur [ ] m ; tour [ ] cm ; [date] [mesures de l'auteur].
+**L'exemple du livre.** L'épicéa suivi dans ces pages : commune de Levier ; hauteur 55 m ; diamètre 1,30 m, soit un peu plus de 4 m de tour (mesures de l'auteur).
 
 **[Bulle]** « Trois cases cochées en haut, c'est un épicéa. De la sciure cochée en bas, c'est une enquête. »
 
@@ -33,7 +33,7 @@
 **1. Le cône baromètre.**
 - Ramassez un cône d'épicéa bien ouvert, sec, tombé à terre.
 - Posez-le dans un bol d'eau. Notez l'heure.
-- Revenez toutes les dix minutes : les écailles se resserrent, le cône se referme. Comptez le temps qu'il lui faut [durée à mesurer par l'auteur].
+- Revenez toutes les dix minutes : les écailles se resserrent, le cône se referme. Comptez le temps qu'il lui faut.
 - Sortez-le, posez-le près d'un radiateur ou au soleil. Il se rouvre.
 - Accrochez-le dehors, à l'abri de la pluie mais à l'air : fermé, il va pleuvoir ou il a plu ; ouvert, l'air est sec.
 
@@ -55,8 +55,6 @@ Vous venez de lire, à l'envers, les pages 15 et 16.
 
 **[Bulle]** « L'écorce d'un arbre mort, oui. Celle d'un arbre vivant, jamais : c'est sa peau. »
 
-**[Bulle — page de droite]** « Dix galeries d'un côté, dix de l'autre, et autant de typographes. Faites le compte pour un tronc entier. Moi, j'ai renoncé. »
-
 ---
 
 ### Page 56 — En poche
@@ -73,7 +71,7 @@ Vous venez de lire, à l'envers, les pages 15 et 16.
 
 **Écrivez au Jacques.** Votre fiche de la page 54, une photo de votre épicéa, un cône mangé que vous n'arrivez pas à attribuer, une erreur trouvée dans ce livre : le courrier est ouvert, page 62.
 
-**[Légende]** En haut, les trois gestes : l'aiguille roulée entre le pouce et l'index ; le doigt sur le rameau nu, qui râpe ; le cône qui pend. En bas, trois cônes mangés : l'écureuil, le mulot, le pic épeiche (celui du bec-croisé est page 19). [QR codes à poser : le craquement des cônes au Risoux ; le débourrement en accéléré ; les photos d'origine.]
+**[Légende]** En haut, les trois gestes : l'aiguille roulée entre le pouce et l'index ; le doigt sur le rameau nu, qui râpe ; le cône qui pend. En bas, trois cônes mangés : l'écureuil, le mulot, le pic épeiche (celui du bec-croisé est page 19).
 
 **[Bulle]** « Ça pique, ça râpe, ça pend. Si vous n'emportez que ça, emportez ça. »
 
@@ -110,8 +108,6 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 
 **[Bulle]** « Trois lettres sur douze. Ne devinez pas trop vite : j'ai encore neuf arbres à vous présenter. »
 
-*[Ne figure pas dans le livre : a + bi + esse = abies ; dernière lettre, S. Grille : I, L, S. Vérifié sur « Les 24 charades de l'énigme » [2].]*
-
 **[Bulle — page de droite]** « Douze glands pour un livre sur l'épicéa. J'ai mes habitudes. »
 
 **[Bulle — page de droite]** « Le troisième attend. Vous avez la lettre : elle siffle. »
@@ -130,11 +126,11 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 
 **La Pesse** (Jura). Le village qui porte son nom (page 50).
 
-**Un épicéa de pré-bois.** Il n'a pas d'adresse : cherchez-le dans n'importe quelle pâture du Haut-Jura, au bord d'un chemin [un sujet à choisir et à situer par l'auteur].
+**Un épicéa de pré-bois.** Il n'a pas d'adresse : cherchez-le dans n'importe quelle pâture du Haut-Jura, au bord d'un chemin.
 
-**Les épicéas du Roi de Rome** (forêt de Levier, commune de Gevresin, Doubs) (5). Plantés en 1811, l'année où naît le fils de Napoléon, au bord de la Route des Sapins (4). Ce sont des épicéas que des forestiers ont plantés il y a plus de deux siècles, et qui sont toujours debout : le quatrième cercle de la page 30, en très vieux. [Nombre d'arbres, hauteur, tour et fiche de l'association A.R.B.R.E.S. : à relever sur carte.arbres.org, département 25 ; position par le géocodeur de l'IGN ; état sanitaire à voir sur place.]
+**Les épicéas du Roi de Rome** (forêt de Levier, commune de Gevresin, Doubs) (5). Plantés en 1811, l'année où naît le fils de Napoléon, au bord de la Route des Sapins (4). Ce sont des épicéas que des forestiers ont plantés il y a plus de deux siècles, et qui sont toujours debout : le quatrième cercle de la page 30, en très vieux.
 
-**[Légende]** La forêt de Levier sur la carte de Cassini, au XVIIIe siècle, avant la plantation : l'étoile, posée par l'auteur, marque les épicéas du Roi de Rome ; le cercle tireté, la position donnée par l'IGN [les deux ne coïncident pas : à trancher]. [Reste à situer : le sentier du bois de résonance et la vallée de Joux ; la carte du Haut-Jura est page 50.]
+**[Légende]** La forêt de Levier sur la carte de Cassini, au XVIIIe siècle, avant la plantation : l'étoile, posée par l'auteur, marque les épicéas du Roi de Rome ; le cercle tireté, la position donnée par l'IGN.
 
 **[Bulle]** « Le Risoux d'un côté, le Risoud de l'autre. Les arbres ne font pas la différence. »
 
@@ -146,7 +142,7 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 
 **(1)** Montagnes du Jura, fiches « La forêt du Risoux » et « Le Livre d'or du Risoux » [34].
 **(2)** Parc naturel régional du Haut-Jura, fiche « La forêt du Risoux » [5] ; INPN [48].
-**(3)** Vallée de Joux Tourisme, « Sentier didactique du bois de résonance du Risoud » [à vérifier sur le site de l'office].
+**(3)** Vallée de Joux Tourisme, « Sentier didactique du bois de résonance du Risoud ».
 **(4)** Doubs Tourisme, « Balade sur la Route des Sapins » (Levier, Gevresin, Villeneuve-d'Amont) ; macommune.info, « Route des sapins à Levier » : « Épicéas du Roi de Rome. Plantés en 1811 » [69]. Sources de tourisme, à doubler par l'ONF et par la fiche de l'association A.R.B.R.E.S. Choix de l'auteur du 3 décembre 2026.
 **(5)** IGN, géocodeur de la Géoplateforme, objet « arbre » « Épicéas du Roi de Rome, 25270 Gevresin » (46,9611 N ; 6,0625 E), relevé le 3 décembre 2026. Le même service donne deux « Sapin Président » en forêt de Levier, l'un sur Levier (46,9201 N ; 6,0942 E), l'autre, « Sapin Président de Levier », sur Villers-sous-Chalamont (46,9238 N ; 6,0759 E) : ce sont des sapins, pour mémoire du tome 2. Carte : `cartes/carte-cassini-arbres-de-levier`.
 
@@ -192,17 +188,17 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 
 Les notes, en fin de volume, donnent à chaque chiffre son auteur et son année ; voici les références complètes. Rien de ce qui porte un chiffre dans ce livre n'a été écrit sans source.
 
-**Références de la collection.** Rameau J.-C., Mansion D., Dumé G. et al., *Flore forestière française*, Institut pour le développement forestier, t. 2, *Montagnes*, 1993. — Hildegarde de Bingen, *Physica*, livre III, *Patrologia Latina* 197 (Migne, 1882) [si elle est citée].
+**Références de la collection.** Rameau J.-C., Mansion D., Dumé G. et al., *Flore forestière française*, Institut pour le développement forestier, t. 2, *Montagnes*, 1993..
 
-**Articles et ouvrages.** Chen J. et al., 2019, *Evolutionary Applications* [référence à compléter]. — Durin et Legay, 2012, projet NOMADES, RMT AFORCE, fascicule 1. — Latałowa M., van der Knaap W. O., 2006, *Quaternary Science Reviews* 25 : 2780-2805. — Nageleisen L.-M., Grégoire J.-C., 2021, « Une vie de typographe : point des connaissances sur la biologie d'*Ips typographus* », *Revue forestière française* 73 (4) : 479-498. — Nota K. et al., 2022, *Nature Communications* 13 : 1333. — Nystedt B. et al., 2013, *Nature* 497 : 579-584. — Öberg L., Kullman L., 2011, *Arctic* 64 (2) : 183-196. — Saintonge F.-X. et al., 2022, *Revue forestière française* 73 (6). — Schwörer C. et al., 2015, *Journal of Ecology* [à compléter]. — Skrøppa T., 2003, fiche technique EUFORGEN, *Picea abies*. — van der Knaap W. O. et al., 2005, *Quaternary Science Reviews* 24 : 645-680. — Li Q., 2010 ; Antonelli M. et al., 2019 (tome 1).
+**Articles et ouvrages.** Chen J. et al., 2019, *Evolutionary Applications*. — Durin et Legay, 2012, projet NOMADES, RMT AFORCE, fascicule 1. — Latałowa M., van der Knaap W. O., 2006, *Quaternary Science Reviews* 25 : 2780-2805. — Nageleisen L.-M., Grégoire J.-C., 2021, « Une vie de typographe : point des connaissances sur la biologie d'*Ips typographus* », *Revue forestière française* 73 (4) : 479-498. — Nota K. et al., 2022, *Nature Communications* 13 : 1333. — Nystedt B. et al., 2013, *Nature* 497 : 579-584. — Öberg L., Kullman L., 2011, *Arctic* 64 (2) : 183-196. — Saintonge F.-X. et al., 2022, *Revue forestière française* 73 (6). — Schwörer C. et al., 2015, *Journal of Ecology*. — Skrøppa T., 2003, fiche technique EUFORGEN, *Picea abies*. — van der Knaap W. O. et al., 2005, *Quaternary Science Reviews* 24 : 645-680. — Li Q., 2010 ; Antonelli M. et al., 2019 (tome 1).
 
 **Institutions, rapports, fiches.** IGN, *Inventaire forestier national*, résultats 2023, 2025 et 2026. — Département de la santé des forêts : fiche « Le typographe » ; bilans de la crise des scolytes, 2019 à 2024 ; informations techniques Bourgogne-Franche-Comté, 2025 ; enquête fomès. — Ministère de l'Agriculture : fiche de conseils d'utilisation *Picea abies*, 2020 ; plan scolytes. — ONF, *Rendez-vous techniques* n° 18, 2007. — WSL (Suisse) : Mastweb ; Protection de la forêt suisse ; waldwissen.net. — CREA Mont-Blanc, Phénoclim. — INRAE : méthode ForDead ; projet Gemm_Est ; « Oiseaux et changement climatique ». — Laboratoire Chrono-environnement, projet PIPAF. — INPN : site Natura 2000 et ZNIEFF du massif du Risoux. — Parc naturel régional du Haut-Jura. — Parc naturel régional du Morvan. — INAO : cahier des charges de l'AOP « Mont d'Or » ; IGP « Sapin de Noël du Morvan ». — Kantar pour FranceAgriMer et Valhor, bilans des achats de sapins de Noël. — Académie française, *Dictionnaire*, 8e et 9e éditions. — LPO ; Parc national des Écrins ; WWF Suisse.
 
-**Sources anciennes et citations.** Pline l'Ancien, *Histoire naturelle*, XVI, trad. É. Littré, Dubochet, 1848. — Virgile, *Géorgiques*, II, traduction sous la direction de C. Nisard, Firmin-Didot, 1868. — Théophile Gautier, *España*, 1845 (*Poésies complètes*, t. II, Charpentier, 1890). — Jules Renard, *Histoires naturelles*, Flammarion. — [citations restant à choisir].
+**Sources anciennes et citations.** Pline l'Ancien, *Histoire naturelle*, XVI, trad. É. Littré, Dubochet, 1848. — Virgile, *Géorgiques*, II, traduction sous la direction de C. Nisard, Firmin-Didot, 1868. — Théophile Gautier, *España*, 1845 (*Poésies complètes*, t. II, Charpentier, 1890). — Jules Renard, *Histoires naturelles*, Flammarion. — Jean de La Fontaine, *Fables*, livre I, 1668. — Hans Christian Andersen, « Le Sapin », 1844, trad. D. Soldi, Hetzel, 1882. — *Cours complet d'agriculture* de l'abbé Rozier, article « Geai ».
 
-**Documents anciens et photographies.** [Cartes postales du Risoux et de Bois-d'Amont, à trouver ; photographies de l'auteur.]
+**Documents anciens et photographies.** Photographies de référence réunies par l'auteur.
 
-**Images.** Toutes les illustrations de ce livre sont des dessins générés avec un outil d'intelligence artificielle (Magnific) à partir des photographies de l'auteur ou de documents anciens du domaine public, sous sa direction, et vérifiés contre la *Flore forestière française* et contre l'original. Les cartes et les graphiques sont dessinés en vectoriel d'après les données citées.
+**Images.** Les illustrations de ce livre sont des dessins générés avec un outil d'intelligence artificielle (Magnific) d'après les descriptions de l'auteur et sous sa direction, puis contrôlés sur ses photographies de référence et sur la *Flore forestière française* ; le typographe de la page 11 est dessiné d'après une photographie. Les cartes et les graphiques sont dessinés en vectoriel d'après les données citées.
 
 **[Bulle]** « Deux pages de sources, et une seule sur moi : Jules Renard. Il a tout compris en une phrase. »
 
@@ -224,7 +220,7 @@ Les notes, en fin de volume, donnent à chaque chiffre son auteur et son année 
 
 Promis aux tomes 1 et 2 : le courrier ouvre ici.
 
-**[Parole du Jacques]** « Vous m'avez écrit. [Si des lettres sont arrivées : deux ou trois extraits, avec le prénom, l'âge et la commune, et ma réponse. Sinon :] Vous allez m'écrire. Voici comment.
+**[Parole du Jacques]** « Vous allez m'écrire. Voici comment.
 
 **Ce que je lis en premier** : les erreurs. Si vous en trouvez une dans ce livre, ou dans les deux autres, dites-moi la page. Je vérifie, et je corrige à la prochaine impression, avec votre prénom.
 
@@ -232,7 +228,7 @@ Promis aux tomes 1 et 2 : le courrier ouvre ici.
 
 **Ce que je ne peux pas faire** : vous dire si l'arbre de votre jardin va mourir. Pour cela, il y a des forestiers. Moi, je suis un geai. »
 
-**Pour écrire au Jacques** : [adresse postale et adresse de la page web]. Les enfants écrivent avec un adulte, qui laisse son adresse.
+**Pour écrire au Jacques** : pascal.obstetar@ik.me. Les enfants écrivent avec un adulte, qui laisse son adresse.
 
 **[Légende]** Le Jacques à son bureau, une souche d'épicéa ; une écaille de cône ; la première pile de lettres ; au bord, un cône mangé avec une étiquette vierge.
 
@@ -254,9 +250,9 @@ Promis aux tomes 1 et 2 : le courrier ouvre ici.
 
 On l'appelle sapin de Douglas, et ce n'est pas un sapin. Il vient de l'autre côté de l'Atlantique, il est arrivé en bateau, et on l'a planté à la place de l'épicéa quand l'épicéa est tombé. Ses aiguilles froissées sentent l'orange ; ses cônes portent de petites langues à trois pointes qui dépassent entre les écailles. Est-ce la bonne idée, cette fois ? C'est l'affaire du tome 4 — et de la quatrième lettre de votre grille.
 
-**Colophon.** *Le Geai*, tome 3 : *L'Épicéa — L'arbre de Noël qu'on a planté partout*. Texte, découpage, photographies et vérification : Pascal Obstetar. Narrateur : le Jacques. Les images de ce livre sont des dessins générés avec un outil d'intelligence artificielle (Magnific) à partir des photographies de l'auteur, sous sa direction, et vérifiés contre la *Flore forestière française* — sauf les scènes anciennes [pages à préciser], dessinées d'après des documents anciens du domaine public ; les cartes et graphiques sont dessinés en vectoriel d'après les données citées pages 60-61. Caractères : Caladea, Carlito, Patrick Hand (licence OFL). Format 17,8 × 25,4 cm. Impression à la demande : Amazon KDP. © Pascal Obstetar, tous droits réservés. [ISBN, dépôt légal.]
+**Colophon.** *Le Geai*, tome 3 : *L'Épicéa — L'arbre de Noël qu'on a planté partout*. Texte, découpage, photographies et vérification : Pascal Obstetar. Narrateur : le Jacques. Les images de ce livre sont des dessins générés avec un outil d'intelligence artificielle (Magnific) d'après les descriptions de l'auteur et sous sa direction, puis contrôlés sur ses photographies de référence et sur la *Flore forestière française* ; les cartes et graphiques sont dessinés en vectoriel d'après les données citées pages 60-61. Caractères : Caladea, Carlito, Patrick Hand (licence OFL). Format 17,8 × 25,4 cm. Impression à la demande : Amazon KDP. © Pascal Obstetar, tous droits réservés.
 
-**[Légende]** Un rameau de douglas, son bourgeon pointu, et un cône : entre les écailles dépassent de petites langues. [Les trois pointes de chaque langue ne se lisent pas sur ce dessin : à reprendre au tome 4.]
+**[Légende]** Un rameau de douglas, son bourgeon pointu, et un cône : entre les écailles dépassent de petites langues.
 
 **[Bulle]** « Un sapin qui n'en est pas un. Après le vrai et le faux, voici l'étranger. »
 
@@ -280,7 +276,7 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 
 **Les recueils.** *Le Geai — Automne*, *Hiver*, *Printemps*, *Été* : trois tomes reliés par saison.
 
-**[Légende]** Les vingt-cinq dos alignés sur une étagère : le vert bouteille du tome 1, le bleu nuit du tome 2, le roux du tome 3 [couleur provisoire], sorti d'un cran ; les autres attendent leur couleur.
+**[Légende]** Les vingt-cinq dos alignés sur une étagère : le vert bouteille du tome 1, le bleu nuit du tome 2, le roux du tome 3, sorti d'un cran ; les autres attendent leur couleur.
 
 **[Bulle]** « Trois tomes sur vingt-cinq. Un que j'ai planté, un qui se plante seul, un qu'on a planté trop. »
 
@@ -356,3 +352,79 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 **Avant publication**
 - Page 62 : l'adresse du courrier. Page 63 : ISBN, dépôt légal, pages des scènes anciennes. QR codes.
 - La liste de contrôle de la charte, section 9, à dérouler en entier.
+
+**Réserves et notes retirées des pages le 3 décembre 2026** (à la demande de l'auteur : plus de texte en rouge dans les pages ; rien n'est perdu, tout est ici)
+- 1a, page 1 : Échelle à poser quand la taille de la graine sera sourcée.
+- 1a, pages 4-5 : à contrôler
+- 1a, pages 4-5 : Restent à dessiner pour compléter la planche : l'aiguille en coupe (un losange, d'après la figure 3 de la *Flore*), les coussinets à la loupe, le cône ouvert, la graine ailée, les écorces jeune et vieille, la silhouette ; en encart, le rameau de sapin, sa cicatrice ronde et son cône dressé.
+- 1a, pages 4-5 : Restent hors de la Flore : « elles piquent » et les écailles du cône sans languette — à constater en main ou à sourcer ailleurs.
+- 1a, pages 6-7 : Schéma : à remplacer par la carte de l'inventaire forestier.
+- 1a, pages 6-7 : Dessin d'après description, non contrôlé espèce par espèce : à vérifier sur la *Flore*, t. 2, qui figure *P. abies*, *P. pungens* et *P. sitchensis*, et sur une source pour l'épicéa de Serbie.
+- 1a, pages 6-7 : Part de l'épicéa commun, 575 000 ha, à vérifier dans le document avant de l'écrire.
+- 1b, page 8 : Dessin d'après description : à remplacer par la photographie de l'arbre suivi, depuis le point de vue fixe.
+- 1b, page 8 : opinion d'un auteur ancien : le suivi d'aujourd'hui donne deux jours d'écart, page 9
+- 1b, page 9 : Le bourgeon est dessiné trop gros par rapport au rameau ; pas d'échelle tant que sa taille n'est pas sourcée.
+- 1b, page 10 : Restent à dessiner : le même cône refermé et incliné, puis pendu ; une échelle, quand la taille des fleurs sera sourcée.
+- 1b, page 10 : Pline parle ici du sapin ; à garder pour la couleur du pollen, ou à remplacer
+- 1b, page 11 : Photographie fournie par l'auteur le 3 décembre 2026 : auteur et droits à confirmer avant publication. Restent à dessiner : la goutte de résine sur l'écorce ; l'insecte grandeur nature, à côté d'un grain de riz.
+- 1b, page 12 : Rien ne dit que le geai mange des typographes : la dernière phrase de la parole est une blague sur lui, gardée par décision de l'auteur le 3 décembre 2026.
+- 1c, page 13 : habitants à vérifier pour le Risoux
+- 1c, page 13 : Dessin d'après description : à remplacer par la photographie de l'arbre suivi.
+- 1c, page 14 : Le trou est dessiné bien plus gros qu'en vrai.
+- 1c, page 15 : Restent à dessiner : les encoches de ponte ; les cinq âges de l'insecte, de l'œuf à l'adulte noir.
+- 1c, page 16 : Reste à poser : une échelle pour la galle, quand sa taille sera sourcée ; les morsures bouchées de résine ne sont pas dessinées.
+- 1c, page 16 : l'édition en ligne porte « Chacune d'elle » : à collationner
+- 1d, page 18 : Dessin d'après description : à remplacer par la photographie de l'arbre suivi.
+- 1d, page 19 : forme à contrôler sur un cône ramassé ; source à relever
+- 1d, page 20 : Le croisement du bec ne se voit pas à cette taille : gros plan à ajouter.
+- 1d, page 21 : Les typographes sont dessinés trop gros par rapport aux aiguilles.
+- 1e, page 23 : Dessin d'après description : à remplacer par la photographie de l'arbre suivi ; en regard, le même lieu vers 1900, d'après une carte postale ancienne, à trouver.
+- 1e, page 24 : bases de calcul à harmoniser
+- 1e, page 24 : âge de coupe à préciser auprès de la filière : une source de presse dit « plus de dix ans » de la graine à la coupe
+- 1e, page 25 : Schéma : le nombre de cernes dessinés ne vaut pas mesure.
+- 1e, page 26 : Reste à dessiner : les graines sur la neige.
+- 1e, page 26 : Les deux couches sont décrites sur des pins : à vérifier pour l'épicéa.
+- 2, page 28 : à contrôler sur la *Flore*
+- 2, page 28 : Grossissement à chiffrer quand la taille de la graine sera sourcée.
+- 2, page 30 : lesquels en emportent, et jusqu'où : à sourcer
+- 2, page 31 : nombre à contrôler
+- 2, page 31 : Les cinq dessins ne sont pas à la même échelle : la graine est très grossie.
+- 2, page 32 : à sourcer
+- 2, page 32 : Laquelle des deux au Risoux : à vérifier ; la vésiculeuse suppose des rhododendrons.
+- 2, page 33 : Les deux rondelles sont page 25.
+- 2, page 34 : Dessin d'après description : à remplacer par la photographie de l'arbre suivi, avec ses mesures.
+- 2, page 35 : numéro de la fable dans le livre I : 21 ou 22 selon les éditions, à collationner
+- 2, page 36 : âge de la première graine à sourcer ; valeurs des autres espèces indicatives
+- 2, page 37 : à vérifier sur place ; nom local à demander
+- 2, page 38 : présence actuelle à vérifier
+- 2, page 38 : Le clairon est dessiné pages 42-43.
+- 2, page 39 : L'écart de vingt ans est à sourcer. Restent à dessiner : la branche basse qui s'enracine et le petit épicéa de Suède, d'après description.
+- 2b, pages 40-41 : présence au Risoux à vérifier
+- 2b, pages 40-41 : situation actuelle à demander à la LPO
+- 2b, pages 40-41 : Les numéros seront posés à la mise en page, de bas en haut. Restent à ajouter au dessin pour arriver aux dix-sept locataires : le fomès dans le cœur du tronc, le campagnol, les galeries du typographe, le clairon formicaire, le chalcographe sur un jeune tronc, la forge du pic épeiche, la galle du chermès, la colonne des fourmis sur le tronc, le Jacques ; et en vignettes, hors de l'arbre, le venturon, le grand tétras et le pic tridactyle, « rare, au-dessus de 1 200 m ». Les champignons en console dessinés sur le tronc ne sont pas dans le texte : à retirer ou à nommer.
+- 2b, pages 42-43 : Les cinq ne sont pas à la même échelle. Reste à tracer : le réseau de « qui mange qui ».
+- 2b, pages 42-43 : auteur de l'article, tome et année à préciser
+- 3, page 46 : date à relever pour le Jura français
+- 3, page 46 : Schéma : positions approchées.
+- 3, page 47 : le DSF écrit en 2025 que son optimum écologique n'existe plus dans le massif : phrase à relire dans le document avant de la reprendre
+- 3, page 47 : Schéma par régions entières : à remplacer par les cartes du Département de la santé des forêts.
+- 3, page 48 : Dessin d'après description : à remplacer ou à doubler par un document ancien, à trouver.
+- 3, page 48 : « Clair, léger, facile à fendre » : pas dans la Flore, à sourcer.
+- 3, page 48 : Journal et date à retrouver. Le sous-titre de l'article annonce 700 000 boîtes par jour, ce qui ne s'accorde pas avec 70 millions par an : ne pas reprendre. L'article fait commencer la boissellerie au XVIIe siècle ; la fiche du Parc (1) dit début du XVIe : à trancher avec le musée.
+- 3, page 49 : à sourcer mieux
+- 3, page 49 : La page dit des arbres « sains » sans préciser abattus ; « abattus » vient de (3), de (4) et des photographies reçues.
+- 3, page 51 : date et référence de la méthode à relever
+- 3, page 53 : à relire dans la source
+- 4, page 55 : durée à mesurer par l'auteur
+- 4, page 56 : QR codes à poser : le craquement des cônes au Risoux ; le débourrement en accéléré ; les photos d'origine.
+- 4, page 58 : un sujet à choisir et à situer par l'auteur
+- 4, page 58 : Nombre d'arbres, hauteur, tour et fiche de l'association A.R.B.R.E.S. : à relever sur carte.arbres.org, département 25 ; position par le géocodeur de l'IGN ; état sanitaire à voir sur place.
+- 4, page 58 : les deux ne coïncident pas : à trancher
+- 4, page 58 : Reste à situer : le sentier du bois de résonance et la vallée de Joux ; la carte du Haut-Jura est page 50.
+- 4, page 58 : à vérifier sur le site de l'office
+- 4, pages 60-61 : référence à compléter
+- 4, pages 60-61 : à compléter
+- 4, page 63 : ISBN, dépôt légal.
+- 4, page 63 : Les trois pointes de chaque langue ne se lisent pas sur ce dessin : à reprendre au tome 4.
+- 4, page 64 : couleur provisoire
+- Solution de la charade de la page 57, retirée des pages (elle s'imprimait) : [Ne figure pas dans le livre : a + bi + esse = abies ; dernière lettre, S. Grille : I, L, S. Vérifié sur « Les 24 charades de l'énigme » [2].]

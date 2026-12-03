@@ -12,15 +12,15 @@
 
 Un vieil épicéa du Risoux, de la racine à la cime, comme un immeuble dont chaque étage a ses locataires.
 
-**Au sous-sol et au rez-de-chaussée.** Dans les racines, le **fomès**, un champignon qui remonte lentement dans le cœur du tronc (1). Au pied, le mulot et le campagnol, qui emportent les cônes sous une souche pour les ronger à l'abri (2). Et de passage, le **lynx** : le massif du Risoux fait partie de son territoire (3). Contre une souche, parfois, un dôme d'aiguilles : la **fourmi des bois**. Elle bâtit avec les aiguilles et la résine de l'épicéa, chasse les insectes, et monte dans l'arbre traire les gros pucerons bruns des rameaux : leur miellat fait les deux tiers de son menu (13) [présence au Risoux à vérifier].
+**Au sous-sol et au rez-de-chaussée.** Dans les racines, le **fomès**, un champignon qui remonte lentement dans le cœur du tronc (1). Au pied, le mulot et le campagnol, qui emportent les cônes sous une souche pour les ronger à l'abri (2). Et de passage, le **lynx** : le massif du Risoux fait partie de son territoire (3). Contre une souche, parfois, un dôme d'aiguilles : la **fourmi des bois**. Elle bâtit avec les aiguilles et la résine de l'épicéa, chasse les insectes, et monte dans l'arbre traire les gros pucerons bruns des rameaux : leur miellat fait les deux tiers de son menu (13).
 
 **Au tronc.** Sous l'écorce, le **typographe** (4). Derrière lui, son chasseur, le **clairon formicaire** (4). Sur les jeunes troncs voisins, le **chalcographe** (5). Dehors, cramponnés à l'écorce, le **pic noir** et le **pic épeiche**, qui la font sauter pour prendre les larves (4)(6). Dans une fente, la forge du pic épeiche et son cône coincé (page 19). Dans une ancienne loge, la **chevêchette** (7).
 
 **Dans la couronne.** L'**écureuil**, qui épluche les cônes (2). Le **bec-croisé des sapins**, pendu la tête en bas (8). La **mésange noire** et la **mésange huppée**, petites mésanges des résineux (9). Au bout d'un rameau, la galle en ananas du **chermès** (10).
 
-**Autour.** Dans les prés-bois de la lisière, le **venturon montagnard**, un petit oiseau jaune-vert des hauteurs (11). Dans les parties les plus tranquilles du massif, le **grand tétras**, pour qui certains sentiers sont fermés une partie de l'année depuis 1992 (11). Et, tout en haut, au-dessus de 1 200 mètres, un oiseau rare : le **pic tridactyle**, le seul de nos pics à n'avoir que trois doigts, grand mangeur de scolytes (4). Il niche dans la forêt du Risoux : trois territoires y étaient connus en 2011 (12) [situation actuelle à demander à la LPO]. Il vit presque toujours près de vieux épicéas et de bois mort debout ; par grand froid, il lui faut l'équivalent de 3 200 larves de scolytes par jour (14).
+**Autour.** Dans les prés-bois de la lisière, le **venturon montagnard**, un petit oiseau jaune-vert des hauteurs (11). Dans les parties les plus tranquilles du massif, le **grand tétras**, pour qui certains sentiers sont fermés une partie de l'année depuis 1992 (11). Et, tout en haut, au-dessus de 1 200 mètres, un oiseau rare : le **pic tridactyle**, le seul de nos pics à n'avoir que trois doigts, grand mangeur de scolytes (4). Il niche dans la forêt du Risoux : trois territoires y étaient connus en 2011 (12). Il vit presque toujours près de vieux épicéas et de bois mort debout ; par grand froid, il lui faut l'équivalent de 3 200 larves de scolytes par jour (14).
 
-**[Légende]** Un vieil épicéa du Risoux, de la racine à la cime. Au pied : le mulot et son cône, le dôme de la fourmi des bois contre une souche, le lynx qui passe. Sur le tronc : le pic noir, le pic épeiche, des plaques d'écorce arrachées, la chevêchette à l'entrée de sa loge. Dans la couronne : l'écureuil, le bec-croisé, deux mésanges, et les cônes qui pendent. [Les numéros seront posés à la mise en page, de bas en haut. Restent à ajouter au dessin pour arriver aux dix-sept locataires : le fomès dans le cœur du tronc, le campagnol, les galeries du typographe, le clairon formicaire, le chalcographe sur un jeune tronc, la forge du pic épeiche, la galle du chermès, la colonne des fourmis sur le tronc, le Jacques ; et en vignettes, hors de l'arbre, le venturon, le grand tétras et le pic tridactyle, « rare, au-dessus de 1 200 m ». Les champignons en console dessinés sur le tronc ne sont pas dans le texte : à retirer ou à nommer.]
+**[Légende]** Un vieil épicéa du Risoux, de la racine à la cime. Au pied : le mulot et son cône, le dôme de la fourmi des bois contre une souche, le lynx qui passe. Sur le tronc : le pic noir, le pic épeiche, des plaques d'écorce arrachées, la chevêchette à l'entrée de sa loge. Dans la couronne : l'écureuil, le bec-croisé, deux mésanges, et les cônes qui pendent.
 
 **[Bulle]** « Dix-sept locataires. Le dix-septième, c'est moi : je me suis compté. »
 
@@ -59,15 +59,13 @@ Un vieil épicéa du Risoux, de la racine à la cime, comme un immeuble dont cha
 
 **Qui dépend de qui.** Le typographe dépend de la chaleur et de la soif de l'épicéa. Le clairon dépend du typographe ; il le suit avec un à trois mois de retard, et il lui faut des années pour le rattraper (1). Les pics dépendent des deux. La chevêchette dépend des pics, qui creusent ses maisons. Le bec-croisé, l'écureuil et le mulot dépendent des années à cônes, qui dépendent de l'été d'avant. Et l'épicéa ne dépend d'aucun d'eux pour se semer : du vent, et, depuis deux siècles, des hommes.
 
-**[Légende]** Les cinq à connaître. En haut : le typographe et le clairon, très agrandis ; à droite, le pic épeiche, cramponné, une plaque d'écorce à ses pieds. En bas : le bec-croisé et l'écureuil, chacun avec son cône. [Les cinq ne sont pas à la même échelle. Reste à tracer : le réseau de « qui mange qui ».]
+**[Légende]** Les cinq à connaître. En haut : le typographe et le clairon, très agrandis. Au milieu : le pic épeiche, cramponné, une plaque d'écorce à ses pieds. En bas : le bec-croisé et l'écureuil, chacun avec son cône.
 
 **[Bulle]** « Un clairon pour deux cents typographes. Il a du travail. »
 
 **[Bulle]** « Il arrive avec trois mois de retard. Si l'on emporte l'arbre trop tôt, on l'emporte avec. »
 
-**[Page libre — Citation]** « Ces oiseaux sont très-vifs, pétulans, irascibles, brusques, criards, et ils se plaisent à cacher leurs provisions… » — article « Geai », *Cours complet d'agriculture* de l'abbé Rozier (fin XVIIIe – début XIXe siècle), orthographe d'origine [auteur de l'article, tome et année à préciser]
-
-**[Bulle — page de droite]** « Cinq portraits. Je n'y suis pas : c'est moi qui tiens le crayon. »
+**[Page libre — Citation]** « Ces oiseaux sont très-vifs, pétulans, irascibles, brusques, criards, et ils se plaisent à cacher leurs provisions… » — article « Geai », *Cours complet d'agriculture* de l'abbé Rozier (fin XVIIIe – début XIXe siècle), orthographe d'origine
 
 **(1)** Nageleisen L.-M., Grégoire J.-C., 2021 [24].
 **(2)** DSF Bourgogne-Franche-Comté, information technique, septembre 2025 [10].
@@ -115,17 +113,13 @@ Les tomes 1 et 2 ont dit d'où vient le bain de forêt, le *shinrin-yoku* japona
 
 Vingt minutes, sans téléphone. Puis, en repartant, regardez les troncs : y a-t-il de la sciure rousse au pied ? Vous savez maintenant ce qu'elle veut dire.
 
-**[Légende]** Sous les épicéas, un matin d'été : la lumière en raies entre les troncs, le sol roux d'aiguilles, quelques cônes.
+**[Légende]** Sous les épicéas, un matin d'été, vu par un promeneur adossé à un tronc : la lumière en raies entre les troncs, le sol roux d'aiguilles, quelques cônes.
 
 **[Bulle]** « Vingt minutes ? J'en ai profité pour chercher de la sciure. On ne se refait pas. »
 
-**[Bulle — page de droite]** « Un repos, pas un remède. Je l'ai déjà dit au tome 2. Je le redirai au tome 4. »
+**[Bulle]** « Un repos, pas un remède. Je l'ai déjà dit au tome 2. Je le redirai au tome 4. »
 
 **[Bulle]** « Vingt minutes sans bouger. Pour un geai, c'est une saison. »
-
-**[Bulle]** « Le sol est roux et souple. On n'entend pas ses propres pas. »
-
-**[Bulle — page de droite]** « La lumière tombe en raies. Je me pose dans une raie. »
 
 **(1)** Li Q., 2010, *Environmental Health and Preventive Medicine* 15 : 9-17 (tome 1, page 45).
 **(2)** Antonelli M., Barbieri G., Donelli D., 2019, *International Journal of Biometeorology* 63 : 1117-1134 (tome 1, page 45).

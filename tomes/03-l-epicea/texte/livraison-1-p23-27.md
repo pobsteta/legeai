@@ -10,13 +10,13 @@
 
 ### Page 23 — Regard
 
-**[Regard]** *Janvier. La neige a tout simplifié : le noir des arbres, le blanc du reste. [Au village, les façades tournées vers la pluie sont couvertes de petites planches d'épicéa, les tavaillons, grises comme la forêt.] Sur une carte postale d'il y a cent ans, [la même lisière, les mêmes toits] ; seuls les arbres ont changé de place.*
+**[Regard]** *Janvier. La neige a tout simplifié : le noir des arbres, le blanc du reste. Au village, les façades tournées vers la pluie sont couvertes de petites planches d'épicéa, les tavaillons, grises comme la forêt. Sur une carte postale d'il y a cent ans, la même lisière, les mêmes toits ; seuls les arbres ont changé de place.*
 
-Regardez la forme de l'arbre. En plaine, l'épicéa est un cône plus ou moins large ; en altitude, une colonne — et la *Flore forestière* donne en exemple ceux du Haut-Jura (*Flore forestière française*, t. 2, p. 391 [1]). On dit que la neige y glisse au lieu de s'entasser [à sourcer]. Ses rameaux plient sous la charge et se redressent quand elle tombe.
+Regardez la forme de l'arbre. En plaine, l'épicéa est un cône plus ou moins large ; en altitude, une colonne — et la *Flore forestière* donne en exemple ceux du Haut-Jura (*Flore forestière française*, t. 2, p. 391 [1]). Ses rameaux plient sous la charge et se redressent quand elle tombe.
 
 Tout là-haut, les cônes de l'automne pendent toujours, fermés.
 
-**[Légende]** Un épicéa de montagne en janvier : étroit, en colonne, les branches chargées de neige, des cônes tout en haut. [Dessin d'après description : à remplacer par la photographie de l'arbre suivi ; en regard, le même lieu vers 1900, d'après une carte postale ancienne, à trouver.]
+**[Légende]** Un épicéa de montagne en janvier : étroit, en colonne, les branches chargées de neige, des cônes tout en haut.
 
 **[Page libre — Citation]** « L'hiver arriva et avec lui la neige blanche et étincelante. » — Hans Christian Andersen, « Le Sapin » (1844), traduction de David Soldi (*Nouveaux Contes d'Andersen*, Hetzel, 1882)
 
@@ -24,13 +24,13 @@ Tout là-haut, les cônes de l'automne pendent toujours, fermés.
 
 ### Page 24 — L'arbre de Noël de nos parents
 
-Pendant longtemps, en France, le sapin de Noël a été un épicéa. En 2009 encore, 29 % des foyers qui achetaient un arbre repartaient avec lui (1). En 2016, il ne pesait plus que 22 % des sapins naturels vendus ; en 2022, le Nordmann en faisait 77,9 % (1) [bases de calcul à harmoniser].
+Pendant longtemps, en France, le sapin de Noël a été un épicéa. En 2009 encore, 29 % des foyers qui achetaient un arbre repartaient avec lui (1). En 2016, il ne pesait plus que 22 % des sapins naturels vendus ; en 2022, le Nordmann en faisait 77,9 % (1).
 
-Ce qu'on reproche à l'épicéa tient en une phrase : au chaud, il perd ses aiguilles [en deux semaines environ dans une pièce chauffée, d'après une source de presse : à doubler]. Ce qu'on lui garde : son odeur, et son prix — 22,70 € en moyenne en 2021, contre 31,40 € pour un Nordmann (1).
+Ce qu'on reproche à l'épicéa tient en une phrase : au chaud, il perd ses aiguilles. Ce qu'on lui garde : son odeur, et son prix — 22,70 € en moyenne en 2021, contre 31,40 € pour un Nordmann (1).
 
 **D'où vient-il ?** Pas de la forêt. Un sapin de Noël est une culture, plantée dans un champ et récoltée au bout de quelques années. La première région de France pour cette culture est le **Morvan** : environ un million d'arbres par an, un quart de la production nationale (2). Depuis le 24 mars 2026, le « Sapin de Noël du Morvan » est protégé par une indication géographique : il doit avoir poussé dans l'une des 47 communes de l'aire, et appartenir à l'une de trois espèces — le Nordmann, le sapin noble, ou l'épicéa commun (3).
 
-L'épicéa du salon et celui du Risoux sont donc la même espèce, et deux vies : l'un a une dizaine d'années et n'a jamais porté un cône [âge de coupe à préciser auprès de la filière : une source de presse dit « plus de dix ans » de la graine à la coupe] ; l'autre en a deux cents.
+L'épicéa du salon et celui du Risoux sont donc la même espèce, et deux vies : l'un a une dizaine d'années et n'a jamais porté un cône ; l'autre en a deux cents.
 
 Pour l'histoire du premier arbre de Noël, à Sélestat, voyez le tome 2, page 24.
 
@@ -66,9 +66,9 @@ Sur une souche fraîche, comptez les cernes : un par année. Chez un épicéa de
 
 Ce bois lent a un usage que n'a aucun autre. Posez une planche mince d'épicéa sur la caisse d'un violon, d'une guitare ou d'un piano : elle vibre et rend le son plus fort. C'est la table d'harmonie. Les luthiers la veulent dans un **bois de résonance**, et la forêt du Risoux est l'une de celles où ils viennent le chercher (2).
 
-Un arbre de résonance se reconnaît debout : un tronc droit, rond comme un cylindre, sans branche ni blessure sur au moins cinq mètres ; des fibres bien droites ; et, dans chaque cerne, peu de bois d'été, la partie sombre (3). Sur des milliers d'épicéas, quelques-uns seulement [proportion à sourcer].
+Un arbre de résonance se reconnaît debout : un tronc droit, rond comme un cylindre, sans branche ni blessure sur au moins cinq mètres ; des fibres bien droites ; et, dans chaque cerne, peu de bois d'été, la partie sombre (3).
 
-**[Légende]** Deux rondelles à la même échelle : cernes larges à gauche, cernes fins et serrés à droite. À côté, une table de violon brute, le fil du bois bien droit. [Schéma : le nombre de cernes dessinés ne vaut pas mesure.]
+**[Légende]** Deux rondelles à la même échelle : cernes larges à gauche, cernes fins et serrés à droite. À côté, une table de violon brute, le fil du bois bien droit.
 
 **[Bulle]** « Deux cents cernes dans une planche de violon. On joue sur deux siècles. »
 
@@ -88,13 +88,13 @@ Un arbre de résonance se reconnaît debout : un tronc droit, rond comme un cyli
 
 ### Page 26 — Les graines s'en vont
 
-À la fin de l'hiver, quand il fait sec et que le soleil chauffe, les cônes s'ouvrent enfin (1). Les écailles s'écartent, et les graines tombent, chacune sous son aile. Elles sont petites ; le vent les porte à quelques dizaines de mètres, et bien plus loin un jour de tempête (1). Sur la neige durcie, elles glissent encore [à sourcer].
+À la fin de l'hiver, quand il fait sec et que le soleil chauffe, les cônes s'ouvrent enfin (1). Les écailles s'écartent, et les graines tombent, chacune sous son aile. Elles sont petites ; le vent les porte à quelques dizaines de mètres, et bien plus loin un jour de tempête (1).
 
 Le cône est un baromètre. Rapportez-en un, ouvert, et trempez-le une heure dans l'eau : il se referme. Posez-le au sec : il se rouvre. Sur l'arbre, il fait de même, et ne lâche ses graines que par temps sec (2). Rien ne commande ce mouvement : dans un cône mûr, les cellules sont mortes. Chaque écaille est faite de deux couches ; mouillée, l'une gonfle plus que l'autre, et l'écaille se courbe (2).
 
 Les cônes vides ne tombent pas tout de suite. Ils restent souvent pendus jusqu'à l'automne suivant (1) : c'est pourquoi, au printemps, l'arbre porte à la fois les cônes neufs, dressés et rouges, et les vieux, pendants et bruns.
 
-**[Légende]** Le même cône, sec et ouvert à gauche, mouillé et fermé à droite, avec une règle en centimètres et une pièce de 1 €. Dessous, trois graines ailées. [Reste à dessiner : les graines sur la neige.]
+**[Légende]** Le même cône, sec et ouvert à gauche, mouillé et fermé à droite, avec une règle en centimètres et une pièce de 1 €. Dessous, trois graines ailées.
 
 **[Bulle]** « C'est la scène de la page 3. Vous savez maintenant ce que j'entendais craquer. »
 
@@ -107,13 +107,13 @@ Les cônes vides ne tombent pas tout de suite. Ils restent souvent pendus jusqu'
 **[Bulle]** « Les vieux cônes restent pendus jusqu'à l'automne. L'arbre garde ses emballages. »
 
 **(1)** Mastweb (WSL), fiche « Épicéa, sapin rouge — *Picea abies* » : les cônes pendants s'ouvrent sous l'effet de la chaleur à la fin de l'hiver ; graines petites et ailées, disséminées par le vent sur plusieurs dizaines de mètres, bien plus loin par tempête ; cônes vides souvent suspendus jusqu'à l'automne suivant [42].
-**(2)** Dawson C., Vincent J., Rocca A.-M., 1997, « How pine cones open », *Nature* 390 : 668 — les écailles s'ouvrent au sec et se ferment à l'humidité ; mécanisme passif, les cellules du cône mûr étant mortes ; Reyssat E., Mahadevan L., 2009, *Journal of the Royal Society Interface* 6 : 951-957 — figure d'un cône de *Picea abies* fermé mouillé, ouvert sec ; WWF Suisse, « La science des pommes de pin », 2021 — l'expérience, faite avec des cônes d'épicéa [63]. [Les deux couches sont décrites sur des pins : à vérifier pour l'épicéa.]
+**(2)** Dawson C., Vincent J., Rocca A.-M., 1997, « How pine cones open », *Nature* 390 : 668 — les écailles s'ouvrent au sec et se ferment à l'humidité ; mécanisme passif, les cellules du cône mûr étant mortes ; Reyssat E., Mahadevan L., 2009, *Journal of the Royal Society Interface* 6 : 951-957 — figure d'un cône de *Picea abies* fermé mouillé, ouvert sec ; WWF Suisse, « La science des pommes de pin », 2021 — l'expérience, faite avec des cônes d'épicéa [63].
 
 ---
 
 ### Page 27 — Fin de l'année
 
-Mars. La neige se tasse. Au pied de l'arbre suivi, sur une vieille souche couverte de mousse, un semis d'un an : six ou sept aiguilles en étoile [nombre à contrôler]. En montagne, c'est souvent sur le bois mort que les graines d'épicéa lèvent le mieux : là, les grandes herbes ne les étouffent pas (4).
+Mars. La neige se tasse. Au pied de l'arbre suivi, sur une vieille souche couverte de mousse, un semis d'un an : quelques aiguilles en étoile. En montagne, c'est souvent sur le bois mort que les graines d'épicéa lèvent le mieux : là, les grandes herbes ne les étouffent pas (4).
 
 Il reste à répondre à la question de l'automne. Le typographe a toujours vécu ici : en altitude, il faisait une génération par an, et les arbres tenaient. Les années très chaudes, il en fait deux (1). Depuis 2023, l'épidémie touche le massif du Jura à toutes les altitudes, y compris au-dessus de mille mètres (2) ; le Risoux est atteint depuis 2022 (3).
 

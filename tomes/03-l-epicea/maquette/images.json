@@ -59,9 +59,9 @@
  },
  "37": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p37-epicea-de-pre-bois_rgtUUDIxtc.jpg"
+   "tomes/03-l-epicea/images/p37-epicea-de-pre-bois_dt3bI0EXSL.jpg"
   ],
-  "hauteur_mm": 105
+  "une_par_page": true
  },
  "40-41": {
   "fichiers": [
@@ -71,9 +71,9 @@
  },
  "49": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p49-sanglier-sangle_nVwD7cEYQD.jpg"
+   "tomes/03-l-epicea/images/p49-sanglier-sangles_ks8NsWt16B.jpg"
   ],
-  "hauteur_mm": 100
+  "une_par_page": true
  },
  "58": {
   "fichiers": [
@@ -222,9 +222,9 @@
  },
  "33": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p33-plantation-et-foret-melee_dt3h33uXSL.jpg"
+   "tomes/03-l-epicea/images/p33-plantation-et-foret-melee_gOCGyE3SXO.jpg"
   ],
-  "hauteur_mm": 100
+  "une_par_page": true
  },
  "34": {
   "fichiers": [
@@ -234,9 +234,9 @@
  },
  "35": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p35-chablis-galette_gOCPCFbSXO.jpg"
+   "tomes/03-l-epicea/images/p35-chablis-galette_s7a2JCkl8e.jpg"
   ],
-  "hauteur_mm": 100
+  "une_par_page": true
  },
  "36": {
   "fichiers": [
@@ -252,15 +252,15 @@
  },
  "39": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p39-mort-debout-vingt-ans_SyE4Ek4Ub8.jpg"
+   "tomes/03-l-epicea/images/p39-mort-debout-vingt-ans_SyE4Ek4Ub8-vertical.jpg"
   ],
-  "hauteur_mm": 100
+  "une_par_page": true
  },
  "42-43": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p42-43-cinq-a-connaitre_gOCPC1jSXO.jpg"
+   "tomes/03-l-epicea/images/p42-43-cinq-a-connaitre_mEnjCI3hJQ.jpg"
   ],
-  "hauteur_mm": 100
+  "une_par_page": true
  },
  "44": {
   "fichiers": [
@@ -270,9 +270,9 @@
  },
  "45": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p45-sous-les-epiceas_bxXLXHJ5Y2.jpg"
+   "tomes/03-l-epicea/images/p45-sous-les-epiceas_SyEzPHFUb8.jpg"
   ],
-  "hauteur_mm": 100
+  "une_par_page": true
  },
  "46": {
   "fichiers": [

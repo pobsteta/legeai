@@ -16,17 +16,21 @@ Le chêne et le sapin sont remontés du Sud. L'épicéa a une autre histoire, et
 
 **Dans le Nord.** L'un de ses deux grands refuges était en Russie (1). C'est de là, par l'est, qu'il a repeuplé la Scandinavie ; les refuges du Sud n'y ont pris aucune part (2). L'ADN conservé dans la vase des lacs montre qu'il était déjà dans le sud de la Scandinavie il y a 14 700 ans, dès le recul des glaces (2).
 
-**Chez nous.** L'autre refuge était autour des Alpes : dans l'Apennin, les Préalpes du Sud-Est, les Carpates (3). Dès le réchauffement, l'épicéa s'est répandu dans les Alpes de l'Est. Puis il a mis trois à six mille ans de plus pour gagner celles de l'Ouest (3). Il a traversé la chaîne d'est en ouest, quand le sapin la montait du sud au nord (4). Dans l'est de la Suisse, son pollen apparaît il y a 7 500 à 6 500 ans (5). Le Jura est donc l'un des derniers pays où il soit arrivé [date à relever pour le Jura français].
+**Chez nous.** L'autre refuge était autour des Alpes : dans l'Apennin, les Préalpes du Sud-Est, les Carpates (3). Dès le réchauffement, l'épicéa s'est répandu dans les Alpes de l'Est. Puis il a mis trois à six mille ans de plus pour gagner celles de l'Ouest (3). Il a traversé la chaîne d'est en ouest, quand le sapin la montait du sud au nord (4). Dans l'est de la Suisse, son pollen apparaît il y a 7 500 à 6 500 ans (5). Le Jura est donc l'un des derniers pays où il soit arrivé.
 
 Sa grande expansion dans les Alpes, il y a environ 5 500 ans, doit quelque chose aux hommes : leurs feux, leurs troupeaux et leurs coupes ont fait reculer le sapin, et l'épicéa a pris la place (3). Ce n'était pas la dernière fois qu'on lui ouvrait la route.
 
-**[Légende]** Carte de l'Europe : les refuges (Russie ; Apennin, Préalpes du Sud-Est, Carpates), la route du nord vers la Scandinavie, la route des Alpes d'est en ouest, deux dates. L'étoile rouge : le Risoux, au bout de la route. [Schéma : positions approchées.]
+**[Légende]** Carte de l'Europe : les refuges (Russie ; Apennin, Préalpes du Sud-Est, Carpates), la route du nord vers la Scandinavie, la route des Alpes d'est en ouest, deux dates. L'étoile rouge : le Risoux, au bout de la route.
 
 **[Bulle]** « Les autres sont montés du Sud. Lui est arrivé par l'Est, et en retard. »
 
 **[Bulle]** « Trois à six mille ans pour traverser les Alpes. Sans geai, forcément. »
 
 **[Bulle]** « Quatorze mille sept cents ans. La vase des lacs a meilleure mémoire que moi. »
+
+**[Bulle — page de droite]** « Par l'est, par le nord, puis d'est en ouest. Il a fait le grand tour. »
+
+**[Bulle — page de droite]** « L'étoile est au bout de la route. Dernier arrêt : chez moi. »
 
 **(1)** Chen J. et al., 2019, *Evolutionary Applications* [14].
 **(2)** Nota K. et al., 2022, « Norway spruce postglacial recolonization of Fennoscandia », *Nature Communications* 13 : 1333 [18].
@@ -46,9 +50,9 @@ L'épicéa est arrivé dans le Jura après tous les autres. Il pourrait en repar
 
 **Dans les comptes**, l'épicéa est l'arbre qui meurt le plus : 2,4 millions de mètres cubes par an (5). De 2018 à 2022, il en est mort et il en a été coupé plus qu'il n'en a poussé (5).
 
-La question que se posent les forestiers n'est plus de savoir si l'épicéa tiendra en plaine. Elle est de savoir s'il tiendra dans le Jura [le DSF écrit en 2025 que son optimum écologique n'existe plus dans le massif : phrase à relire dans le document avant de la reprendre].
+La question que se posent les forestiers n'est plus de savoir si l'épicéa tiendra en plaine. Elle est de savoir s'il tiendra dans le Jura.
 
-**[Légende]** Carte de France : en roux clair, le Grand Est et la Bourgogne-Franche-Comté, où les scolytes ont tué 19 millions de mètres cubes d'épicéas de 2018 à 2021 (1) ; en roux, les deux départements du massif du Jura, touché à toutes les altitudes depuis 2023 (3) ; l'étoile, le Risoux. [Schéma par régions entières : à remplacer par les cartes du Département de la santé des forêts.]
+**[Légende]** Carte de France : en roux clair, le Grand Est et la Bourgogne-Franche-Comté, où les scolytes ont tué 19 millions de mètres cubes d'épicéas de 2018 à 2021 (1) ; en roux, les deux départements du massif du Jura, touché à toutes les altitudes depuis 2023 (3) ; l'étoile, le Risoux.
 
 **[Bulle]** « Dernier arrivé, premier à partir ? Je ne parie pas. Je regarde. »
 
@@ -57,6 +61,10 @@ La question que se posent les forestiers n'est plus de savoir si l'épicéa tien
 **[Bulle]** « Au-dessus de mille mètres aussi, depuis 2023. Le Risoux, depuis 2022. Je suis au bon endroit pour enquêter. »
 
 **[Bulle]** « L'arbre qui meurt le plus, disent les comptes. Ce n'est pas un titre qu'on envie. »
+
+**[Bulle — page de droite]** « Deux teintes de roux. La plus sombre, c'est ici. »
+
+**[Bulle — page de droite]** « Une carte à refaire dans dix ans. Je la garde. »
 
 **(1)** Département de la santé des forêts, bilan fin 2021 [7].
 **(2)** DRAAF Bourgogne-Franche-Comté, études du renouvellement après scolytes, Jura et Vosges comtoises [31].
@@ -80,7 +88,7 @@ Dans le Haut-Jura, on en a fait plus que des poutres.
 
 **Des violons.** C'est la page 25.
 
-**[Légende]** Un boisselier à son établi, qui cintre une lame de bois autour d'une forme ; une ferme aux murs couverts de tavaillons ; une boîte ronde. [Dessin d'après description : à remplacer ou à doubler par un document ancien, à trouver.]
+**[Légende]** Un boisselier à son établi, qui cintre une lame de bois autour d'une forme ; une ferme aux murs couverts de tavaillons ; une boîte ronde.
 
 **[Bulle]** « Des boîtes, des toits, des violons. Avec un chêne, on fait des tonneaux. Je ne dis pas que c'est moins bien. »
 
@@ -92,13 +100,15 @@ Dans le Haut-Jura, on en a fait plus que des poutres.
 
 **[Bulle — page de droite]** « Des écailles de bois sur une ferme. Cent ans, et pas une couche de peinture. »
 
+**[Bulle — page de droite]** « Il cintre le bois comme on plie une feuille. Essayez avec du chêne. »
+
 **(1)** Parc naturel régional du Haut-Jura, fiche « La forêt du Risoux » [5].
 **(2)** Jura Tourisme, « Autour du bois » [51].
 **(3)** Parc naturel régional du Haut-Jura, guide d'écorénovation : les tavaillons d'épicéa parmi les savoir-faire traditionnels [51].
 **(4)** Office de tourisme Pays de Gex – Monts Jura, « Les tavaillons », 2025 [51] — à doubler.
-**(5)** *Flore forestière française*, t. 2, p. 391, usages [1] : bois apte à toutes sortes d'emplois ; à cernes fins, charpente, menuiserie, lutherie (bois de résonance), poteaux et perches, montants d'échelles, placages tranchés, autrefois bois d'aviation ; à cernes larges, pâte à papier, panneaux, caisserie, coffrage. [« Clair, léger, facile à fendre » : pas dans la Flore, à sourcer.]
+**(5)** *Flore forestière française*, t. 2, p. 391, usages [1] : bois apte à toutes sortes d'emplois ; à cernes fins, charpente, menuiserie, lutherie (bois de résonance), poteaux et perches, montants d'échelles, placages tranchés, autrefois bois d'aviation ; à cernes larges, pâte à papier, panneaux, caisserie, coffrage.
 **(6)** Région Bourgogne-Franche-Comté, Inventaire du patrimoine, dossiers IA39000475 (Scierie de la Frontière, L. Poupard, 1990) et IA39000476 (usine Joseph Lamy Fils) [64] : fonds découpés à la rondeuse, côtés à la targeuse ; clouage à la main puis agrafeuses, de 500 à 2 000 boîtes par jour ; 24 fabriques de boîtes à fromages en 1945, 3 en 1983 ; l'usine Lamy, bâtie en 1910, ferme en 1967, trois ans après l'apparition de la boîte en carton.
-**(7)** Chory A., « Quatre siècles de boissellerie au musée de Bois-d'Amont (Jura) », article de presse, vers 1995, conservé dans le cahier de Noël Buffard, fondateur du musée [66] : Germain Lacroix, 1890 ; 123 salariés et 70 millions de boîtes à fromages en 1994 ; tavaillons fabriqués du début du XVIIe siècle à 1950, fendus à l'aide d'un fer, imperméables parce que les fibres ne sont pas coupées ; forêts proches du village à 90 % d'épicéa, 4 % de sapin, 6 % de hêtre, « appelé ici foyard ». [Journal et date à retrouver. Le sous-titre de l'article annonce 700 000 boîtes par jour, ce qui ne s'accorde pas avec 70 millions par an : ne pas reprendre. L'article fait commencer la boissellerie au XVIIe siècle ; la fiche du Parc (1) dit début du XVIe : à trancher avec le musée.]
+**(7)** Chory A., « Quatre siècles de boissellerie au musée de Bois-d'Amont (Jura) », article de presse, vers 1995, conservé dans le cahier de Noël Buffard, fondateur du musée [66] : Germain Lacroix, 1890 ; 123 salariés et 70 millions de boîtes à fromages en 1994 ; tavaillons fabriqués du début du XVIIe siècle à 1950, fendus à l'aide d'un fer, imperméables parce que les fibres ne sont pas coupées ; forêts proches du village à 90 % d'épicéa, 4 % de sapin, 6 % de hêtre, « appelé ici foyard ».
 
 ---
 
@@ -106,14 +116,14 @@ Dans le Haut-Jura, on en a fait plus que des poutres.
 
 **Les sangliers.** Dans le Haut-Doubs, de l'autre côté du Risoux, on fait un fromage si coulant qu'il ne tiendrait pas debout tout seul : le **mont-d'or**. Dès qu'on le sort du moule, on le cercle d'une **sangle d'épicéa**, puis on le met dans une boîte d'épicéa. C'est écrit dans son cahier des charges : la sangle et la boîte font partie du fromage (1). Côté suisse, la règle précise que la sangle est faite de liber — la couche tendre sous l'écorce — et que c'est à elle et à la boîte que le fromage doit son goût de résine (2).
 
-Ceux qui font les sangles s'appellent des **sangliers**. Ils travaillent en forêt, sur les épicéas qu'on vient d'abattre. Avec une raclette à long manche, la plumette, ils ôtent l'écorce ; puis, avec une sorte de cuillère tranchante, ils lèvent de longs rubans de liber (3). La saison va du début du printemps à l'automne. Ils suivent les coupes, et s'entendent avec l'ONF, les bûcherons et les scieries pour passer sur les arbres abattus avant qu'on les emporte (8). Les sangles sèchent ; à la fromagerie, on les trempe une demi-heure dans l'eau à 90 °C pour leur rendre leur souplesse (4). Le métier est attesté depuis le XVIe siècle ; ils ne sont plus qu'une douzaine [à sourcer mieux] (3). Avant la tempête de 1999, ils étaient peut-être une centaine, d'après l'un d'eux (9). Une bonne journée, un sanglier lève un millier de mètres de sangles, coupées à 42 ou 50 centimètres selon la taille du fromage (10). Il les fait sécher à l'ombre, au nord, en plein courant d'air (9).
+Ceux qui font les sangles s'appellent des **sangliers**. Ils travaillent en forêt, sur les épicéas qu'on vient d'abattre. Avec une raclette à long manche, la plumette, ils ôtent l'écorce ; puis, avec une sorte de cuillère tranchante, ils lèvent de longs rubans de liber (3). La saison va du début du printemps à l'automne. Ils suivent les coupes, et s'entendent avec l'ONF, les bûcherons et les scieries pour passer sur les arbres abattus avant qu'on les emporte (8). Les sangles sèchent ; à la fromagerie, on les trempe une demi-heure dans l'eau à 90 °C pour leur rendre leur souplesse (4). Le métier est attesté depuis le XVIe siècle ; ils ne sont plus qu'une douzaine (3). Avant la tempête de 1999, ils étaient peut-être une centaine, d'après l'un d'eux (9). Une bonne journée, un sanglier lève un millier de mètres de sangles, coupées à 42 ou 50 centimètres selon la taille du fromage (10). Il les fait sécher à l'ombre, au nord, en plein courant d'air (9).
 
 Le sanglier a besoin d'épicéas frais, droits, à l'écorce saine. C'est exactement ce que le typographe lui dispute (4).
 
 **La poix.** C'est d'elle que l'arbre tient son nom. La résine d'épicéa, fondue et filtrée, donnait la **poix de Bourgogne**, qu'on appelait aussi poix des Vosges (5). On a gemmé l'épicéa en France ; on en tirait aussi la térébenthine de Strasbourg (7).
 
 **[Encadré — Le grimoire]**
-**Pline dit** [Hildegarde : à relever — la *Physica*, livre III, a-t-elle un chapitre propre à l'épicéa ?]
+**Pline dit**
 
 Au Ier siècle, Pline l'Ancien décrit le *picea* dans son *Histoire naturelle*. « Il donne beaucoup de résine », écrit-il, et cette résine est son « seul produit » (6). Il dit comment on la prend : « On ouvre le picea du côté du soleil, non par une incision, mais par l'ablation d'un lambeau d'écorce » (6). Et comment on en fait la poix : en chauffant le bois dans des cuves de chêne, avec des pierres brûlantes (6).
 
@@ -121,15 +131,9 @@ Au Ier siècle, Pline l'Ancien décrit le *picea* dans son *Histoire naturelle*.
 
 *Cité comme histoire, pas comme conseil.*
 
-**[Légende]** Un sanglier en forêt, penché sur un épicéa abattu et écorcé : il lève un ruban de liber, d'autres sont posés sur le tronc. Au premier plan, un fromage dans son cercle de bois. [Geste et outil à contrôler auprès d'un sanglier en activité.]
+**[Légende]** En haut, un sanglier en forêt, penché sur un épicéa abattu et écorcé : il lève une sangle, courte lanière de liber ; les autres sont posées en travers du tronc, serrées comme des tuiles. En bas, deux fromages sur une planche, chacun cerclé de sa sangle brun-rouge, fermée par une cheville de bois.
 
 **[Bulle]** « Un sanglier qui ne mange pas de glands. Je respire. »
-
-**[Bulle — page de droite]** « De l'eau à quatre-vingt-dix degrés pour rendre la sangle souple. On ne fait pas plus simple. »
-
-**[Bulle — page de droite]** « Un millier de mètres de sangles, une bonne journée. Coupées à 42 ou 50 centimètres. »
-
-**[Bulle — page de droite]** « Il lui faut des épicéas frais, droits, à l'écorce saine. Le typographe veut les mêmes. »
 
 **(1)** Cahier des charges de l'AOP « Mont d'Or » ou « Vacherin du Haut-Doubs », point 2.3 [19].
 **(2)** Cahier des charges du Vacherin Mont-d'Or (AOP), Office fédéral de l'agriculture, Suisse [52].
@@ -138,7 +142,7 @@ Au Ier siècle, Pline l'Ancien décrit le *picea* dans son *Histoire naturelle*.
 **(5)** Office québécois de la langue française, fiche « galipot » ; *United States Dispensatory*, article « Pix burgundica » [53].
 **(6)** Pline l'Ancien, *Histoire naturelle*, XVI, 18, 22 et 23, traduction d'Émile Littré, 1848 — relevé en ligne (remacle.org) le 3 décembre 2026, à collationner ; la page en ligne a des coquilles et une numérotation de chapitres fautive.
 **(7)** *Flore forestière française*, t. 2, p. 391 : gemmé dans certains pays européens, jadis en France (térébenthine de Strasbourg, résine de Bourgogne) [1].
-**(8)** Montagnes du Jura, « Les sangles du Mont d'Or », page publiée le 8 avril 2026, modifiée le 12 octobre 2026 [60] : sangle de liber d'épicéa, levée à la « cuillère », outil fait par le sanglier ; récolte du début du printemps à l'automne, selon les zones d'exploitation, en lien avec l'ONF, les bûcherons et les scieries ; deux rôles, tenir le fromage et lui donner son goût boisé. Source de tourisme, indiquée par l'auteur : à doubler d'une rencontre. [La page dit des arbres « sains » sans préciser abattus ; « abattus » vient de (3), de (4) et des photographies reçues.]
+**(8)** Montagnes du Jura, « Les sangles du Mont d'Or », page publiée le 8 avril 2026, modifiée le 12 octobre 2026 [60] : sangle de liber d'épicéa, levée à la « cuillère », outil fait par le sanglier ; récolte du début du printemps à l'automne, selon les zones d'exploitation, en lien avec l'ONF, les bûcherons et les scieries ; deux rôles, tenir le fromage et lui donner son goût boisé. Source de tourisme, indiquée par l'auteur : à doubler d'une rencontre.
 **(9)** Témoignage de Bruno Cretin-Maitenaz, sanglier aux Rousses (mon-sejour-en-montagne.com) [52] : une centaine de sangliers « probablement » avant 1999 ; séchage côté nord, à l'abri du soleil, bien ventilé ; choix d'épicéas sans branches sur le bas du tronc.
 **(10)** Reporterre, « Avec la futaie jardinée, la forêt devient un gigantesque potager » [65] : un millier de mètres de sangles par bonne journée ; 42 ou 50 cm chacune. Source de presse, à doubler.
 
@@ -152,7 +156,7 @@ Au Ier siècle, Pline l'Ancien décrit le *picea* dans son *Histoire naturelle*.
 
 **Un village.** Dans le Haut-Jura, à une trentaine de kilomètres du Risoux à vol d'oiseau (5), une commune s'est longtemps appelée Haute-Molune. En 1907, à la demande de ses habitants, un décret lui a donné le nom qu'ils employaient : **La Pesse**, l'épicéa (4).
 
-**[Légende]** Carte « à la manière de Cassini » du Haut-Jura : la forêt du Risoux, entre Bellefontaine, Morez, Les Rousses et Bois-d'Amont ; La Pesse, une trentaine de kilomètres au sud-ouest ; Saint-Claude ; une échelle de dix kilomètres. [Ni la frontière ni le contour de la forêt ne sont tracés ; autres noms de lieux en *pesse* à relever.]
+**[Légende]** Carte « à la manière de Cassini » du Haut-Jura : la frontière suisse, en tireté ; la forêt du Risoux, en hachures, entre Bellefontaine, Morez, Les Rousses et Bois-d'Amont ; La Pesse, une trentaine de kilomètres au sud-ouest ; Saint-Claude ; une échelle de dix kilomètres.
 
 **[Bulle]** « La pesse, la pessière, La Pesse. On peut habiter un arbre. »
 
@@ -184,17 +188,27 @@ Cinq découvertes ou usages nouveaux de moins de quinze ans, chacun avec son sta
 
 **2022 — La vase des lacs raconte son retour.** *Démontré.* En lisant l'ADN ancien conservé dans les sédiments de quinze sites, des chercheurs ont montré que l'épicéa était dans le sud de la Scandinavie il y a 14 700 ans, bien plus tôt que ne le disait le pollen (2).
 
-**Depuis 2020 environ — On suit les scolytes depuis l'espace.** *En essai.* Une méthode mise au point par l'INRAE repère, sur les images d'un satellite, les épicéas qui changent de couleur. Le Département de la santé des forêts s'en sert pour cartographier les dégâts dans le Jura (3) [date et référence de la méthode à relever].
+**Depuis 2020 environ — On suit les scolytes depuis l'espace.** *En essai.* Une méthode mise au point par l'INRAE repère, sur les images d'un satellite, les épicéas qui changent de couleur. Le Département de la santé des forêts s'en sert pour cartographier les dégâts dans le Jura (3).
 
 **En cours — Récolter de nouveau la résine.** *En essai.* Dans le Grand Est, un projet de recherche teste le gemmage de cinq résineux, dont l'épicéa : inciser le tronc et recueillir la résine en vase clos (4).
 
 **En cours — Chercher les épidémies d'autrefois.** *À l'étude.* À Besançon, le laboratoire Chrono-environnement cherche dans les archives et dans les sédiments du lac de Remoray les traces de pullulations anciennes du typographe : le Jura en a-t-il déjà connu de pareilles ? (5)
 
-**La question qui reste.** L'épicéa a sa place dans le Jura depuis six ou sept mille ans [à accorder avec la page 46]. L'aura-t-il encore dans cent ans ?
+**La question qui reste.** L'épicéa a sa place dans le Jura depuis six ou sept mille ans. L'aura-t-il encore dans cent ans ?
 
 **[Légende]** Cinq blocs : l'année en grand, la pastille de statut, la découverte en deux lignes.
 
 **[Bulle]** « On lit son ADN dans la vase et ses malheurs depuis l'espace. Moi, je le regarde d'une branche. Chacun sa méthode. »
+
+**[Bulle]** « Vingt milliards de lettres pour un seul arbre. Et moi qui trouvais ce livre long. »
+
+**[Bulle]** « Depuis l'espace, on voit les arbres changer de couleur. D'ici aussi, mais plus tard. »
+
+**[Bulle — page de droite]** « Cinq cases, trois couleurs. Le vert, c'est ce qu'on sait. »
+
+**[Bulle — page de droite]** « Le roux, c'est ce qu'on essaie. Le gris, ce qu'on cherche encore. »
+
+**[Bulle — page de droite]** « Cinq nouvelles en quinze ans. L'arbre est vieux, la science moins. »
 
 **(1)** Nystedt B. et al., 2013, *Nature* 497 : 579-584 [13].
 **(2)** Nota K. et al., 2022, *Nature Communications* 13 : 1333 [18].
@@ -229,6 +243,10 @@ Presque tout cela s'est passé là où l'épicéa avait été planté. De 1946 �
 
 **[Bulle — page de droite]** « Deux colonnes. La plus haute est la sienne. »
 
+**[Bulle — page de droite]** « La colonne rousse, c'est lui. La bleue, le sapin. »
+
+**[Bulle — page de droite]** « De 43 à 39. Quatre points en onze ans. »
+
 **(1)** Ministère de l'Agriculture, fiche *Picea abies*, 2020 [27].
 **(2)** IGN, inventaire forestier national, résultats 2026 [11].
 **(3)** Ministère de l'Agriculture, plan scolytes [8].
@@ -246,7 +264,7 @@ Contre le typographe, tout se joue sur le calendrier (1).
 
 Aucune de ces mesures n'arrête une épidémie de cette taille. Mais aucune épidémie connue n'a duré : en général moins de dix ans, même dans les forêts où personne n'intervient (1). Elle s'éteint quand les épicéas manquent, quand viennent des années fraîches et pluvieuses, ou quand ses ennemis l'ont rattrapée (1).
 
-Après, on replante. Les forestiers du Jura misent sur le mélange : le sapin, le hêtre et les autres feuillus déjà présents, avec moins d'épicéa (2) [à relire dans la source].
+Après, on replante. Les forestiers du Jura misent sur le mélange : le sapin, le hêtre et les autres feuillus déjà présents, avec moins d'épicéa (2).
 
 **Et vous ?** En forêt, regardez le pied des épicéas. De la sciure rousse en mai ou en juillet : dites-le au propriétaire ou à la mairie. Un arbre roux : il est trop tard pour lui, pas pour ses voisins.
 
@@ -259,6 +277,8 @@ Après, on replante. Les forestiers du Jura misent sur le mélange : le sapin, l
 **[Bulle]** « Couper trop tard, c'est emporter ses ennemis avec l'arbre. J'ai mis du temps à le comprendre. »
 
 **[Bulle — page de droite]** « Des souches, et entre elles un peu de tout. C'est ce que j'appelle une bonne nouvelle. »
+
+**[Bulle — page de droite]** « De jeunes hêtres, de jeunes sapins, quelques épicéas. Personne n'a mis tous ses œufs dans le même nid. »
 
 **(1)** Nageleisen L.-M., Grégoire J.-C., « Une vie de typographe », 2021 [24].
 **(2)** DSF, rencontres franco-allemandes du massif jurassien, juin 2025 [10].

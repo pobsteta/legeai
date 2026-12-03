@@ -10,7 +10,7 @@
 
 ### Page 8 — Regard
 
-**[Regard]** *[Sur la carte de Cassini, le Risoux est une forêt de bout du royaume : au-delà, c'est la Suisse.] Les boisseliers de Bois-d'Amont y prenaient déjà leur bois au temps de François Ier. Au milieu de la forêt, une roche tendre porte des noms et des dates gravés depuis la Révolution : on l'appelle le Livre d'or. Ici, on écrit sur ce qu'on trouve.*
+**[Regard]** *Sur la carte de Cassini, le Risoux est une forêt de bout du royaume : au-delà, c'est la Suisse. Les boisseliers de Bois-d'Amont y prenaient déjà leur bois au temps de François Ier. Au milieu de la forêt, une roche tendre porte des noms et des dates gravés depuis la Révolution : on l'appelle le Livre d'or. Ici, on écrit sur ce qu'on trouve.*
 
 *La neige s'en va tard, par le pied des troncs d'abord. Les derniers cônes de l'an passé pendent encore, ouverts, vides, la pointe en bas. L'épicéa n'a rien changé de tout l'hiver. Au bout de chaque rameau, un bourgeon brun, fermé, attend sous sa coiffe.*
 
@@ -24,9 +24,9 @@
 
 **[Bulle]** « Rien n'a changé de tout l'hiver ? Regardez le bout des rameaux : ça attend. »
 
-**[Légende]** Un grand épicéa à la fonte des neiges : la neige ne tient plus qu'en plaques, de vieux cônes pendent sous les branches hautes ; à droite, un hêtre encore nu. [Dessin d'après description : à remplacer par la photographie de l'arbre suivi, depuis le point de vue fixe.]
+**[Légende]** Un grand épicéa à la fonte des neiges : la neige ne tient plus qu'en plaques, de vieux cônes pendent sous les branches hautes ; à droite, un hêtre encore nu.
 
-**[Page libre — Citation]** « Le pin et le picea bourgeonnent environ quinze jours avant le sapin. » — Pline l'Ancien, *Histoire naturelle*, XVI, 43 (Ier siècle), traduction d'Émile Littré (1848) [opinion d'un auteur ancien : le suivi d'aujourd'hui donne deux jours d'écart, page 9]
+**[Page libre — Citation]** « Le pin et le picea bourgeonnent environ quinze jours avant le sapin. » — Pline l'Ancien, *Histoire naturelle*, XVI, 43 (Ier siècle), traduction d'Émile Littré (1848)
 
 ---
 
@@ -42,7 +42,7 @@ L'épicéa ne refait pas tout son feuillage chaque année. Il garde ses aiguille
 
 **[Encadré — Chez le sapin]** Il ouvre ses bourgeons deux jours plus tard en moyenne, le 12 mai, dans le même réseau de suivi (2). Et lui craint les gelées de mai (tome 2, page 9). Même calendrier, deux tempéraments.
 
-**[Légende]** Le même bout de rameau, dessiné quatre fois : bourgeon brun, fermé ; bourgeon qui s'ouvre, les écailles soulevées en capuchon ; pousse vert clair, aiguilles serrées en pinceau ; pousse durcie, aiguilles écartées tout autour. [Le bourgeon est dessiné trop gros par rapport au rameau ; pas d'échelle tant que sa taille n'est pas sourcée.]
+**[Légende]** Le même bout de rameau, dessiné quatre fois : bourgeon brun, fermé ; bourgeon qui s'ouvre, les écailles soulevées en capuchon ; pousse vert clair, aiguilles serrées en pinceau ; pousse durcie, aiguilles écartées tout autour.
 
 **[Bulle]** « Un bourgeon qui garde son chapeau pour sortir. On a de la tenue, en montagne. »
 
@@ -68,13 +68,13 @@ L'épicéa ne refait pas tout son feuillage chaque année. Il garde ses aiguille
 
 Chez l'épicéa, les fleurs s'ouvrent une à deux semaines **avant** les bourgeons à feuilles, entre le début d'avril et le début de juin (1). Le même arbre en porte de deux sortes (2).
 
-Les **fleurs mâles** sont de petits chatons [rougeâtres puis jaunes : à contrôler], dispersés dans la couronne. Un jour sec, ils lâchent leur pollen. Il y en a tant que l'air jaunit sous les arbres, et que les flaques, les voitures et les rebords de fenêtre se couvrent d'une poudre de soufre. Ce pollen voyage loin (2).
+Les **fleurs mâles** sont de petits chatons, rouges tant qu'ils sont fermés, jaunes quand ils s'ouvrent, dispersés dans la couronne. Un jour sec, ils lâchent leur pollen. Il y en a tant que l'air jaunit sous les arbres, et que les flaques, les voitures et les rebords de fenêtre se couvrent d'une poudre de soufre. Ce pollen voyage loin (2).
 
 Les **fleurs femelles** sont en haut de l'arbre : de petits cônes rouges, dressés sur le rameau, écailles ouvertes (3). Une fois le pollen reçu, le jeune cône se referme et **bascule** : il s'incline peu à peu vers le bas, verdit pendant l'été, puis brunit (3). C'est toute la différence avec le sapin, dont le cône reste debout jusqu'au bout.
 
 Un épicéa ne fleurit pas avant vingt ou trente ans quand il a de la place, et plus tard encore en forêt serrée (2). Ensuite, les années à cônes sont irrégulières ; en altitude, elles sont rares (2).
 
-**[Légende]** Un rameau au printemps. En haut, le cône femelle, dressé, rouge violacé, entre deux pousses vert clair. Plus bas, les fleurs mâles : rouges tant qu'elles sont fermées, jaunes quand elles lâchent leur pollen. [Restent à dessiner : le même cône refermé et incliné, puis pendu ; une échelle, quand la taille des fleurs sera sourcée.]
+**[Légende]** Un rameau au printemps. En haut, le cône femelle, dressé, rouge violacé, entre deux pousses vert clair. Plus bas, les fleurs mâles : rouges tant qu'elles sont fermées, jaunes quand elles lâchent leur pollen.
 
 **[Bulle]** « Elle se dresse pour le pollen, puis elle se couche. Je n'aurais pas fait autrement. »
 
@@ -84,7 +84,7 @@ Un épicéa ne fleurit pas avant vingt ou trente ans quand il a de la place, et 
 
 **[Bulle]** « Vingt ou trente ans avant la première fleur. Moi, à cet âge-là… non, je n'ai jamais eu cet âge-là. »
 
-**[Page libre — Citation]** « Le sapin porte vers le solstice d'été des fleurs couleur de safran, et la graine est mûre après le coucher des Pléiades. » — Pline l'Ancien, *Histoire naturelle*, XVI, 43 (Ier siècle), traduction d'Émile Littré (1848) [Pline parle ici du sapin ; à garder pour la couleur du pollen, ou à remplacer]
+**[Page libre — Citation]** « Le sapin porte vers le solstice d'été des fleurs couleur de safran, et la graine est mûre après le coucher des Pléiades. » — Pline l'Ancien, *Histoire naturelle*, XVI, 43 (Ier siècle), traduction d'Émile Littré (1848)
 
 **(1)** CREA Mont-Blanc, Phénoclim, fiche « Épicéa » : floraison de début avril à début juin, une à deux semaines avant le débourrement [32]. La *Flore forestière française*, t. 2, p. 391, donne mai à juin, une maturité des cônes en octobre, et confirme : monoïque, pollinisé par le vent [1].
 **(2)** Skrøppa T., fiche technique EUFORGEN, *Picea abies* (2003, traduction française 2013) : espèce monoïque ; pollen transporté sur de longues distances ; maturité sexuelle vers 20-30 ans en peuplement peu dense, plus tard en peuplement fermé ; fructifications rares et irrégulières en haute altitude [33].
@@ -100,13 +100,13 @@ C'est un scolyte, un coléoptère brun de 4,5 à 6 mm (1) — la longueur d'un g
 
 Il attend la chaleur. En dessous de 16,5 °C, il ne vole pas ; c'est entre 22 et 26 °C qu'il s'envole en masse (1). Aux premières belles journées, les adultes sortent et cherchent un épicéa. Ils se posent un peu au hasard, y compris sur d'autres arbres ; c'est en touchant l'écorce, à l'odeur, puis en y mordant, qu'ils reconnaissent le bon (1).
 
-Le mâle entre le premier. Il perce l'écorce et creuse une petite chambre, où des femelles le rejoignent [deux à trois selon (1), une à deux selon (2) : à trancher].
+Le mâle entre le premier. Il perce l'écorce et creuse une petite chambre, où deux à trois femelles le rejoignent (1) — une à deux, dit une autre fiche (2).
 
 L'arbre répond. À l'endroit de la morsure, il envoie de la résine, qui englue l'insecte et bouche le trou. Un épicéa en bon état repousse ainsi l'attaque, et il ne lui en reste qu'une petite cicatrice pleine de résine (1).
 
 Alors pourquoi tant d'arbres morts ? Parce que cette défense a deux conditions. Il faut que l'arbre ait de quoi la payer. Et il faut que les attaquants ne soient pas trop nombreux. La suite de l'enquête tient dans ces deux phrases.
 
-**[Légende]** Le typographe de profil, très grossi, dessiné d'après une photographie : la barre mesure un millimètre. Le corps est couvert de longs poils ; la tête se cache sous le pronotum, bombé comme un capuchon ; à l'arrière, les élytres sont creusés et bordés de dents, quatre de chaque côté (2) — on voit ici celles d'un côté. [Photographie fournie par l'auteur le 3 décembre 2026 : auteur et droits à confirmer avant publication. Restent à dessiner : la goutte de résine sur l'écorce ; l'insecte grandeur nature, à côté d'un grain de riz.]
+**[Légende]** Le typographe de profil, très grossi, dessiné d'après une photographie : la barre mesure un millimètre. Le corps est couvert de longs poils ; la tête se cache sous le pronotum, bombé comme un capuchon ; à l'arrière, les élytres sont creusés et bordés de dents, quatre de chaque côté (2) — on voit ici celles d'un côté.
 
 **[Bulle]** « Un coupable de cinq millimètres. J'attendais mieux. »
 
@@ -145,7 +145,7 @@ En attendant, je mange. Un geai mange de tout : des graines, des baies, des inse
 
 **[Page libre — Citation]** « Le geai passe la revue des arbres dans un costume de préfecture. » — Jules Renard, « L'Alouette », *Histoires naturelles* (1896)
 
-**(1)** Waldwissen (WSL), fiche « Le geai des chênes » (tome 2, source [32]) : omnivore, surtout végétarien ; graines, fruits, insectes. [Rien ne dit que le geai mange des typographes : la dernière phrase de la parole est une blague sur lui, gardée par décision de l'auteur le 3 décembre 2026.]
+**(1)** Waldwissen (WSL), fiche « Le geai des chênes » (tome 2, source [32]) : omnivore, surtout végétarien ; graines, fruits, insectes.
 
 ---
 

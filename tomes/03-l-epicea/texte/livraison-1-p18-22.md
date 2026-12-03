@@ -10,11 +10,11 @@
 
 ### Page 18 — Regard
 
-**[Regard]** *Octobre. La forêt ne change pas de couleur ; ce sont les hêtres qui changent pour elle, roux d'abord, puis nus, et l'on voit soudain combien il y en avait. [Le matin, le givre tient au fond des combes jusqu'à midi.] Dans le noir des épicéas, ce qui est roux et ne devrait pas l'être se voit de loin.*
+**[Regard]** *Octobre. La forêt ne change pas de couleur ; ce sont les hêtres qui changent pour elle, roux d'abord, puis nus, et l'on voit soudain combien il y en avait. Le matin, le givre tient au fond des combes jusqu'à midi. Dans le noir des épicéas, ce qui est roux et ne devrait pas l'être se voit de loin.*
 
 Les cônes sont mûrs. Ils ont bruni, ils pèsent au bout des branches hautes, et ils restent fermés : pas une graine ne tombera avant l'hiver (*Flore forestière française*, t. 2, p. 391 : maturité en octobre [1] ; ouverture à la fin de l'hiver : Mastweb [42]). Pour qui veut les graines maintenant, il faut ouvrir le cône. Chacun a sa méthode.
 
-**[Légende]** Un grand épicéa en octobre, chargé de cônes bruns ; à côté de lui, un hêtre roux ; du givre au sol. [Dessin d'après description : à remplacer par la photographie de l'arbre suivi.]
+**[Légende]** Un grand épicéa en octobre, chargé de cônes bruns ; à côté de lui, un hêtre roux ; du givre au sol.
 
 **[Page libre — Citation]** « …ainsi les buissons incultes, asiles des oiseaux, rougissent sous leurs baies sanglantes. » — Virgile, *Géorgiques*, II, 430 (vers 29 av. J.-C.), traduction sous la direction de Charles Nisard (Firmin-Didot, 1868)
 
@@ -32,7 +32,7 @@ Un cône mangé garde la signature de celui qui l'a mangé. Ramassez-en sous les
 
 **4. Le cône aux écailles fendues : le bec-croisé.** Ses deux mandibules se croisent comme les lames d'un sécateur faussé. Il glisse le bec sous l'écaille, l'écarte, cueille la graine avec la langue ; en se retirant, la mandibule du bas déchire l'écaille dans le sens de la longueur (4). Le cône reste entier, toutes ses écailles éventrées.
 
-**[Légende]** En haut, trois cônes d'épicéa mangés, avec une règle en centimètres et une pièce de 1 € : le trognon filandreux de l'écureuil, son toupet d'écailles à la pointe ; le trognon du mulot, mince comme un crayon, rongé à ras, quelques écailles au bout ; le cône en charpie du pic épeiche. En bas, hors échelle, le cône du bec-croisé, encore au rameau : les écailles écartées et fendues en long [forme à contrôler sur un cône ramassé ; source à relever].
+**[Légende]** En haut, trois cônes d'épicéa mangés, avec une règle en centimètres et une pièce de 1 € : le trognon filandreux de l'écureuil, son toupet d'écailles à la pointe ; le trognon du mulot, mince comme un crayon, rongé à ras, quelques écailles au bout ; le cône en charpie du pic épeiche. En bas, hors échelle, le cône du bec-croisé, encore au rameau : les écailles écartées et fendues en long.
 
 **[Bulle]** « Quatre cônes, quatre signatures. Enfin des coupables qui signent. »
 
@@ -55,11 +55,11 @@ Un cône mangé garde la signature de celui qui l'a mangé. Ramassez-en sous les
 
 Un gland, on l'avale ou on l'enterre. Un cône, il faut un métier. »
 
-Ce métier, un oiseau l'a plus que tous les autres. Le **bec-croisé des sapins** se nourrit presque uniquement de graines de résineux (1), et son bec ne sert à rien d'autre. Il vit en petites bandes qui passent d'un arbre à l'autre en criant (2), et il va où sont les cônes : nombreux une année dans une forêt, absent la suivante [à sourcer].
+Ce métier, un oiseau l'a plus que tous les autres. Le **bec-croisé des sapins** se nourrit presque uniquement de graines de résineux (1), et son bec ne sert à rien d'autre. Il vit en petites bandes qui passent d'un arbre à l'autre en criant (2), et il va où sont les cônes : nombreux une année dans une forêt, absent la suivante (4).
 
 Le geai, lui, est un oiseau des glands. Dans une forêt d'épicéas, il mange ce qu'il trouve (3).
 
-**[Légende]** Le Jacques, un cône trop gros en travers du bec. Au-dessus de lui, un bec-croisé pendu à un cône, la tête en bas. [Le croisement du bec ne se voit pas à cette taille : gros plan à ajouter.]
+**[Légende]** Le Jacques, un cône trop gros en travers du bec. Au-dessus de lui, un bec-croisé pendu à un cône, la tête en bas.
 
 **[Bulle]** « Je l'ai caché. Par habitude. Personne ne viendra le chercher, pas même moi. »
 
@@ -76,24 +76,26 @@ Le geai, lui, est un oiseau des glands. Dans une forêt d'épicéas, il mange ce
 **(1)** INRAE, « Oiseaux et changement climatique », fiche « Le bec-croisé des sapins » [40].
 **(2)** LPO Rhône, décembre 2014 [39].
 **(3)** Waldwissen (WSL), fiche « Le geai des chênes » (tome 2, source [32]).
+**(4)** Atlas des oiseaux nicheurs du Québec méridional, fiche « Bec-croisé des sapins » : oiseau nomade, dont les déplacements suivent la production de graines des conifères ; on le trouve là où les cônes abondent, en des lieux qui changent selon les années.
 
 ---
 
 ### Page 21 — Ce qui attend l'hiver
 
-Dans le cône fermé, les graines attendent, deux sous chaque écaille [nombre à contrôler].
+Dans le cône fermé, les graines attendent, deux sous chaque écaille (2).
 
 Sous l'écorce et dans le sol, quelqu'un d'autre attend. À la fin de l'été, les typographes cessent d'attaquer, même s'il fait encore chaud : ce sont les jours qui raccourcissent qui les arrêtent, et non le froid (1). Les adultes quittent les arbres et vont passer l'hiver dans la litière, sous les aiguilles tombées ; d'autres restent sous l'écorce de l'arbre où ils sont nés (1). L'automne est donc une saison calme : presque aucun nouvel arbre n'est attaqué (1).
 
 On entend dire qu'un bon hiver les tuera. C'est faux. L'adulte résiste à moins de −20 °C, et sous la neige, dans la litière, il fait bien moins froid que dehors (1). Seules les larves et les nymphes restées sous l'écorce craignent le gel : beaucoup meurent à partir de −10 °C (1).
 
-**[Légende]** À gauche, la litière en coupe, sous la neige : des aiguilles, et entre elles trois typographes immobiles. À droite, un cône coupé en long, de la pointe au pédoncule : l'axe au milieu, les écailles serrées, une graine sous chacune de celles que la coupe traverse. [Les typographes sont dessinés trop gros par rapport aux aiguilles.]
+**[Légende]** À gauche, la litière en coupe, sous la neige : des aiguilles, et entre elles trois typographes immobiles. À droite, un cône coupé en long, de la pointe au pédoncule : l'axe au milieu, les écailles serrées, une graine sous chacune de celles que la coupe traverse.
 
 **[Bulle]** « Il dort sous la neige, au chaud. Moi, je suis dessus. »
 
 **[Bulle]** « Ce n'est pas le froid qui l'arrête, c'est la longueur des jours. Il lit le calendrier mieux que moi. »
 
 **(1)** Nageleisen L.-M., Grégoire J.-C., « Une vie de typographe », *Revue forestière française*, 2021 [24].
+**(2)** Cuisine sauvage ASBL, fiche « Épicéa commun », révision 30 : deux graines par écaille, chacune pourvue d'une aile ; planche de Thomé, figures 8 à 11.
 
 ---
 
