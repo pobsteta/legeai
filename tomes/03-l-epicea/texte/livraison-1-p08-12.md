@@ -54,6 +54,8 @@ L'épicéa ne refait pas tout son feuillage chaque année. Il garde ses aiguille
 
 **[Bulle — page de droite]** « Six ans sur la branche, puis elle tombe. Une aiguille a le temps de voir venir. »
 
+**[Bulle]** « En montagne, il prend son temps jusqu'à la mi-juin. Personne ne le presse. »
+
 **(1)** CREA Mont-Blanc, Phénoclim, fiche « Épicéa » : débourrement de la mi-avril à la mi-juin [32].
 **(2)** Lebourgeois F. et al., réseau RENECOFOR, phénologie 1997-2003 (tome 2, source [23]) : débourrement moyen de l'épicéa le 10 mai, du sapin pectiné le 12 mai.
 **(3)** Ministère de l'Agriculture, fiche *Picea abies*, 2020 : très résistant au froid, peu touché par les gelées de printemps [27] ; *Flore forestière française*, t. 2, p. 391 : très résistante au froid, peu sensible aux gelées de printemps, débourrement tardif [1].

@@ -40,6 +40,8 @@ Un cône mangé garde la signature de celui qui l'a mangé. Ramassez-en sous les
 
 **[Bulle — page de droite]** « Et le mien ? Regardez bien : il est intact. Je n'ai toujours pas trouvé comment on l'ouvre. »
 
+**[Bulle]** « Cherchez sous une souche : le mulot mange à l'abri. Il a raison, je le regarde. »
+
 **(1)** Parc national des Écrins, « Qui a mangé la pomme de pin ? », séance pédagogique [37].
 **(2)** WWF Suisse, « Traces d'animaux » et cahier d'exploration de la forêt [38].
 **(3)** Éco-garde, « Traces et indices de la faune sauvage », 2013 [38].
@@ -62,6 +64,14 @@ Le geai, lui, est un oiseau des glands. Dans une forêt d'épicéas, il mange ce
 **[Bulle]** « Je l'ai caché. Par habitude. Personne ne viendra le chercher, pas même moi. »
 
 **[Bulle]** « Un bec qui se croise. J'ai cru qu'il s'était cogné. »
+
+**[Bulle]** « Le bec-croisé va où sont les cônes. Moi, je vais où sont les glands. Chacun son adresse. »
+
+**[Bulle]** « Dans une forêt d'épicéas, je mange ce que je trouve. Je ne suis pas difficile, je suis dépaysé. »
+
+**[Bulle — page de droite]** « La tête en bas, et il ne lâche rien. J'ai essayé : j'ai tout lâché. »
+
+**[Bulle — page de droite]** « Il crie en passant d'un arbre à l'autre. On dit que je suis bruyant : écoutez-les. »
 
 **(1)** INRAE, « Oiseaux et changement climatique », fiche « Le bec-croisé des sapins » [40].
 **(2)** LPO Rhône, décembre 2014 [39].
@@ -100,6 +110,14 @@ Sous l'arbre suivi, les cônes de l'an passé pourrissent dans la mousse. Ceux d
 **[Légende]** Le sol de la pessière sous la première neige : trois vieux cônes, un trognon d'écureuil et ses écailles éparses, des aiguilles, de la mousse.
 
 **[Page libre — Citation]** « Le plus ardent désir du petit sapin était d'égaler en hauteur ses voisins. » — Hans Christian Andersen, « Le Sapin » (1844), traduction de David Soldi (*Nouveaux Contes d'Andersen*, Hetzel, 1882)
+
+**[Bulle]** « Les branches plient sous la neige et ne cassent pas. J'ai vérifié en me posant dessus. »
+
+**[Bulle]** « Les cônes de l'an passé pourrissent dans la mousse. Ceux de l'année attendent là-haut. Personne ne se presse. »
+
+**[Bulle]** « Des épicéas coupés dans des champs, pour Noël. Je vous en reparle page 24. »
+
+**[Bulle — page de droite]** « Un trognon d'écureuil sous la neige. Il est passé avant moi, comme toujours. »
 
 ---
 

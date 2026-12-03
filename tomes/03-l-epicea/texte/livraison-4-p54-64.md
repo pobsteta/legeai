@@ -18,6 +18,14 @@
 
 **[Bulle]** « La méthode du bâton est au tome 1, page 54. Elle marche sur tous les arbres, même ceux qui piquent. »
 
+**[Bulle]** « Photocopiez la fiche. Un livre griffonné, je comprends ; mais gardez-m'en une propre. »
+
+**[Bulle]** « L'altitude compte. Entre 700 et 2 000 mètres, il est chez lui. »
+
+**[Bulle]** « Le croquis, même raté. Je dessine avec les pattes, je ne juge personne. »
+
+**[Bulle]** « Quatre cases pour la cime : verte, jaune, rousse, grise. Vous savez maintenant ce que chacune veut dire. »
+
 ---
 
 ### Page 55 — Deux choses à faire
@@ -71,6 +79,10 @@ Vous venez de lire, à l'envers, les pages 15 et 16.
 
 **[Bulle]** « Sciure rousse : il est dedans. Cime rousse : il est parti. Deux lignes, et vous en savez plus que moi page 3. »
 
+**[Bulle]** « Ne découpez pas cette page : recopiez-la. Je tiens à mes livres entiers. »
+
+**[Bulle]** « Trois gestes, trois cônes, deux signes. Ça tient dans une poche de veste. »
+
 ---
 
 ## L'ÉNIGME DU JACQUES
@@ -100,6 +112,10 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 
 *[Ne figure pas dans le livre : a + bi + esse = abies ; dernière lettre, S. Grille : I, L, S. Vérifié sur « Les 24 charades de l'énigme » [2].]*
 
+**[Bulle — page de droite]** « Douze glands pour un livre sur l'épicéa. J'ai mes habitudes. »
+
+**[Bulle — page de droite]** « Le troisième attend. Vous avez la lettre : elle siffle. »
+
 ---
 
 ## REPÈRES
@@ -123,6 +139,10 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 **[Bulle]** « Le Risoux d'un côté, le Risoud de l'autre. Les arbres ne font pas la différence. »
 
 **[Bulle]** « Si un sentier est fermé, c'est qu'un grand tétras a besoin de calme. Faites comme moi : passez par ailleurs. »
+
+**[Bulle]** « Plantés en 1811, toujours debout. Quelqu'un avait bien choisi l'endroit. »
+
+**[Bulle — page de droite]** « Mon étoile et le cercle de l'IGN ne tombent pas au même endroit. L'un de nous deux ira voir. »
 
 **(1)** Montagnes du Jura, fiches « La forêt du Risoux » et « Le Livre d'or du Risoux » [34].
 **(2)** Parc naturel régional du Haut-Jura, fiche « La forêt du Risoux » [5] ; INPN [48].
@@ -158,6 +178,12 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 
 **[Bulle]** « Dix-neuf mots. Au début du livre, j'en connaissais deux : cône, et moi. »
 
+**[Bulle]** « Sanglier : celui qui lève les sangles. L'autre, celui des glands, n'est pas dans ce lexique. »
+
+**[Bulle]** « Liber : la couche tendre sous l'écorce. Tout le monde en veut, ici. »
+
+**[Bulle]** « Pesse, pessière, La Pesse. Trois mots, un arbre. »
+
 ---
 
 ## SOURCES
@@ -181,6 +207,14 @@ Les notes, en fin de volume, donnent à chaque chiffre son auteur et son année 
 **[Bulle]** « Deux pages de sources, et une seule sur moi : Jules Renard. Il a tout compris en une phrase. »
 
 **[Bulle]** « Chaque chiffre a son auteur. Quand je n'en avais pas, on m'a fait taire. »
+
+**[Bulle]** « Si un chiffre vous étonne, remontez à sa note. Je l'ai fait avant vous. »
+
+**[Bulle]** « Pline, Virgile, Renard. On m'a entouré de gens qui écrivaient bien. »
+
+**[Bulle]** « Les dessins sont faits par une machine, sous surveillance. La surveillance, c'est l'auteur. »
+
+**[Bulle]** « Une flore, des inventaires, des forestiers suisses. J'ai eu de bons indicateurs. »
 
 ---
 
@@ -206,6 +240,10 @@ Promis aux tomes 1 et 2 : le courrier ouvre ici.
 
 **[Bulle]** « N'envoyez pas de typographes. Même morts. »
 
+**[Bulle]** « Une lettre, c'est comme un gland : ça se garde. »
+
+**[Bulle — page de droite]** « Un cône mangé, une étiquette vierge. À vous de me dire de qui. »
+
 ---
 
 ## LA SUITE
@@ -225,6 +263,8 @@ On l'appelle sapin de Douglas, et ce n'est pas un sapin. Il vient de l'autre cô
 **[Bulle]** « Il sent l'orange. Je vous jure que c'est vrai : c'est dans la fiche. »
 
 **[Bulle]** « On l'a planté à la place de l'épicéa. J'ai déjà entendu cette histoire. Je reprends mon carnet. »
+
+**[Bulle — page de droite]** « Des petites langues entre les écailles. Celui-là, on ne le confond pas. »
 
 ---
 
@@ -247,6 +287,12 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 **[Bulle]** « Trois tomes : de quoi relier le premier recueil. »
 
 **[Bulle]** « Vingt-deux à venir. Je garde mon carnet : on ne sait jamais. »
+
+**[Bulle]** « Vingt-cinq dos sur une étagère. Il m'en reste vingt-deux à raconter. »
+
+**[Bulle — page de droite]** « Vert, bleu nuit, roux. La suite n'a pas encore choisi sa couleur. »
+
+**[Bulle — page de droite]** « Le troisième dépasse d'un cran. C'est celui que vous tenez. »
 
 ---
 

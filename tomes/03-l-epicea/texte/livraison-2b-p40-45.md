@@ -67,6 +67,8 @@ Un vieil épicéa du Risoux, de la racine à la cime, comme un immeuble dont cha
 
 **[Page libre — Citation]** « Ces oiseaux sont très-vifs, pétulans, irascibles, brusques, criards, et ils se plaisent à cacher leurs provisions… » — article « Geai », *Cours complet d'agriculture* de l'abbé Rozier (fin XVIIIe – début XIXe siècle), orthographe d'origine [auteur de l'article, tome et année à préciser]
 
+**[Bulle — page de droite]** « Cinq portraits. Je n'y suis pas : c'est moi qui tiens le crayon. »
+
 **(1)** Nageleisen L.-M., Grégoire J.-C., 2021 [24].
 **(2)** DSF Bourgogne-Franche-Comté, information technique, septembre 2025 [10].
 **(3)** CREA Mont-Blanc, Phénoclim, fiche « Épicéa » [32].
@@ -118,6 +120,12 @@ Vingt minutes, sans téléphone. Puis, en repartant, regardez les troncs : y a-t
 **[Bulle]** « Vingt minutes ? J'en ai profité pour chercher de la sciure. On ne se refait pas. »
 
 **[Bulle — page de droite]** « Un repos, pas un remède. Je l'ai déjà dit au tome 2. Je le redirai au tome 4. »
+
+**[Bulle]** « Vingt minutes sans bouger. Pour un geai, c'est une saison. »
+
+**[Bulle]** « Le sol est roux et souple. On n'entend pas ses propres pas. »
+
+**[Bulle — page de droite]** « La lumière tombe en raies. Je me pose dans une raie. »
 
 **(1)** Li Q., 2010, *Environmental Health and Preventive Medicine* 15 : 9-17 (tome 1, page 45).
 **(2)** Antonelli M., Barbieri G., Donelli D., 2019, *International Journal of Biometeorology* 63 : 1117-1134 (tome 1, page 45).

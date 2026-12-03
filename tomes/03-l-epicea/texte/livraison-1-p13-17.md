@@ -40,6 +40,16 @@ Quand l'écorce est pleine, un second signal dit le contraire : complet. Les nou
 
 **[Bulle — page de droite]** « Ils ne meurent pas un par un : ils meurent par taches. Regardez la forêt d'en face. »
 
+**[Bulle — page de droite]** « Mille millimètres de pluie par an : c'est ce qu'il demande. En plaine, on ne les lui a pas donnés. »
+
+**[Bulle — page de droite]** « Premier signal : venez. Second signal : complet. Ils ont inventé le panneau d'hôtel. »
+
+**[Bulle — page de droite]** « Depuis 2018, la soif presque chaque été. Je note la date. »
+
+**[Bulle — page de droite]** « Un arbre sain le repousse une fois, deux fois. À la troisième, il n'a plus de quoi. »
+
+**[Bulle — page de droite]** « Dix arbres, cent, plusieurs centaines. Une tache ne s'arrête pas au bord d'un carnet. »
+
 **(1)** Nageleisen L.-M., Grégoire J.-C., « Une vie de typographe », *Revue forestière française*, 2021 [24].
 **(2)** Ministère de l'Agriculture, fiche *Picea abies*, 2020 [27].
 **(3)** IGN, communiqué du mémento 2023 de l'inventaire forestier [12].
@@ -70,8 +80,6 @@ Un détail compte pour le forestier : le typographe ne s'installe que sur des tr
 **[Bulle]** « Voilà l'écriture de la page 3. Chaque trait est un couloir, chaque couloir une larve. »
 
 **[Bulle]** « Trente mille dans un mètre cube. Je ne sais pas compter jusque-là, mais je vois l'idée. »
-
-**[Bulle — page de droite]** « Blanc, puis jaune, puis noir. Il change de costume avant de sortir. »
 
 **(1)** Nageleisen L.-M., Grégoire J.-C., 2021 [24].
 **(2)** Département de la santé des forêts, « Crise scolytes sur épicéas et sapins », bilan mi-2024 [9].

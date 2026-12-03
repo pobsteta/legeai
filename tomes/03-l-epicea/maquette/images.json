@@ -53,9 +53,9 @@
  },
  "26": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p26-cone-sec-mouille_ks8ggAV16B-echelle.jpg"
+   "tomes/03-l-epicea/images/p26-cone-sec-mouille_ks8ggAV16B-recadre-echelle.jpg"
   ],
-  "hauteur_mm": 100
+  "une_par_page": true
  },
  "37": {
   "fichiers": [

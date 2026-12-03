@@ -20,6 +20,14 @@ La graine est petite, brune, pointue d'un bout. Elle tient dans le creux de son 
 
 **[Bulle — page de droite]** « Pas de fruit, pas de chair autour. Rien à manger que la graine elle-même. Les becs-croisés l'ont compris avant moi. »
 
+**[Bulle]** « Des écailles en spirale autour d'un axe. Comptez-les si vous avez un hiver devant vous. »
+
+**[Bulle]** « La graine est petite, brune, pointue d'un bout. L'aile fait le reste. »
+
+**[Bulle]** « Elle tombe en tournant. Le vent a le temps de la prendre : c'est fait pour. »
+
+**[Bulle]** « Un gland pèse, une graine d'épicéa vole. Je sais lequel je préfère porter. »
+
 ---
 
 ### Page 29 — Les années à cônes
@@ -35,6 +43,16 @@ Les mangeurs de graines suivent. Une année à cônes, les becs-croisés sont pa
 **[Bulle]** « Un été chaud et sec donne des cônes l'année suivante. Le même été donne des typographes. Je range ça dans mon carnet. »
 
 **[Page libre — Citation]** « D'abord les arbres naissent d'une manière très-diverse. Les uns, sans y être forcés par la main des hommes, viennent d'eux-mêmes dans les champs… » — Virgile, *Géorgiques*, II, 9-11 (vers 29 av. J.-C.), traduction sous la direction de Charles Nisard (Firmin-Didot, 1868)
+
+**[Bulle]** « Tous les deux à huit ans. Allez donc prévoir un repas avec ça. »
+
+**[Bulle]** « Cent soixante kilos de pollen par hectare. La poudre jaune de la page 10, c'était lui. »
+
+**[Bulle]** « Un été chaud et sec, et l'année d'après il y a des cônes. S'il ne gèle pas sur les fleurs. »
+
+**[Bulle]** « Tout en haut de la montagne, les années à cônes sont rares. Les becs-croisés le savent. »
+
+**[Bulle — page de droite]** « Chargée une année, nue la suivante. La même branche, je vous le jure. »
 
 **(1)** Mastweb (WSL), fiche *Picea abies* [42].
 **(2)** Skrøppa T., fiche EUFORGEN, *Picea abies* [33].
@@ -67,6 +85,10 @@ Quelqu'un a suivi. Au XXe siècle, le typographe est parti du Jura et des Alpes,
 
 **[Bulle — page de droite]** « On a déménagé l'arbre. Son ennemi a suivi à pied. »
 
+**[Bulle — page de droite]** « Vu d'en haut : c'est ainsi que je vois une forêt. Les cercles, je les ai ajoutés. »
+
+**[Bulle — page de droite]** « Mille six cent soixante-douze épicéas lus dans leur ADN. On y retrouve la main des forestiers. »
+
 **(1)** Skrøppa T., fiche EUFORGEN [33].
 **(2)** Mastweb (WSL) [42].
 **(3)** ONF, *Rendez-vous techniques* n° 18, 2007 [28].
@@ -92,6 +114,8 @@ Le jeune épicéa supporte un peu d'ombre, mais il n'attend pas dessous pendant 
 
 **[Bulle]** « Le sapin attend cinquante ans à l'ombre. Lui veut de la lumière tout de suite. Deux cousins, deux caractères. »
 
+**[Bulle — page de droite]** « De la lumière, tout de suite. Il n'a pas la patience de son cousin. »
+
 **(1)** *Flore forestière française*, t. 2, p. 391 : exigeante en lumière (essence de demi-ombre) ; supporte temporairement, dans son jeune âge, un certain ombrage [1]. De même la fiche du ministère de l'Agriculture [27]. La fiche EUFORGEN [33] le dit tolérant à l'ombre : la *Flore* départage.
 
 ---
@@ -114,6 +138,12 @@ Le jeune épicéa supporte un peu d'ombre, mais il n'attend pas dessous pendant 
 
 **[Bulle]** « Planter sur une coupe fraîche, c'est mettre le couvert pour l'hylobe. »
 
+**[Bulle]** « Six dangers, et pas un seul pour moi. Je compatis de loin. »
+
+**[Bulle]** « Les rouilles jaunissent les aiguilles et laissent les bourgeons. L'arbre recommence au printemps. »
+
+**[Bulle]** « Le cerf arrache l'écorce, le chevreuil broute le sapin. Chacun son arbre. »
+
 **(1)** Ministère de l'Agriculture, fiche *Picea abies* [27].
 **(2)** DSF Bourgogne-Franche-Comté, juin 2025 [10].
 **(3)** WSL, Protection de la forêt suisse, fiches « Rouille vésiculeuse des aiguilles de l'épicéa » et « Rouille annulaire des aiguilles de l'épicéa » ; waldwissen.net, « Les rouilles de l'épicéa » [59]. [Laquelle des deux au Risoux : à vérifier ; la vésiculeuse suppose des rhododendrons.]
@@ -129,6 +159,16 @@ Le jeune épicéa supporte un peu d'ombre, mais il n'attend pas dessous pendant 
 **[Légende]** À gauche, une plantation en rangs, troncs nus, sol sombre. À droite, une forêt mêlée de montagne : des épicéas de tous âges, des sapins, des hêtres, de jeunes arbres dans les trouées. [Les deux rondelles sont page 25.]
 
 **[Bulle]** « Vite et tous pareils, ou lentement et chacun son tour. J'ai mon avis, mais je ne suis pas marchand de bois. »
+
+**[Bulle]** « Le fomès ne tue pas l'arbre. Il lui gâte le cœur, par le bas. »
+
+**[Bulle]** « Vite et droit : c'est pour cela qu'on l'a planté. Personne n'avait demandé au champignon. »
+
+**[Bulle]** « Deux siècles pour le même tronc. Là-haut, on ne compte pas comme en bas. »
+
+**[Bulle]** « Des rangs d'un côté, du désordre de l'autre. Je niche dans le désordre. »
+
+**[Bulle — page de droite]** « À gauche, tous du même âge. À droite, des grands-pères et des petits-enfants. »
 
 **(1)** Ministère de l'Agriculture, fiche *Picea abies* : *Heterobasidion annosum*, principal pathogène, déprécie les billes de pied [27].
 **(2)** Département de la santé des forêts, enquête sur le fomès dans 337 plantations d'épicéa, 2016-2019 : non létal, altère le bois de cœur, surtout hors de l'aire naturelle [46].
@@ -147,6 +187,14 @@ Il fait ses premiers cônes vers vingt ou trente ans s'il a de la place, plus ta
 **[Légende]** Un grand épicéa en été, une personne debout à son pied pour l'échelle. [Dessin d'après description : à remplacer par la photographie de l'arbre suivi, avec ses mesures.]
 
 **[Bulle]** « Vingt centimètres d'épaisseur, et l'on entre dans la catégorie des victimes possibles. »
+
+**[Bulle]** « Cinquante mètres, au plus haut. Je monte en trois fois. »
+
+**[Bulle]** « Des cônes à vingt ou trente ans s'il a de la place. Serré, il attend. »
+
+**[Bulle]** « Vingt centimètres de diamètre. Avant, il était trop petit pour qu'on le remarque. »
+
+**[Bulle]** « L'adulte, c'est celui qu'on mesure. Les autres, on les compte. »
 
 **(1)** CREA Mont-Blanc, Phénoclim, fiche « Épicéa » [32].
 **(2)** Skrøppa T., fiche EUFORGEN [33] ; CREA Mont-Blanc [44].
@@ -167,6 +215,14 @@ Un épicéa tombé est encore vivant quelques mois. Pour le typographe, c'est un
 
 **[Page libre — Citation]** « Le vent redouble ses efforts, / Et fait si bien qu'il déracine / Celui de qui la tête au ciel était voisine, / Et dont les pieds touchaient à l'empire des morts. » — Jean de La Fontaine, « Le Chêne et le Roseau », *Fables*, livre I (1668) [numéro de la fable dans le livre I : 21 ou 22 selon les éditions, à collationner]
 
+**[Bulle]** « Des racines en galette. Posé, plus que planté. »
+
+**[Bulle]** « 1982, 1990, 1999. Les forestiers retiennent les tempêtes comme d'autres les anniversaires. »
+
+**[Bulle]** « Vingt et un millions de mètres cubes à terre en décembre 1999. Le typographe n'a eu qu'à se servir. »
+
+**[Bulle — page de droite]** « Une galette plus haute que le promeneur. L'arbre tenait là-dessus. »
+
 **(1)** Ministère de l'Agriculture, fiche *Picea abies* [27].
 **(2)** Nageleisen L.-M., Grégoire J.-C., 2021 [24].
 **(3)** *Flore forestière française*, t. 2, p. 391 : enracinement parfois superficiel, sensible aux chablis [1].
@@ -178,6 +234,8 @@ Un épicéa tombé est encore vivant quelques mois. Pour le typographe, c'est un
 **[Légende]** L'échelle des vies des vingt-cinq arbres et arbustes de la collection, en années : le trait marque la première graine, la barre la vie courante, le pointillé le record. Trois sont en couleur : le chêne (tome 1), le sapin (tome 2), l'épicéa. En montagne, un épicéa vit jusqu'à trois cents ans (1) [âge de la première graine à sourcer ; valeurs des autres espèces indicatives].
 
 **[Bulle]** « Trois cents ans en montagne. En plantation, on le coupe à soixante [à sourcer]. Il n'a pas le temps de vieillir. »
+
+**[Bulle — page de droite]** « Trois cents ans en montagne. Le chêne sourit, le genêt s'incline. »
 
 **(1)** *Flore forestière française*, t. 2, p. 391 : jusqu'à 300 ans en montagne [1] ; CREA Mont-Blanc, Phénoclim [44].
 
@@ -197,6 +255,16 @@ Sur ses branches basses pendent des lichens gris en barbes [à vérifier].
 
 **[Bulle]** « Le même arbre que page 34. Sans voisins, il n'a pas eu besoin de monter. »
 
+**[Bulle]** « Les vieux sont dans les pâtures. En forêt, on les coupe avant. »
+
+**[Bulle]** « Un tronc court, des branches jusqu'à terre. Il a grandi sans voisins. »
+
+**[Bulle]** « Les vaches s'abritent dessous. Je m'abrite dessus. »
+
+**[Bulle]** « Des prés, des arbres, des bêtes, depuis des siècles. On appelle ça un pré-bois. »
+
+**[Bulle — page de droite]** « Quatre vaches à l'ombre. Je les ai comptées deux fois, par acquit de conscience. »
+
 **(1)** Parc naturel régional du Haut-Jura, note d'enjeux « Biodiversité » pour la révision de la charte, 2023 [45].
 
 ---
@@ -214,6 +282,12 @@ Dans les forêts hautes et claires du Risoux vit aussi le grand tétras (4) [pr�
 **[Légende]** Un tronc d'épicéa mort, l'écorce à moitié tombée : un pic tridactyle cramponné, calotte jaune ; plus haut, une loge, une chevêchette à l'entrée. [Le clairon est dessiné pages 42-43.]
 
 **[Bulle]** « Un arbre mort debout, c'est une caserne. Ceux qui en sortent mangent des typographes. »
+
+**[Bulle]** « Le pic fait le trou, la chevêchette emménage. Personne ne signe de bail. »
+
+**[Bulle]** « Les ennemis du typographe arrivent un à trois mois après lui. En retard, mais ils viennent. »
+
+**[Bulle]** « Un arbre mort debout n'est pas vide. Il a changé de locataires. »
 
 **(1)** Nageleisen L.-M., Grégoire J.-C., 2021 [24].
 **(2)** CREA Mont-Blanc, Phénoclim, fiche « Épicéa » [32].
@@ -235,6 +309,12 @@ En Suède, sur le mont Fulufjället, pousse un épicéa de cinq mètres de haut 
 **[Bulle]** « Neuf mille ans, et il fait cinq mètres. »
 
 **[Bulle]** « Mourir debout, ou ne pas mourir du tout. Je ne savais pas qu'on avait le choix. »
+
+**[Bulle]** « Neuf mille cinq cent cinquante ans sous cinq mètres de branches. Il ne paie pas de mine. »
+
+**[Bulle]** « L'écorce tombe, les aiguilles roussissent, le bois bleuit. Puis les champignons, puis le vent. »
+
+**[Bulle — page de droite]** « Debout, puis cassé, puis couvert de mousse. Et autour, des petits. »
 
 **(1)** Nageleisen L.-M., Grégoire J.-C., 2021 [24].
 **(2)** Öberg L., Kullman L., 2011, *Arctic* 64 (2) [17].

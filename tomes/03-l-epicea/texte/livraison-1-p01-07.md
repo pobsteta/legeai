@@ -107,6 +107,8 @@ De loin, un quatrième signe : le tronc. Roux et écailleux, c'est un épicéa ;
 
 **[Bulle — page de droite]** « Au tome 2, je disais : un cône par terre, levez les yeux, c'est un épicéa. Nous y sommes. »
 
+**[Bulle — page de droite]** « Si le rameau vous griffe, c'est lui. Le sapin, lui, se laisse caresser. »
+
 **(1)** *Flore forestière française*, t. 2, p. 391, caractères diagnostiques [1] : rameaux brun rougeâtre à orangé, hérissés de saillies formées par les coussinets ; bourgeons ovoïdes non résineux ; aiguilles de 15 à 25 mm, à quatre angles, sans raie blanche, disposées tout autour du rameau (en brosse rabattue vers l'avant) ; cônes allongés de 10 à 16 cm, pendants à maturité, tombant sans se désarticuler ; rhytidome brun rougeâtre, finement écailleux puis à grosses écailles irrégulières ; rameaux parfois pendants « en draperie ». Planche p. 390 : rameau, coussinets, cône, et la coupe de l'aiguille (figure 3, avec échelle en millimètres) : un losange aux angles arrondis, un seul point au centre — vue de près par l'auteur le 3 décembre 2026. C'est cette section qui fait rouler l'aiguille entre les doigts. [Restent hors de la Flore : « elles piquent » et les écailles du cône sans languette — à constater en main ou à sourcer ailleurs.]
 
 ---

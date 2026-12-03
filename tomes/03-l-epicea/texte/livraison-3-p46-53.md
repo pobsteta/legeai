@@ -26,6 +26,8 @@ Sa grande expansion dans les Alpes, il y a environ 5 500 ans, doit quelque chose
 
 **[Bulle]** « Trois à six mille ans pour traverser les Alpes. Sans geai, forcément. »
 
+**[Bulle]** « Quatorze mille sept cents ans. La vase des lacs a meilleure mémoire que moi. »
+
 **(1)** Chen J. et al., 2019, *Evolutionary Applications* [14].
 **(2)** Nota K. et al., 2022, « Norway spruce postglacial recolonization of Fennoscandia », *Nature Communications* 13 : 1333 [18].
 **(3)** Schwörer C. et al., 2015, *Journal of Ecology* [49] : refuges proches des Alpes ; retard de 3 000 à 6 000 ans dans les Alpes de l'Ouest ; expansion vers 5 500 ans avant le présent, facilitée par le feu, le pâturage et les coupes.
@@ -49,6 +51,12 @@ La question que se posent les forestiers n'est plus de savoir si l'épicéa tien
 **[Légende]** Carte de France : en roux clair, le Grand Est et la Bourgogne-Franche-Comté, où les scolytes ont tué 19 millions de mètres cubes d'épicéas de 2018 à 2021 (1) ; en roux, les deux départements du massif du Jura, touché à toutes les altitudes depuis 2023 (3) ; l'étoile, le Risoux. [Schéma par régions entières : à remplacer par les cartes du Département de la santé des forêts.]
 
 **[Bulle]** « Dernier arrivé, premier à partir ? Je ne parie pas. Je regarde. »
+
+**[Bulle]** « Dix-neuf millions de mètres cubes en quatre ans. Je relis le chiffre, il ne change pas. »
+
+**[Bulle]** « Au-dessus de mille mètres aussi, depuis 2023. Le Risoux, depuis 2022. Je suis au bon endroit pour enquêter. »
+
+**[Bulle]** « L'arbre qui meurt le plus, disent les comptes. Ce n'est pas un titre qu'on envie. »
 
 **(1)** Département de la santé des forêts, bilan fin 2021 [7].
 **(2)** DRAAF Bourgogne-Franche-Comté, études du renouvellement après scolytes, Jura et Vosges comtoises [31].
@@ -77,6 +85,12 @@ Dans le Haut-Jura, on en a fait plus que des poutres.
 **[Bulle]** « Des boîtes, des toits, des violons. Avec un chêne, on fait des tonneaux. Je ne dis pas que c'est moins bien. »
 
 **[Citation]** « …le bois, qui est très beau dans le sapin, ne sert dans le picea qu'à faire des bardeaux, des cuves et quelques autres ouvrages de menuiserie en petit nombre. » — Pline l'Ancien, *Histoire naturelle*, XVI, 18 (Ier siècle), traduction d'Émile Littré (1848)
+
+**[Bulle]** « Vingt-quatre fabriques de boîtes en 1945, trois en 1983. Le carton est passé par là. »
+
+**[Bulle]** « Fendu, pas scié. Le fer suit les fibres et l'eau reste dehors. »
+
+**[Bulle — page de droite]** « Des écailles de bois sur une ferme. Cent ans, et pas une couche de peinture. »
 
 **(1)** Parc naturel régional du Haut-Jura, fiche « La forêt du Risoux » [5].
 **(2)** Jura Tourisme, « Autour du bois » [51].
@@ -111,6 +125,12 @@ Au Ier siècle, Pline l'Ancien décrit le *picea* dans son *Histoire naturelle*.
 
 **[Bulle]** « Un sanglier qui ne mange pas de glands. Je respire. »
 
+**[Bulle — page de droite]** « De l'eau à quatre-vingt-dix degrés pour rendre la sangle souple. On ne fait pas plus simple. »
+
+**[Bulle — page de droite]** « Un millier de mètres de sangles, une bonne journée. Coupées à 42 ou 50 centimètres. »
+
+**[Bulle — page de droite]** « Il lui faut des épicéas frais, droits, à l'écorce saine. Le typographe veut les mêmes. »
+
 **(1)** Cahier des charges de l'AOP « Mont d'Or » ou « Vacherin du Haut-Doubs », point 2.3 [19].
 **(2)** Cahier des charges du Vacherin Mont-d'Or (AOP), Office fédéral de l'agriculture, Suisse [52].
 **(3)** Article « Sanglier (métier) » [52] ; témoignage d'un sanglier des Rousses [52] — sources secondaires, à doubler.
@@ -137,6 +157,16 @@ Au Ier siècle, Pline l'Ancien décrit le *picea* dans son *Histoire naturelle*.
 **[Bulle]** « La pesse, la pessière, La Pesse. On peut habiter un arbre. »
 
 **[Bulle]** « En 1935, l'Académie le prenait encore pour un sapin. Vous, depuis la page 5, vous savez. »
+
+**[Bulle]** « Épicéa : un mot du dix-huitième siècle. Avant, on disait la pesse, et tout le monde comprenait. »
+
+**[Bulle]** « En 1907, un village a choisi de s'appeler comme l'arbre. Je connais des oiseaux qui n'ont pas eu ce choix. »
+
+**[Bulle]** « Trente et un kilomètres du Risoux à La Pesse, à vol d'oiseau. À vol de geai aussi. »
+
+**[Bulle — page de droite]** « Bois-d'Amont, Bellefontaine, Les Rousses. Je les connais par leurs toits. »
+
+**[Bulle — page de droite]** « Pas de frontière sur cette carte. Vu d'en haut, je n'en vois pas non plus. »
 
 **(1)** Académie française, *Dictionnaire*, 9e édition, article « épicéa » [54].
 **(2)** Office québécois de la langue française, fiche « pessière » [21].
@@ -191,6 +221,14 @@ Presque tout cela s'est passé là où l'épicéa avait été planté. De 1946 �
 
 **[Bulle]** « Planté par millions, mort par millions. Entre les deux, cinquante ans. »
 
+**[Bulle]** « Onze pour cent d'épicéas abîmés. On les compte un par un, placette après placette. »
+
+**[Bulle]** « Trente-sept millions de mètres cubes depuis 2018. Vingt-deux pour lui, quinze pour le sapin. »
+
+**[Bulle]** « Quarante-trois pour cent, puis trente-neuf. La part baisse, les comptes le disent. »
+
+**[Bulle — page de droite]** « Deux colonnes. La plus haute est la sienne. »
+
 **(1)** Ministère de l'Agriculture, fiche *Picea abies*, 2020 [27].
 **(2)** IGN, inventaire forestier national, résultats 2026 [11].
 **(3)** Ministère de l'Agriculture, plan scolytes [8].
@@ -215,6 +253,12 @@ Après, on replante. Les forestiers du Jura misent sur le mélange : le sapin, l
 **[Légende]** Une coupe, quelques années après : des souches, et entre elles de jeunes arbres mêlés, feuillus et résineux ; au fond, la forêt restée debout et trois épicéas morts laissés sur pied.
 
 **[Bulle]** « Moins de dix ans, d'ordinaire. J'ai noté "d'ordinaire". »
+
+**[Bulle]** « Ne rien lui laisser à manger, le trouver avant l'envol. C'est une course contre un calendrier. »
+
+**[Bulle]** « Couper trop tard, c'est emporter ses ennemis avec l'arbre. J'ai mis du temps à le comprendre. »
+
+**[Bulle — page de droite]** « Des souches, et entre elles un peu de tout. C'est ce que j'appelle une bonne nouvelle. »
 
 **(1)** Nageleisen L.-M., Grégoire J.-C., « Une vie de typographe », 2021 [24].
 **(2)** DSF, rencontres franco-allemandes du massif jurassien, juin 2025 [10].

@@ -42,6 +42,18 @@ Pour l'histoire du premier arbre de Noël, à Sélestat, voyez le tome 2, page 2
 
 **[Bulle — page de droite]** « Dix ans au salon, deux cents ans au Risoux. Même arbre. Je préfère le second, il a des cônes. »
 
+**[Bulle]** « Vingt-deux euros soixante-dix contre trente et un quarante. L'odeur est offerte. »
+
+**[Bulle — page de droite]** « Il perd ses aiguilles au chaud. Dehors, il les garde six ans. »
+
+**[Bulle — page de droite]** « Quarante-sept communes, trois espèces, une étiquette. Le Morvan a rangé ses sapins. »
+
+**[Bulle — page de droite]** « Un arbre qui n'a jamais porté un cône. Pour moi, c'est un arbre qui n'a pas commencé. »
+
+**[Bulle — page de droite]** « En 2009, presque un foyer sur trois. En 2022, le Nordmann fait plus des trois quarts. Les modes passent, même chez les sapins. »
+
+**[Bulle — page de droite]** « Des rangs, tous de la même taille. On dirait une classe. »
+
 **(1)** Kantar pour FranceAgriMer et Valhor, bilans annuels des achats de sapins de Noël [22].
 **(2)** Parc naturel régional du Morvan, « Le sapin de Noël » : première région productrice, un quart de la production nationale, environ un million de sapins sur 1 500 ha, environ 150 producteurs [43]. D'autres sources récentes donnent 2 000 ha et 30 % des surfaces françaises : à trancher.
 **(3)** Indication géographique protégée « Sapin de Noël du Morvan », enregistrée par la Commission européenne le 24 mars 2026 [43] ; cahier des charges à lire sur le site de l'INAO.
@@ -61,6 +73,12 @@ Un arbre de résonance se reconnaît debout : un tronc droit, rond comme un cyli
 **[Bulle]** « Deux cents cernes dans une planche de violon. On joue sur deux siècles. »
 
 **[Bulle]** « Droit, rond, sans branche sur cinq mètres. Chez les chênes, je n'en connais pas un. »
+
+**[Bulle]** « Cernes larges : il a couru. Cernes fins : il a pris deux siècles. Devinez lequel chante. »
+
+**[Bulle]** « Peu de bois sombre dans chaque cerne. Les luthiers regardent là où je ne regarde jamais. »
+
+**[Bulle — page de droite]** « Le fil bien droit, du haut en bas, pas un nœud. Je cherche encore la branche où me poser. »
 
 **(1)** Reporterre, reportage à Lajoux et Bois-d'Amont [26] — à doubler d'une source forestière.
 **(2)** RTBF, « Le réchauffement climatique menace le chant des arbres » [3] — à doubler.
@@ -83,6 +101,10 @@ Les cônes vides ne tombent pas tout de suite. Ils restent souvent pendus jusqu'
 **[Bulle]** « Un cône qui se ferme quand il pleut. Moi, je m'abrite. Chacun sa méthode. »
 
 **[Page libre — Citation]** « Dans le picea, ces noyaux, qui sont très petits et noirs, occupent le pignon entier, qui est plus petit et plus grêle. » — Pline l'Ancien, *Histoire naturelle*, XVI, 19 (Ier siècle), traduction d'Émile Littré (1848)
+
+**[Bulle]** « Une heure dans l'eau, il se ferme. Au sec, il se rouvre. Et pourtant tout est mort là-dedans. »
+
+**[Bulle]** « Les vieux cônes restent pendus jusqu'à l'automne. L'arbre garde ses emballages. »
 
 **(1)** Mastweb (WSL), fiche « Épicéa, sapin rouge — *Picea abies* » : les cônes pendants s'ouvrent sous l'effet de la chaleur à la fin de l'hiver ; graines petites et ailées, disséminées par le vent sur plusieurs dizaines de mètres, bien plus loin par tempête ; cônes vides souvent suspendus jusqu'à l'automne suivant [42].
 **(2)** Dawson C., Vincent J., Rocca A.-M., 1997, « How pine cones open », *Nature* 390 : 668 — les écailles s'ouvrent au sec et se ferment à l'humidité ; mécanisme passif, les cellules du cône mûr étant mortes ; Reyssat E., Mahadevan L., 2009, *Journal of the Royal Society Interface* 6 : 951-957 — figure d'un cône de *Picea abies* fermé mouillé, ouvert sec ; WWF Suisse, « La science des pommes de pin », 2021 — l'expérience, faite avec des cônes d'épicéa [63]. [Les deux couches sont décrites sur des pins : à vérifier pour l'épicéa.]
@@ -112,6 +134,16 @@ En attendant, j'ai ouvert mon cône. Il s'est ouvert tout seul, un jour de solei
 **[Légende]** Un semis d'épicéa sur une souche moussue, la neige autour ; à côté, un cône ouvert, posé sur la souche.
 
 **[Page libre — Citation]** « C'est après avoir traversé une plaine brûlée de soleil que je les rencontre. » — Jules Renard, « Une famille d'arbres », *Histoires naturelles* (1896)
+
+**[Bulle]** « Une génération par an, c'était la règle ici. Les étés chauds en font deux. »
+
+**[Bulle]** « Sur une vieille souche, quelques aiguilles en étoile. Le suivant est déjà là. »
+
+**[Bulle — page de droite]** « Il s'est ouvert tout seul, mon cône. Je n'y suis pour rien : c'est le soleil. »
+
+**[Bulle — page de droite]** « Un semis sur du bois mort. Ici, les morts font la nourrice. »
+
+**[Bulle — page de droite]** « Trente pages encore. Je garde le carnet ouvert. »
 
 **(1)** Nageleisen L.-M., Grégoire J.-C., « Une vie de typographe », 2021 [24].
 **(2)** Département de la santé des forêts, bilan mi-2024 et lettre du DSF [9].

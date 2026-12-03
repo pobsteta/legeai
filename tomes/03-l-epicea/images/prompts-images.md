@@ -91,3 +91,7 @@ Figures et cartes : `p47-carte-crise-scolytes` (schéma par régions, chiffres d
 ## Reprise du 3 décembre 2026, soir — le typographe (page 11)
 
 `p11-typographe-d-apres-photo` remplace `nVwDDh8YQD` (dents en trop). Ce n'est pas une image générée : c'est un dessin au trait tiré, par traitement d'image local (`PIL`, trait par « dodge » et hachures), d'une macrophotographie fournie par l'auteur le 3 décembre 2026 ; l'envoi de la photo à Magnific n'a pas été possible depuis la session. La morphologie est donc celle de la photo : dents de la déclivité, pronotum en capuchon, pilosité. Barre : 243 px pour 1 mm, le corps posé à 5 mm (4,5 à 6 mm). **Auteur et droits de la photographie à confirmer : tant que ce n'est pas fait, l'image et le PDF qui la contient ne sont pas déposés sur le dépôt public.**
+
+## Mise en page du 3 décembre 2026, soir
+
+Page 26 : `p26-cone-sec-mouille_ks8ggAV16B-recadre` (les marges latérales coupées) pour que la planche occupe toute la hauteur de la page ; même calage de la règle (37,8 px/cm). Bas de page : 121 bulles du Jacques ajoutées pour combler les pages, sujet par sujet ; chacune reprend un fait déjà écrit et sourcé sur sa page.
