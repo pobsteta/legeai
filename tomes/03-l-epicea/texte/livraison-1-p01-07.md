@@ -43,8 +43,6 @@ Vous trouverez aussi : la planche pour reconnaître l'épicéa les yeux fermés 
 
 **[Bulle]** « Lisez dans l'ordre : c'est une enquête. Si vous filez à la fin, je ne vous dis plus rien. »
 
-**[Bulle]** « Un suspect de cinq millimètres. J'ai déjà attrapé plus gros. »
-
 **[Page libre — Citation]** « Vite imprégné de parfums, il ne perd aucune sourde rumeur, et, pour qu'il communique avec les arbres, ses nerfs se lient aux nervures des feuilles. » — Jules Renard, « Le Chasseur d'images », *Histoires naturelles* (1896)
 
 ---
