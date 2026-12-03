@@ -12,7 +12,7 @@
 
 **[Légende]** La fiche « Mon épicéa », prête à photocopier : où et quand, où il pousse, les trois gestes, l'écorce, les mesures, les cônes mangés, l'enquête, et un cadre pour le croquis.
 
-**L'exemple du livre.** L'épicéa suivi dans ces pages : commune de Levier ; hauteur 55 m ; diamètre 1,30 m, soit un peu plus de 4 m de tour (mesures de l'auteur).
+**L'exemple du livre.** L'épicéa suivi dans ces pages : commune de Levier ; hauteur 55 m ; diamètre 1,15 m, soit environ 3,60 m de tour (mesures de l'auteur).
 
 **[Bulle]** « Trois cases cochées en haut, c'est un épicéa. De la sciure cochée en bas, c'est une enquête. »
 

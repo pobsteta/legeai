@@ -182,7 +182,7 @@ Le jeune épicéa supporte un peu d'ombre, mais il n'attend pas dessous pendant 
 
 ### Page 34 — L'adulte
 
-L'arbre suivi, sur la commune de Levier, mesure 55 mètres de haut et 1,30 m de diamètre à hauteur de poitrine (mesures de l'auteur). C'est plus que les 50 mètres que les livres donnent à l'espèce (1).
+L'arbre suivi, sur la commune de Levier, mesure 55 mètres de haut et 1,15 m de diamètre à hauteur de poitrine (mesures de l'auteur). C'est plus que les 50 mètres que les livres donnent à l'espèce (1).
 
 Il fait ses premiers cônes vers vingt ou trente ans s'il a de la place, plus tard s'il est serré (2) ; une autre source dit cinquante ans. Et c'est à cet âge, quand son tronc passe vingt centimètres de diamètre, qu'il devient intéressant pour le typographe (3).
 
