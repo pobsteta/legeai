@@ -106,7 +106,7 @@ L'arbre répond. À l'endroit de la morsure, il envoie de la résine, qui englue
 
 Alors pourquoi tant d'arbres morts ? Parce que cette défense a deux conditions. Il faut que l'arbre ait de quoi la payer. Et il faut que les attaquants ne soient pas trop nombreux. La suite de l'enquête tient dans ces deux phrases.
 
-**[Légende]** Le typographe de profil, très grossi, dessiné d'après une photographie : la barre mesure un millimètre. Le corps est couvert de longs poils ; la tête se cache sous le pronotum, bombé comme un capuchon ; à l'arrière, les élytres sont creusés et bordés de dents, quatre de chaque côté (2) — on voit ici celles d'un côté.
+**[Légende]** Le typographe de profil, très grossi, d'après une photographie détourée et éclaircie : la barre mesure un millimètre. Le corps est couvert de longs poils ; la tête se cache sous le pronotum, bombé comme un capuchon ; à l'arrière, les élytres sont creusés et bordés de dents, quatre de chaque côté (2) — on voit ici celles d'un côté.
 
 **[Bulle]** « Un coupable de cinq millimètres. J'attendais mieux. »
 
