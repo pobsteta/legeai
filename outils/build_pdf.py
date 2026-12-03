@@ -1013,7 +1013,9 @@ def build():
                 blanc = [PageBreak()]
                 if not first_page_done and ARGS.premiere_page == 1:
                     blanc = [faux_titre(ARGS.titre, W, H_utile), PageBreak()]
-                story.append(DocIf("(doc.page + %d) %% 2 == 1" % (ARGS.premiere_page - 1), blanc))
+                # LEGEAI_SANS_BLANCHES=1 : pas de page blanche de calage (l'unité peut alors commencer à droite)
+                if not os.environ.get("LEGEAI_SANS_BLANCHES") or blanc[0].__class__.__name__ != "PageBreak":
+                    story.append(DocIf("(doc.page + %d) %% 2 == 1" % (ARGS.premiere_page - 1), blanc))
             elif first_page_done:
                 story.append(PageBreak())
             first_page_done = True
