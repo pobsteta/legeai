@@ -88,7 +88,7 @@ Sous l'écorce et dans le sol, quelqu'un d'autre attend. À la fin de l'été, l
 
 On entend dire qu'un bon hiver les tuera. C'est faux. L'adulte résiste à moins de −20 °C, et sous la neige, dans la litière, il fait bien moins froid que dehors (1). Seules les larves et les nymphes restées sous l'écorce craignent le gel : beaucoup meurent à partir de −10 °C (1).
 
-**[Légende]** À gauche, la litière en coupe, sous la neige : des aiguilles, et entre elles trois typographes immobiles. À droite, un cône coupé en long, posé debout : le pédoncule en bas, la pointe en haut ; l'axe au milieu ; les écailles partent de l'axe et se couchent vers la pointe, comme des tuiles ; une graine à la base de chacune de celles que la coupe traverse.
+**[Légende]** La litière en coupe, sous la neige, au pied d'un épicéa : des aiguilles tombées, et entre elles trois typographes immobiles.
 
 **[Bulle]** « Il dort sous la neige, au chaud. Moi, je suis dessus. »
 
