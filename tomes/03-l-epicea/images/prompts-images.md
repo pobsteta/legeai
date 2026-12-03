@@ -83,3 +83,7 @@ Rameaux des cousins (p. 6-7) : exactitude botanique hors de portée du générat
 | 56 | p56-trois-gestes_ov2bX9f829 | Nouveau : les trois gestes ; monté au-dessus des trois cônes de la page 19. |
 
 Figures et cartes : `p47-carte-crise-scolytes` (schéma par régions, chiffres de la page 47) ; `p50-carte-cassini-haut-jura` (positions du géocodeur de l'IGN, `donnees/ign-geocodage-haut-jura.json`, script `outils/carte_haut_jura_tome3.py`). Page 58 : la carte vectorielle de Levier est retirée, reste le fond Cassini de l'auteur. Crédits : 12 générations, 1 620 crédits.
+
+## Reprise du 3 décembre 2026, soir — ouverture (page 3)
+
+`p03-jacques-cone-tronc-grave_KLo4gGEkqp` remplace `BhZaaEDoQR`, à la demande de l'auteur : sur le tronc écorcé, les galeries des larves partent fines de la galerie centrale et s'élargissent en s'en écartant, jusqu'à une loge. Trois essais (`KLo4gGEkqp`, `fH0l59UCDY`, `LwvROTtswO`), le premier retenu. Le Jacques est conforme à sa planche ; le cône tenu fait à peu près la moitié de l'oiseau. Réserve : les systèmes de galeries sont dessinés très gros par rapport au tronc. 405 crédits.
