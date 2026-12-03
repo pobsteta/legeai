@@ -55,7 +55,7 @@ Décollez un morceau d'écorce sur un épicéa mort depuis un an. Dessous, le de
 
 **Les œufs.** Tout le long, à droite et à gauche, elle creuse une petite encoche, y pond un œuf, et le bouche d'un tampon de sciure. Vingt à quatre-vingts œufs en une vingtaine de jours (1).
 
-**Les larves.** Blanches, sans pattes, elles partent à angle droit de la galerie de leur mère, chacune dans son couloir. Le couloir serpente et s'élargit à mesure que la larve grossit ; elle change cinq fois de taille (1). Au bout, une petite loge : la larve y devient nymphe, puis adulte. L'adulte neuf est blanc, puis jaune paille. Il lui faut encore manger quelques jours sous l'écorce pour devenir noir et pouvoir se reproduire (1).
+**Les larves.** Blanches, sans pattes, elles partent à angle droit de la galerie de leur mère, chacune dans son couloir. Le couloir serpente et s'élargit : la larve grossit en avançant, et son couloir avec elle. Il est fin comme un fil contre la galerie de la mère, et le plus large à l'autre bout ; elle change cinq fois de taille (1). Au bout, une petite loge : la larve y devient nymphe, puis adulte. L'adulte neuf est blanc, puis jaune paille. Il lui faut encore manger quelques jours sous l'écorce pour devenir noir et pouvoir se reproduire (1).
 
 **Combien de temps ?** Cela dépend de la chaleur, et les chercheurs la comptent en degrés-jours : chaque jour, on retient les degrés au-dessus de 7 °C, et on additionne. En laboratoire, de l'œuf à l'adulte prêt à pondre, il en faut 600 (1). À 17 °C, cela fait soixante jours ; à 27 °C, trente.
 
@@ -65,7 +65,7 @@ D'où le compte des générations. Deux par an en plaine, une en altitude : c'é
 
 Un détail compte pour le forestier : le typographe ne s'installe que sur des troncs de plus de 20 cm de diamètre (3). Les jeunes arbres ne l'intéressent pas.
 
-**[Légende]** Le système de galeries sur la face interne d'une écorce, avec une règle en centimètres et une pièce de 1 € : au centre, la chambre du mâle ; vers le haut et vers le bas, les galeries de deux mères ; de chaque côté, les couloirs des larves, qui s'élargissent ; au bout de chacun, une loge. [Restent à dessiner : les encoches de ponte ; les cinq âges de l'insecte, de l'œuf à l'adulte noir.]
+**[Légende]** Le système de galeries sur la face interne d'une écorce, avec une règle en centimètres et une pièce de 1 € : au centre, la chambre du mâle ; vers le haut et vers le bas, les galeries de deux mères ; de chaque côté, les couloirs des larves : fins comme un fil au départ, ils s'élargissent à mesure que la larve avance et grossit ; au bout de chacun, le plus large, une loge. [Restent à dessiner : les encoches de ponte ; les cinq âges de l'insecte, de l'œuf à l'adulte noir.]
 
 **[Bulle]** « Voilà l'écriture de la page 3. Chaque trait est un couloir, chaque couloir une larve. »
 

@@ -65,3 +65,7 @@ p06-07 carte en trois teintes (schéma par départements) ; p30 quatre cercles ;
 ## Restent à produire
 
 Rameaux des cousins (p. 6-7) : exactitude botanique hors de portée du générateur. Deux cartes de France de la mortalité (p. 47) et carte des pessières (p. 53) : données de l'inventaire à obtenir. Carte Cassini du Haut-Jura (p. 50) : export QGIS de l'auteur. Bandeau « en poche » (p. 56) : à monter à partir des planches des p. 4-5 et 19.
+
+## Reprise du 3 décembre 2026, après-midi — galeries (page 15)
+
+`p15-galeries_WDJoSURcXe` remplace `CqT55wXEEy`, à la demande de l'auteur : les couloirs des larves étaient de largeur constante ; ils partent maintenant fins de la galerie de la mère et s'élargissent jusqu'à la loge. Trois essais (`u5Mjc0KQLD`, `WDJoSURcXe`, `dt3C965XSL`), le deuxième retenu. Réserves : une vingtaine de couloirs par galerie, écartés, là où une vraie écorce en porte davantage et plus serrés ; règle calée pour une galerie maternelle d'environ 9 cm (fourchette sourcée : 8 à 15 cm).
