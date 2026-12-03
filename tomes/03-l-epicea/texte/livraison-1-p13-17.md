@@ -14,7 +14,7 @@
 
 Dans la couronne, l'été est habité. La mésange noire et le roitelet fouillent les rameaux ; l'écureuil passe d'un arbre à l'autre sans descendre ; les becs-croisés attendent les cônes [habitants à vérifier pour le Risoux].
 
-**[Image]** L'arbre suivi en juillet, depuis le point de vue fixe.
+**[Légende]** Un grand épicéa en juillet, à la lisière : le sous-bois sombre à gauche ; à droite, un pâturage, une clôture, quelques vaches et deux arbres isolés. [Dessin d'après description : à remplacer par la photographie de l'arbre suivi.]
 
 **[Page libre — Citation]** « Ils habitent les champs incultes, sur une source connue des oiseaux seuls. » — Jules Renard, « Une famille d'arbres », *Histoires naturelles* (1896)
 
@@ -32,7 +32,7 @@ Quand l'écorce est pleine, un second signal dit le contraire : complet. Les nou
 
 **Un coupable ou deux ?** Le Jacques en cherchait deux : un qui achève les arbres malades, un autre qui tue les arbres verts. Il n'y en a qu'un. En temps ordinaire, le typographe ne réussit que sur des arbres affaiblis, tombés ou fraîchement coupés (1). Mais quand il pullule et que ces arbres-là manquent, il s'en prend aux arbres sains. Ils le repoussent une fois, deux fois ; chaque défense les épuise ; à la fin ils cèdent (1). Peu d'insectes d'Europe en sont capables (1).
 
-**[Légende]** En haut, un épicéa en coupe : des racines parfois étalées près de la surface (4), un sol sec dessous. En bas, le signal : un typographe à l'entrée de sa galerie, la sciure, et les autres qui arrivent.
+**[Légende]** En haut, un épicéa et son sol en coupe : des racines étalées près de la surface (4), un sol sec et craquelé dessous. En bas, sur l'écorce : un typographe à l'entrée de sa galerie, la sciure rousse sous le trou, et trois autres qui arrivent. [Le trou est dessiné bien plus gros qu'en vrai.]
 
 **[Bulle]** « Deux suspects, j'avais dit. Il n'y en a qu'un. Il change de méthode quand il vient à plusieurs. »
 
@@ -94,7 +94,7 @@ Le piège est là. Les attaques du printemps ne font roussir l'arbre qu'en été
 
 **Deux autres locataires, pour ne pas les confondre.** Le **chalcographe**, un scolyte plus petit, s'en prend aux jeunes épicéas que le typographe délaisse (2). Et au bout des rameaux, vous trouverez peut-être une **galle en forme d'ananas**, verte, puis brune à partir de juillet : c'est l'œuvre d'un chermès, un cousin des pucerons (3). Elle déforme la pousse ; elle ne tue pas l'arbre [à sourcer].
 
-**[Légende]** La galle en ananas du chermès, à la base d'une jeune pousse : verte, chaque loge bordée de rouge, une pointe d'aiguille au bout ; la pousse continue de grandir au-delà. [Restent à dessiner : les six signes, dans l'ordre, sur le même tronc ; une échelle pour la galle, quand sa taille sera sourcée.]
+**[Légende]** En haut, la galle en ananas du chermès, à la base d'une jeune pousse : verte, chaque loge bordée de rouge, une pointe d'aiguille au bout ; la pousse continue de grandir au-delà. En bas, un épicéa attaqué : de la sciure rousse au pied, des trous ronds dans l'écorce, de l'écorce tombée par plaques, la cime rousse au-dessus de branches encore vertes. [Reste à poser : une échelle pour la galle, quand sa taille sera sourcée ; les morsures bouchées de résine ne sont pas dessinées.]
 
 **[Bulle]** « De la sciure rousse au pied : il est dedans. Une cime rousse : il est parti. J'ai mis du temps à le comprendre. »
 
@@ -118,7 +118,7 @@ Sous l'écorce des arbres touchés au printemps, une deuxième génération est 
 
 **[Bulle]** « L'été finit. L'enquête, non : il me manque le mobile. Pourquoi ici, où il est chez lui ? »
 
-**[Image]** Un cône de l'année, fermé, au bout de son rameau ; au loin, une tache rousse dans la forêt.
+**[Légende]** Un cône de l'année, vert, fermé, qui pend à son rameau ; au loin, sur le versant, une tache d'épicéas roux.
 
 **[Page libre — Citation]** « Des rameaux de ces divers arbres pendent, en forme de panicules, des espèces de noix recouvertes de squames imbriquées. » — Pline l'Ancien, *Histoire naturelle*, XVI, 19 (Ier siècle), traduction d'Émile Littré (1848)
 

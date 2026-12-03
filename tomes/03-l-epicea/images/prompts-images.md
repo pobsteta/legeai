@@ -27,3 +27,41 @@ Restent à produire : quarante et un cadres (pages 2, 6-7, 8, 9, 12, 13, 14, 17,
 - **Sans échelle, faute de dimension sourcée** : la graine (page 1), les fleurs (page 10), la galle (page 16).
 - **Légendes récrites** pour dire exactement ce que montre chaque dessin (pages 1, 3, 4-5, 10, 11, 15, 16, 19, 26, 37, 40-41, 49, 58) ; ce qui reste à dessiner est entre crochets à la suite.
 - Page 58 : la carte sur fond de Cassini fournie par l'auteur est placée sous la carte des positions.
+
+## Deuxième série — 3 décembre 2026 (38 images, Magnific, mode auto, 2 k)
+
+Même règle que la première série : générées d'après les légendes, blocs de style « Scène » et « Gravure » du tome 1, référence `JNhfAn4Oq4` pour le Jacques ; aucune photo envoyée n'est donnée au générateur, elles servent au contrôle. Copies 1 024 px dans ce dossier ; l'identifiant Magnific est dans le nom du fichier.
+
+| Page | Fichier | Contrôle et réserves |
+|---|---|---|
+| 2 | p02-jacques-loupe_ov2fAMO829 | 2e essai (le 1er, `lJfym1Agv9`, portait cape, casquette et main humaine : écarté). Le Jacques tient la loupe d'une patte dessinée comme un bras : à reprendre. |
+| 8, 13, 18, 23, 34 | arbres des quatre saisons et adulte | Dessins d'après description, pas l'arbre suivi : à remplacer par les photographies de l'auteur. |
+| 9 | p09-debourrement | Bourgeon trop gros par rapport au rameau. |
+| 11 | essai `fH0b0P2CDY` non retenu | Sept dents au lieu de quatre, comme le premier : planche à dessiner à la main. |
+| 12, 20, 62 | le Jacques | Conforme à la référence. P. 20 : bec du bec-croisé non croisé à cette taille. |
+| 14 | racines ; entrée de galerie | Trou d'entrée et insectes trop gros. |
+| 16 | p16-tronc-attaque-signes | Quatre des six signes ; pas les morsures résinées. |
+| 17, 22, 27, 45 | scènes | Rien à signaler. |
+| 19 | p19-cone-bec-croise_P35Z5fG42C | Écailles fendues et écartées : forme à contrôler sur un cône ramassé. |
+| 21 | litière et cône coupé | Typographes trop gros ; coupe du cône schématique. |
+| 24 | épicéa de Noël ; parcelle | Rien à signaler. |
+| 25 | rondelles et table de violon | Schéma ; nombre de cernes sans valeur. |
+| 28 | écaille, graine, cône coupé | Deux graines par écaille : conforme. Sans échelle. |
+| 29 | branche deux années | Rien à signaler. |
+| 31, 32, 33, 35, 39, 44 | vie de l'arbre | P. 31 : pas à la même échelle. P. 32 : insectes non contrôlés à l'espèce. |
+| 38 | pic tridactyle et chevêchette | Calotte jaune, pas de rouge : conforme aux photos de contrôle. |
+| 42-43 | cinq à connaître | Clairon rouge, noir et blanc : conforme à la photo de contrôle. Pas à la même échelle. |
+| 48 | boisselier, ferme, boîte | Costume et geste d'après description : à doubler d'un document ancien. |
+| 49 | p49-sanglier-sangle_nVwD7cEYQD | Remplace `ks8gg0V16B` : vêtements actuels, plus de boucle. Outil à contrôler. |
+| 55 | cône dans l'eau (recadré) ; écorce en main | Le cône sec de gauche était un cône de pin : coupé au recadrage. |
+| 63 | rameau et cône de douglas | Bractées à trois pointes peu lisibles. |
+
+Crédits : 39 générations à 135 = 5 265 crédits.
+
+## Figures vectorielles — `outils/figures_tome3.py`
+
+p06-07 carte en trois teintes (schéma par départements) ; p30 quatre cercles ; p36 échelle des vies ; p46 Europe, refuges et routes ; p51 cinq blocs ; p52 graphiques ; p54 fiche « Mon épicéa » ; p57 grille des douze glands ; p64 les vingt-cinq dos. Chaque figure ne porte que des chiffres déjà sourcés dans le texte.
+
+## Restent à produire
+
+Rameaux des cousins (p. 6-7) : exactitude botanique hors de portée du générateur. Deux cartes de France de la mortalité (p. 47) et carte des pessières (p. 53) : données de l'inventaire à obtenir. Carte Cassini du Haut-Jura (p. 50) : export QGIS de l'auteur. Bandeau « en poche » (p. 56) : à monter à partir des planches des p. 4-5 et 19.

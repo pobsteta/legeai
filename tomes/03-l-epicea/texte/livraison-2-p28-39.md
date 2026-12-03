@@ -14,7 +14,7 @@ L'épicéa ne fait pas de fruit. Il fait un cône : des écailles de bois rangé
 
 La graine est petite, brune, pointue d'un bout. Elle tient dans le creux de son aile comme dans une cuillère [à contrôler sur la *Flore*]. L'aile est mince, translucide, trois ou quatre fois plus longue que la graine. Quand le cône s'ouvre, la graine tombe, l'aile la fait tourner, et le vent a le temps de la prendre.
 
-**[Légende]** Une écaille vue de dessous, ses graines en place ; une graine et son aile, grossies cinq fois ; un cône coupé en long.
+**[Légende]** Une écaille vue de dessous, ses deux graines en place ; une graine dans son aile, grossie ; un cône coupé en long. [Grossissement à chiffrer quand la taille de la graine sera sourcée.]
 
 **[Bulle]** « Une graine dans une cuillère. Chez les chênes, on fait plus simple : on tombe. »
 
@@ -30,7 +30,7 @@ Tout se joue l'été d'avant. Un été chaud et sec fait naître beaucoup de bou
 
 Les mangeurs de graines suivent. Une année à cônes, les becs-croisés sont partout ; l'année d'après, ils sont ailleurs [à sourcer].
 
-**[Légende]** La même branche, deux années de suite : chargée de cônes, puis nue. Un bec-croisé, le bec grossi.
+**[Légende]** La même branche, deux années de suite : en haut chargée de cônes, un bec-croisé posé dessus ; en bas, sans un cône.
 
 **[Bulle]** « Un été chaud et sec donne des cônes l'année suivante. Le même été donne des typographes. Je range ça dans mon carnet. »
 
@@ -59,7 +59,7 @@ Ce voyage se lit encore dans les arbres. En comparant l'ADN de 1 672 épicéas d
 
 Quelqu'un a suivi. Au XXe siècle, le typographe est parti du Jura et des Alpes, où il vivait avec l'épicéa, et il a gagné les plantations une à une (7).
 
-**[Légende]** Les quatre cercles. En dessous, deux cartes de France : où l'épicéa pousse seul ; où on l'a planté.
+**[Légende]** Les quatre cercles autour de l'arbre, sans échelle : tomber ; le vent ; les bêtes, presque vide ; le planteur, dont les flèches sortent du cadre. [Les deux cartes de France — où il pousse seul, où on l'a planté — sont page 6-7 pour la première ; la seconde attend les données de l'inventaire.]
 
 **[Bulle]** « Le troisième cercle est presque vide. Le quatrième roule en camion. »
 
@@ -88,7 +88,7 @@ Où lève-t-elle le mieux ? Sur un sol nu, sur la mousse, et, en montagne, sur l
 
 Le jeune épicéa supporte un peu d'ombre, mais il n'attend pas dessous pendant des décennies comme le sapin du tome 2 : pour grandir, il lui faut de la lumière (1).
 
-**[Légende]** De la graine au semis de dix ans, à la même échelle.
+**[Légende]** De la graine au jeune arbre : la graine ailée, la plantule et son étoile d'aiguilles, puis trois âges du jeune épicéa. [Les cinq dessins ne sont pas à la même échelle : la graine est très grossie.]
 
 **[Bulle]** « Le sapin attend cinquante ans à l'ombre. Lui veut de la lumière tout de suite. Deux cousins, deux caractères. »
 
@@ -110,7 +110,7 @@ Le jeune épicéa supporte un peu d'ombre, mais il n'attend pas dessous pendant 
 
 **Le cerf.** Il arrache l'écorce des jeunes troncs avec ses dents [à sourcer]. Le chevreuil, lui, préfère brouter le sapin (tome 2, page 26).
 
-**[Légende]** Un jeune épicéa au centre ; autour, ses six dangers.
+**[Légende]** Un jeune épicéa au centre ; autour, ses six dangers : l'hylobe sur une tige rongée ; le sol sec ; le gel ; le chalcographe ; un rameau jauni par une rouille ; le cerf qui écorce un tronc.
 
 **[Bulle]** « Planter sur une coupe fraîche, c'est mettre le couvert pour l'hylobe. »
 
@@ -126,7 +126,7 @@ Le jeune épicéa supporte un peu d'ombre, mais il n'attend pas dessous pendant 
 
 **En montagne.** Entre 1 000 et 1 300 mètres, l'épicéa met deux siècles à faire le même tronc (3). Ses cernes sont fins ; son bois est dense ; c'est celui des luthiers (page 25).
 
-**[Légende]** À gauche, une plantation en rangs. À droite, la forêt du Risoux : des épicéas de tous âges, mêlés de sapins et de hêtres. En bas, deux rondelles à la même échelle.
+**[Légende]** À gauche, une plantation en rangs, troncs nus, sol sombre. À droite, une forêt mêlée de montagne : des épicéas de tous âges, des sapins, des hêtres, de jeunes arbres dans les trouées. [Les deux rondelles sont page 25.]
 
 **[Bulle]** « Vite et tous pareils, ou lentement et chacun son tour. J'ai mon avis, mais je ne suis pas marchand de bois. »
 
@@ -144,7 +144,7 @@ L'arbre suivi mesure [hauteur] de haut et [tour] de tour à 1,30 m du sol [mesur
 
 Il fait ses premiers cônes vers vingt ou trente ans s'il a de la place, plus tard s'il est serré (2) [une autre source dit cinquante ans : à trancher]. Et c'est à cet âge, quand son tronc passe vingt centimètres de diamètre, qu'il devient intéressant pour le typographe (3).
 
-**[Image]** L'arbre suivi en été, un adulte au pied pour l'échelle.
+**[Légende]** Un grand épicéa en été, une personne debout à son pied pour l'échelle. [Dessin d'après description : à remplacer par la photographie de l'arbre suivi, avec ses mesures.]
 
 **[Bulle]** « Vingt centimètres d'épaisseur, et l'on entre dans la catégorie des victimes possibles. »
 
@@ -161,11 +161,11 @@ C'est l'une des essences que les tempêtes ont le plus abattues depuis quarante 
 
 Un épicéa tombé est encore vivant quelques mois. Pour le typographe, c'est une table mise : un arbre qui ne se défend plus. Après chaque grande tempête, l'insecte se multiplie dans les arbres à terre, puis passe aux arbres debout (2). Les sécheresses n'ont donc pas inventé les épidémies de typographe : elles ont remplacé le vent.
 
-**[Légende]** Un épicéa renversé, sa galette de racines dressée, plate, haute comme un homme.
+**[Légende]** Un épicéa renversé par le vent : le tronc couché, la galette de racines dressée, plate, plus haute que la personne debout à côté.
 
 **[Bulle]** « Avant, c'était le vent qui lui préparait ses repas. Maintenant, c'est la chaleur. »
 
-**[Page libre — Citation]** [à choisir et à vérifier]
+**[Page libre — Citation]** « Le vent redouble ses efforts, / Et fait si bien qu'il déracine / Celui de qui la tête au ciel était voisine, / Et dont les pieds touchaient à l'empire des morts. » — Jean de La Fontaine, « Le Chêne et le Roseau », *Fables*, livre I (1668) [numéro de la fable dans le livre I : 21 ou 22 selon les éditions, à collationner]
 
 **(1)** Ministère de l'Agriculture, fiche *Picea abies* [27].
 **(2)** Nageleisen L.-M., Grégoire J.-C., 2021 [24].
@@ -175,7 +175,7 @@ Un épicéa tombé est encore vivant quelques mois. Pour le typographe, c'est un
 
 ### Page 36 — L'échelle des vies
 
-**[Frise au gabarit de la collection]** Trois arbres placés : le chêne (tome 1), le sapin (tome 2), l'épicéa. En montagne, un épicéa vit jusqu'à trois cents ans (1) [valeurs à accorder avec celles des deux premiers tomes].
+**[Légende]** L'échelle des vies des vingt-cinq arbres et arbustes de la collection, en années : le trait marque la première graine, la barre la vie courante, le pointillé le record. Trois sont en couleur : le chêne (tome 1), le sapin (tome 2), l'épicéa. En montagne, un épicéa vit jusqu'à trois cents ans (1) [âge de la première graine à sourcer ; valeurs des autres espèces indicatives].
 
 **[Bulle]** « Trois cents ans en montagne. En plantation, on le coupe à soixante [à sourcer]. Il n'a pas le temps de vieillir. »
 
@@ -211,7 +211,7 @@ Sous l'écorce, le typographe a ses chasseurs : le clairon formicaire, de petite
 
 Dans les forêts hautes et claires du Risoux vit aussi le grand tétras (4) [présence actuelle à vérifier].
 
-**[Légende]** Un tronc d'épicéa mort, écorce à moitié tombée : un pic, une loge, une chevêchette à l'entrée ; en médaillon, un clairon.
+**[Légende]** Un tronc d'épicéa mort, l'écorce à moitié tombée : un pic tridactyle cramponné, calotte jaune ; plus haut, une loge, une chevêchette à l'entrée. [Le clairon est dessiné pages 42-43.]
 
 **[Bulle]** « Un arbre mort debout, c'est une caserne. Ceux qui en sortent mangent des typographes. »
 
@@ -230,7 +230,7 @@ Mais l'épicéa connaît une autre façon de durer. Tout en haut des montagnes, 
 
 En Suède, sur le mont Fulufjället, pousse un épicéa de cinq mètres de haut qui n'a l'air de rien. Sous lui, des chercheurs ont daté des restes de bois de la même plante : 9 550 ans (2). Son tronc n'a que quelques siècles. Ce n'est pas un vieillard : c'est un arbre qui se recommence.
 
-**[Légende]** Le même épicéa mort, à vingt ans d'écart. En bas, le schéma d'une branche basse qui s'enracine, et le petit épicéa de Suède [dessiné d'après description, sans photographie d'autrui].
+**[Légende]** Le même épicéa mort, deux fois : debout, sec ; puis cassé, le haut couché sous la mousse, de jeunes épicéas autour. [L'écart de vingt ans est à sourcer. Restent à dessiner : la branche basse qui s'enracine et le petit épicéa de Suède, d'après description.]
 
 **[Bulle]** « Neuf mille ans, et il fait cinq mètres. »
 

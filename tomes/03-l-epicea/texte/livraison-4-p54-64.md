@@ -29,6 +29,8 @@
 | **La cime** | ☐ verte ☐ jaune ☐ rousse ☐ grise |
 | **Qui ai-je vu ?** | ………………………………… |
 
+**[Légende]** La fiche « Mon épicéa », prête à photocopier : où et quand, où il pousse, les trois gestes, l'écorce, les mesures, les cônes mangés, l'enquête, et un cadre pour le croquis.
+
 **L'exemple du livre.** L'épicéa suivi dans ces pages : forêt du Risoux, [commune], [altitude] m ; hauteur [ ] m ; tour [ ] cm ; [date] [mesures de l'auteur].
 
 **[Bulle]** « Trois cases cochées en haut, c'est un épicéa. De la sciure cochée en bas, c'est une enquête. »
@@ -58,7 +60,7 @@ C'est ainsi que l'arbre choisit son jour pour lâcher ses graines (page 26).
 
 Vous venez de lire, à l'envers, les pages 15 et 16.
 
-**[Légende]** En haut, le cône dans son bol, à trois moments. En bas, une plaque d'écorce retournée, une main pour l'échelle, les galeries légendées.
+**[Légende]** En haut, le cône dans l'eau, à deux moments : les écailles qui se resserrent, puis le cône refermé (le cône sec et ouvert est page 26). En bas, une plaque d'écorce retournée, tenue dans une main : la galerie de la mère au milieu, les couloirs des larves de chaque côté.
 
 **[Bulle]** « Un baromètre qui pousse dans les arbres. Je l'ai accroché à ma branche : il a toujours raison après coup. »
 
@@ -109,7 +111,7 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 
 Écrivez-la dans le troisième gland. Si vous avez les tomes 1 et 2, vous avez trois lettres, et le début d'un mot. Si vous ne les avez pas, il vous manque deux glands : je ne vous les donnerai pas ici. »
 
-**[Légende]** La grille des douze glands. Les deux premiers sont fermés, avec leur numéro ; le troisième est ouvert, vide, prêt à recevoir sa lettre ; les neuf autres attendent.
+**[Légende]** La grille des douze glands. Les deux premiers sont remplis ; le troisième porte un point d'interrogation et attend sa lettre ; les neuf autres sont vides.
 
 **[Bulle]** « Je vous avais dit de garder *abies* pour la page 57. Nous y sommes. »
 
@@ -217,7 +219,7 @@ Promis aux tomes 1 et 2 : le courrier ouvre ici.
 
 **Pour écrire au Jacques** : [adresse postale et adresse de la page web]. Les enfants écrivent avec un adulte, qui laisse son adresse.
 
-**[Légende]** Le Jacques à son bureau, une souche d'épicéa ; une écaille de cône pour buvard ; la première pile de lettres ; dans un coin, un cône mangé avec une étiquette : « de qui ? ».
+**[Légende]** Le Jacques à son bureau, une souche d'épicéa ; une écaille de cône ; la première pile de lettres ; au bord, un cône mangé avec une étiquette vierge.
 
 **[Bulle]** « J'ai attendu deux tomes pour ouvrir cette boîte. Ne me laissez pas devant une boîte vide. »
 
@@ -235,7 +237,7 @@ On l'appelle sapin de Douglas, et ce n'est pas un sapin. Il vient de l'autre cô
 
 **Colophon.** *Le Geai*, tome 3 : *L'Épicéa — L'arbre de Noël qu'on a planté partout*. Texte, découpage, photographies et vérification : Pascal Obstetar. Narrateur : le Jacques. Les images de ce livre sont des dessins générés avec un outil d'intelligence artificielle (Magnific) à partir des photographies de l'auteur, sous sa direction, et vérifiés contre la *Flore forestière française* — sauf les scènes anciennes [pages à préciser], dessinées d'après des documents anciens du domaine public ; les cartes et graphiques sont dessinés en vectoriel d'après les données citées pages 60-61. Caractères : Caladea, Carlito, Patrick Hand (licence OFL). Format 17,8 × 25,4 cm. Impression à la demande : Amazon KDP. © Pascal Obstetar, tous droits réservés. [ISBN, dépôt légal.]
 
-**[Légende]** Un rameau de douglas, son bourgeon pointu, et un cône : entre les écailles, les petites langues à trois pointes.
+**[Légende]** Un rameau de douglas, son bourgeon pointu, et un cône : entre les écailles dépassent de petites langues. [Les trois pointes de chaque langue ne se lisent pas sur ce dessin : à reprendre au tome 4.]
 
 **[Bulle]** « Un sapin qui n'en est pas un. Après le vrai et le faux, voici l'étranger. »
 
@@ -257,7 +259,7 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 
 **Les recueils.** *Le Geai — Automne*, *Hiver*, *Printemps*, *Été* : trois tomes reliés par saison.
 
-**[Légende]** Les vingt-cinq dos alignés sur une étagère, chacun à la couleur de son tome ; le tome 3 [couleur à fixer], sorti d'un cran, à côté du vert bouteille et du bleu nuit. Le Jacques perché sur la tranche.
+**[Légende]** Les vingt-cinq dos alignés sur une étagère : le vert bouteille du tome 1, le bleu nuit du tome 2, le roux du tome 3 [couleur provisoire], sorti d'un cran ; les autres attendent leur couleur.
 
 **[Bulle]** « Trois tomes sur vingt-cinq. Un que j'ai planté, un qui se plante seul, un qu'on a planté trop. »
 

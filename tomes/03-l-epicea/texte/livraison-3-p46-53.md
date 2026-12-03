@@ -20,7 +20,7 @@ Le chêne et le sapin sont remontés du Sud. L'épicéa a une autre histoire, et
 
 Sa grande expansion dans les Alpes, il y a environ 5 500 ans, doit quelque chose aux hommes : leurs feux, leurs troupeaux et leurs coupes ont fait reculer le sapin, et l'épicéa a pris la place (3). Ce n'était pas la dernière fois qu'on lui ouvrait la route.
 
-**[Légende]** Carte de l'Europe « à la Cassini » : les refuges (Russie ; Apennin, Préalpes du Sud-Est, Carpates), la route du nord, la route des Alpes d'est en ouest, quelques dates. L'étoile rouge : le Risoux, au bout de la route.
+**[Légende]** Carte de l'Europe : les refuges (Russie ; Apennin, Préalpes du Sud-Est, Carpates), la route du nord vers la Scandinavie, la route des Alpes d'est en ouest, deux dates. L'étoile rouge : le Risoux, au bout de la route. [Schéma : positions approchées.]
 
 **[Bulle]** « Les autres sont montés du Sud. Lui est arrivé par l'Est, et en retard. »
 
@@ -72,7 +72,7 @@ Dans le Haut-Jura, on en a fait plus que des poutres.
 
 **Des violons.** C'est la page 25.
 
-**[Légende]** Un boisselier au travail, d'après un document ancien [à trouver] ; une façade en tavaillons ; une boîte ronde.
+**[Légende]** Un boisselier à son établi, qui cintre une lame de bois autour d'une forme ; une ferme aux murs couverts de tavaillons ; une boîte ronde. [Dessin d'après description : à remplacer ou à doubler par un document ancien, à trouver.]
 
 **[Bulle]** « Des boîtes, des toits, des violons. Avec un chêne, on fait des tonneaux. Je ne dis pas que c'est moins bien. »
 
@@ -107,7 +107,7 @@ Au Ier siècle, Pline l'Ancien décrit le *picea* dans son *Histoire naturelle*.
 
 *Cité comme histoire, pas comme conseil.*
 
-**[Légende]** Un sanglier en forêt, penché sur un épicéa abattu et écorcé, la cuillère en main : un ruban de liber se déroule, d'autres sont posés sur le tronc. Au premier plan, un mont-d'or dans sa boîte, cerclé de sa sangle [dessin à reprendre : la sangle n'a pas de boucle, et le sanglier d'aujourd'hui n'est pas en costume d'autrefois]. [Reste à dessiner : le grimoire.]
+**[Légende]** Un sanglier en forêt, penché sur un épicéa abattu et écorcé : il lève un ruban de liber, d'autres sont posés sur le tronc. Au premier plan, un fromage dans son cercle de bois. [Geste et outil à contrôler auprès d'un sanglier en activité.]
 
 **[Bulle]** « Un sanglier qui ne mange pas de glands. Je respire. »
 
@@ -163,7 +163,7 @@ Cinq découvertes ou usages nouveaux de moins de quinze ans, chacun avec son sta
 
 **La question qui reste.** L'épicéa a sa place dans le Jura depuis six ou sept mille ans [à accorder avec la page 46]. L'aura-t-il encore dans cent ans ?
 
-**[Légende]** Cinq blocs au gabarit de la collection : l'année en grand, la pastille de statut, un schéma redessiné.
+**[Légende]** Cinq blocs : l'année en grand, la pastille de statut, la découverte en deux lignes.
 
 **[Bulle]** « On lit son ADN dans la vase et ses malheurs depuis l'espace. Moi, je le regarde d'une branche. Chacun sa méthode. »
 
@@ -188,7 +188,7 @@ Chaque année, les agents de l'inventaire forestier mesurent les arbres de milli
 
 Presque tout cela s'est passé là où l'épicéa avait été planté. De 1946 à 1999, le Fonds forestier national avait payé ces plantations (page 30) ; une génération d'arbres plus tard, on en fait le compte.
 
-**[Légende]** Graphique « sur peau de chèvre » : le volume d'épicéa mort chaque année ; la part de l'épicéa et du sapin dans les conifères, 2015 et 2026.
+**[Légende]** Deux graphiques. À gauche, le bois perdu depuis 2018 : 22 millions de mètres cubes d'épicéa, 15 de sapin (3). À droite, la part de l'épicéa et du sapin dans le volume des conifères : 43 % en 2015, 39 % en 2026 (2).
 
 **[Bulle]** « Planté par millions, mort par millions. Entre les deux, cinquante ans. »
 

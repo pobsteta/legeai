@@ -59,7 +59,7 @@ Un vieil épicéa du Risoux, de la racine à la cime, comme un immeuble dont cha
 
 **Qui dépend de qui.** Le typographe dépend de la chaleur et de la soif de l'épicéa. Le clairon dépend du typographe ; il le suit avec un à trois mois de retard, et il lui faut des années pour le rattraper (1). Les pics dépendent des deux. La chevêchette dépend des pics, qui creusent ses maisons. Le bec-croisé, l'écureuil et le mulot dépendent des années à cônes, qui dépendent de l'été d'avant. Et l'épicéa ne dépend d'aucun d'eux pour se semer : du vent, et, depuis deux siècles, des hommes.
 
-**[Légende]** Les cinq à connaître. En haut : le typographe et le clairon, très agrandis, à la même échelle. Au milieu : le pic épeiche, cramponné, une plaque d'écorce à ses pieds. En bas : le bec-croisé et l'écureuil, chacun avec son cône. Au centre, le réseau : des flèches de « qui mange qui ».
+**[Légende]** Les cinq à connaître. En haut : le typographe et le clairon, très agrandis ; à droite, le pic épeiche, cramponné, une plaque d'écorce à ses pieds. En bas : le bec-croisé et l'écureuil, chacun avec son cône. [Les cinq ne sont pas à la même échelle. Reste à tracer : le réseau de « qui mange qui ».]
 
 **[Bulle]** « Un clairon pour deux cents typographes. Il a du travail. »
 
@@ -84,7 +84,7 @@ Un vieil épicéa du Risoux, de la racine à la cime, comme un immeuble dont cha
 
 **En peuplement pur.** Il y en a deux sortes, et tout le livre tient dans leur différence. Tout en haut de la montagne, l'épicéa forme seul des forêts, les **pessières** (2) : c'est lui qui l'a choisi. En plaine, les plantations de même âge, en rangs : c'est nous. De 2018 à 2021, dans le Grand Est et en Bourgogne-Franche-Comté, près d'un tiers du bois des pessières situées sous 800 mètres a été tué par les scolytes (3).
 
-**[Légende]** Les trois silhouettes au gabarit de la collection : l'épicéa seul, large, branches jusqu'au sol ; l'épicéa de la forêt mêlée, haut, entre un sapin et un hêtre ; l'épicéa de plantation, mince, serré dans ses rangs.
+**[Légende]** Trois silhouettes : l'épicéa seul, large, branches jusqu'au sol ; l'épicéa de la forêt mêlée, haut, entre un sapin et un feuillu ; les épicéas de plantation, minces, serrés, branches seulement en haut.
 
 **[Bulle]** « Pur en haut, c'est son idée. Pur en bas, c'est la nôtre. »
 
@@ -113,7 +113,7 @@ Les tomes 1 et 2 ont dit d'où vient le bain de forêt, le *shinrin-yoku* japona
 
 Vingt minutes, sans téléphone. Puis, en repartant, regardez les troncs : y a-t-il de la sciure rousse au pied ? Vous savez maintenant ce qu'elle veut dire.
 
-**[Légende]** Sous les épicéas, un matin d'été : la lumière en raies entre les rameaux, le sol roux.
+**[Légende]** Sous les épicéas, un matin d'été : la lumière en raies entre les troncs, le sol roux d'aiguilles, quelques cônes.
 
 **[Bulle]** « Vingt minutes ? J'en ai profité pour chercher de la sciure. On ne se refait pas. »
 

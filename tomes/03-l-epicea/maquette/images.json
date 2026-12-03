@@ -1,5 +1,5 @@
 {
- "_doc": "Images de la maquette du tome 3, par page (même format que les tomes 1 et 2). Pages absentes : cadre « image à produire ». Douze images générées le 3 décembre 2026 d'après les légendes (copies 1 024 px) ; voir images/prompts-images.md.",
+ "_doc": "Images de la maquette du tome 3, par page. Pages absentes : cadre « image à produire ». Images générées et figures vectorielles du 3 décembre 2026 ; voir images/prompts-images.md.",
  "1": {
   "fichiers": [
    "tomes/03-l-epicea/images/p01-graine-ailee_yibRRRHPW9.jpg"
@@ -38,15 +38,17 @@
  },
  "16": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p16-galle-chermes_huYFFygvqL.jpg"
+   "tomes/03-l-epicea/images/p16-galle-chermes_huYFFygvqL.jpg",
+   "tomes/03-l-epicea/images/p16-tronc-attaque-signes_xSmwmVVjfW.jpg"
   ],
-  "hauteur_mm": 90
+  "empiler": true
  },
  "19": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p19-quatre-cones-manges_gOCPPWgSXO-echelle.jpg"
+   "tomes/03-l-epicea/images/p19-quatre-cones-manges_gOCPPWgSXO-echelle.jpg",
+   "tomes/03-l-epicea/images/p19-cone-bec-croise_P35Z5fG42C.jpg"
   ],
-  "hauteur_mm": 100
+  "empiler": true
  },
  "26": {
   "fichiers": [
@@ -68,7 +70,7 @@
  },
  "49": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p49-sanglier-sangle_ks8gg0V16B.jpg"
+   "tomes/03-l-epicea/images/p49-sanglier-sangle_nVwD7cEYQD.jpg"
   ],
   "hauteur_mm": 100
  },
@@ -78,5 +80,253 @@
    "tomes/03-l-epicea/images/p58-foret-de-levier-fond-cassini.jpg"
   ],
   "empiler": true
+ },
+ "2": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p02-jacques-loupe_ov2fAMO829.jpg"
+  ],
+  "hauteur_mm": 70
+ },
+ "6-7": {
+  "zones": [
+   {
+    "fichiers": [
+     "tomes/03-l-epicea/images/p06-07-carte-trois-teintes.png"
+    ],
+    "hauteur_mm": 150
+   },
+   null
+  ]
+ },
+ "8": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p08-arbre-fonte-des-neiges_eIim4VldqL.jpg"
+  ],
+  "hauteur_mm": 150
+ },
+ "9": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p09-debourrement-quatre-stades_xSmworsjfW.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "12": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p12-jacques-carnet-resine_eIim9BJdqL.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "13": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p13-arbre-juillet_O6q3Q6hynm.jpg"
+  ],
+  "hauteur_mm": 150
+ },
+ "14": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p14-racines-sol-sec_KLoldlEkqp.jpg",
+   "tomes/03-l-epicea/images/p14-typographe-entree-galerie_jUh7hT7LD0.jpg"
+  ],
+  "empiler": true
+ },
+ "17": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p17-cone-vert-tache-rousse_1lISB74r4r.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "18": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p18-arbre-octobre_u5Mk0LzQLD.jpg"
+  ],
+  "hauteur_mm": 150
+ },
+ "20": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p20-jacques-bec-croise_w4QNCGl7EI.jpg"
+  ],
+  "hauteur_mm": 140
+ },
+ "21": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p21-litiere-cone-coupe_lJfyhADgv9.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "22": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p22-sol-premiere-neige_s7aOmGul8e.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "23": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p23-arbre-janvier_u5Mk0PeQLD.jpg"
+  ],
+  "hauteur_mm": 150
+ },
+ "24": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p24-epicea-de-noel_rgtUonZxtc.jpg",
+   "tomes/03-l-epicea/images/p24-parcelle-sapins-de-noel_VX4o4U3MMU.jpg"
+  ],
+  "empiler": true
+ },
+ "25": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p25-rondelles-table-violon_8aACR7kIrU.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "27": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p27-semis-sur-souche_aFcqn6PfSh.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "28": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p28-ecaille-graine-cone-coupe_0eyX7LNTfW.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "29": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p29-branche-deux-annees_tCzu26ZmZJ.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "30": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p30-quatre-cercles.png"
+  ],
+  "hauteur_mm": 115
+ },
+ "31": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p31-de-la-graine-au-jeune-arbre_6ArzrbwiJO.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "32": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p32-six-dangers_DoNIN4dpcl.jpg"
+  ],
+  "hauteur_mm": 140
+ },
+ "33": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p33-plantation-et-foret-melee_dt3h33uXSL.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "34": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p34-adulte-personne-au-pied_xSmwmvJjfW.jpg"
+  ],
+  "hauteur_mm": 150
+ },
+ "35": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p35-chablis-galette_gOCPCFbSXO.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "36": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p36-echelle-des-vies.png"
+  ],
+  "hauteur_mm": 160
+ },
+ "38": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p38-tronc-mort-pic-chevechette_UPu9u5bwny.jpg"
+  ],
+  "hauteur_mm": 150
+ },
+ "39": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p39-mort-debout-vingt-ans_SyE4Ek4Ub8.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "42-43": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p42-43-cinq-a-connaitre_gOCPC1jSXO.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "44": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p44-trois-silhouettes_ks8g8qW16B.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "45": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p45-sous-les-epiceas_bxXLXHJ5Y2.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "46": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p46-europe-refuges.png"
+  ],
+  "hauteur_mm": 150
+ },
+ "48": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p48-boisselier-tavaillons-boite_bxXLXby5Y2.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "51": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p51-cinq-blocs.png"
+  ],
+  "hauteur_mm": 50
+ },
+ "52": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p52-graphique-ign.png"
+  ],
+  "hauteur_mm": 75
+ },
+ "54": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p54-fiche-mon-epicea.png"
+  ],
+  "hauteur_mm": 200
+ },
+ "55": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p55-cone-dans-l-eau_JNHiq9bOq4.jpg",
+   "tomes/03-l-epicea/images/p55-ecorce-galeries-main_MB98Nh3DCm.jpg"
+  ],
+  "empiler": true
+ },
+ "57": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p57-grille-douze-glands.png"
+  ],
+  "hauteur_mm": 42
+ },
+ "62": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p62-jacques-a-son-bureau_aFcq0qafSh.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "63": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p63-rameau-cone-douglas_ov2fAEW829.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "64": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p64-les-25-dos.png"
+  ],
+  "hauteur_mm": 60
  }
 }

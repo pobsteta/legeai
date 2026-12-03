@@ -16,7 +16,7 @@ Regardez la forme de l'arbre. En plaine, l'épicéa est un cône plus ou moins l
 
 Tout là-haut, les cônes de l'automne pendent toujours, fermés.
 
-**[Image]** L'arbre suivi en janvier, depuis le point de vue fixe ; en regard, le même lieu vers 1900, d'après une carte postale ancienne [à trouver].
+**[Légende]** Un épicéa de montagne en janvier : étroit, en colonne, les branches chargées de neige, des cônes tout en haut. [Dessin d'après description : à remplacer par la photographie de l'arbre suivi ; en regard, le même lieu vers 1900, d'après une carte postale ancienne, à trouver.]
 
 **[Page libre — Citation]** « L'hiver arriva et avec lui la neige blanche et étincelante. » — Hans Christian Andersen, « Le Sapin » (1844), traduction de David Soldi (*Nouveaux Contes d'Andersen*, Hetzel, 1882)
 
@@ -34,7 +34,7 @@ L'épicéa du salon et celui du Risoux sont donc la même espèce, et deux vies 
 
 Pour l'histoire du premier arbre de Noël, à Sélestat, voyez le tome 2, page 24.
 
-**[Légende]** Un épicéa de Noël au salon, ses aiguilles au pied. En médaillon, une parcelle du Morvan : des rangs d'arbres de la même taille, dans un champ.
+**[Légende]** En haut, un petit épicéa de Noël au salon, dans un pot, les branches du bas dégarnies, ses aiguilles sur le parquet. En bas, une parcelle d'arbres de Noël : des rangs d'arbres de la même taille, dans un champ, entre des haies.
 
 **[Bulle]** « Passez le doigt sur une branche nue. Ça râpe ? C'est lui. »
 
@@ -56,7 +56,7 @@ Ce bois lent a un usage que n'a aucun autre. Posez une planche mince d'épicéa 
 
 Un arbre de résonance se reconnaît debout : un tronc droit, rond comme un cylindre, sans branche ni blessure sur au moins cinq mètres ; des fibres bien droites ; et, dans chaque cerne, peu de bois d'été, la partie sombre (3). Sur des milliers d'épicéas, quelques-uns seulement [proportion à sourcer].
 
-**[Légende]** Deux rondelles à la même échelle : cernes larges d'un épicéa de plaine, cernes fins d'un épicéa du Risoux. À côté, une table de violon brute, le fil du bois bien droit.
+**[Légende]** Deux rondelles à la même échelle : cernes larges à gauche, cernes fins et serrés à droite. À côté, une table de violon brute, le fil du bois bien droit. [Schéma : le nombre de cernes dessinés ne vaut pas mesure.]
 
 **[Bulle]** « Deux cents cernes dans une planche de violon. On joue sur deux siècles. »
 
@@ -109,7 +109,7 @@ Je n'accuse personne. Je suis un geai. Mais j'ai encore trente pages pour regard
 
 En attendant, j'ai ouvert mon cône. Il s'est ouvert tout seul, un jour de soleil. Il fallait attendre. »
 
-**[Image]** Un semis d'épicéa d'un an sur une souche moussue, la neige autour ; à côté, le cône du Jacques, ouvert.
+**[Légende]** Un semis d'épicéa sur une souche moussue, la neige autour ; à côté, un cône ouvert, posé sur la souche.
 
 **[Page libre — Citation]** « C'est après avoir traversé une plaine brûlée de soleil que je les rencontre. » — Jules Renard, « Une famille d'arbres », *Histoires naturelles* (1896)
 

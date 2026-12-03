@@ -14,7 +14,7 @@
 
 *La neige s'en va tard, par le pied des troncs d'abord. Les derniers cônes de l'an passé pendent encore, ouverts, vides, la pointe en bas. L'épicéa n'a rien changé de tout l'hiver. Au bout de chaque rameau, un bourgeon brun, fermé, attend sous sa coiffe.*
 
-**[Image]** L'arbre suivi, à la fonte des neiges, depuis le point de vue fixe.
+**[Légende]** Un grand épicéa à la fonte des neiges : la neige ne tient plus qu'en plaques, de vieux cônes pendent sous les branches hautes ; à droite, un hêtre encore nu. [Dessin d'après description : à remplacer par la photographie de l'arbre suivi, depuis le point de vue fixe.]
 
 **[Page libre — Citation]** « Le pin et le picea bourgeonnent environ quinze jours avant le sapin. » — Pline l'Ancien, *Histoire naturelle*, XVI, 43 (Ier siècle), traduction d'Émile Littré (1848) [opinion d'un auteur ancien : le suivi d'aujourd'hui donne deux jours d'écart, page 9]
 
@@ -32,7 +32,7 @@ L'épicéa ne refait pas tout son feuillage chaque année. Il garde ses aiguille
 
 **[Encadré — Chez le sapin]** Il ouvre ses bourgeons deux jours plus tard en moyenne, le 12 mai, dans le même réseau de suivi (2). Et lui craint les gelées de mai (tome 2, page 9). Même calendrier, deux tempéraments.
 
-**[Légende]** Le même rameau bas de l'arbre suivi, dessiné quatre fois : bourgeon fermé sous sa coiffe ; coiffe soulevée ; pousse vert clair, aiguilles en pinceau ; pousse durcie, aiguilles tout autour.
+**[Légende]** Le même bout de rameau, dessiné quatre fois : bourgeon brun, fermé ; bourgeon qui s'ouvre, les écailles soulevées en capuchon ; pousse vert clair, aiguilles serrées en pinceau ; pousse durcie, aiguilles écartées tout autour. [Le bourgeon est dessiné trop gros par rapport au rameau ; pas d'échelle tant que sa taille n'est pas sourcée.]
 
 **[Bulle]** « Un bourgeon qui garde son chapeau pour sortir. On a de la tenue, en montagne. »
 
@@ -84,7 +84,7 @@ L'arbre répond. À l'endroit de la morsure, il envoie de la résine, qui englue
 
 Alors pourquoi tant d'arbres morts ? Parce que cette défense a deux conditions. Il faut que l'arbre ait de quoi la payer. Et il faut que les attaquants ne soient pas trop nombreux. La suite de l'enquête tient dans ces deux phrases.
 
-**[Légende]** Le typographe de profil, très grossi : la barre mesure un millimètre. L'arrière des élytres est creusé et bordé de quatre dents de chaque côté (2) [le dessin en montre davantage : à reprendre]. À droite, une goutte de résine sur l'écorce. [Reste à dessiner : l'insecte grandeur nature, à côté d'un grain de riz.]
+**[Légende]** Le typographe de profil, très grossi : la barre mesure un millimètre. L'arrière des élytres est creusé et bordé de quatre dents de chaque côté (2) [le dessin en montre davantage ; un second essai en donne sept : le générateur ne sait pas les compter, la planche est à faire dessiner à la main]. À droite, une goutte de résine sur l'écorce. [Reste à dessiner : l'insecte grandeur nature, à côté d'un grain de riz.]
 
 **[Bulle]** « Un coupable de cinq millimètres. J'attendais mieux. »
 
@@ -115,7 +115,7 @@ Alors de deux choses l'une. Ou bien il y a un second coupable, plus fort, que je
 
 En attendant, je mange. Un geai mange de tout : des graines, des baies, des insectes (1). Des typographes ? J'ai essayé. C'est petit. »
 
-**[Image]** Le Jacques, carnet ouvert, devant une écorce où perle une goutte de résine.
+**[Légende]** Le Jacques au pied d'un épicéa, devant un carnet ouvert ; sur l'écorce rousse, une goutte de résine ; deux cônes pendent au-dessus de lui.
 
 **[Page libre — Citation]** « Le geai passe la revue des arbres dans un costume de préfecture. » — Jules Renard, « L'Alouette », *Histoires naturelles* (1896)
 

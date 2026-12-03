@@ -14,7 +14,7 @@
 
 Les cônes sont mûrs. Ils ont bruni, ils pèsent au bout des branches hautes, et ils restent fermés : pas une graine ne tombera avant l'hiver (*Flore forestière française*, t. 2, p. 391 : maturité en octobre [1] ; ouverture à la fin de l'hiver : Mastweb [42]). Pour qui veut les graines maintenant, il faut ouvrir le cône. Chacun a sa méthode.
 
-**[Image]** L'arbre suivi en octobre, depuis le point de vue fixe ; un hêtre roux à côté de lui.
+**[Légende]** Un grand épicéa en octobre, chargé de cônes bruns ; à côté de lui, un hêtre roux ; du givre au sol. [Dessin d'après description : à remplacer par la photographie de l'arbre suivi.]
 
 **[Page libre — Citation]** « …ainsi les buissons incultes, asiles des oiseaux, rougissent sous leurs baies sanglantes. » — Virgile, *Géorgiques*, II, 430 (vers 29 av. J.-C.), traduction sous la direction de Charles Nisard (Firmin-Didot, 1868)
 
@@ -32,7 +32,7 @@ Un cône mangé garde la signature de celui qui l'a mangé. Ramassez-en sous les
 
 **4. Le cône aux écailles fendues : le bec-croisé.** Ses deux mandibules se croisent comme les lames d'un sécateur faussé. Il glisse le bec sous l'écaille, l'écarte, cueille la graine avec la langue ; en se retirant, la mandibule du bas déchire l'écaille dans le sens de la longueur (4). Le cône reste entier, toutes ses écailles éventrées.
 
-**[Légende]** Quatre cônes d'épicéa côte à côte, avec une règle en centimètres et une pièce de 1 € : le trognon filandreux de l'écureuil, son toupet d'écailles à la pointe ; le trognon lisse du mulot ; le cône en charpie du pic épeiche ; le cône aux écailles fendues du bec-croisé [ce dernier à reprendre : trop court et trop large]. [Restent à dessiner : la forge du pic dans l'écorce ; un cône intact.]
+**[Légende]** En haut, quatre cônes d'épicéa côte à côte, avec une règle en centimètres et une pièce de 1 € : le trognon filandreux de l'écureuil, son toupet d'écailles à la pointe ; le trognon lisse du mulot ; le cône en charpie du pic épeiche ; un quatrième cône, raté, à retirer de la planche. En bas, hors échelle, le cône du bec-croisé, encore au rameau : les écailles écartées et fendues en long [forme à contrôler sur un cône ramassé ; source à relever].
 
 **[Bulle]** « Quatre cônes, quatre signatures. Enfin des coupables qui signent. »
 
@@ -57,7 +57,7 @@ Ce métier, un oiseau l'a plus que tous les autres. Le **bec-croisé des sapins*
 
 Le geai, lui, est un oiseau des glands. Dans une forêt d'épicéas, il mange ce qu'il trouve (3).
 
-**[Légende]** Le Jacques, un cône trop gros en travers du bec. Au-dessus de lui, un bec-croisé pendu à un cône, la tête en bas ; son bec en gros plan, les deux pointes croisées.
+**[Légende]** Le Jacques, un cône trop gros en travers du bec. Au-dessus de lui, un bec-croisé pendu à un cône, la tête en bas. [Le croisement du bec ne se voit pas à cette taille : gros plan à ajouter.]
 
 **[Bulle]** « Je l'ai caché. Par habitude. Personne ne viendra le chercher, pas même moi. »
 
@@ -77,7 +77,7 @@ Sous l'écorce et dans le sol, quelqu'un d'autre attend. À la fin de l'été, l
 
 On entend dire qu'un bon hiver les tuera. C'est faux. L'adulte résiste à moins de −20 °C, et sous la neige, dans la litière, il fait bien moins froid que dehors (1). Seules les larves et les nymphes restées sous l'écorce craignent le gel : beaucoup meurent à partir de −10 °C (1).
 
-**[Légende]** En haut, un cône fermé coupé en long : les graines sous les écailles. En bas, la litière en coupe, sous la neige : des aiguilles, et entre elles des typographes immobiles.
+**[Légende]** À gauche, la litière en coupe, sous la neige : des aiguilles, et entre elles trois typographes immobiles. À droite, un cône coupé en long : les graines sous les écailles. [Les typographes sont dessinés trop gros par rapport aux aiguilles.]
 
 **[Bulle]** « Il dort sous la neige, au chaud. Moi, je suis dessus. »
 
@@ -99,7 +99,7 @@ Sous l'arbre suivi, les cônes de l'an passé pourrissent dans la mousse. Ceux d
 
 **[Bulle]** « Roux en août, gris en novembre. On peut dater un mort à sa couleur. »
 
-**[Image]** Le sol de la pessière sous la première neige : de vieux cônes, un trognon d'écureuil, des aiguilles.
+**[Légende]** Le sol de la pessière sous la première neige : trois vieux cônes, un trognon d'écureuil et ses écailles éparses, des aiguilles, de la mousse.
 
 **[Page libre — Citation]** « Le plus ardent désir du petit sapin était d'égaler en hauteur ses voisins. » — Hans Christian Andersen, « Le Sapin » (1844), traduction de David Soldi (*Nouveaux Contes d'Andersen*, Hetzel, 1882)
 
