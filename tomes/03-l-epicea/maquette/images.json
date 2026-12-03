@@ -1,5 +1,77 @@
 {
- "_doc": "Images de la maquette du tome 3, par page (même format que les tomes 1 et 2). Pages absentes : cadre « image à produire ».",
+ "_doc": "Images de la maquette du tome 3, par page (même format que les tomes 1 et 2). Pages absentes : cadre « image à produire ». Douze images générées le 3 décembre 2026 d'après les légendes (copies 1 024 px) ; voir images/prompts-images.md.",
+ "1": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p01-graine-ailee_yibRRRHPW9.jpg"
+  ],
+  "hauteur_mm": 70
+ },
+ "3": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p03-jacques-cone-tronc-grave_BhZaaEDoQR.jpg"
+  ],
+  "hauteur_mm": 125
+ },
+ "4-5": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p04-05-rameau-cone_IfGEEbjtvE.jpg"
+  ],
+  "hauteur_mm": 130
+ },
+ "10": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p10-fleurs_tCzuukDmZJ.jpg"
+  ],
+  "hauteur_mm": 120
+ },
+ "11": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p11-typographe-resine_nVwDDh8YQD.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "15": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p15-galeries_CqT55wXEEy.jpg"
+  ],
+  "hauteur_mm": 125
+ },
+ "16": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p16-galle-chermes_huYFFygvqL.jpg"
+  ],
+  "hauteur_mm": 90
+ },
+ "19": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p19-quatre-cones-manges_gOCPPWgSXO.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "26": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p26-cone-sec-mouille_ks8ggAV16B.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "37": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p37-epicea-de-pre-bois_rgtUUDIxtc.jpg"
+  ],
+  "hauteur_mm": 105
+ },
+ "40-41": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p40-41-immeuble_O6q33I8ynm.jpg"
+  ],
+  "hauteur_mm": 150
+ },
+ "49": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p49-sanglier-sangle_ks8gg0V16B.jpg"
+  ],
+  "hauteur_mm": 100
+ },
  "58": {
   "fichiers": [
    "tomes/03-l-epicea/images/p58-carte-arbres-de-levier.png"
