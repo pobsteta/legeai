@@ -94,7 +94,7 @@ Le piège est là. Les attaques du printemps ne font roussir l'arbre qu'en été
 
 **Deux autres locataires, pour ne pas les confondre.** Le **chalcographe**, un scolyte plus petit, s'en prend aux jeunes épicéas que le typographe délaisse (2). Et au bout des rameaux, vous trouverez peut-être une **galle en forme d'ananas**, verte, puis brune à partir de juillet : c'est l'œuvre d'un chermès, un cousin des pucerons (3). Elle déforme la pousse ; elle ne tue pas l'arbre [à sourcer].
 
-**[Légende]** En haut, la galle en ananas du chermès, à la base d'une jeune pousse : verte, chaque loge bordée de rouge, une pointe d'aiguille au bout ; la pousse continue de grandir au-delà. En bas, un épicéa attaqué : de la sciure rousse au pied, des trous ronds dans l'écorce, de l'écorce tombée par plaques, la cime rousse au-dessus de branches encore vertes. [Reste à poser : une échelle pour la galle, quand sa taille sera sourcée ; les morsures bouchées de résine ne sont pas dessinées.]
+**[Légende]** En haut, la galle en ananas du chermès, à la base d'une jeune pousse : verte, chaque loge bordée de rouge, une pointe d'aiguille au bout ; la pousse continue de grandir au-delà. En bas, un épicéa attaqué, vu en entier : de la sciure rousse au pied, de petits trous dans l'écorce du bas, de l'écorce tombée par plaques à mi-hauteur, la cime rousse au-dessus de branches encore vertes. [Reste à poser : une échelle pour la galle, quand sa taille sera sourcée ; les morsures bouchées de résine ne sont pas dessinées.]
 
 **[Bulle]** « De la sciure rousse au pied : il est dedans. Une cime rousse : il est parti. J'ai mis du temps à le comprendre. »
 

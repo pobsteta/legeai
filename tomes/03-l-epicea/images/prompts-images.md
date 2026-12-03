@@ -69,3 +69,17 @@ Rameaux des cousins (p. 6-7) : exactitude botanique hors de portée du générat
 ## Reprise du 3 décembre 2026, après-midi — galeries (page 15)
 
 `p15-galeries_WDJoSURcXe` remplace `CqT55wXEEy`, à la demande de l'auteur : les couloirs des larves étaient de largeur constante ; ils partent maintenant fins de la galerie de la mère et s'élargissent jusqu'à la loge. Trois essais (`u5Mjc0KQLD`, `WDJoSURcXe`, `dt3C965XSL`), le deuxième retenu. Réserves : une vingtaine de couloirs par galerie, écartés, là où une vraie écorce en porte davantage et plus serrés ; règle calée pour une galerie maternelle d'environ 9 cm (fourchette sourcée : 8 à 15 cm).
+
+## Reprises du 3 décembre 2026, fin d'après-midi (demandes de l'auteur)
+
+| Page | Fichier | Ce qui change, contrôle et réserves |
+|---|---|---|
+| 6-7 | p06-07-rameaux-des-cousins_YM7tzEKWeC | Nouveau : quatre rameaux (commun, Sitka, bleu, Serbie). D'après description, non contrôlé espèce par espèce. |
+| 16 | p16-tronc-attaque-signes_vQWxmJHa47 | Remplace `xSmwmVVjfW` (tronc trop épais) : arbre élancé, sciure au pied, trous, écorce tombée, cime rousse. Deux essais, le second retenu. |
+| 19 | p19-trois-cones-manges_WDJmnbFcXe | Remplace `gOCPPWgSXO` (trognon du mulot trop épais, quatrième cône raté) : trois cônes, le trognon du mulot mince comme un crayon. Deux essais. Règle : 48 px/cm, soit un cône de près de 14 cm. |
+| 21 | p21-cone-coupe_SyE2lehUb8, monté avec la litière de `lJfyhADgv9` | Nouveau cône coupé : pointe, pédoncule, graines sous les écailles. Deux essais. |
+| 30 | p30-fond-pessiere-vue-du-ciel_p86uMSuehw | Fond de la figure des quatre cercles, tracés par-dessus en vectoriel. |
+| 53 | p53-coupe-qui-repousse_jUh6re4LD0 | Nouveau : une coupe qui repousse en mélange. Remplace la carte des pessières, faute de données. |
+| 56 | p56-trois-gestes_ov2bX9f829 | Nouveau : les trois gestes ; monté au-dessus des trois cônes de la page 19. |
+
+Figures et cartes : `p47-carte-crise-scolytes` (schéma par régions, chiffres de la page 47) ; `p50-carte-cassini-haut-jura` (positions du géocodeur de l'IGN, `donnees/ign-geocodage-haut-jura.json`, script `outils/carte_haut_jura_tome3.py`). Page 58 : la carte vectorielle de Levier est retirée, reste le fond Cassini de l'auteur. Crédits : 12 générations, 1 620 crédits.

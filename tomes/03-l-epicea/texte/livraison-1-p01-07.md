@@ -131,7 +131,7 @@ Tout le reste a été planté : le Massif central, le Nord-Est, les Pyrénées, 
 
 **Les cousins.** L'**épicéa de Sitka**, venu de la côte pacifique de l'Amérique du Nord, planté dans l'Ouest. L'épicéa bleu du Colorado, celui des jardins, aux aiguilles bleutées. L'épicéa de Serbie, étroit comme un cierge, dans les parcs. Le typographe les connaît : entre un épicéa de Sitka, arrivé d'Amérique, et un sapin du pays, c'est l'épicéa qu'il choisit (5).
 
-**[Légende]** Un rameau de chaque cousin, à la même échelle : l'épicéa commun ; l'épicéa de Sitka ; l'épicéa bleu ; l'épicéa de Serbie [la *Flore*, t. 2, figure côte à côte *P. abies*, *P. engelmannii*, *P. pungens* et *P. sitchensis* — rameau, coupe d'aiguille, cône : à reprendre de là ; l'épicéa de Serbie n'y est pas, à sourcer ou à remplacer par l'épicéa d'Engelmann].
+**[Légende]** Quatre rameaux côte à côte, de gauche à droite : l'épicéa commun, vert sombre ; l'épicéa de Sitka, aux aiguilles claires dessous ; l'épicéa bleu, gris bleuté ; l'épicéa de Serbie, aux aiguilles plates, blanches dessous. [Dessin d'après description, non contrôlé espèce par espèce : à vérifier sur la *Flore*, t. 2, qui figure *P. abies*, *P. pungens* et *P. sitchensis*, et sur une source pour l'épicéa de Serbie.]
 
 **[Bulle]** « *Abies*. Gardez-le pour la page 57 : il siffle. »
 

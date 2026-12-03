@@ -2,9 +2,9 @@
 
 Marges miroir, corps 11 pt, notes de source renvoyées en fin de volume. Généré par `outils/build_kdp.py --format 7x10 --double`. Chaque page du chemin de fer devient une double page, ouverte sur une page paire (à gauche) ; la page 1 est réservée au titre.
 
-**Pages physiques : 144**, dont 137 pour les 64 pages du livre et 7 pour les notes en fin de volume (budget du chemin de fer : 144).
+**Pages physiques : 142**, dont 135 pour les 64 pages du livre et 7 pour les notes en fin de volume (budget du chemin de fer : 144).
 
-Pages du livre qui débordent le plus : p. 3 (+2), p. 55 (+1), p. 52 (+1), p. 49 (+1), p. 48 (+1), p. 35 (+1), p. 29 (+1), p. 27 (+1), p. 26 (+1), p. 24 (+1).
+Pages du livre qui débordent le plus : p. 3 (+2), p. 8 (+1), p. 6-7 (+1), p. 53 (+1), p. 52 (+1), p. 48 (+1), p. 35 (+1), p. 29 (+1), p. 27 (+1), p. 26 (+1).
 
 Repère (7 × 10) : une page en corps 11 tient environ 450 mots sans image, environ 230 avec une image de 10 cm, la bulle et la légende.
 
@@ -14,21 +14,21 @@ Repère (7 × 10) : une page en corps 11 tient environ 450 mots sans image, envi
 | 2 | 4 | 2 | 2 | 0 |
 | 3 | 6 | 4 | 2 | +2 |
 | 4-5 | 10 | 3 | 4 | -1 |
-| 6-7 | 13 | 4 | 4 | 0 |
-| 8 | 17 | 2 | 2 | 0 — commence sur une page de droite |
-| 9 | 19 | 2 | 2 | 0 — commence sur une page de droite |
-| 10 | 21 | 3 | 2 | +1 — commence sur une page de droite |
-| 11 | 24 | 3 | 2 | +1 |
-| 12 | 27 | 2 | 2 | 0 — commence sur une page de droite |
-| 13 | 29 | 2 | 2 | 0 — commence sur une page de droite |
-| 14 | 31 | 3 | 2 | +1 — commence sur une page de droite |
-| 15 | 34 | 2 | 2 | 0 |
-| 16 | 36 | 3 | 2 | +1 |
-| 17 | 39 | 2 | 2 | 0 — commence sur une page de droite |
-| 18 | 41 | 2 | 2 | 0 — commence sur une page de droite |
-| 19 | 43 | 3 | 2 | +1 — commence sur une page de droite |
-| 20 | 46 | 2 | 2 | 0 |
-| 21 | 48 | 3 | 2 | +1 |
+| 6-7 | 13 | 5 | 4 | +1 |
+| 8 | 18 | 3 | 2 | +1 |
+| 9 | 21 | 2 | 2 | 0 — commence sur une page de droite |
+| 10 | 23 | 3 | 2 | +1 — commence sur une page de droite |
+| 11 | 26 | 3 | 2 | +1 |
+| 12 | 29 | 2 | 2 | 0 — commence sur une page de droite |
+| 13 | 31 | 2 | 2 | 0 — commence sur une page de droite |
+| 14 | 33 | 3 | 2 | +1 — commence sur une page de droite |
+| 15 | 36 | 2 | 2 | 0 |
+| 16 | 38 | 3 | 2 | +1 |
+| 17 | 41 | 2 | 2 | 0 — commence sur une page de droite |
+| 18 | 43 | 2 | 2 | 0 — commence sur une page de droite |
+| 19 | 45 | 2 | 2 | 0 — commence sur une page de droite |
+| 20 | 47 | 2 | 2 | 0 — commence sur une page de droite |
+| 21 | 49 | 2 | 2 | 0 — commence sur une page de droite |
 | 22 | 51 | 2 | 2 | 0 — commence sur une page de droite |
 | 23 | 53 | 2 | 2 | 0 — commence sur une page de droite |
 | 24 | 55 | 3 | 2 | +1 — commence sur une page de droite |
@@ -54,19 +54,19 @@ Repère (7 × 10) : une page en corps 11 tient environ 450 mots sans image, envi
 | 46 | 98 | 2 | 2 | 0 |
 | 47 | 100 | 2 | 2 | 0 |
 | 48 | 102 | 3 | 2 | +1 |
-| 49 | 105 | 3 | 2 | +1 — commence sur une page de droite |
-| 50 | 108 | 2 | 2 | 0 |
-| 51 | 110 | 2 | 2 | 0 |
-| 52 | 112 | 3 | 2 | +1 |
-| 53 | 115 | 2 | 2 | 0 — commence sur une page de droite |
-| 54 | 117 | 2 | 2 | 0 — commence sur une page de droite |
-| 55 | 119 | 3 | 2 | +1 — commence sur une page de droite |
-| 56 | 122 | 2 | 2 | 0 |
-| 57 | 124 | 2 | 2 | 0 |
-| 58 | 126 | 2 | 2 | 0 |
-| 59 | 128 | 2 | 2 | 0 |
-| 60-61 | 130 | 2 | 4 | -2 |
-| 62 | 132 | 2 | 2 | 0 |
-| 63 | 134 | 2 | 2 | 0 |
-| 64 | 136 | 2 | 2 | 0 |
-| Notes (fin de volume) | 138 | 7 | — | hors chemin de fer |
+| 49 | 105 | 2 | 2 | 0 — commence sur une page de droite |
+| 50 | 107 | 2 | 2 | 0 — commence sur une page de droite |
+| 51 | 109 | 1 | 2 | -1 — commence sur une page de droite |
+| 52 | 110 | 3 | 2 | +1 |
+| 53 | 113 | 3 | 2 | +1 — commence sur une page de droite |
+| 54 | 116 | 2 | 2 | 0 |
+| 55 | 118 | 2 | 2 | 0 |
+| 56 | 120 | 2 | 2 | 0 |
+| 57 | 122 | 2 | 2 | 0 |
+| 58 | 124 | 2 | 2 | 0 |
+| 59 | 126 | 2 | 2 | 0 |
+| 60-61 | 128 | 2 | 4 | -2 |
+| 62 | 130 | 2 | 2 | 0 |
+| 63 | 132 | 2 | 2 | 0 |
+| 64 | 134 | 2 | 2 | 0 |
+| Notes (fin de volume) | 136 | 7 | — | hors chemin de fer |

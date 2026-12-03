@@ -1,0 +1,9 @@
+{"_source": "Géocodeur de la Géoplateforme (IGN), relevé le 3 décembre 2026",
+ "foret": {"nom": "Forêt du Risoux", "lon": 6.077774, "lat": 46.53542, "commune": "Les Rousses"},
+ "lieux": [
+  {"nom": "Bois-d'Amont", "lon": 6.129672, "lat": 46.533894},
+  {"nom": "La Pesse", "lon": 5.854518, "lat": 46.295939},
+  {"nom": "Les Rousses", "lon": 6.067869, "lat": 46.479249},
+  {"nom": "Bellefontaine", "lon": 6.063963, "lat": 46.558329},
+  {"nom": "Morez", "lon": 6.023746, "lat": 46.522969},
+  {"nom": "Saint-Claude", "lon": 5.85989, "lat": 46.400106}]}

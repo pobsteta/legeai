@@ -32,7 +32,7 @@ Un cône mangé garde la signature de celui qui l'a mangé. Ramassez-en sous les
 
 **4. Le cône aux écailles fendues : le bec-croisé.** Ses deux mandibules se croisent comme les lames d'un sécateur faussé. Il glisse le bec sous l'écaille, l'écarte, cueille la graine avec la langue ; en se retirant, la mandibule du bas déchire l'écaille dans le sens de la longueur (4). Le cône reste entier, toutes ses écailles éventrées.
 
-**[Légende]** En haut, quatre cônes d'épicéa côte à côte, avec une règle en centimètres et une pièce de 1 € : le trognon filandreux de l'écureuil, son toupet d'écailles à la pointe ; le trognon lisse du mulot ; le cône en charpie du pic épeiche ; un quatrième cône, raté, à retirer de la planche. En bas, hors échelle, le cône du bec-croisé, encore au rameau : les écailles écartées et fendues en long [forme à contrôler sur un cône ramassé ; source à relever].
+**[Légende]** En haut, trois cônes d'épicéa mangés, avec une règle en centimètres et une pièce de 1 € : le trognon filandreux de l'écureuil, son toupet d'écailles à la pointe ; le trognon du mulot, mince comme un crayon, rongé à ras, quelques écailles au bout ; le cône en charpie du pic épeiche. En bas, hors échelle, le cône du bec-croisé, encore au rameau : les écailles écartées et fendues en long [forme à contrôler sur un cône ramassé ; source à relever].
 
 **[Bulle]** « Quatre cônes, quatre signatures. Enfin des coupables qui signent. »
 
@@ -77,7 +77,7 @@ Sous l'écorce et dans le sol, quelqu'un d'autre attend. À la fin de l'été, l
 
 On entend dire qu'un bon hiver les tuera. C'est faux. L'adulte résiste à moins de −20 °C, et sous la neige, dans la litière, il fait bien moins froid que dehors (1). Seules les larves et les nymphes restées sous l'écorce craignent le gel : beaucoup meurent à partir de −10 °C (1).
 
-**[Légende]** À gauche, la litière en coupe, sous la neige : des aiguilles, et entre elles trois typographes immobiles. À droite, un cône coupé en long : les graines sous les écailles. [Les typographes sont dessinés trop gros par rapport aux aiguilles.]
+**[Légende]** À gauche, la litière en coupe, sous la neige : des aiguilles, et entre elles trois typographes immobiles. À droite, un cône coupé en long, de la pointe au pédoncule : l'axe au milieu, les écailles serrées, une graine sous chacune de celles que la coupe traverse. [Les typographes sont dessinés trop gros par rapport aux aiguilles.]
 
 **[Bulle]** « Il dort sous la neige, au chaud. Moi, je suis dessus. »
 

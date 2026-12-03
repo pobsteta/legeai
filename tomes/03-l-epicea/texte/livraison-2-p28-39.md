@@ -59,7 +59,7 @@ Ce voyage se lit encore dans les arbres. En comparant l'ADN de 1 672 épicéas d
 
 Quelqu'un a suivi. Au XXe siècle, le typographe est parti du Jura et des Alpes, où il vivait avec l'épicéa, et il a gagné les plantations une à une (7).
 
-**[Légende]** Les quatre cercles autour de l'arbre, sans échelle : tomber ; le vent ; les bêtes, presque vide ; le planteur, dont les flèches sortent du cadre. [Les deux cartes de France — où il pousse seul, où on l'a planté — sont page 6-7 pour la première ; la seconde attend les données de l'inventaire.]
+**[Légende]** Une forêt d'épicéas vue du ciel, et, par-dessus, les quatre cercles autour de l'arbre mère, sans échelle : tomber ; le vent ; les bêtes, presque vide ; le planteur, dont les flèches sortent de la forêt.
 
 **[Bulle]** « Le troisième cercle est presque vide. Le quatrième roule en camion. »
 

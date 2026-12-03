@@ -46,7 +46,7 @@ L'épicéa est arrivé dans le Jura après tous les autres. Il pourrait en repar
 
 La question que se posent les forestiers n'est plus de savoir si l'épicéa tiendra en plaine. Elle est de savoir s'il tiendra dans le Jura [le DSF écrit en 2025 que son optimum écologique n'existe plus dans le massif : phrase à relire dans le document avant de la reprendre].
 
-**[Légende]** Deux cartes de France : les pessières avant 2018 ; les taches de mortalité depuis. En médaillon, le massif du Jura, par tranches d'altitude.
+**[Légende]** Carte de France : en roux clair, le Grand Est et la Bourgogne-Franche-Comté, où les scolytes ont tué 19 millions de mètres cubes d'épicéas de 2018 à 2021 (1) ; en roux, les deux départements du massif du Jura, touché à toutes les altitudes depuis 2023 (3) ; l'étoile, le Risoux. [Schéma par régions entières : à remplacer par les cartes du Département de la santé des forêts.]
 
 **[Bulle]** « Dernier arrivé, premier à partir ? Je ne parie pas. Je regarde. »
 
@@ -111,8 +111,6 @@ Au Ier siècle, Pline l'Ancien décrit le *picea* dans son *Histoire naturelle*.
 
 **[Bulle]** « Un sanglier qui ne mange pas de glands. Je respire. »
 
-**[Bulle]** « Le fromage tient debout grâce à l'arbre. L'arbre, lui, tient debout grâce à sa résine. Tout le monde s'appuie sur quelqu'un. »
-
 **(1)** Cahier des charges de l'AOP « Mont d'Or » ou « Vacherin du Haut-Doubs », point 2.3 [19].
 **(2)** Cahier des charges du Vacherin Mont-d'Or (AOP), Office fédéral de l'agriculture, Suisse [52].
 **(3)** Article « Sanglier (métier) » [52] ; témoignage d'un sanglier des Rousses [52] — sources secondaires, à doubler.
@@ -132,9 +130,9 @@ Au Ier siècle, Pline l'Ancien décrit le *picea* dans son *Histoire naturelle*.
 
 **Un arbre qu'on a pris pour un autre.** En 1935 encore, le dictionnaire de l'Académie le définit ainsi : « Sapin de haute taille, très commun dans les Vosges et dans le Jura » (3). Les trois gestes de la page 5 n'étaient pas dans le dictionnaire.
 
-**Un village.** Dans le Haut-Jura, à une vingtaine de kilomètres du Risoux [distance à vérifier], une commune s'est longtemps appelée Haute-Molune. En 1907, à la demande de ses habitants, un décret lui a donné le nom qu'ils employaient : **La Pesse**, l'épicéa (4).
+**Un village.** Dans le Haut-Jura, à une trentaine de kilomètres du Risoux à vol d'oiseau (5), une commune s'est longtemps appelée Haute-Molune. En 1907, à la demande de ses habitants, un décret lui a donné le nom qu'ils employaient : **La Pesse**, l'épicéa (4).
 
-**[Légende]** Carte « à la Cassini » du Haut-Jura : le Risoux, Bois-d'Amont, La Pesse [autres noms de lieux en *pesse* à relever].
+**[Légende]** Carte « à la manière de Cassini » du Haut-Jura : la forêt du Risoux, entre Bellefontaine, Morez, Les Rousses et Bois-d'Amont ; La Pesse, une trentaine de kilomètres au sud-ouest ; Saint-Claude ; une échelle de dix kilomètres. [Ni la frontière ni le contour de la forêt ne sont tracés ; autres noms de lieux en *pesse* à relever.]
 
 **[Bulle]** « La pesse, la pessière, La Pesse. On peut habiter un arbre. »
 
@@ -144,6 +142,7 @@ Au Ier siècle, Pline l'Ancien décrit le *picea* dans son *Histoire naturelle*.
 **(2)** Office québécois de la langue française, fiche « pessière » [21].
 **(3)** Académie française, *Dictionnaire*, 8e édition, 1935, article « épicéa » [54].
 **(4)** Parc naturel régional du Haut-Jura, fiche « Les crêtes du Nerbier » [21].
+**(5)** Distance mesurée entre les positions données par le géocodeur de l'IGN pour « Forêt du Risoux » (Les Rousses) et « La Pesse », relevées le 3 décembre 2026 : 31 km.
 
 ---
 
@@ -215,7 +214,7 @@ Après, on replante. Les forestiers du Jura misent sur le mélange : le sapin, l
 
 **Et vous ?** En forêt, regardez le pied des épicéas. De la sciure rousse en mai ou en juillet : dites-le au propriétaire ou à la mairie. Un arbre roux : il est trop tard pour lui, pas pour ses voisins.
 
-**[Légende]** Carte « à la Cassini » des pessières de France : en montagne, là où l'épicéa est chez lui ; en plaine, là où il ne l'était pas.
+**[Légende]** Une coupe, quelques années après : des souches, et entre elles de jeunes arbres mêlés, feuillus et résineux ; au fond, la forêt restée debout et trois épicéas morts laissés sur pied.
 
 **[Bulle]** « Moins de dix ans, d'ordinaire. J'ai noté "d'ordinaire". »
 

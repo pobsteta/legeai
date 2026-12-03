@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="191.6mm" height="194.4mm" viewBox="0 0 191.6 194.4">
+<rect width="100%" height="100%" fill="#f3e9d2"/>
+<defs><radialGradient id="t" cx="50%" cy="45%" r="75%"><stop offset="60%" stop-color="#f3e9d2" stop-opacity="0"/><stop offset="100%" stop-color="#c9b48a" stop-opacity=".55"/></radialGradient></defs>
+<rect width="100%" height="100%" fill="url(#t)"/>
+<g fill="none" stroke="#5a3d24"><rect x="11" y="11" width="169.6" height="160.4" stroke-width="1.1"/><rect x="13.4" y="13.4" width="164.8" height="155.6" stroke-width=".35"/><rect x="16" y="16" width="159.6" height="150.4" stroke-width=".35"/></g>
+<g stroke="#5a3d24" stroke-width=".3"><path d="M16.00 13.4V16 M16.00 166.38v2.6"/><path d="M36.00 13.4V16 M36.00 166.38v2.6"/><path d="M56.00 13.4V16 M56.00 166.38v2.6"/><path d="M76.00 13.4V16 M76.00 166.38v2.6"/><path d="M96.00 13.4V16 M96.00 166.38v2.6"/><path d="M116.00 13.4V16 M116.00 166.38v2.6"/><path d="M136.00 13.4V16 M136.00 166.38v2.6"/><path d="M156.00 13.4V16 M156.00 166.38v2.6"/><path d="M13.4 16.00H16 M175.59 16.00h2.6"/><path d="M13.4 36.00H16 M175.59 36.00h2.6"/><path d="M13.4 56.00H16 M175.59 56.00h2.6"/><path d="M13.4 76.00H16 M175.59 76.00h2.6"/><path d="M13.4 96.00H16 M175.59 96.00h2.6"/><path d="M13.4 116.00H16 M175.59 116.00h2.6"/><path d="M13.4 136.00H16 M175.59 136.00h2.6"/><path d="M13.4 156.00H16 M175.59 156.00h2.6"/></g>
+<g transform="translate(107.4 44.6) scale(1.0)" stroke="#8A2A1E" stroke-width=".4" fill="#8A2A1E" fill-opacity=".25"><path d="M0 -9 L2.2 -5.4 H1 L3 -2.4 H1.3 L3.6 .8 H-3.6 L-1.3 -2.4 H-3 L-1 -5.4 H-2.2 Z"/><path d="M0 .8 V3" fill="none"/></g>
+<g transform="translate(102.4 48.6) scale(0.8)" stroke="#8A2A1E" stroke-width=".4" fill="#8A2A1E" fill-opacity=".25"><path d="M0 -9 L2.2 -5.4 H1 L3 -2.4 H1.3 L3.6 .8 H-3.6 L-1.3 -2.4 H-3 L-1 -5.4 H-2.2 Z"/><path d="M0 .8 V3" fill="none"/></g>
+<g transform="translate(112.4 40.6) scale(0.8)" stroke="#8A2A1E" stroke-width=".4" fill="#8A2A1E" fill-opacity=".25"><path d="M0 -9 L2.2 -5.4 H1 L3 -2.4 H1.3 L3.6 .8 H-3.6 L-1.3 -2.4 H-3 L-1 -5.4 H-2.2 Z"/><path d="M0 .8 V3" fill="none"/></g>
+<g transform="translate(117.4 36.1) scale(0.7)" stroke="#8A2A1E" stroke-width=".4" fill="#8A2A1E" fill-opacity=".25"><path d="M0 -9 L2.2 -5.4 H1 L3 -2.4 H1.3 L3.6 .8 H-3.6 L-1.3 -2.4 H-3 L-1 -5.4 H-2.2 Z"/><path d="M0 .8 V3" fill="none"/></g>
+<g transform="translate(97.9 52.6) scale(0.7)" stroke="#8A2A1E" stroke-width=".4" fill="#8A2A1E" fill-opacity=".25"><path d="M0 -9 L2.2 -5.4 H1 L3 -2.4 H1.3 L3.6 .8 H-3.6 L-1.3 -2.4 H-3 L-1 -5.4 H-2.2 Z"/><path d="M0 .8 V3" fill="none"/></g>
+<g transform="translate(110.4 49.6) scale(0.6)" stroke="#8A2A1E" stroke-width=".4" fill="#8A2A1E" fill-opacity=".25"><path d="M0 -9 L2.2 -5.4 H1 L3 -2.4 H1.3 L3.6 .8 H-3.6 L-1.3 -2.4 H-3 L-1 -5.4 H-2.2 Z"/><path d="M0 .8 V3" fill="none"/></g>
+<g transform="translate(104.4 39.6) scale(0.6)" stroke="#8A2A1E" stroke-width=".4" fill="#8A2A1E" fill-opacity=".25"><path d="M0 -9 L2.2 -5.4 H1 L3 -2.4 H1.3 L3.6 .8 H-3.6 L-1.3 -2.4 H-3 L-1 -5.4 H-2.2 Z"/><path d="M0 .8 V3" fill="none"/></g>
+<text x="109.4" y="63.6" font-family="Lora, Caladea, serif" font-size="4" font-style="italic" letter-spacing="1.2" fill="#8A2A1E" text-anchor="middle">FORÊT DU RISOUX</text>
+<g stroke="#8A2A1E" stroke-width=".35" fill="#f3e9d2"><circle cx="123.3" cy="45.2" r="1.5"/><path d="M123.3 43.7v-3.2 M122.2 41.5h2.2" fill="none"/></g>
+<text x="126.1" y="46.5" font-family="Lora, Caladea, serif" font-size="4.6" text-anchor="start" font-weight='600' letter-spacing='.5' fill="#8A2A1E">BOIS-D'AMONT</text>
+<g stroke="#8A2A1E" stroke-width=".35" fill="#f3e9d2"><circle cx="38.9" cy="150.5" r="1.5"/><path d="M38.9 149.0v-3.2 M37.8 146.8h2.2" fill="none"/></g>
+<text x="41.7" y="151.8" font-family="Lora, Caladea, serif" font-size="4.6" text-anchor="start" font-weight='600' letter-spacing='.5' fill="#8A2A1E">LA PESSE</text>
+<g stroke="#5a3d24" stroke-width=".35" fill="#f3e9d2"><circle cx="104.3" cy="69.4" r="1.0"/><path d="M104.3 68.4v-3.2 M103.2 66.2h2.2" fill="none"/></g>
+<text x="107.1" y="70.7" font-family="Lora, Caladea, serif" font-size="3.6" text-anchor="start" font-style='italic' fill="#5a3d24">Les Rousses</text>
+<g stroke="#5a3d24" stroke-width=".35" fill="#f3e9d2"><circle cx="103.1" cy="34.4" r="1.0"/><path d="M103.1 33.4v-3.2 M102.0 31.2h2.2" fill="none"/></g>
+<text x="100.3" y="35.7" font-family="Lora, Caladea, serif" font-size="3.6" text-anchor="end" font-style='italic' fill="#5a3d24">Bellefontaine</text>
+<g stroke="#5a3d24" stroke-width=".35" fill="#f3e9d2"><circle cx="90.8" cy="50.1" r="1.0"/><path d="M90.8 49.1v-3.2 M89.7 46.9h2.2" fill="none"/></g>
+<text x="88.0" y="51.4" font-family="Lora, Caladea, serif" font-size="3.6" text-anchor="end" font-style='italic' fill="#5a3d24">Morez</text>
+<g stroke="#5a3d24" stroke-width=".35" fill="#f3e9d2"><circle cx="40.5" cy="104.4" r="1.0"/><path d="M40.5 103.4v-3.2 M39.4 101.2h2.2" fill="none"/></g>
+<text x="43.3" y="105.7" font-family="Lora, Caladea, serif" font-size="3.6" text-anchor="start" font-style='italic' fill="#5a3d24">Saint-Claude</text>
+<text x="41.7" y="156.7" font-family="Lora, Caladea, serif" font-size="3.1" font-style="italic" fill="#5a3d24">« la pesse » : l'épicéa</text>
+<text x="169.6" y="32.0" font-family="Lora, Caladea, serif" font-size="5" font-style="italic" letter-spacing="2.2" fill="#5a3d24" opacity=".5" text-anchor="end">SUISSE</text>
+<text x="169.6" y="38.0" font-family="Lora, Caladea, serif" font-size="3.2" font-style="italic" fill="#5a3d24" opacity=".6" text-anchor="end">vallée de Joux</text>
+<text x="24.0" y="79.2" font-family="Lora, Caladea, serif" font-size="5" font-style="italic" letter-spacing="2.2" fill="#5a3d24" opacity=".5">HAUT-JURA</text>
+<g stroke="#5a3d24" stroke-width=".4" fill="none"><path d="M83.02803214366071 159.3752000000015h40.0 M83.02803214366071 157.8752000000015v3 M103.02803214366071 158.3752000000015v2 M123.02803214366071 157.8752000000015v3"/></g>
+<text x="83.02803214366071" y="156.3752000000015" font-family="Lora, Caladea, serif" font-size="3" fill="#5a3d24">0</text><text x="123.02803214366071" y="156.3752000000015" font-family="Lora, Caladea, serif" font-size="3" fill="#5a3d24" text-anchor="middle">10 km</text>
+<g stroke="#5a3d24" stroke-width=".4" fill="#5a3d24"><path d="M166.5905527230017 162.3752000000015V152.3752000000015" fill="none"/><path d="M166.5905527230017 150.3752000000015l-1.6 3.4h3.2z"/></g><text x="166.5905527230017" y="148.8752000000015" font-family="Lora, Caladea, serif" font-size="3.2" fill="#5a3d24" text-anchor="middle">N</text>
+<text x="95.8" y="175.4" font-family="Lora, Caladea, serif" font-size="3.1" font-style="italic" fill="#5a3d24" text-anchor="middle">Positions : géocodeur de l'IGN, décembre 2026. Ni la frontière ni le contour de la forêt ne sont tracés.</text>
+</svg>

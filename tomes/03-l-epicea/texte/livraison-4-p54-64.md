@@ -10,25 +10,6 @@
 
 ### Page 54 — Fiche « Mon épicéa »
 
-**[Fiche au gabarit « registre », écrite à la plume]**
-
-| | |
-|---|---|
-| **Lieu** | ………………………………… |
-| **Date** | ………………………………… |
-| **Altitude** (carte ou téléphone) | ………… m |
-| **Où pousse-t-il ?** | ☐ seul ☐ en forêt mêlée ☐ en plantation |
-| **Geste 1 — l'aiguille** | ☐ elle pique ☐ elle roule entre les doigts |
-| **Geste 2 — le rameau nu** | ☐ il râpe |
-| **Geste 3 — le cône** | ☐ il pend ☐ j'en ai trouvé par terre |
-| **L'écorce** | ☐ rousse ☐ en petites écailles |
-| **Hauteur** (méthode du bâton) | ………… m |
-| **Tour du tronc à 1,30 m** | ………… cm |
-| **Cônes mangés au pied** | ☐ écureuil ☐ mulot ☐ pic ☐ bec-croisé |
-| **Au pied du tronc** | ☐ sciure rousse ☐ écorce tombée ☐ rien |
-| **La cime** | ☐ verte ☐ jaune ☐ rousse ☐ grise |
-| **Qui ai-je vu ?** | ………………………………… |
-
 **[Légende]** La fiche « Mon épicéa », prête à photocopier : où et quand, où il pousse, les trois gestes, l'écorce, les mesures, les cônes mangés, l'enquête, et un cadre pour le croquis.
 
 **L'exemple du livre.** L'épicéa suivi dans ces pages : forêt du Risoux, [commune], [altitude] m ; hauteur [ ] m ; tour [ ] cm ; [date] [mesures de l'auteur].
@@ -84,7 +65,7 @@ Vous venez de lire, à l'envers, les pages 15 et 16.
 
 **Écrivez au Jacques.** Votre fiche de la page 54, une photo de votre épicéa, un cône mangé que vous n'arrivez pas à attribuer, une erreur trouvée dans ce livre : le courrier est ouvert, page 62.
 
-**[Légende]** Les trois gestes en bandeau. Dessous, les quatre cônes, en petit. [QR codes : le craquement des cônes au Risoux ; le débourrement en accéléré ; les photos d'origine.]
+**[Légende]** En haut, les trois gestes : l'aiguille roulée entre le pouce et l'index ; le doigt sur le rameau nu, qui râpe ; le cône qui pend. En bas, trois cônes mangés : l'écureuil, le mulot, le pic épeiche (celui du bec-croisé est page 19). [QR codes à poser : le craquement des cônes au Risoux ; le débourrement en accéléré ; les photos d'origine.]
 
 **[Bulle]** « Ça pique, ça râpe, ça pend. Si vous n'emportez que ça, emportez ça. »
 
@@ -137,7 +118,7 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 
 **Les épicéas du Roi de Rome** (forêt de Levier, commune de Gevresin, Doubs) (5). Plantés en 1811, l'année où naît le fils de Napoléon, au bord de la Route des Sapins (4). Ce sont des épicéas que des forestiers ont plantés il y a plus de deux siècles, et qui sont toujours debout : le quatrième cercle de la page 30, en très vieux. [Nombre d'arbres, hauteur, tour et fiche de l'association A.R.B.R.E.S. : à relever sur carte.arbres.org, département 25 ; position par le géocodeur de l'IGN ; état sanitaire à voir sur place.]
 
-**[Légende]** Carte « à la manière de Cassini » de la forêt de Levier : les épicéas du Roi de Rome, près de Gevresin ; les deux Sapins Présidents ; Levier et cinq villages voisins ; une échelle de cinq kilomètres. Dessous, la même forêt sur la carte de Cassini, au XVIIIe siècle, avant la plantation : l'étoile est posée par l'auteur, le cercle tireté marque la position donnée par l'IGN [les deux ne coïncident pas : à trancher]. [Reste à dessiner : la carte du Haut-Jura, avec le Risoux, Bois-d'Amont, La Pesse et la vallée de Joux.]
+**[Légende]** La forêt de Levier sur la carte de Cassini, au XVIIIe siècle, avant la plantation : l'étoile, posée par l'auteur, marque les épicéas du Roi de Rome ; le cercle tireté, la position donnée par l'IGN [les deux ne coïncident pas : à trancher]. [Reste à situer : le sentier du bois de résonance et la vallée de Joux ; la carte du Haut-Jura est page 50.]
 
 **[Bulle]** « Le Risoux d'un côté, le Risoud de l'autre. Les arbres ne font pas la différence. »
 

@@ -53,22 +53,58 @@ def fig_carte_trois_teintes():
 
 
 def fig_quatre_cercles():
-    fig, ax = plt.subplots(figsize=(8.6, 6.4))
-    ax.set_xlim(-70, 70); ax.set_ylim(-50, 52); ax.set_aspect(1); ax.axis("off")
-    for r, ls, lw, col in ((46, (0, (1, 3)), 1.6, ROUX), (33, (0, (4, 3)), 1.4, fv.GREY), (20, "-", 1.6, fv.DARK), (7, "-", 1.8, fv.DARK)):
-        ax.add_patch(Circle((0, 0), r, facecolor="none", edgecolor=col, lw=lw, ls=ls))
-    ax.add_patch(Circle((0, 0), 7, facecolor=ROUX_L, edgecolor="none", alpha=0.7))
-    ax.plot([0], [0], marker="^", ms=13, color=fv.GREEN)
-    st = dict(ha="center", va="center", fontsize=9.5, color=fv.INK,
-              bbox=dict(boxstyle="round,pad=0.3", facecolor=fv.PAPER, edgecolor="none", alpha=0.95))
+    """Les quatre cercles en surimpression d'une pessière vue du ciel (demande de l'auteur, 3 décembre 2026)."""
+    import matplotlib.image as mpimg
+    fond = mpimg.imread(os.path.join(fv.OUT, "p30-fond-pessiere-vue-du-ciel_p86uMSuehw.jpg"))
+    fig, ax = plt.subplots(figsize=(8.6, 6.45))
+    ax.set_xlim(-70, 70); ax.set_ylim(-52.5, 52.5); ax.set_aspect(1); ax.axis("off")
+    ax.imshow(fond, extent=(-70, 70, -52.5, 52.5), zorder=0)
+    ax.add_patch(plt.Rectangle((-70, -52.5), 140, 105, facecolor="white", alpha=0.22, edgecolor="none", zorder=1))
+    for r, ls, lw in ((46, (0, (1, 2.2)), 3.0), (33, (0, (4, 3)), 2.4), (20, "-", 2.6), (7, "-", 2.8)):
+        ax.add_patch(Circle((0, 0), r, facecolor="none", edgecolor="white", lw=lw + 2.2, zorder=2))
+        ax.add_patch(Circle((0, 0), r, facecolor="none", edgecolor=fv.RED if r == 46 else fv.INK, lw=lw, ls=ls, zorder=3))
+    ax.plot([0], [0], marker="*", ms=20, color=fv.RED, mec="white", mew=1.2, zorder=4)
+    st = dict(ha="center", va="center", fontsize=10, color=fv.INK, zorder=5,
+              bbox=dict(boxstyle="round,pad=0.35", facecolor=fv.PAPER, edgecolor=fv.INK, linewidth=0.6, alpha=0.96))
     ax.text(0, -7, "1 · tomber : près de la mère", **st)
     ax.text(0, 20, "2 · le vent : quelques dizaines de mètres", **st)
-    ax.text(0, -33, "3 · les bêtes : presque vide", style="italic", **dict(st, color=fv.GREY))
-    ax.text(0, 46, "4 · le planteur : hors de ses montagnes", **dict(st, color=ROUX, fontweight="bold"))
-    ax.add_patch(FancyArrowPatch((46, 0), (66, 14), connectionstyle="arc3,rad=-0.2", arrowstyle="-|>,head_length=6,head_width=3", color=ROUX, lw=1.6))
-    ax.add_patch(FancyArrowPatch((-46, 0), (-66, -14), connectionstyle="arc3,rad=-0.2", arrowstyle="-|>,head_length=6,head_width=3", color=ROUX, lw=1.6))
-    ax.text(0, -53.5, "Schéma sans échelle : les distances ne sont pas dessinées. Sources : pages 30 et 60-61.", ha="center", va="top", clip_on=False, **fv.NOTE)
+    ax.text(0, -33, "3 · les bêtes : presque vide", **dict(st, style="italic"))
+    ax.text(0, 46, "4 · le planteur : hors de ses montagnes", **dict(st, color=fv.RED, fontweight="bold"))
+    for p0, p1 in (((46, 0), (67, 15)), ((-46, 0), (-67, -15))):
+        ax.add_patch(FancyArrowPatch(p0, p1, connectionstyle="arc3,rad=-0.2", arrowstyle="-|>,head_length=8,head_width=4", color="white", lw=4.6, zorder=3))
+        ax.add_patch(FancyArrowPatch(p0, p1, connectionstyle="arc3,rad=-0.2", arrowstyle="-|>,head_length=7,head_width=3.4", color=fv.RED, lw=2.2, zorder=4))
     fv.save(fig, "p30-quatre-cercles", "carte")
+
+
+GRAND_EST = {"08", "10", "51", "52", "54", "55", "57", "67", "68", "88"}
+BFC = {"21", "25", "39", "58", "70", "71", "89", "90"}
+MASSIF_JURA = {"25", "39"}
+
+
+def fig_carte_mortalite():
+    """Page 47 : où les scolytes ont frappé, d'après les seuls chiffres du texte (régions entières : schéma)."""
+    deps = fv.geoms(os.path.join(fv.GEO, "departements.geojson"), "code")
+    fig, ax = plt.subplots(figsize=(7.6, 7.6))
+    fv.france_axes(ax)
+    for code, g in deps.items():
+        if code.startswith("97"):
+            continue
+        touche = code in GRAND_EST or code in BFC
+        fv.draw_geom(ax, g, facecolor=ROUX_L if touche else fv.PAPER_D, edgecolor=fv.PAPER, linewidth=0.4)
+    for code in MASSIF_JURA:
+        fv.draw_geom(ax, deps[code], facecolor=ROUX, edgecolor=fv.PAPER, linewidth=0.6)
+    ax.plot([RISOUX[0]], [RISOUX[1]], marker="*", ms=16, color=fv.RED, mec=fv.PAPER, mew=0.8, zorder=5)
+    lab = dict(fontsize=8.8, color=fv.DARK, va="center", bbox=dict(boxstyle="round,pad=0.3", facecolor=fv.PAPER, edgecolor=fv.GREY, linewidth=0.5, alpha=0.95))
+    ax.annotate("Grand Est et Bourgogne-Franche-Comté,\n2018-2021 : 19 millions de m³ d'épicéas tués,\nprès d'un tiers des pessières sous 800 m",
+                xy=(4.9, 48.4), xytext=(-4.6, 50.6), arrowprops=dict(arrowstyle="-", color=fv.GREY, lw=0.7), **lab)
+    ax.annotate("Massif du Jura, depuis 2023 :\ntoutes les altitudes, y compris\nau-dessus de 1 000 m",
+                xy=(6.1, 46.75), xytext=(-2.2, 44.4), arrowprops=dict(arrowstyle="-", color=fv.GREY, lw=0.7), **lab)
+    ax.text(RISOUX[0] + 0.3, RISOUX[1] - 0.45, "le Risoux, atteint depuis 2022", fontsize=8.2, color=fv.RED, va="center",
+            bbox=dict(boxstyle="round,pad=0.15", facecolor=fv.PAPER, edgecolor="none", alpha=0.9))
+    note = ("Schéma par régions et départements entiers, d'après les chiffres de la page 47 (Département de la santé des forêts) : "
+            "il ne montre ni les taches de mortalité ni l'altitude. À remplacer par les cartes du DSF. " + fv.FOND)
+    ax.text(-5.0, 41.25, "\n".join(textwrap.wrap(note, 118)), va="top", **fv.NOTE)
+    fv.save(fig, "p47-carte-crise-scolytes", "carte")
 
 
 def fig_echelle_des_vies():
@@ -300,7 +336,7 @@ def fig_collection_dos():
 
 if __name__ == "__main__":
     seul = set(sys.argv[1:])
-    for f in (fig_carte_trois_teintes, fig_quatre_cercles, fig_echelle_des_vies, fig_europe_refuges, fig_cinq_blocs,
+    for f in (fig_carte_trois_teintes, fig_carte_mortalite, fig_quatre_cercles, fig_echelle_des_vies, fig_europe_refuges, fig_cinq_blocs,
               fig_graphique_ign, fig_fiche_mon_epicea, fig_grille_enigme, fig_collection_dos):
         if seul and f.__name__ not in seul:
             continue

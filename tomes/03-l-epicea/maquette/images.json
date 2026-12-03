@@ -22,7 +22,7 @@
   "fichiers": [
    "tomes/03-l-epicea/images/p10-fleurs_tCzuukDmZJ.jpg"
   ],
-  "hauteur_mm": 120
+  "une_par_page": true
  },
  "11": {
   "fichiers": [
@@ -39,16 +39,17 @@
  "16": {
   "fichiers": [
    "tomes/03-l-epicea/images/p16-galle-chermes_huYFFygvqL.jpg",
-   "tomes/03-l-epicea/images/p16-tronc-attaque-signes_xSmwmVVjfW.jpg"
+   "tomes/03-l-epicea/images/p16-tronc-attaque-signes_vQWxmJHa47.jpg"
   ],
   "empiler": true
  },
  "19": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p19-quatre-cones-manges_gOCPPWgSXO-echelle.jpg",
+   "tomes/03-l-epicea/images/p19-trois-cones-manges_WDJmnbFcXe-echelle.jpg",
    "tomes/03-l-epicea/images/p19-cone-bec-croise_P35Z5fG42C.jpg"
   ],
-  "empiler": true
+  "empiler": true,
+  "hauteur_mm": 92
  },
  "26": {
   "fichiers": [
@@ -76,10 +77,9 @@
  },
  "58": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p58-carte-arbres-de-levier.png",
    "tomes/03-l-epicea/images/p58-foret-de-levier-fond-cassini.jpg"
   ],
-  "empiler": true
+  "hauteur_mm": 150
  },
  "2": {
   "fichiers": [
@@ -88,14 +88,20 @@
   "hauteur_mm": 70
  },
  "6-7": {
+  "sur_la_page": true,
   "zones": [
    {
     "fichiers": [
      "tomes/03-l-epicea/images/p06-07-carte-trois-teintes.png"
     ],
-    "hauteur_mm": 150
+    "hauteur_mm": 260
    },
-   null
+   {
+    "fichiers": [
+     "tomes/03-l-epicea/images/p06-07-rameaux-des-cousins_YM7tzEKWeC.jpg"
+    ],
+    "hauteur_mm": 110
+   }
   ]
  },
  "8": {
@@ -149,9 +155,9 @@
  },
  "21": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p21-litiere-cone-coupe_lJfyhADgv9.jpg"
+   "tomes/03-l-epicea/images/p21-litiere-et-cone-coupe_montage.jpg"
   ],
-  "hauteur_mm": 100
+  "hauteur_mm": 84
  },
  "22": {
   "fichiers": [
@@ -328,5 +334,31 @@
    "tomes/03-l-epicea/images/p64-les-25-dos.png"
   ],
   "hauteur_mm": 60
+ },
+ "47": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p47-carte-crise-scolytes.png"
+  ],
+  "hauteur_mm": 150
+ },
+ "50": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p50-carte-cassini-haut-jura.png"
+  ],
+  "hauteur_mm": 150
+ },
+ "53": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p53-coupe-qui-repousse_jUh6re4LD0.jpg"
+  ],
+  "hauteur_mm": 100
+ },
+ "56": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p56-trois-gestes_ov2bX9f829.jpg",
+   "tomes/03-l-epicea/images/p19-trois-cones-manges_WDJmnbFcXe.jpg"
+  ],
+  "empiler": true,
+  "hauteur_mm": 92
  }
 }

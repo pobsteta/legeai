@@ -39,6 +39,6 @@ def bande(nom, px_cm, n_cm=None, mm=False, avec_piece=True):
     dst = I / nom.replace(".jpg", "-echelle.jpg"); out.save(dst, quality=92); print(dst.name, out.size)
 bande("p04-05-rameau-cone_IfGEEbjtvE.jpg", 36.3, 10)          # cône : 580 px pour 16 cm
 bande("p15-galeries_WDJoSURcXe.jpg", 38.0, 10)                # galerie maternelle : environ 340 px, soit 9 cm (fourchette 8-15 cm)
-bande("p19-quatre-cones-manges_gOCPPWgSXO.jpg", 48.3, 10)     # trognon de l'écureuil : 628 px pour 13 cm
+bande("p19-trois-cones-manges_WDJmnbFcXe.jpg", 48.0, 10)        # cône du pic : environ 660 px, soit près de 14 cm (Flore : 10 à 16 cm)
 bande("p26-cone-sec-mouille_ks8ggAV16B.jpg", 37.8, 10)        # cône fermé : 492 px pour 13 cm
 bande("p11-typographe-resine_nVwDDh8YQD.jpg", 135, mm=True, avec_piece=False)   # corps : 676 px pour 5 mm
