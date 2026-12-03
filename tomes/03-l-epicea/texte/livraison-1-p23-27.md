@@ -76,7 +76,7 @@ Le cône est un baromètre. Rapportez-en un, ouvert, et trempez-le une heure dan
 
 Les cônes vides ne tombent pas tout de suite. Ils restent souvent pendus jusqu'à l'automne suivant (1) : c'est pourquoi, au printemps, l'arbre porte à la fois les cônes neufs, dressés et rouges, et les vieux, pendants et bruns.
 
-**[Légende]** Le même cône, sec et ouvert, puis mouillé et fermé. Dessous, des graines ailées sur la neige, une règle posée à côté.
+**[Légende]** Le même cône, sec et ouvert à gauche, mouillé et fermé à droite, avec une règle en centimètres et une pièce de 1 €. Dessous, trois graines ailées. [Reste à dessiner : les graines sur la neige.]
 
 **[Bulle]** « C'est la scène de la page 3. Vous savez maintenant ce que j'entendais craquer. »
 

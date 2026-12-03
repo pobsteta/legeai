@@ -193,7 +193,7 @@ Tout le haut Jura est fait de **prés-bois** : des pâtures piquées d'arbres, o
 
 Sur ses branches basses pendent des lichens gris en barbes [à vérifier].
 
-**[Image]** Un très vieil épicéa de pâturage, branches jusqu'au sol, des vaches à l'ombre.
+**[Image]** Un très vieil épicéa de pâturage, tronc court et gros, branches jusqu'au sol, quatre vaches couchées à l'ombre ; un muret de pierre sèche au premier plan, la lisière de la forêt au fond.
 
 **[Bulle]** « Le même arbre que page 34. Sans voisins, il n'a pas eu besoin de monter. »
 

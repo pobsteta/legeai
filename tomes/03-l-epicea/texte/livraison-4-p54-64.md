@@ -135,7 +135,7 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 
 **Les épicéas du Roi de Rome** (forêt de Levier, commune de Gevresin, Doubs) (5). Plantés en 1811, l'année où naît le fils de Napoléon, au bord de la Route des Sapins (4). Ce sont des épicéas que des forestiers ont plantés il y a plus de deux siècles, et qui sont toujours debout : le quatrième cercle de la page 30, en très vieux. [Nombre d'arbres, hauteur, tour et fiche de l'association A.R.B.R.E.S. : à relever sur carte.arbres.org, département 25 ; position par le géocodeur de l'IGN ; état sanitaire à voir sur place.]
 
-**[Légende]** Carte « à la Cassini » : le Risoux, Bois-d'Amont, La Pesse, la vallée de Joux, et plus au nord Levier et sa Route des Sapins.
+**[Légende]** Carte « à la manière de Cassini » de la forêt de Levier : les épicéas du Roi de Rome, près de Gevresin ; les deux Sapins Présidents ; Levier et cinq villages voisins ; une échelle de cinq kilomètres. Dessous, la même forêt sur la carte de Cassini, au XVIIIe siècle, avant la plantation : l'étoile est posée par l'auteur, le cercle tireté marque la position donnée par l'IGN [les deux ne coïncident pas : à trancher]. [Reste à dessiner : la carte du Haut-Jura, avec le Risoux, Bois-d'Amont, La Pesse et la vallée de Joux.]
 
 **[Bulle]** « Le Risoux d'un côté, le Risoud de l'autre. Les arbres ne font pas la différence. »
 

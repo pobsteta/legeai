@@ -20,3 +20,10 @@
 Figure dessinée en vectoriel (non générée) : page 58, `p58-carte-arbres-de-levier.png`, par `outils/carte_levier_tome3.py`.
 
 Restent à produire : quarante et un cadres (pages 2, 6-7, 8, 9, 12, 13, 14, 17, 18, 20 à 25, 27 à 36, 38, 39, 42 à 48, 50 à 57, 59, 62 à 64, dont plusieurs figures vectorielles de gabarit).
+
+## Échelles et légendes (3 décembre 2026, sur remarque de l'auteur)
+
+- **Règle et pièce de 1 €** posées sous cinq dessins par `outils/echelle_images_tome3.py` (fichiers `-echelle.jpg`), dessinées et non générées : pages 4-5 (calée sur un cône de 16 cm), 15 (galerie maternelle de 10 cm), 19 (trognon de 13 cm), 26 (cône de 13 cm) ; page 11, une barre d'un millimètre (insecte de 5 mm). Les dimensions de calage sont prises dans les fourchettes sourcées (cône de 10 à 16 cm ; galerie de 8 à 15 cm ; typographe de 4,5 à 6 mm).
+- **Sans échelle, faute de dimension sourcée** : la graine (page 1), les fleurs (page 10), la galle (page 16).
+- **Légendes récrites** pour dire exactement ce que montre chaque dessin (pages 1, 3, 4-5, 10, 11, 15, 16, 19, 26, 37, 40-41, 49, 58) ; ce qui reste à dessiner est entre crochets à la suite.
+- Page 58 : la carte sur fond de Cassini fournie par l'auteur est placée sous la carte des positions.

@@ -65,7 +65,7 @@ D'où le compte des générations. Deux par an en plaine, une en altitude : c'é
 
 Un détail compte pour le forestier : le typographe ne s'installe que sur des troncs de plus de 20 cm de diamètre (3). Les jeunes arbres ne l'intéressent pas.
 
-**[Légende]** Le système de galeries, grandeur nature, sur la face interne d'une écorce : au centre la chambre du mâle, les galeries des mères, les encoches, les couloirs des larves qui s'élargissent, les loges. Dessous, les cinq âges de l'insecte, de l'œuf à l'adulte noir.
+**[Légende]** Le système de galeries sur la face interne d'une écorce, avec une règle en centimètres et une pièce de 1 € : au centre, la chambre du mâle ; vers le haut et vers le bas, les galeries de deux mères ; de chaque côté, les couloirs des larves, qui s'élargissent ; au bout de chacun, une loge. [Restent à dessiner : les encoches de ponte ; les cinq âges de l'insecte, de l'œuf à l'adulte noir.]
 
 **[Bulle]** « Voilà l'écriture de la page 3. Chaque trait est un couloir, chaque couloir une larve. »
 
@@ -94,7 +94,7 @@ Le piège est là. Les attaques du printemps ne font roussir l'arbre qu'en été
 
 **Deux autres locataires, pour ne pas les confondre.** Le **chalcographe**, un scolyte plus petit, s'en prend aux jeunes épicéas que le typographe délaisse (2). Et au bout des rameaux, vous trouverez peut-être une **galle en forme d'ananas**, verte, puis brune à partir de juillet : c'est l'œuvre d'un chermès, un cousin des pucerons (3). Elle déforme la pousse ; elle ne tue pas l'arbre [à sourcer].
 
-**[Légende]** Les six signes, dans l'ordre, sur le même tronc. En médaillon, la galle en ananas au bout d'un rameau.
+**[Légende]** La galle en ananas du chermès, à la base d'une jeune pousse : verte, chaque loge bordée de rouge, une pointe d'aiguille au bout ; la pousse continue de grandir au-delà. [Restent à dessiner : les six signes, dans l'ordre, sur le même tronc ; une échelle pour la galle, quand sa taille sera sourcée.]
 
 **[Bulle]** « De la sciure rousse au pied : il est dedans. Une cime rousse : il est parti. J'ai mis du temps à le comprendre. »
 

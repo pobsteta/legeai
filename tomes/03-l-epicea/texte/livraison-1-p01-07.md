@@ -21,7 +21,7 @@ L'arbre de Noël qu'on a planté partout
 **Le Geai** — Arbres & arbustes de France — Tome 3
 raconté par le Jacques
 
-**[Image]** Une graine d'épicéa et son aile.
+**[Image]** Une graine d'épicéa dans son aile, très grossie : la graine, brune et pointue, tient au bas de l'aile. [Échelle à poser quand la taille de la graine sera sourcée.]
 
 ---
 
@@ -79,7 +79,7 @@ Au tome 1, je vous ai raconté ce qui pousse quand j'oublie. Au tome 2, ce qui p
 
 **[Citation]** « …arbre funèbre qu'on met aux portes comme emblème de mort, et qui verdoie pour les bûchers. » — Pline l'Ancien, *Histoire naturelle*, XVI, 18 (Ier siècle), traduction d'Émile Littré (1848) [suite de la phrase de l'épigraphe : à garder ici ou à réunir page 1]
 
-**[Légende]** Le geai des chênes dans la forêt du Risoux, en fin d'hiver, un cône d'épicéa dans le bec, devant un tronc écorcé. L'épicéa commun, *Picea abies*, porte des cônes pendants qui s'ouvrent par temps sec, de janvier à avril, puis tombent entiers (1). Les traits gravés sous l'écorce sont les galeries d'un insecte, le typographe : une galerie droite dans le sens du tronc, creusée par la femelle, et les galeries de ses larves, qui s'en écartent à angle droit (2).
+**[Légende]** Le geai des chênes dans la forêt du Risoux, en fin d'hiver, un cône d'épicéa dans le bec, devant un tronc écorcé ; des plaques d'écorce sur la neige ; au fond, des épicéas chargés de cônes pendants. L'épicéa commun, *Picea abies*, porte des cônes pendants qui s'ouvrent par temps sec, de janvier à avril, puis tombent entiers (1). Les traits gravés sous l'écorce sont les galeries d'un insecte, le typographe : une galerie droite dans le sens du tronc, creusée par la femelle, et les galeries de ses larves, qui s'en écartent à angle droit (2).
 
 **(1)** *Flore forestière française*, t. 2, p. 391 : cônes de 10 à 16 cm, pendants à maturité, tombant sans se désarticuler [1]. Ouverture à la fin de l'hiver : Mastweb [42]. Le geai des chênes mesure 34 cm (waldwissen.net, WSL, fiche « Le geai des chênes » ; tome 2, source [32]).
 **(2)** Nageleisen L.-M., Grégoire J.-C., « Une vie de typographe », *Revue forestière française*, 2021 [24].
@@ -103,7 +103,7 @@ Au tome 2, vous avez appris à dire : ceci n'est pas un sapin. Il est temps de d
 
 De loin, un quatrième signe : le tronc. Roux et écailleux, c'est un épicéa ; gris et lisse, un sapin.
 
-**[Légende]** Planche d'identification, échelle en centimètres et pièce de 1 € : rameau d'épicéa, aiguille en coupe (un losange, d'après la figure 3 de la *Flore*), coussinets à la loupe, bourgeon, cône fermé, cône ouvert, graine ailée, écorces jeune et vieille, silhouette. En encart, le rameau de sapin, sa cicatrice ronde et son cône dressé.
+**[Légende]** Un rameau d'épicéa et son cône, avec une règle en centimètres et une pièce de 1 € : les aiguilles tout autour du rameau ; à gauche, le bout dénudé, hérissé de coussinets ; à droite, le bourgeon ; dessous, le cône mûr, qui pend. [Restent à dessiner pour compléter la planche : l'aiguille en coupe (un losange, d'après la figure 3 de la *Flore*), les coussinets à la loupe, le cône ouvert, la graine ailée, les écorces jeune et vieille, la silhouette ; en encart, le rameau de sapin, sa cicatrice ronde et son cône dressé.]
 
 **[Bulle]** « Ça pique, ça râpe, ça pend. Trois mots, et vous le tenez. »
 

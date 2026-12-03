@@ -32,7 +32,7 @@ Un cône mangé garde la signature de celui qui l'a mangé. Ramassez-en sous les
 
 **4. Le cône aux écailles fendues : le bec-croisé.** Ses deux mandibules se croisent comme les lames d'un sécateur faussé. Il glisse le bec sous l'écaille, l'écarte, cueille la graine avec la langue ; en se retirant, la mandibule du bas déchire l'écaille dans le sens de la longueur (4). Le cône reste entier, toutes ses écailles éventrées.
 
-**[Légende]** Quatre cônes d'épicéa grandeur nature, côte à côte, sur fond gris : le trognon filandreux de l'écureuil ; le trognon lisse du mulot ; le cône en charpie du pic épeiche, et sa forge dans l'écorce ; le cône aux écailles fendues du bec-croisé. Dessous, un cône intact.
+**[Légende]** Quatre cônes d'épicéa côte à côte, avec une règle en centimètres et une pièce de 1 € : le trognon filandreux de l'écureuil, son toupet d'écailles à la pointe ; le trognon lisse du mulot ; le cône en charpie du pic épeiche ; le cône aux écailles fendues du bec-croisé [ce dernier à reprendre : trop court et trop large]. [Restent à dessiner : la forge du pic dans l'écorce ; un cône intact.]
 
 **[Bulle]** « Quatre cônes, quatre signatures. Enfin des coupables qui signent. »
 

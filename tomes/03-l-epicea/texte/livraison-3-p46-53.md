@@ -107,7 +107,7 @@ Au Ier siècle, Pline l'Ancien décrit le *picea* dans son *Histoire naturelle*.
 
 *Cité comme histoire, pas comme conseil.*
 
-**[Légende]** Un sanglier en forêt, la cuillère en main, un ruban de liber qui se déroule ; un mont-d'or dans sa boîte, la sangle visible ; le grimoire.
+**[Légende]** Un sanglier en forêt, penché sur un épicéa abattu et écorcé, la cuillère en main : un ruban de liber se déroule, d'autres sont posés sur le tronc. Au premier plan, un mont-d'or dans sa boîte, cerclé de sa sangle [dessin à reprendre : la sangle n'a pas de boucle, et le sanglier d'aujourd'hui n'est pas en costume d'autrefois]. [Reste à dessiner : le grimoire.]
 
 **[Bulle]** « Un sanglier qui ne mange pas de glands. Je respire. »
 

@@ -56,7 +56,7 @@ Les **fleurs femelles** sont en haut de l'arbre : de petits cônes rouges, dress
 
 Un épicéa ne fleurit pas avant vingt ou trente ans quand il a de la place, et plus tard encore en forêt serrée (2). Ensuite, les années à cônes sont irrégulières ; en altitude, elles sont rares (2).
 
-**[Légende]** À gauche, un rameau et ses fleurs mâles, grandeur nature. À droite, le même cône femelle dessiné trois fois : debout et ouvert ; refermé, incliné ; pendu.
+**[Légende]** Un rameau au printemps. En haut, le cône femelle, dressé, rouge violacé, entre deux pousses vert clair. Plus bas, les fleurs mâles : rouges tant qu'elles sont fermées, jaunes quand elles lâchent leur pollen. [Restent à dessiner : le même cône refermé et incliné, puis pendu ; une échelle, quand la taille des fleurs sera sourcée.]
 
 **[Bulle]** « Elle se dresse pour le pollen, puis elle se couche. Je n'aurais pas fait autrement. »
 
@@ -84,7 +84,7 @@ L'arbre répond. À l'endroit de la morsure, il envoie de la résine, qui englue
 
 Alors pourquoi tant d'arbres morts ? Parce que cette défense a deux conditions. Il faut que l'arbre ait de quoi la payer. Et il faut que les attaquants ne soient pas trop nombreux. La suite de l'enquête tient dans ces deux phrases.
 
-**[Légende]** Le typographe grandeur nature, à côté d'un grain de riz ; le même grossi dix fois, de profil : l'arrière des élytres est creusé et bordé de quatre dents de chaque côté (2). En médaillon, une morsure refermée par une goutte de résine.
+**[Légende]** Le typographe de profil, très grossi : la barre mesure un millimètre. L'arrière des élytres est creusé et bordé de quatre dents de chaque côté (2) [le dessin en montre davantage : à reprendre]. À droite, une goutte de résine sur l'écorce. [Reste à dessiner : l'insecte grandeur nature, à côté d'un grain de riz.]
 
 **[Bulle]** « Un coupable de cinq millimètres. J'attendais mieux. »
 

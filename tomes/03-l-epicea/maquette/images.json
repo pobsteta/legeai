@@ -14,7 +14,7 @@
  },
  "4-5": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p04-05-rameau-cone_IfGEEbjtvE.jpg"
+   "tomes/03-l-epicea/images/p04-05-rameau-cone_IfGEEbjtvE-echelle.jpg"
   ],
   "hauteur_mm": 130
  },
@@ -26,13 +26,13 @@
  },
  "11": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p11-typographe-resine_nVwDDh8YQD.jpg"
+   "tomes/03-l-epicea/images/p11-typographe-resine_nVwDDh8YQD-echelle.jpg"
   ],
   "hauteur_mm": 95
  },
  "15": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p15-galeries_CqT55wXEEy.jpg"
+   "tomes/03-l-epicea/images/p15-galeries_CqT55wXEEy-echelle.jpg"
   ],
   "hauteur_mm": 125
  },
@@ -44,13 +44,13 @@
  },
  "19": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p19-quatre-cones-manges_gOCPPWgSXO.jpg"
+   "tomes/03-l-epicea/images/p19-quatre-cones-manges_gOCPPWgSXO-echelle.jpg"
   ],
   "hauteur_mm": 100
  },
  "26": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p26-cone-sec-mouille_ks8ggAV16B.jpg"
+   "tomes/03-l-epicea/images/p26-cone-sec-mouille_ks8ggAV16B-echelle.jpg"
   ],
   "hauteur_mm": 100
  },
@@ -74,8 +74,9 @@
  },
  "58": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p58-carte-arbres-de-levier.png"
+   "tomes/03-l-epicea/images/p58-carte-arbres-de-levier.png",
+   "tomes/03-l-epicea/images/p58-foret-de-levier-fond-cassini.jpg"
   ],
-  "hauteur_mm": 125
+  "empiler": true
  }
 }
