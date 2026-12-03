@@ -131,7 +131,7 @@ Au Ier siècle, Pline l'Ancien décrit le *picea* dans son *Histoire naturelle*.
 
 *Cité comme histoire, pas comme conseil.*
 
-**[Légende]** En haut, un sanglier en forêt, penché sur un épicéa abattu et écorcé : il lève une sangle, courte lanière de liber ; les autres sont posées en travers du tronc, serrées comme des tuiles. En bas, deux fromages sur une planche, chacun cerclé de sa sangle brun-rouge, fermée par une cheville de bois.
+**[Légende]** En haut, un sanglier en forêt, accroupi près d'un épicéa abattu et écorcé : le liber est découpé en longues lanières, dans le sens du tronc ; il en lève une poignée, qui se courbent dans ses mains. En bas, deux fromages sur une planche, chacun cerclé de sa sangle brun-rouge, fermée par une cheville de bois.
 
 **[Bulle]** « Un sanglier qui ne mange pas de glands. Je respire. »
 
