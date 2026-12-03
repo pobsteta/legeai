@@ -112,3 +112,5 @@ Page 26 : `p26-cone-sec-mouille_ks8ggAV16B-recadre` (les marges latérales coup�
 Crédits : 4 extensions (520) et 6 générations (810).
 
 Page 16, 3 décembre 2026, 19 h : `p16-epicea-attaque-trois-signes_LwvZdAzswO` remplace `vQWxmJHa47`, trop petit pour être lu : l'arbre entier et trois médaillons (cime rousse, écorce tombée, trous et sciure au pied). Deux essais, 270 crédits ; le premier n'a pas pu être relu (erreur du service). Monté sous la galle, en pleine page.
+
+Page 21, 3 décembre 2026, 19 h : le cône coupé (`SyE2lehUb8`) était dessiné dressé, pédoncule en bas, comme un cône de sapin. Il est retourné : pédoncule en haut, pointe en bas, écailles couchées vers la pointe. Réserves : graines dessinées trop grosses, écailles trop épaisses et trop courbes pour un cône fermé ; c'est un schéma.
