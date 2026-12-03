@@ -138,3 +138,11 @@ Page 49, 3 décembre 2026, 19 h 45 : l'auteur trouve le tronc trop long (il semb
 Page 49, 3 décembre 2026, 19 h 50 : l'auteur envoie une seconde photographie (un tronc écorcé en diagonale, des paquets de sangles posés à cheval en travers, lumière rasante ; capture d'une recherche d'images, auteur non connu) et demande d'en faire une illustration exacte en partant de l'image. La photographie n'a pas été donnée au générateur (envoi impossible, et règle « contrôle seulement » pour les photos d'autrui) : scène décrite par écrit, deux essais, `gOCzYx6SXO` (retenu) et `SyEnWxuUb8`. Fichier `p49-sangles-en-paquets-sur-le-tronc_gOCzYx6SXO.jpg`, monté au-dessus des fromages. Ce n'est donc pas un décalque : même sujet, même cadrage, détails différents. Il n'y a plus de personnage.
 
 Page 51, 3 décembre 2026, 19 h 55 : à la demande de l'auteur, la page de droite (figure des cinq blocs, sa légende et trois bulles) est supprimée. `p51-cinq-blocs.png` reste dans le dossier, sans emploi. Le livre passe à 139 pages.
+
+## Pleine définition, 3 décembre 2026, 20 h 15
+
+Les 53 originaux (1 536 × 2 048, 2 048 × 2 048, 3 072 × 2 048, 2 048 × 1 536, 1 440 × 2 560 px) ont été fournis par l'auteur en une archive, le serveur d'images n'étant pas joignable d'ici. Tous les aperçus (600 × 800 ou 1 024 × 683 px) sont remplacés :
+- fichiers simples : l'original, ramené à 1 800 px de large au plus, après contrôle qu'il correspond bien à l'aperçu (`outils/images_pleine_definition_tome3.py`) ;
+- recadrages et montages (pages 16, 21, 26, 28, 39, 49, 55) : remontés à partir des originaux, à la même place et à la même échelle que dans l'aperçu (`outils/images_pleine_definition_tome3_montages.py`) ;
+- règles et pièces de 1 € : redessinées par `outils/echelle_images_tome3.py`, dont les cotes suivent maintenant la largeur de l'image.
+Résultat dans le PDF : toutes les grandes images sont à 268 points par pouce ou plus (elles étaient entre 105 et 195). Les originaux eux-mêmes ne sont pas dans le dépôt : ils restent chez Magnific, sous les identifiants de ce journal.
