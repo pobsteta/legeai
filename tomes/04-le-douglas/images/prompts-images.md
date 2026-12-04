@@ -60,3 +60,4 @@ Huit images de plus (1 080 crédits ; 6 345 en tout pour le tome). Trois remplac
 - **Page 32** : seconde illustration, les cinq autres dangers en cinq vignettes numérotées (`rgtdf9yxtc`, 135 crédits ; 6 615 en tout) : herbe, hylobe (très grossi, non contrôlé), gel de printemps, soif, rougissement. Les chiffres sont posés à la mise en page.
 - **Page 51** : figure « cinq blocs » retirée de la maquette à la demande de l'auteur (elle répétait le texte).
 - **Bulles** : 14 bulles qui débordaient en tête de la page de droite sont retirées (pages 3, 17, 22, 28, 31, 32, 33, 34, 37, 38, 44, 48, 63, 64).
+- **Page 47** : la barre « part de la France » est remplacée par une carte de type Cassini, le volume de douglas sur pied par région (`fig_carte_ign_volume`), d'après les tableaux standards de l'IGN, campagnes 2013-2017 (source [48] du chemin de fer). Valeurs relevées par extraction du tableau : à relire sur le document.

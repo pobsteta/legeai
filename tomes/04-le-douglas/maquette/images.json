@@ -311,9 +311,10 @@
  },
  "47": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p47-part-de-la-france.png"
+   "tomes/04-le-douglas/images/p47-carte-ign-volume.png"
   ],
-  "hauteur_mm": 45
+  "hauteur_mm": 230,
+  "note": "outils/figures_tome4.py fig_carte_ign_volume : IGN, tableaux standards 2013-2017, volume par essence, 13 régions"
  },
  "53": {
   "fichiers": [

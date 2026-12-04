@@ -331,6 +331,47 @@ def fig_part_france():
     fv.save(fig, "p47-part-de-la-france", "graphique")
 
 
+def fig_carte_ign_volume():
+    """Page 47 : le volume de douglas sur pied par région (IGN, tableaux standards, campagnes 2013-2017,
+    « volume par essence », 13 régions administratives ; valeurs ± demi-intervalle à 95 %).
+    n.s. = résultat non significatif ; PACA et Corse : pas de ligne « douglas » dans le tableau.
+    La somme des régions chiffrées fait 119 Mm³ ; le total national de la même période est 123 Mm³ (page 47)."""
+    import matplotlib.colors as mc
+    regs = fv.geoms(os.path.join(fv.GEO, "regions.geojson"), "code")
+    V = {"27": (21, 6), "28": (6, 3), "44": (10, 4), "52": (3, 2), "53": (4, 2), "75": (22, 6), "76": (15, 6), "84": (38, 9)}
+    NS = {"11", "24", "32"}
+    POS = {"27": (4.7, 47.2), "28": (0.1, 49.05), "44": (5.6, 48.75), "52": (-0.8, 47.45), "53": (-2.9, 48.15), "75": (0.2, 45.2),
+           "76": (2.1, 43.75), "84": (4.6, 45.45), "11": (2.5, 48.72), "24": (1.7, 47.5), "32": (2.8, 49.95), "93": (6.2, 43.95), "94": (9.1, 42.15)}
+    cmap = mc.LinearSegmentedColormap.from_list("o", ["#f6e3cf", ORANGE, "#6f3508"])
+    fig, ax = plt.subplots(figsize=(7.6, 7.6))
+    fv.france_axes(ax)
+    for code, g in regs.items():
+        if code not in POS:
+            continue
+        if code in V:
+            fc = cmap(0.08 + 0.92 * V[code][0] / 38.0)
+            fv.draw_geom(ax, g, facecolor=fc, edgecolor=fv.PAPER, linewidth=1.0)
+        else:
+            fv.draw_geom(ax, g, facecolor=fv.PAPER_D, edgecolor=fv.PAPER, linewidth=1.0)
+        x, y = POS[code]
+        if code in V:
+            v, e = V[code]
+            ax.text(x, y, "%d" % v, ha="center", va="center", fontsize=17, fontweight="bold",
+                    color=fv.PAPER if v >= 15 else fv.DARK, zorder=6)
+            ax.text(x, y - 0.42, "± %d" % e, ha="center", va="center", fontsize=8.5,
+                    color=fv.PAPER if v >= 15 else fv.DARK, zorder=6)
+        else:
+            ax.text(x, y, "n.s." if code in NS else "—", ha="center", va="center", fontsize=9, color=fv.DARK, style="italic", zorder=6)
+    ax.plot([RIBEAUVILLE[0]], [RIBEAUVILLE[1]], marker="*", ms=15, color=fv.RED, mec=fv.PAPER, mew=0.8, zorder=7)
+    ax.text(-5.0, 51.0, "Le douglas sur pied, par région", fontsize=14, color=fv.DARK, fontweight="bold", va="top")
+    ax.text(-5.0, 50.5, "en millions de mètres cubes", fontsize=11, color=fv.DARK, va="top")
+    note = ("Source : IGN, inventaire forestier, tableaux standards, campagnes 2013 à 2017, volume par essence. "
+            "« ± » : la valeur vraie est dans cet intervalle 95 fois sur 100. n.s. : résultat non significatif. "
+            "— : pas de ligne « douglas » dans le tableau. Étoile : Ribeauvillé. " + fv.FOND)
+    ax.text(-5.0, 41.25, "\n".join(textwrap.wrap(note, 118)), va="top", **fv.NOTE)
+    fv.save(fig, "p47-carte-ign-volume", "carte")
+
+
 def fig_quatre_etiquettes():
     fig, ax = plt.subplots(figsize=(10.5, 4.4))
     ax.set_xlim(0, 105); ax.set_ylim(0, 44); ax.axis("off")
@@ -364,7 +405,7 @@ if __name__ == "__main__":
     seul = set(sys.argv[1:])
     for f in (fig_quatre_cercles, fig_echelle_des_vies, fig_cinq_blocs, fig_graphique_ign, fig_fiche_mon_douglas,
               fig_grille_enigme, fig_carte_douglas_a_voir, fig_collection_dos,
-              fig_carte_cinq_regions, fig_amerique_retour, fig_part_france, fig_quatre_etiquettes, fig_morvan_trois_dates):
+              fig_carte_cinq_regions, fig_amerique_retour, fig_part_france, fig_carte_ign_volume, fig_quatre_etiquettes, fig_morvan_trois_dates):
         if seul and f.__name__ not in seul:
             continue
         rc = fv.TRAIT_MAIN if f in (fig_echelle_des_vies, fig_graphique_ign, fig_collection_dos, fig_part_france, fig_morvan_trois_dates) else \

@@ -49,7 +49,7 @@ Les forestiers cherchent la réponse dans les graines. Depuis 2021, ils plantent
 
 Un douglas planté aujourd'hui sera coupé vers 2090. Personne ne sait quel été il fera.
 
-**[Légende]** Les douglas d'Europe en 2021 : la France en porte la moitié.
+**[Légende]** Le douglas sur pied par région, en millions de mètres cubes, d'après l'inventaire forestier de l'IGN (campagnes 2013 à 2017, celles des 123 millions de la page). Plus la teinte est sombre, plus il y a de bois : l'Auvergne-Rhône-Alpes en porte près du tiers. Les régions chiffrées font 119 millions ; le reste est dans les régions où le résultat n'est pas significatif.
 
 **[Bulle]** « Planté pour 2090. Moi, je plante des chênes pour 2300. Nous avons le même problème, pas le même calendrier. »
 
