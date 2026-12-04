@@ -194,6 +194,10 @@ Il gagne donc du terrain et du volume. Chaque année, les douglas de France prod
 
 **[Légende]** Graphique « sur peau de chèvre » : deux barres pour la surface, deux pour le volume ; à droite, deux colonnes laissées en blanc, « mortalité » et « arbres altérés ».
 
+**[Bulle — page de droite]** « Trente-neuf mille hectares de plus entre les deux relevés. J'ai fait la soustraction deux fois. »
+
+**[Bulle — page de droite]** « Douze millions de mètres cubes de plus, aussi. Les barres montent ; les colonnes blanches attendent. »
+
 **[Bulle]** « Il pousse six, on coupe trois. Le reste s'accumule sur pied. Je ne suis pas comptable, mais je sais lire une réserve. »
 
 **[Bulle]** « 404 000 hectares, puis 443 000. Il gagne du terrain. »
@@ -234,6 +238,10 @@ En Allemagne, deux institutions publiques ne sont pas d'accord entre elles. L'ag
 Le Jacques ne tranche pas. Il note qui parle, et d'où.
 
 **[Légende]** La part des résineux dans la forêt du Morvan, à trois dates.
+
+**[Bulle — page de droite]** « Cinq pour cent de résineux en 1905, les trois quarts aujourd'hui. Le Morvan a changé de couleur. »
+
+**[Bulle — page de droite]** « Avant lui, des champs que les paysans quittaient, et des bois de feuillus. Je note ce qu'il y avait. »
 
 **[Bulle]** « Cinq, quarante, soixante-quinze. Je n'ajoute rien. Les chiffres sont assez grands pour parler seuls. »
 
