@@ -123,7 +123,7 @@ Et lui, de qui dépend-il ? Du vent pour ses graines. Des champignons pour ses r
 
 **En peuplement pur.** La plantation : même âge, mêmes rangs. C'est le cas de 300 000 hectares sur les 443 000 que le douglas occupe en France (4). C'est là que se posent les questions de la page 53.
 
-**[Légende]** Trois silhouettes : le douglas de parc, large, branchu jusqu'au sol ; le douglas de la forêt mêlée, haut, entre un hêtre et un sapin ; les douglas de plantation, minces, serrés, verts seulement en haut.
+**[Légende]** Trois silhouettes, de haut en bas : le douglas de parc, large, branchu jusqu'au sol ; le douglas de la forêt mêlée, haut, entre un hêtre et un sapin ; les douglas de plantation, minces, serrés, verts seulement en haut.
 
 **[Bulle]** « Seul, c'est un monument. À plusieurs, c'est un voisin. En rangs, c'est une récolte. »
 

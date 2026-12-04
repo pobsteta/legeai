@@ -64,3 +64,5 @@ Huit images de plus (1 080 crédits ; 6 345 en tout pour le tome). Trois remplac
 - **Page 16** : l'image du rougissement est refaite en format vertical pour remplir la page (`xSm8BFqjfW`, d'après `UPu8bRowny`, 135 crédits ; 6 750 en tout). L'ancienne est dans `images/ecartes/`.
 - **Page 26** : les deux écorces refaites en format vertical, sur toute la hauteur de la page (`w4QCuic7EI`, d'après `KLo0v3Rkqp`, 135 crédits ; 6 885 en tout). L'ancienne est dans `images/ecartes/`.
 - **Page 33** : la plantation en rangs refaite en format vertical, sur toute la hauteur de la page (`mEnGfznhJQ`, d'après `DoNSA95pcl`, 135 crédits ; 7 020 en tout). L'ancienne est dans `images/ecartes/`.
+- **Page 44** : les trois silhouettes refaites en format vertical, l'une au-dessus de l'autre (`w4QE6Jb7EI`, d'après `0eyL3AFTfW`, 135 crédits ; 7 155 en tout). L'ancienne est dans `images/ecartes/`.
+- **Pages 40-41** : les deux immeubles (image déjà verticale) passent sur toute la hauteur de la page.
