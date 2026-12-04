@@ -141,11 +141,11 @@ Il a pourtant ses arbres à nom propre : à Renaison, le plus haut s'appelle le 
 
 **[Bulle]** « Un nom d'homme pour un arbre. On ne m'a jamais proposé. Il existe pourtant des geais remarquables. »
 
-**[Bulle — page de droite]** « Pas un village à son nom. Les cartes étaient pleines quand il est arrivé. »
+**[Bulle]** « Pas un village à son nom. Les cartes étaient pleines quand il est arrivé. »
 
 **[Bulle]** « Tsuga : un mot japonais dans un nom latin, pour un arbre d'Amérique. Il a voyagé jusque sur le papier. »
 
-**[Bulle — page de droite]** « À Renaison, le plus haut s'appelle le Douglas Président. Un nom d'homme, puis un titre. »
+**[Bulle]** « À Renaison, le plus haut s'appelle le Douglas Président. Un nom d'homme, puis un titre. »
 
 **(1)** Roannais Tourisme [17].
 **(2)** Oregon Encyclopedia, « David Douglas » [21].
@@ -168,11 +168,11 @@ Cinq découvertes ou essais des quinze dernières années, chacun avec son statu
 
 **Ce qu'on ne sait pas encore.** Un arbre peut-il s'installer pour de bon sur un continent où il n'a ni son passé, ni ses champignons, ni ses habitants ? Il faudra plus de deux siècles pour le dire, et nous n'en avons pas encore deux.
 
-**[Bulle — page de droite]** « Seize milliards de lettres. Mon carnet en compte quelques milliers. Nous n'avons pas fini, ni lui ni moi. »
+**[Bulle]** « Seize milliards de lettres. Mon carnet en compte quelques milliers. Nous n'avons pas fini, ni lui ni moi. »
 
 **Statuts** : *démontré* — publié et confirmé ; *à l'étude* — publié, travaux en cours ; *en essai* — projet en cours sur le terrain. Rien ici n'est un conseil de santé.
 
-**[Bulle — page de droite]** « Trois lignées : la côte, les Rocheuses, le Mexique. Le nôtre est de la côte. »
+**[Bulle]** « Trois lignées : la côte, les Rocheuses, le Mexique. Le nôtre est de la côte. »
 
 **(1)** Étude de 2015, marqueurs nucléaires [11] — auteurs et revue à compléter.
 **(2)** Département de la santé des forêts, 2019 [14].

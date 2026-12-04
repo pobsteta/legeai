@@ -2,7 +2,7 @@
 
 Marges miroir, corps 11 pt, notes de source renvoyées en fin de volume. Généré par `outils/build_kdp.py --format 7x10 --double`. Chaque page du chemin de fer devient une double page, ouverte sur une page paire (à gauche) ; la page 1 est réservée au titre.
 
-**Pages physiques : 132**, dont 125 pour les 64 pages du livre et 7 pour les notes en fin de volume (budget du chemin de fer : 144).
+**Pages physiques : 130**, dont 123 pour les 64 pages du livre et 7 pour les notes en fin de volume (budget du chemin de fer : 144).
 
 Pages du livre qui débordent le plus : p. 35 (+2).
 
@@ -55,18 +55,18 @@ Repère (7 × 10) : une page en corps 11 tient environ 450 mots sans image, envi
 | 47 | 92 | 2 | 2 | 0 |
 | 48 | 94 | 2 | 2 | 0 |
 | 49 | 96 | 2 | 2 | 0 |
-| 50 | 98 | 2 | 2 | 0 |
-| 51 | 100 | 2 | 2 | 0 |
-| 52 | 102 | 2 | 2 | 0 |
-| 53 | 104 | 2 | 2 | 0 |
-| 54 | 106 | 2 | 2 | 0 |
-| 55 | 108 | 2 | 2 | 0 |
-| 56 | 110 | 2 | 2 | 0 |
-| 57 | 112 | 2 | 2 | 0 |
-| 58 | 114 | 2 | 2 | 0 |
-| 59 | 116 | 2 | 2 | 0 |
-| 60-61 | 118 | 2 | 4 | -2 |
-| 62 | 120 | 2 | 2 | 0 |
-| 63 | 122 | 2 | 2 | 0 |
-| 64 | 124 | 2 | 2 | 0 |
-| Notes (fin de volume) | 126 | 7 | — | hors chemin de fer |
+| 50 | 98 | 1 | 2 | -1 |
+| 51 | 99 | 1 | 2 | -1 — commence sur une page de droite |
+| 52 | 100 | 2 | 2 | 0 |
+| 53 | 102 | 2 | 2 | 0 |
+| 54 | 104 | 2 | 2 | 0 |
+| 55 | 106 | 2 | 2 | 0 |
+| 56 | 108 | 2 | 2 | 0 |
+| 57 | 110 | 2 | 2 | 0 |
+| 58 | 112 | 2 | 2 | 0 |
+| 59 | 114 | 2 | 2 | 0 |
+| 60-61 | 116 | 2 | 4 | -2 |
+| 62 | 118 | 2 | 2 | 0 |
+| 63 | 120 | 2 | 2 | 0 |
+| 64 | 122 | 2 | 2 | 0 |
+| Notes (fin de volume) | 124 | 7 | — | hors chemin de fer |
