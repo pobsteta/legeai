@@ -26,8 +26,6 @@ Tout ce qui compte se passe plus bas.
 
 **[Bulle]** « Des sapins, des hêtres pour voisins. Je contrôle les papiers de chacun : ceux-là sont d'ici. »
 
-**[Bulle]** « L'été, tout se joue sous terre : l'eau. Tournez la page. »
-
 **(1)** Rien de ce paragraphe n'est vérifié : la position de l'arbre dans le relief, ses voisins, la vue. Le séquoia de 1856 : [17].
 
 ---

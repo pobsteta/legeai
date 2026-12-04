@@ -26,8 +26,6 @@ Au pied des douglas, après un coup de vent, on trouve des rameaux verts. C'est 
 
 **[Bulle]** « Après un coup de vent, cherchez les rameaux verts au sol. »
 
-**[Bulle]** « Janvier. Les hêtres sont nus : on voit enfin la forme de la montagne. »
-
 **(1)** Ministère de l'Agriculture, fiche de conseils d'utilisation, douglas vert, 2025 [3].
 **(2)** Rien du regard n'est vérifié. La carte postale est à chercher (archives d'Alsace, collections en ligne) ; l'auteur du cliché doit être mort depuis plus de soixante-dix ans.
 
@@ -76,7 +74,7 @@ Cette frontière compte pour les charpentiers. Chez tous les bois, quand on parl
 
 **[Encadré — Chez l'épicéa]** *Pas de cœur coloré chez l'épicéa : sa souche est d'une seule teinte, claire (tome 3, page 25).*
 
-**[Légende]** Une rondelle de douglas : l'écorce, la couronne claire de l'aubier, le cœur rose, la moelle au centre. Les cernes sont larges au centre, plus serrés au bord. La teinte du dessin est forcée ; pas d'échelle : c'est une rondelle parmi d'autres.
+**[Légende]** Une rondelle de douglas : l'écorce, la couronne claire de l'aubier, le cœur rose, la moelle au centre. Les cernes sont larges au centre, plus serrés au bord. Les dates du dossier sont posées comme sur un douglas planté en 1842, l'année du premier douglas de France, et scié en 2025 : c'est un schéma, pas une mesure. La teinte du dessin est forcée ; pas d'échelle.
 
 **[Bulle]** « Date de naissance : comptez vous-même. C'est la seule pièce du dossier qu'il a écrite de sa main. »
 

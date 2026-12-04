@@ -27,7 +27,16 @@ RENAISON = (3.9240, 46.0500)      # commune de Renaison (42)
 def fig_quatre_cercles():
     fig, ax = plt.subplots(figsize=(8.6, 6.45))
     ax.set_xlim(-70, 70); ax.set_ylim(-52.5, 52.5); ax.set_aspect(1); ax.axis("off")
+    # fond : une futaie de douglas vue du ciel (image générée SyEmcSwUb8), éclaircie pour que le schéma reste lisible
+    import numpy as np
+    from PIL import Image
+    import matplotlib.patheffects as pe
+    fond = np.asarray(Image.open(os.path.join(fv.OUT, "p30-futaie-vue-du-ciel_SyEmcSwUb8.jpg")).convert("RGB")).astype(float)
+    papier = np.array([244, 236, 216], dtype=float)
+    ax.imshow((0.62 * fond + 0.38 * papier).astype("uint8"), extent=(-70, 70, -52.5, 52.5), zorder=0)
+    halo = [pe.Stroke(linewidth=5.5, foreground=fv.PAPER), pe.Normal()]
     for r, ls, lw in ((46, (0, (1, 2.2)), 3.0), (33, (0, (4, 3)), 2.0), (20, "-", 2.2), (7, "-", 2.4)):
+        ax.add_patch(Circle((0, 0), r, facecolor="none", edgecolor=fv.PAPER, lw=lw + 3.2, zorder=2.5))
         ax.add_patch(Circle((0, 0), r, facecolor="none", edgecolor=fv.RED if r == 46 else fv.INK, lw=lw, ls=ls, zorder=3))
     ax.plot([0], [0], marker="*", ms=20, color=ORANGE, mec=fv.INK, mew=0.8, zorder=4)
     st = dict(ha="center", va="center", fontsize=10, color=fv.INK, zorder=5,
@@ -38,7 +47,8 @@ def fig_quatre_cercles():
     ax.text(0, 46, "4 · le bateau : 1827, d'un continent à l'autre", **dict(st, color=fv.RED, fontweight="bold"))
     for p0, p1 in (((46, 0), (68, 12)),):
         ax.add_patch(FancyArrowPatch(p0, p1, connectionstyle="arc3,rad=-0.2", arrowstyle="-|>,head_length=7,head_width=3.4", color=fv.RED, lw=2.2, zorder=4))
-    ax.text(-69, -51, "Schéma sans échelle. La route du navire n'est pas tracée : elle reste à sourcer.", va="bottom", **fv.NOTE)
+    ax.text(-68, -50.5, "Schéma sans échelle. La route du navire n'est pas tracée : elle reste à sourcer.", va="bottom",
+            bbox=dict(boxstyle="round,pad=0.3", facecolor=fv.PAPER, edgecolor="none", alpha=0.92), **fv.NOTE)
     fv.save(fig, "p30-quatre-cercles", "carte")
 
 

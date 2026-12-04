@@ -122,9 +122,10 @@
  },
  "25": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p25-rondelle_gOCBqncSXO.jpg"
+   "tomes/04-le-douglas/images/p25-rondelle-dates.jpg"
   ],
-  "hauteur_mm": 90
+  "hauteur_mm": 150,
+  "note": "outils/rondelle_dates_tome4.py : dates du dossier posées sur la rondelle gOCBqncSXO (schéma, pas mesure)"
  },
  "26": {
   "fichiers": [

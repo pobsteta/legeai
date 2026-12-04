@@ -20,6 +20,10 @@
 
 **Gabarit.** Ce chemin de fer suit le *Chemin de fer type* de la collection (4 décembre 2026) : pages fixes, emplacements des citations, page 35 « Sans champignon, pas d'arbre », règles d'image et de santé.
 
+**Règles de mise en page (ajout du 4 décembre 2026).**
+- **Les cartes de type Cassini** (fond de papier ancien, cadre à damier : pages 6-7, 30, 46, 58 dans ce tome) sont **systématiquement posées sur toute la largeur de la page**, jamais réduites pour laisser place à autre chose.
+- **Les vues de l'arbre suivi en saison** (pages 8, 13, 18, 23) sont **seules sur une page complète**, la page de droite : l'image et sa légende, sans bulle ni autre image.
+
 Les sources numérotées [n] renvoient à la liste en fin de document. **(à sourcer)** : à asseoir sur une référence avant la rédaction ; **(à vérifier sur place)** : ce que seule la visite de l'auteur peut fixer.
 
 ---

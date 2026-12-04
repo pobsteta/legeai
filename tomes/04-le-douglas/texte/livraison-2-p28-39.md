@@ -81,7 +81,7 @@ C'est par la graine qu'un arbre se déplace. Les trois premiers tomes ont dessin
 
 La suite est une courbe : 304 000 hectares fin 1992 (4) ; 404 000 vers 2015 (6) ; 443 000 aujourd'hui, dont 300 000 où il pousse seul (2). On en replante environ 7 000 hectares par an : c'est le deuxième résineux de reboisement, derrière le pin maritime (5).
 
-**[Légende]** Les quatre cercles autour de l'arbre mère, sans échelle. Le quatrième sort de la page : le bateau.
+**[Légende]** Les quatre cercles autour de l'arbre mère, sans échelle, posés sur une futaie de douglas vue du ciel (dessin d'après description). Le quatrième sort de la page : le bateau.
 
 **[Bulle]** « Le troisième cercle, c'est moi. Le quatrième a des voiles. »
 
