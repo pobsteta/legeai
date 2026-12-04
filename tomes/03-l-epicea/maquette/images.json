@@ -233,9 +233,10 @@
  },
  "35": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p35-chablis-galette_s7a2JCkl8e.jpg"
+   "tomes/03-l-epicea/images/p35-mycorhizes-epicea_u5MpYthQLD.jpg"
   ],
-  "une_par_page": true
+  "hauteur_mm": 150,
+  "note": "Magnific, 4 décembre 2026 : mycorhizes et lactaires d'après description, non contrôlés par un mycologue"
  },
  "36": {
   "fichiers": [
@@ -353,5 +354,11 @@
   ],
   "empiler": true,
   "hauteur_mm": 92
+ },
+ "35-texte": {
+  "fichiers": [
+   "tomes/03-l-epicea/images/p35-chablis-galette_s7a2JCkl8e.jpg"
+  ],
+  "hauteur_mm": 95
  }
 }

@@ -2,9 +2,9 @@
 
 Marges miroir, corps 11 pt, notes de source renvoyées en fin de volume. Généré par `outils/build_kdp.py --format 7x10 --double`. Chaque page du chemin de fer devient une double page, ouverte sur une page paire (à gauche) ; la page 1 est réservée au titre.
 
-**Pages physiques : 139**, dont 131 pour les 64 pages du livre et 8 pour les notes en fin de volume (budget du chemin de fer : 144).
+**Pages physiques : 141**, dont 133 pour les 64 pages du livre et 8 pour les notes en fin de volume (budget du chemin de fer : 144).
 
-Pages du livre qui débordent le plus : p. 8 (+1), p. 48 (+1), p. 35 (+1), p. 3 (+1), p. 29 (+1), p. 27 (+1), p. 26 (+1), p. 24 (+1), p. 22 (+1), p. 16 (+1).
+Pages du livre qui débordent le plus : p. 35 (+2), p. 8 (+1), p. 48 (+1), p. 3 (+1), p. 29 (+1), p. 27 (+1), p. 26 (+1), p. 24 (+1), p. 22 (+1), p. 16 (+1).
 
 Repère (7 × 10) : une page en corps 11 tient environ 450 mots sans image, environ 230 avec une image de 10 cm, la bulle et la légende.
 
@@ -42,31 +42,31 @@ Repère (7 × 10) : une page en corps 11 tient environ 450 mots sans image, envi
 | 32 | 72 | 2 | 2 | 0 |
 | 33 | 74 | 2 | 2 | 0 |
 | 34 | 76 | 2 | 2 | 0 |
-| 35 | 78 | 3 | 2 | +1 |
-| 36 | 81 | 1 | 2 | -1 — commence sur une page de droite |
-| 37 | 82 | 2 | 2 | 0 |
-| 38 | 84 | 2 | 2 | 0 |
-| 39 | 86 | 2 | 2 | 0 |
-| 40-41 | 88 | 2 | 4 | -2 |
-| 42-43 | 90 | 3 | 4 | -1 |
-| 44 | 93 | 1 | 2 | -1 — commence sur une page de droite |
-| 45 | 94 | 2 | 2 | 0 |
-| 46 | 96 | 2 | 2 | 0 |
-| 47 | 98 | 2 | 2 | 0 |
-| 48 | 100 | 3 | 2 | +1 |
-| 49 | 103 | 2 | 2 | 0 — commence sur une page de droite |
-| 50 | 105 | 2 | 2 | 0 — commence sur une page de droite |
-| 51 | 107 | 1 | 2 | -1 — commence sur une page de droite |
-| 52 | 108 | 2 | 2 | 0 |
-| 53 | 110 | 2 | 2 | 0 |
-| 54 | 112 | 2 | 2 | 0 |
-| 55 | 114 | 2 | 2 | 0 |
-| 56 | 116 | 2 | 2 | 0 |
-| 57 | 118 | 2 | 2 | 0 |
-| 58 | 120 | 2 | 2 | 0 |
-| 59 | 122 | 2 | 2 | 0 |
-| 60-61 | 124 | 2 | 4 | -2 |
-| 62 | 126 | 2 | 2 | 0 |
-| 63 | 128 | 2 | 2 | 0 |
-| 64 | 130 | 2 | 2 | 0 |
-| Notes (fin de volume) | 132 | 8 | — | hors chemin de fer |
+| 35 | 78 | 4 | 2 | +2 |
+| 36 | 82 | 2 | 2 | 0 |
+| 37 | 84 | 2 | 2 | 0 |
+| 38 | 86 | 2 | 2 | 0 |
+| 39 | 88 | 2 | 2 | 0 |
+| 40-41 | 90 | 2 | 4 | -2 |
+| 42-43 | 92 | 3 | 4 | -1 |
+| 44 | 95 | 1 | 2 | -1 — commence sur une page de droite |
+| 45 | 96 | 2 | 2 | 0 |
+| 46 | 98 | 2 | 2 | 0 |
+| 47 | 100 | 2 | 2 | 0 |
+| 48 | 102 | 3 | 2 | +1 |
+| 49 | 105 | 2 | 2 | 0 — commence sur une page de droite |
+| 50 | 107 | 2 | 2 | 0 — commence sur une page de droite |
+| 51 | 109 | 1 | 2 | -1 — commence sur une page de droite |
+| 52 | 110 | 2 | 2 | 0 |
+| 53 | 112 | 2 | 2 | 0 |
+| 54 | 114 | 2 | 2 | 0 |
+| 55 | 116 | 2 | 2 | 0 |
+| 56 | 118 | 2 | 2 | 0 |
+| 57 | 120 | 2 | 2 | 0 |
+| 58 | 122 | 2 | 2 | 0 |
+| 59 | 124 | 2 | 2 | 0 |
+| 60-61 | 126 | 2 | 4 | -2 |
+| 62 | 128 | 2 | 2 | 0 |
+| 63 | 130 | 2 | 2 | 0 |
+| 64 | 132 | 2 | 2 | 0 |
+| Notes (fin de volume) | 134 | 8 | — | hors chemin de fer |

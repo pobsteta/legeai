@@ -172,7 +172,7 @@ Puis, très vieux, le sapin cesse de monter. Sa flèche ralentit, s'arrête ou s
 
 ---
 
-### Page 35 — Sous terre
+### Page 35 — Sans champignon, pas d'arbre
 
 Le sapin enfonce une racine pivotante, profonde, qui s'accommode des sols humides et lourds et les retient ; elle le rend beaucoup moins vulnérable que l'épicéa aux coups de vent qui déracinent (1). Dans les forêts de montagne, c'est un atout : quand une tempête passe, les sapins restent plus souvent debout.
 
@@ -180,12 +180,37 @@ Debout, mais pas toujours entiers. Quand le vent ne peut pas arracher un arbre, 
 
 **[Image dans le texte]** Un volis : le vent a cassé le sapin au tiers de sa hauteur. Le chicot est resté debout, la cassure en échardes ; la cime gît à côté, encore verte. Les racines, elles, n'ont pas bougé.
 
+Au bout de ce pivot et de ses branches, les racines fines ne sont pas nues. Chacune finit dans un **manchon** de filaments : une **mycorhize**, moitié racine, moitié champignon. En forêt, toutes les racines fines des arbres en portent (3).
+
+**Le contrat.** Le sapin donne des sucres. Le champignon rapporte de l'azote, du phosphore et de l'eau, pris dans des pores du sol où aucune racine n'entre (3). Sans ce partenaire, un arbre ne tient pas en forêt (4).
+
+**Combien sont-ils ?** Dans les forêts suisses, de l'autre côté de la frontière, près d'un champignon sur trois vit ainsi, attaché à des racines d'arbres : quelque deux mille espèces (3). Un même arbre en porte plusieurs à la fois (3).
+
+**Le fidèle.** Certains ne poussent que sous un seul arbre. Sous le sapin, c'est le **lactaire saumon** : orangé, robuste, le pied creusé de petites fossettes (5). Il a deux sosies. Sous l'épicéa, le lactaire de l'épicéa ; sous les pins, le lactaire délicieux (5). Trois champignons presque pareils, trois arbres : en forêt mêlée, regardez d'abord au-dessus de vous.
+
+**Ce qui les gêne.** L'azote qui retombe avec la pluie, venu des moteurs, des chauffages et des élevages : vingt à quatre-vingts kilos par hectare et par an en Suisse (3). Trop d'azote ralentit les champignons des racines et les empêche de faire leurs chapeaux (3). **Ce qui les aide** : des essences mêlées, du bois mort laissé sur place, les jeunes arbres gardés après une tempête (3) — la futaie jardinée de la Joux fait les trois (page 33).
+
+**Ce qu'on ne sait pas.** Le semis de sapin attend des décennies à l'ombre des grands, presque sans grandir (page 14). Reçoit-il quelque chose de leurs champignons pendant ce temps ? La question reste ouverte.
+
+*Cette page ne sert pas à la cueillette.*
+
 **[Légende]** Coupe sol-arbre : la racine pivotante du sapin, à côté de la galette de racines plates d'un épicéa renversé par le vent.
 
 **[Bulle]** « Lui, il plante sa racine comme je plante un gland : droit et profond. »
 
+**[Bulle]** « Pour reconnaître le champignon, regardez l'arbre. Pour reconnaître l'arbre, vous avez ce livre. »
+
+**[Bulle — page de droite]** « Deux mille espèces accrochées aux racines, rien que chez les Suisses. Et moi qui croyais connaître du monde. »
+
+**[Bulle — page de droite]** « Du bois mort, des arbres de tous âges, des essences mêlées. Les champignons ont les mêmes goûts que moi. »
+
+**[Page libre — Image]** Sous le tapis d'aiguilles : une racine fine de sapin, ses bouts courts et gonflés dans leur manchon, et les filaments du mycélium. Dans le rond, un de ces bouts, très grossi. Au-dessus, deux lactaires saumon, le pied marqué de fossettes. Dessin d'après description, sans échelle : les champignons ne sont pas encore contrôlés par un mycologue.
+
 **(1)** Häne K., Kaennel Dobbertin M., WSL [36].
 **(2)** Office québécois de la langue française, *Grand dictionnaire terminologique*, fiches « volis » et « chablis » (Vocabulaire de l'aménagement durable des forêts) : le volis, partie supérieure du tronc rompu, au sol ou encrouée, souvent par le vent ; la partie restée debout est un chicot ; le chablis est un arbre entier, déraciné ou rompu [77].
+**(3)** Egli S., Brunner I., 2011, *Les mycorhizes, une fascinante biocénose en forêt*, Notice pour le praticien 35, Institut fédéral de recherches WSL : près d'un tiers des grands champignons des forêts suisses, soit quelque 2 000 espèces, sont mycorhiziens ; dépôts d'azote de 20 à 80 kg par hectare et par an ; mesures favorables.
+**(4)** Le Tacon F. et al., 1997, « Mycorhizes, pépinières et plantations forestières en France », *Revue forestière française* (référence à compléter).
+**(5)** VAPKO (Association suisse des organes officiels de contrôle des champignons), « La page du débutant », lettre 31 : le lactaire saumon, *Lactarius salmonicolor*, accompagne le sapin blanc ; le lactaire de l'épicéa, *L. deterrimus*, l'épicéa (à doubler d'une publication).
 
 ---
 

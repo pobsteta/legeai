@@ -162,7 +162,7 @@ Six arbres, du plus célèbre au plus proche, avec pour chacun l'âge que dit la
 
 ### Page 59 — Lexique
 
-Dix-huit mots du livre, dans l'ordre de l'alphabet, avec la page où ils travaillent.
+Vingt mots du livre, dans l'ordre de l'alphabet, avec la page où ils travaillent.
 
 **Akène** — fruit sec qui ne s'ouvre pas et ne contient qu'une graine ; le gland en est un (p. 28).
 **Cerne** — anneau de bois formé en une année : bois clair du printemps, bois sombre de l'été ; on compte les cernes pour dater (p. 15, 25).
@@ -176,7 +176,9 @@ Dix-huit mots du livre, dans l'ordre de l'alphabet, avec la page où ils travail
 **Marcescent** — se dit d'un feuillage mort qui reste accroché aux branches tout l'hiver (p. 22).
 **Monoïque** — « une seule maison » : un même arbre porte les fleurs mâles et les fleurs femelles (p. 10).
 **Mutation somatique** — changement apparu dans les cellules d'une branche, et non dans la graine ; un vieux chêne en accumule (p. 51).
-**Mycorhize** — « champignon-racine » : l'association d'une racine fine et d'un champignon qui lui apporte eau et sels minéraux (p. 35).
+**Manchon** — la gaine de filaments de champignon qui enveloppe le bout d'une racine fine (p. 35).
+**Mycélium** — les filaments du champignon, dans le sol ; le chapeau n'en est que le fruit (p. 35).
+**Mycorhize** — « champignon-racine » : une racine fine et un champignon qui vivent ensemble ; l'arbre donne des sucres, le champignon rapporte de l'eau, de l'azote et du phosphore (p. 35).
 **Pédoncule** — la queue qui porte la fleur, puis le gland ; le pédonculé en a une longue, le sessile n'en a pas (p. 4-5).
 **Récalcitrante (graine)** — graine qui ne supporte ni le séchage ni l'attente : le gland (p. 29).
 **Refuge glaciaire** — région du sud de l'Europe où une espèce a survécu pendant la dernière glaciation avant de remonter vers le nord (p. 46).
@@ -184,7 +186,7 @@ Dix-huit mots du livre, dans l'ordre de l'alphabet, avec la page où ils travail
 **Shinrin-yoku** — « bain de forêt », mot forgé au Japon en 1982 (p. 45).
 **Viriditas** — « verdeur » : chez Hildegarde de Bingen, la force verte qui traverse tout ce qui vit (p. 49).
 
-**[Bulle]** « Dix-huit mots. Le dix-neuvième, c'est moi, et je ne me définis pas. »
+**[Bulle]** « Vingt mots. Le vingt et unième, c'est moi, et je ne me définis pas. »
 
 **[Page libre — Citation]** « Écoute, bûcheron, arrête un peu le bras : / Ce ne sont pas des bois que tu jettes à bas. » — Pierre de Ronsard, *Contre les bûcherons de la forêt de Gâtine*, Élégies, XXIV (1584), orthographe modernisée
 

@@ -160,6 +160,7 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 **Forge** : la fente où le pic épeiche coince les cônes pour les ouvrir.
 **Galerie maternelle** : la galerie droite que la femelle du typographe creuse pour y pondre.
 **Liber** : la couche vivante et tendre sous l'écorce ; c'est elle que mange le typographe, et elle qui fait les sangles.
+**Mycorhize** : une racine fine dans son **manchon** de champignon ; les filaments du champignon sont le **mycélium**.
 **Pesse** : ancien nom de l'épicéa dans le Jura et en Savoie.
 **Pessière** : forêt d'épicéas.
 **Phéromone** : odeur qu'un animal émet pour appeler ou repousser ses semblables.
@@ -172,7 +173,7 @@ Le tiroir : la dernière lettre de mon tout — vous venez de l'entendre siffler
 
 **[Page libre — Citation]** « Et je sais presque me taire. » — Jules Renard, « Une famille d'arbres », *Histoires naturelles* (1896) : la dernière phrase du texte
 
-**[Bulle]** « Dix-neuf mots. Au début du livre, j'en connaissais deux : cône, et moi. »
+**[Bulle]** « Vingt mots. Au début du livre, j'en connaissais deux : cône, et moi. »
 
 **[Bulle]** « Sanglier : celui qui lève les sangles. L'autre, celui des glands, n'est pas dans ce lexique. »
 

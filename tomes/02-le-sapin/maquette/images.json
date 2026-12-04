@@ -310,8 +310,8 @@
   "fichiers": [
    "tomes/02-le-sapin/images/p35-racines-sapin-epicea-portrait_Do4McUJpcl.jpg"
   ],
-  "une_par_page": true,
-  "note": "Magnific Do4McUJpcl : la coupe eINya3QdqL redessinée en hauteur pour la pleine page (agrandissement xSIrblOjfW rejeté : bande de sol détachée)"
+  "note": "Magnific Do4McUJpcl : la coupe eINya3QdqL redessinée en hauteur pour la pleine page (agrandissement xSIrblOjfW rejeté : bande de sol détachée)",
+  "hauteur_mm": 230
  },
  "38": {
   "fichiers": [
@@ -478,5 +478,12 @@
   ],
   "hauteur_mm": 120,
   "note": "Magnific xSIxJivjfW : s7hXRnml8e redessinée en hauteur pour la pleine page (agrandissement VXyV8x8MMU rejeté : bande et couture)"
+ },
+ "35-libre": {
+  "fichiers": [
+   "tomes/02-le-sapin/images/p35-mycorhizes-sapin_u5MpYImQLD.jpg"
+  ],
+  "hauteur_mm": 230,
+  "note": "Magnific, 4 décembre 2026 : mycorhizes et lactaires d'après description, non contrôlés par un mycologue"
  }
 }

@@ -184,7 +184,7 @@
   "fichiers": [
    "tomes/01-le-chene/images/p35-sous-terre_s7v5mIHl8e.jpg"
   ],
-  "hauteur_mm": 118
+  "hauteur_mm": 230
  },
  "36": {
   "fichiers": [
@@ -344,5 +344,12 @@
   ],
   "hauteur_mm": 75,
   "note": "figure vectorielle ; couleurs des tomes 2 à 25 à fixer"
+ },
+ "35-libre": {
+  "fichiers": [
+   "tomes/01-le-chene/images/p35-mycorhizes-chene_lJfEIbkgv9.jpg"
+  ],
+  "hauteur_mm": 230,
+  "note": "Magnific, 4 décembre 2026 : mycorhizes et lactaires d'après description, non contrôlés par un mycologue"
  }
 }

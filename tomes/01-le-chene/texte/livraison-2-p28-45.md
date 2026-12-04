@@ -210,26 +210,45 @@ Un adulte, pour un chêne, c'est un arbre qui fructifie, qui tient sa place dans
 
 ---
 
-### Page 35 — Sous terre
+### Page 35 — Sans champignon, pas d'arbre
 
 La moitié du chêne ne se voit pas.
 
 Dans ses premières années, il a planté un pivot, droit vers le bas. Adulte, il tient surtout par des racines **traçantes**, qui partent du pied en étoile dans le premier mètre de sol et s'étendent bien au-delà du houppier — là où tombe la pluie qui glisse des feuilles. Les plus fines, les radicelles, meurent et repoussent chaque année ; c'est par elles que l'arbre boit ses deux cents litres de juillet (page 15).
 
-Mais les radicelles ne travaillent pas seules. Presque toutes sont enveloppées d'un manchon de filaments blancs : un champignon. Le chêne lui donne du sucre ; le champignon lui rend de l'eau et des sels minéraux qu'il va chercher plus loin et plus fin que n'importe quelle racine. On appelle cette association une **mycorhize** — « champignon-racine ». Un seul chêne en héberge des dizaines d'espèces à la fois (1), et vous en connaissez plusieurs : le cèpe de Bordeaux, les russules, les amanites, les lactaires qui poussent sous les chênes en octobre sont la partie visible de ces manchons souterrains. Dans le Midi, sur les sols calcaires, le plus célèbre d'entre eux pousse sous les chênes pubescents et les chênes verts et ne sort jamais de terre : la truffe noire (1).
+Mais les radicelles ne travaillent pas seules. Déterrez-en une, regardez-la à la loupe : le bout est gonflé, court, enveloppé d'un **manchon** de filaments. Ce n'est plus tout à fait une racine. C'est une **mycorhize** — « champignon-racine » — et, en forêt, toutes les racines fines des arbres en portent (1).
 
-Ces filaments relient-ils les arbres entre eux ? Un même champignon peut s'attacher aux racines de plusieurs arbres voisins, et l'on a parlé d'un « internet des arbres » par lequel circuleraient eau, sucres et signaux d'alerte. Ce qui circule vraiment, et dans quelle mesure, est discuté : une relecture récente des expériences montre que les résultats ont souvent été surinterprétés (2). Il est sûr que les champignons nourrissent le chêne ; il n'est pas sûr qu'ils le fassent parler.
+**Le contrat.** Le chêne fabrique des sucres avec la lumière ; il en cède une part au champignon, qui ne sait pas en faire. Le champignon, lui, pousse ses filaments dans des pores du sol trop étroits pour une racine, et en rapporte de l'azote, du phosphore, de l'eau (1). Un arbre mycorhizé supporte mieux le gel, la sécheresse et les maladies du sol (1). Sans ses champignons, un arbre ne tient pas en forêt : planté sur un terrain qui n'en contient pas, il végète et meurt le plus souvent (2). Seule la pépinière, avec son engrais et son arrosage, lui permet de s'en passer un temps (2).
 
-**[Légende]** Coupe du sol sous le chêne : le pivot, les traçantes jusqu'au-delà du houppier, les radicelles gainées de mycorhizes, et au-dessus, en octobre, les champignons qui en sortent — cèpe, russule, amanite tue-mouches — et la truffe, restée sous terre entre les racines.
+**Combien sont-ils ?** Un seul chêne en héberge des dizaines d'espèces à la fois (3). Dans vingt-deux chênaies d'Europe, des chercheurs en ont compté 394 ; les lactaires et les russules dominent (4).
 
-**[Bulle]** « Sous mes glands, il y a tout un internet. Enfin, c'est ce qu'on dit. »
+**Vous en connaissez.** Le cèpe de Bordeaux, les russules, les amanites qui sortent sous les chênes en octobre sont la partie visible de ces manchons : le champignon, c'est le fil sous la terre ; le chapeau n'est que son fruit. L'un d'eux ne pousse que sous les chênes : le **lactaire tranquille**, brun-rouge, à l'odeur de punaise (5). Ses mycorhizes sont là toute l'année. À Nancy, des chercheurs les ont suivies sous des chênes de cent ans : elles sont au travail avant même que les bourgeons s'ouvrent, à défaire la matière morte du sol, quand l'arbre n'a pas encore une feuille (5). Dans le Midi, sur les sols calcaires, le plus célèbre des partenaires du chêne ne sort jamais de terre : la truffe noire (6).
 
-**[Bulle]** « Le cèpe, la russule, la truffe : des champignons qui travaillent pour le chêne. Moi aussi, et sans salaire. »
+**Ce qu'on ne sait pas.** Un même champignon peut tenir les racines de plusieurs arbres voisins. On a parlé d'un « internet des arbres ». Ce qui y circule vraiment est discuté (page 51) (7). Il est sûr que les champignons nourrissent le chêne ; il n'est pas sûr qu'ils le fassent parler.
+
+*Cette page ne sert pas à la cueillette.*
+
+**[Légende]** Coupe du sol sous le chêne : le pivot, les traçantes jusqu'au-delà du houppier, les radicelles gainées de mycorhizes, et au-dessus, en octobre, les champignons qui en sortent — un cèpe, une russule, une amanite tue-mouches, **toxique** — et la truffe, restée sous terre entre les racines.
 
 **[Bulle]** « Il donne du sucre, le champignon rend de l'eau. Chacun paie son loyer. »
 
-**(1)** Mycorhizes des chênes et champignons associés : *Flore forestière française*, t. 1 ; Mitchell R.J. et al., 2019, OakEcol (champignons associés aux chênes, Royaume-Uni) ; hôtes de la truffe noire *Tuber melanosporum* (chênes pubescent et vert, noisetier, sols calcaires) : Le Tacon F., 2017, *Les truffes. Biologie, écologie et domestication*, AgroParisTech, Nancy, 304 p.
-**(2)** Karst J., Jones M.D., Hoeksema J.D., 2023, *Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests*, Nature Ecology & Evolution 7 : 501-511.
+**[Bulle]** « Le chapeau, c'est le fruit. Le champignon est dessous. Comme le gland et le chêne, mais à l'envers. »
+
+**[Bulle]** « Trois cent quatre-vingt-quatorze sortes de champignons sous les chênes d'Europe. Je ne connais pas autant d'oiseaux. »
+
+**[Bulle]** « La truffe ne sort jamais de terre. Je cache mes glands ; elle se cache toute seule. »
+
+**[Bulle — page de droite]** « Un lactaire qui travaille avant les feuilles. Moi, en mars, je cherche encore mes glands d'octobre. »
+
+**[Page libre — Image]** Sous les feuilles mortes : une racine fine de chêne, ses bouts courts et gonflés dans leur manchon, et les filaments du mycélium qui en partent. Dans le rond, un de ces bouts, très grossi. Au-dessus, deux lactaires. Dessin d'après description, sans échelle : les champignons ne sont pas encore contrôlés par un mycologue.
+
+**(1)** Egli S., Brunner I., 2011, *Les mycorhizes, une fascinante biocénose en forêt*, Notice pour le praticien 35, Institut fédéral de recherches WSL : en Europe centrale, l'ensemble des racines des arbres est mycorhizé ; sucres contre azote et phosphore ; meilleure tolérance au gel, à la sécheresse et aux pathogènes du sol.
+**(2)** Le Tacon F. et al., 1997, « Mycorhizes, pépinières et plantations forestières en France », *Revue forestière française* (référence à compléter).
+**(3)** *Flore forestière française*, t. 1 ; Mitchell R.J. et al., 2019, OakEcol (champignons associés aux chênes, Royaume-Uni).
+**(4)** Commission européenne, CORDIS, projet MYCOIND : 22 sites, 394 champignons mycorhiziens de 28 familles (publication d'origine à relever).
+**(5)** Courty P.-E. et al., 2008, *Applied and Environmental Microbiology* 74 (21) : 6598-6605 (chênaie de cent ans, INRA Nancy) : champignon propre aux chênes, mycorhizes présentes toute l'année, activités mesurées avant et pendant le débourrement.
+**(6)** Le Tacon F., 2017, *Les truffes. Biologie, écologie et domestication*, AgroParisTech, Nancy, 304 p.
+**(7)** Karst J., Jones M.D., Hoeksema J.D., 2023, *Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests*, Nature Ecology & Evolution 7 : 501-511.
 
 ---
 

@@ -203,7 +203,7 @@ Il fait ses premiers cônes vers vingt ou trente ans s'il a de la place, plus ta
 **(3)** Nageleisen et Grégoire, 2021 [24] ; DSF, 2025 [10].
 ---
 
-### Page 35 — Sous terre, et face au vent
+### Page 35 — Sans champignon, pas d'arbre
 
 Sur un sol gorgé d'eau en hiver, l'épicéa ne peut pas enfoncer ses racines. Elles s'étalent en galette, près de la surface, et l'arbre tient mal au vent (1). Même ailleurs, son enracinement est parfois superficiel (3).
 
@@ -211,7 +211,25 @@ C'est l'une des essences que les tempêtes ont le plus abattues depuis quarante 
 
 Un épicéa tombé est encore vivant quelques mois. Pour le typographe, c'est une table mise : un arbre qui ne se défend plus. Après chaque grande tempête, l'insecte se multiplie dans les arbres à terre, puis passe aux arbres debout (2). Les sécheresses n'ont donc pas inventé les épidémies de typographe : elles ont remplacé le vent.
 
-**[Légende]** Un épicéa renversé par le vent : le tronc couché, la galette de racines dressée, plate, plus haute que la personne debout à côté.
+**[Image dans le texte]** Un épicéa renversé par le vent : le tronc couché, la galette de racines dressée, plate, plus haute que la personne debout à côté.
+
+Retournez par la pensée cette galette de racines. Les plus fines, celles qui boivent, ne sont pas nues : chacune finit dans un **manchon** de filaments. C'est une **mycorhize**, moitié racine, moitié champignon, et en forêt toutes les racines fines des arbres en portent (4).
+
+**Le contrat.** L'épicéa donne des sucres. Le champignon rapporte de l'azote, du phosphore et de l'eau, pris dans des pores du sol où aucune racine n'entre (4). Pour un arbre aux racines courtes, ces filaments sont des rallonges. Un arbre mycorhizé supporte mieux la sécheresse (4) ; les forestiers de Nancy tiennent cette association pour une pièce maîtresse de l'alimentation en eau des arbres (5).
+
+**Le fidèle.** Sous l'épicéa pousse un lactaire orangé, qui verdit en vieillissant : le **lactaire de l'épicéa**. On ne le trouve guère que sous lui (6). Ses deux sosies ont chacun leur arbre : le lactaire saumon sous le sapin (tome 2, page 35), le lactaire délicieux sous les pins.
+
+**Loin de chez lui.** L'enquête de ce livre tient dans un écart : l'épicéa de montagne et l'épicéa planté en plaine. Ses champignons l'ont-ils suivi en plaine, et que deviennent-ils pendant un été sec ? La question reste ouverte.
+
+**Ce qu'on ne sait pas.** Si ces filaments relient les arbres entre eux, et ce qui y passe : page 51.
+
+*Cette page ne sert pas à la cueillette.*
+
+**[Légende]** Sous le tapis d'aiguilles : des racines fines d'épicéa, étalées près de la surface, leurs bouts courts et gonflés dans leur manchon, et les filaments du mycélium. Dans le rond, un de ces bouts, très grossi. Au-dessus, deux lactaires de l'épicéa, orangés, tachés de vert. Dessin d'après description, sans échelle : les champignons ne sont pas encore contrôlés par un mycologue.
+
+**[Bulle — page de droite]** « Des racines courtes, et des rallonges en champignon. Il a fait avec ce qu'il avait. »
+
+**[Bulle — page de droite]** « Un lactaire par arbre. Dans cette famille, on ne mélange pas les invitations. »
 
 **[Bulle]** « Avant, c'était le vent qui lui préparait ses repas. Maintenant, c'est la chaleur. »
 
@@ -226,6 +244,9 @@ Un épicéa tombé est encore vivant quelques mois. Pour le typographe, c'est un
 **(1)** Ministère de l'Agriculture, fiche *Picea abies* [27].
 **(2)** Nageleisen L.-M., Grégoire J.-C., 2021 [24].
 **(3)** *Flore forestière française*, t. 2, p. 391 : enracinement parfois superficiel, sensible aux chablis [1].
+**(4)** Egli S., Brunner I., 2011, *Les mycorhizes, une fascinante biocénose en forêt*, Notice pour le praticien 35, Institut fédéral de recherches WSL — qui cite le « lactaire sanguin de l'épicéa » parmi les champignons liés à un seul hôte.
+**(5)** Garbaye J., Guehl J.-M., 1997, « Le rôle des ectomycorhizes dans l'utilisation de l'eau par les arbres forestiers », *Revue forestière française* (à lire en entier).
+**(6)** Mühlmann O., Göbl F., 2006, *Mycorrhiza* : *Lactarius deterrimus*, tenu pour strictement lié à *Picea abies* — l'article le trouve aussi sur un arbrisseau de montagne, d'où « guère que ».
 
 ---
 
