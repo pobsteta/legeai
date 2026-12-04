@@ -31,6 +31,8 @@ def bande(nom, px_cm, n_cm=None, mm=False, avec_piece=True, ref=600):
         d.text((x0 + px_cm + 12 * k, y), "1 mm", font=f, fill=SEP, anchor="lm")
     else:
         if n_cm is None: n_cm = int((W * 0.55) // px_cm)
+        if avec_piece:                                # la règle s'arrête avant la pièce : place pour « cm » et une marge
+            n_cm = max(1, min(n_cm, int((W - 30 * k - px_cm * 2.325 - 60 * k - x0) // px_cm)))
         for i in range(n_cm):
             d.rectangle([x0 + i * px_cm, y - 6 * k, x0 + (i + 1) * px_cm, y + 6 * k], fill=SEP if i % 2 == 0 else "white", outline=SEP, width=max(1, round(k)))
         for i in range(0, n_cm + 1, 5 if n_cm >= 10 else 1):
