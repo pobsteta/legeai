@@ -24,6 +24,7 @@
 - **Les cartes de type Cassini** (fond de papier ancien, cadre à damier : pages 6-7, 30, 46, 58 dans ce tome) sont **systématiquement posées sur toute la largeur de la page**, jamais réduites pour laisser place à autre chose.
 - **Les vues de l'arbre suivi en saison** (pages 8, 13, 18, 23) sont **seules sur une page complète**, la page de droite : l'image et sa légende, sans bulle ni autre image.
 - **Page 50** : pas d'illustration (décision de l'auteur, 4 décembre 2026). Le douglas n'a pas de toponyme : la carte du gabarit n'a pas lieu d'être, et l'image de remplacement est retirée. Les quatre bulles du Jacques sont à gauche, sous le texte ; la page 51 vient en face, sur la page de droite.
+- **Page 49** : l'image « le grimoire, page blanche ; le carnet de Douglas » est remplacée par l'arbre que décrit Douglas, un voyageur à son pied (décision de l'auteur, 4 décembre 2026) : l'image doit montrer le douglas.
 - **Page 51** : pas d'illustration non plus (même date). La colonne « Images » demandait des « schémas redessinés » ; la figure des cinq blocs ne faisait que répéter le texte. Le texte et ses bulles tiennent sur une seule page, en face de la page 50.
 
 Les sources numérotées [n] renvoient à la liste en fin de document. **(à sourcer)** : à asseoir sur une référence avant la rédaction ; **(à vérifier sur place)** : ce que seule la visite de l'auteur peut fixer.

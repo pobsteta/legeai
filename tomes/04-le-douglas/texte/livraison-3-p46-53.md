@@ -112,7 +112,7 @@ C'est le premier arbre de cette collection devant lequel le grimoire se tait.
 
 **Aujourd'hui.** Six pieds font un peu plus de 1,80 m ; cent soixante pieds, près de 49 mètres. Douglas le range parmi les pins, du côté des sapins : on sait depuis 1867 qu'il n'est ni l'un ni l'autre (pages 6-7). *Cité comme histoire, pas comme conseil.*
 
-**[Légende]** À gauche, le grimoire ouvert sur une page vide. À droite, un carnet de voyage, une plume, une graine ailée.
+**[Légende]** L'arbre que décrit David Douglas : très haut, très droit, en pyramide ; au pied, un voyageur et son carnet, au bord d'un fleuve. Dessin d'après ses deux phrases, pas d'après un arbre mesuré : à l'échelle de ses chiffres, l'homme serait plus de deux fois plus petit.
 
 **[Bulle]** « Hildegarde ne dit rien. Elle a une excuse : l'Amérique. »
 

@@ -66,3 +66,4 @@ Huit images de plus (1 080 crédits ; 6 345 en tout pour le tome). Trois remplac
 - **Page 33** : la plantation en rangs refaite en format vertical, sur toute la hauteur de la page (`mEnGfznhJQ`, d'après `DoNSA95pcl`, 135 crédits ; 7 020 en tout). L'ancienne est dans `images/ecartes/`.
 - **Page 44** : les trois silhouettes refaites en format vertical, l'une au-dessus de l'autre (`w4QE6Jb7EI`, d'après `0eyL3AFTfW`, 135 crédits ; 7 155 en tout). L'ancienne est dans `images/ecartes/`.
 - **Pages 40-41** : les deux immeubles (image déjà verticale) passent sur toute la hauteur de la page.
+- **Page 49** : le grimoire et le carnet (`EbV2Bf7uuO`, dans `images/ecartes/`) sont remplacés par l'arbre que décrit David Douglas, un voyageur au pied (`cpO7IWv0eP`, 135 crédits ; 7 290 en tout). L'homme est dessiné environ deux fois et demie trop grand par rapport aux chiffres de Douglas ; la légende le dit.
