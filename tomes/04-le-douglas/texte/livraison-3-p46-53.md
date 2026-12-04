@@ -141,15 +141,13 @@ Il a pourtant ses arbres à nom propre : à Renaison, le plus haut s'appelle le 
 
 **L'homme.** David Douglas est mort à Hawaï en 1834 (2).
 
-**[Légende]** Quatre étiquettes pour un seul arbre.
-
 **[Bulle]** « Un nom d'homme pour un arbre. On ne m'a jamais proposé. Il existe pourtant des geais remarquables. »
 
-**[Bulle]** « Pas un village à son nom. Les cartes étaient pleines quand il est arrivé. »
+**[Bulle — page de droite]** « Pas un village à son nom. Les cartes étaient pleines quand il est arrivé. »
 
 **[Bulle]** « Tsuga : un mot japonais dans un nom latin, pour un arbre d'Amérique. Il a voyagé jusque sur le papier. »
 
-**[Bulle]** « À Renaison, le plus haut s'appelle le Douglas Président. Un nom d'homme, puis un titre. »
+**[Bulle — page de droite]** « À Renaison, le plus haut s'appelle le Douglas Président. Un nom d'homme, puis un titre. »
 
 **(1)** Roannais Tourisme [17].
 **(2)** Oregon Encyclopedia, « David Douglas » [21].

@@ -928,7 +928,21 @@ def build():
             titre_lignes.clear(); droite.clear(); bulles_droite.clear()
             return
         if not droite:
-            if bulles_droite:
+            if bulles_droite and os.environ.get("LEGEAI_BULLES_DROITE_SEULES"):
+                # page du livre sans image : les bulles « page de droite » occupent seules la page de droite,
+                # centrées dans la hauteur (tome 4, page 50)
+                Hd = PAGE_H - TM - BM
+                bl = bulles_de_droite()
+                plat = []
+                for fl in bl:
+                    plat.extend(fl._content if isinstance(fl, KeepTogether) else [fl])
+                cadre = Table([[KeepInFrame(W, Hd - 4, plat, mode="shrink")]], colWidths=[W], rowHeights=[Hd - 4])
+                cadre.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("LEFTPADDING", (0, 0), (-1, -1), 0),
+                                           ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("TOPPADDING", (0, 0), (-1, -1), 0),
+                                           ("BOTTOMPADDING", (0, 0), (-1, -1), 0)]))
+                story.append(DocIf("(doc.page + %d) %% 2 == 0" % (ARGS.premiere_page - 1), [PageBreak(), cadre], bl))
+                bulles_droite.clear()
+            elif bulles_droite:
                 story.extend(bulles_de_droite(decalage=len(bulles_page) + paroles_page))
             return
         H = PAGE_H - TM - BM

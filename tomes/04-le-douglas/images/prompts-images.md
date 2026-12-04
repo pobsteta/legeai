@@ -55,3 +55,4 @@ Huit images de plus (1 080 crédits ; 6 345 en tout pour le tome). Trois remplac
 - **Page 25 (rondelle)** : dates du dossier posées par `outils/rondelle_dates_tome4.py` (1842, 1872, 1892, 1950, 1978, 2006, 2011, 2013, 2025), comme sur un douglas planté en 1842 et scié en 2025. Schéma, pas mesure.
 - **Page 30 (quatre cercles)** : fond ajouté, une futaie de douglas vue du ciel (`SyEmcSwUb8`, 135 crédits ; 6 480 en tout), éclairci sous le schéma. Dessin d'après description.
 - **Pages 8, 13, 18, 23** : la vue de saison est seule sur la page de droite, avec sa légende.
+- **Page 50** : figure « quatre étiquettes » retirée de la maquette à la demande de l'auteur (le fichier reste dans `images/`). La page de droite porte deux bulles (`LEGEAI_BULLES_DROITE_SEULES=1`).
