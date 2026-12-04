@@ -196,9 +196,7 @@ Les notes, en fin de volume, donnent à chaque chiffre son auteur et son année 
 
 **Images.** Les illustrations de ce livre sont des dessins générés avec un outil d'intelligence artificielle (Magnific) d'après les descriptions de l'auteur et sous sa direction, puis contrôlés sur ses photographies de référence et sur la *Flore forestière française*. Les schémas marqués « d'après description » (pages 38, 39, 40) n'ont pas de modèle photographique. Les cartes et les graphiques sont dessinés en vectoriel d'après les données citées.
 
-**[Bulle]** « Chaque chiffre a son auteur. Quand je n'en avais pas, on a laissé la case vide. Vous en avez vu plusieurs. »
-
-**[Bulle — page de droite]** « Beaucoup de sources américaines. C'est normal : son état civil est là-bas. »
+**[Page libre — Citation]** « J'ay seulement faict icy un amas de fleurs estrangeres, n'y ayant fourny du mien, que le filet à les lier. » — Montaigne, *Essais*, livre III, chapitre 12 (1588)
 
 ---
 
