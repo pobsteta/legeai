@@ -122,24 +122,7 @@ Les cônes vides pendent encore. Les dernières graines tombent (1). Sous la lit
 
 **[Légende]** Un bourgeon de douglas, en grand, entre ses deux bourgeons latéraux : pointu comme un crayon taillé.
 
-**[Parole du Jacques]**
-« Un an que je le regarde. Je fais le point.
-
-Nom : il en a trois, tous faux. Le vrai tient en deux mots latins, et le premier veut dire “faux”.
-
-Date d'entrée : 1827 en Grande-Bretagne, 1842 chez nous. Par bateau. Je cherche encore le nom du navire.
-
-Accompagnants : une mouche, une guêpe, une punaise. Aucun n'avait de billet.
-
-Moyens d'existence : sept cents millimètres de pluie par an, dont deux cents en été. Ressource non garantie.
-
-Profession : arbre de Noël à l'étranger, charpente ici.
-
-Signes particuliers : mou, sent l'orange, tire la langue.
-
-Il reste trois cases vides. De quoi vit-il sous terre ? Qui loge-t-il ? Fait-il souche ?
-
-Je tourne la page. Le carnet aussi. »
+**[Parole du Jacques]** « Un an que je le regarde. Je fais le point.<br/>Nom : il en a trois, tous faux. Le vrai tient en deux mots latins, et le premier veut dire “faux”.<br/>Date d'entrée : 1827 en Grande-Bretagne, 1842 chez nous. Par bateau. Je cherche encore le nom du navire.<br/>Accompagnants : une mouche, une guêpe, une punaise. Aucun n'avait de billet.<br/>Moyens d'existence : sept cents millimètres de pluie par an, dont deux cents en été. Ressource non garantie.<br/>Profession : arbre de Noël à l'étranger, charpente ici.<br/>Signes particuliers : mou, sent l'orange, tire la langue.<br/>Il reste trois cases vides. De quoi vit-il sous terre ? Qui loge-t-il ? Fait-il souche ?<br/>Je tourne la page. Le carnet aussi. »
 
 **[Bulle]** « Février. Le bourgeon est là, pointu, sec. Il attend. »
 

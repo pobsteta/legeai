@@ -291,7 +291,8 @@ cover_body = ParagraphStyle("cover_body", parent=body, fontSize=10, leading=14)
 
 # ---------- Mise en forme en ligne ----------
 def esc(s):
-    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    # le saut de ligne <br/> écrit dans le texte est conservé (Parole du Jacques en plusieurs lignes)
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("&lt;br/&gt;", "<br/>")
 
 
 def french_spaces(s):
