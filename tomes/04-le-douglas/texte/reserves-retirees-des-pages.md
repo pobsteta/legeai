@@ -1,0 +1,110 @@
+# Tome 4 — Réserves retirées des pages le 4 décembre 2026
+
+*À la demande de l'auteur pour le tome 3 : plus de texte entre crochets dans les pages. Rien n'est perdu : chaque réserve est ici, avec sa livraison et sa page.*
+
+- 1-p01-07, Page 2 : à choisir et à relever sur une édition
+- 1-p01-07, Page 3 : à choisir et à relever sur une édition
+- 1-p01-07, Page 3 : Date de plantation : à demander à l'ONF. Mesure plus récente : à chercher.
+- 1-p01-07, Pages 4-5 : à choisir et à relever sur une édition
+- 1-p01-07, Pages 4-5 : à contrôler sur la *Flore* : face inférieure, insertion sur le rameau, trace laissée après la chute
+- 1-p01-07, Pages 4-5 : Longueur à reprendre sur la *Flore*.
+- 1-p01-07, Pages 4-5 : « tombe entier » : à constater sur place et sur la *Flore*
+- 1-p01-07, Pages 6-7 : *tsuga*, mot japonais : à sourcer
+- 1-p01-07, Pages 6-7 : Dessin d'après description : pas de photo de l'auteur pour les deux derniers — à décider.
+- 1-p01-07, Pages 6-7 : à doubler
+- 1-p01-07, Pages 6-7 : « Rameaux séchés » : à sourcer.
+- 1-p01-07, Pages 6-7 : à relever proprement : deux espèces en Amérique, de deux à six en Asie selon les auteurs
+- 1-p08-12, Page 8 : un hêtre voisin, encore nu, donne la saison
+- 1-p08-12, Page 8 : à choisir et à relever sur une édition
+- 1-p08-12, Page 8 : à lire ; l'histoire de la forêt elle-même, des Ribeaupierre à l'État, reste à établir
+- 1-p08-12, Page 8 : à doubler : ONF
+- 1-p08-12, Page 9 : Date moyenne pour le douglas en France : à relever ; puis vos quatre dates sur le même rameau.
+- 1-p08-12, Page 9 : date moyenne du douglas à relever dans l'article
+- 1-p08-12, Page 10 : à vérifier sur la *Flore*
+- 1-p08-12, Page 10 : En France : avril-mai, à sourcer, puis à observer.
+- 1-p08-12, Page 10 : position à vérifier
+- 1-p08-12, Page 11 : taille à sourcer
+- 1-p08-12, Page 11 : Est-elle à Ribeauvillé ? À chercher sur les branches basses : aiguilles coudées, violacées.
+- 1-p08-12, Page 11 : La mouche adulte : à dessiner seulement si l'auteur la photographie.
+- 1-p08-12, Page 12 : régime du geai au printemps : à sourcer — tome 1
+- 1-p08-12, Page 12 : à choisir et à relever sur une édition
+- 1-p08-12, Page 12 : étude d'origine à relever avant de garder la phrase
+- 1-p13-17, Page 13 : à vérifier sur place et sur la *Flore*
+- 1-p13-17, Page 13 : les voisins qui se voient : à relever sur place
+- 1-p13-17, Page 14 : À Ribeauvillé : combien de pluie reçoit la forêt, à quelle altitude est l'arbre, sur quel sol ? La plaine au pied du versant passe pour l'une des plus sèches de France — à sourcer avant d'en écrire un mot.
+- 1-p13-17, Page 14 : référence à compléter
+- 1-p13-17, Page 15 : À faire sur un jeune sujet, mètre posé ; la règle « un étage par an » à vérifier sur la *Flore*.
+- 1-p13-17, Page 15 : À doubler d'une source botanique.
+- 1-p13-17, Page 16 : à choisir et à relever sur une édition
+- 1-p13-17, Page 17 : En France, à Ribeauvillé : à observer.
+- 1-p13-17, Page 17 : à choisir et à relever sur une édition
+- 1-p18-22, Page 18 : deux par écaille : à vérifier sur la *Flore*
+- 1-p18-22, Page 18 : les feuillus voisins en couleur
+- 1-p18-22, Page 20 : mode d'alimentation : à sourcer
+- 1-p18-22, Page 20 : À sourcer pour la France ; cônes rongés à chercher au pied du douglas de Ribeauvillé. S'il n'y en a pas, le dire.
+- 1-p18-22, Page 20 : à lire avant de garder la phrase
+- 1-p18-22, Page 20 : À dessiner d'après les photos de l'auteur ; sinon, renoncer à la guêpe.
+- 1-p18-22, Page 21 : Et à Ribeauvillé ? Des semis au pied des grands, en lisière, sur les talus : à chercher, à compter, à photographier.
+- 1-p18-22, Page 22 : D'après photo.
+- 1-p18-22, Page 22 : à choisir et à relever sur une édition
+- 1-p23-27, Page 23 : à trouver
+- 1-p23-27, Page 24 : à sourcer : interprofession du sapin de Noël ; à défaut, le dire
+- 1-p23-27, Page 24 : Dessin libre, sans photo d'autrui.
+- 1-p23-27, Page 25 : couleurs et largeur de l'aubier : à sourcer sur le référentiel France Douglas [18
+- 1-p23-27, Page 25 : à vérifier sur une souche, avec le forestier
+- 1-p23-27, Page 25 : à accorder avec le tome 3
+- 1-p23-27, Page 26 : à accorder avec le tome 2
+- 1-p23-27, Page 26 : à quel âge elle apparaît : à sourcer
+- 1-p23-27, Page 26 : épaisseur de l'écorce des vieux sujets : à relever dans [5
+- 1-p23-27, Page 26 : À Ribeauvillé : quelle écorce porte le grand douglas, à hauteur d'homme ? Épaisseur d'une côte, profondeur d'une crevasse, à la règle.
+- 1-p23-27, Page 27 : Au pied du grand douglas : des semis ? Les compter une dernière fois avant le printemps.
+- 2-p28-39, Page 28 : deux par écaille : à vérifier sur la *Flore*
+- 2-p28-39, Page 29 : procédés : à relever dans [8
+- 2-p28-39, Page 29 : À photographier si une visite est possible ; sinon, pas d'image.
+- 2-p28-39, Page 30 : lieu à trouver
+- 2-p28-39, Page 30 : route du navire : à sourcer avant de la tracer
+- 2-p28-39, Page 31 : nombre : à vérifier sur la *Flore*
+- 2-p28-39, Page 31 : À Ribeauvillé : y a-t-il des semis ? Où : sous les grands, en lisière, sur les talus ? C'est la réponse à la troisième case.
+- 2-p28-39, Page 32 : frottis : à sourcer
+- 2-p28-39, Page 33 : D'après photos : à prendre en Lorraine.
+- 2-p28-39, Page 34 : à doubler d'une source forestière
+- 2-p28-39, Page 35 : À photographier de septembre à novembre, à faire nommer. Aucun champignon ne sera dessiné sans une photo de l'auteur prise sous cet arbre et sans vérification sur la référence de la collection. Le bolet de Lake et le laccaire bicolore n'ont pas de fiche sur les-champignons.fr : société mycologique, ou pas de dessin.
+- 2-p28-39, Page 38 : ce qu'il mange : à relever dans [6
+- 2-p28-39, Page 38 : à sourcer
+- 2b-p40-45, Pages 40-41 : Lesquels : à sourcer, ou à noter sur place — roitelets, mésange noire, bec-croisé ?
+- 2b-p40-45, Pages 42-43 : Pas de dessin sans photo de l'auteur et sans vérification : le laccaire bicolore n'a pas de fiche sur la référence de la collection.
+- 2b-p40-45, Pages 42-43 : des oiseaux : à sourcer
+- 2b-p40-45, Pages 42-43 : à choisir et à relever sur une édition
+- 2b-p40-45, Page 44 : Un douglas de parc à photographier : lequel ?
+- 2b-p40-45, Page 44 : Le grand douglas de Ribeauvillé est-il de ceux-là ? Voisins à relever sur place.
+- 2b-p40-45, Page 45 : D'après photo de l'auteur à Ribeauvillé.
+- 3-p46-53, Page 46 : quand : à relever dans [9
+- 3-p46-53, Page 46 : à placer d'après [9
+- 3-p46-53, Page 47 : et l'on en attend une meilleure tenue au sec : à relire dans [3
+- 3-p46-53, Page 47 : carte à construire sur une source climatique ; sans elle, pas de trait
+- 3-p46-53, Page 48 : à vérifier : pic des plantations du Fonds forestier national
+- 3-p46-53, Page 48 : À trouver ; le photographe doit être mort depuis plus de soixante-dix ans. Sinon : une charpente de douglas, d'après photo de l'auteur.
+- 3-p46-53, Page 48 : à choisir et à relever sur une édition
+- 3-p46-53, Page 50 : à vérifier
+- 3-p46-53, Page 51 : À confirmer à la lecture.
+- 3-p46-53, Page 51 : à lire avant d'en dire plus
+- 3-p46-53, Page 52 : **À compléter avec les résultats 2026 de l'IGN, pour le douglas seul** : la mortalité, la part d'arbres altérés. Sans ces deux chiffres, la page ne dit que la moitié de ce qu'elle doit dire.
+- 3-p46-53, Page 53 : À construire sur les données citées par [8
+- 4-p54-64, Page 54 : hauteur, tour : mesures de l'auteur
+- 4-p54-64, Page 55 : Ce que sentent le sapin et l'épicéa : à accorder avec les tomes 2 et 3, puis à vérifier nez en main.
+- 4-p54-64, Page 56 : QR codes à poser : le débourrement en accéléré ; le vent dans les douglas de Ribeauvillé ; les photos d'origine.
+- 4-p54-64, Page 58 : Accès, parcelle, sentier : à fixer avec l'ONF. Position par le géocodeur de l'IGN.
+- 4-p54-64, Page 58 : À localiser.
+- 4-p54-64, Page 58 : Aucun point n'est posé sans position vérifiée.
+- 4-p54-64, Page 59 : à choisir et à relever sur une édition
+- 4-p54-64, Pages 60-61 : et la seconde référence, à choisir
+- 4-p54-64, Pages 60-61 : année et volume à relever
+- 4-p54-64, Pages 60-61 : Références incomplètes à compléter : sources 7, 10, 11, 27, 35, 37, 41 du chemin de fer.
+- 4-p54-64, Pages 60-61 : et 2026
+- 4-p54-64, Pages 60-61 : Les auteurs des citations : à lister quand elles seront posées. Aucune ne l'est.
+- 4-p54-64, Pages 60-61 : Carte postale de Ribeauvillé, page 23 ; photographie de bûcherons, page 48 : à créditer si elles sont trouvées.
+- 4-p54-64, Page 62 : Si du courrier est arrivé pour les tomes 1 à 3 avant l'impression : une ou deux réponses ici, avec le prénom du lecteur.
+- 4-p54-64, Page 63 : Teaser à écrire quand le chemin de fer du tome 5 sera ouvert. Rien n'y est affirmé sans source : la phrase sur le douglas, au tome 3, a dû attendre le tome 4 pour être vérifiée. Pistes, toutes à sourcer : un tronc qui change de couleur en montant ; l'un des arbres les plus répandus du monde ; un pin d'ici, cette fois.
+- 4-p54-64, Page 63 : titre à valider
+- 4-p54-64, Page 63 : ISBN, dépôt légal.
+- 4-p54-64, Page 63 : Couleurs et formes à contrôler sur la *Flore* avant le dessin.

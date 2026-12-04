@@ -1,0 +1,285 @@
+{
+ "_doc": "Images de la maquette du tome 4, par page. Pages absentes : cadre « image à produire ». 39 images générées et 8 figures vectorielles du 4 décembre 2026 ; voir images/prompts-images.md.",
+ "1": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p01-graine-ailee_LwveEqmswO.jpg"
+  ],
+  "hauteur_mm": 70
+ },
+ "2": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p02-jacques-tampon_0eyL3SeTfW.jpg"
+  ],
+  "hauteur_mm": 70
+ },
+ "3": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p03-jacques-cone-grand-douglas_KLo0mQqkqp.jpg"
+  ],
+  "hauteur_mm": 125
+ },
+ "4-5": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p04-05-rameau-bourgeon-cone_5jBctFmKxe.jpg"
+  ],
+  "hauteur_mm": 130
+ },
+ "8": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p08-douglas-fin-d-hiver_XmRJGeABfo.jpg"
+  ],
+  "une_par_page": true
+ },
+ "9": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p09-debourrement_cpOj9cl0eP.jpg"
+  ],
+  "hauteur_mm": 60
+ },
+ "10": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p10-fleurs_xSmDCsGjfW.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "11": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p11-aiguilles-a-galle_yibvr6ePW9.jpg"
+  ],
+  "hauteur_mm": 90
+ },
+ "12": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p12-jacques-branche_gOCBbhgSXO.jpg"
+  ],
+  "hauteur_mm": 60
+ },
+ "13": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p13-douglas-ete_dt37GmpXSL.jpg"
+  ],
+  "une_par_page": true
+ },
+ "14": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p14-racines-pivot-galette_5jBcmlbKxe.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "15": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p15-jeune-douglas-etages_fH0RpkYCDY.jpg"
+  ],
+  "hauteur_mm": 120
+ },
+ "16": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p16-plantation-rougissement_UPu8bRowny.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "17": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p17-cone-mur_DoNSZEVpcl.jpg"
+  ],
+  "hauteur_mm": 90
+ },
+ "18": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p18-douglas-octobre_nVw14D4YQD.jpg"
+  ],
+  "une_par_page": true
+ },
+ "19": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p19-cone-bractee-souris_gOCBqNBSXO.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "21": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p21-cone-ouvert-graines_3zjFUVfREY.jpg"
+  ],
+  "hauteur_mm": 115
+ },
+ "22": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p22-sol-aiguilles-cone_EbV2XsYuuO.jpg"
+  ],
+  "hauteur_mm": 90
+ },
+ "23": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p23-douglas-janvier_CqTZdliEEy.jpg"
+  ],
+  "une_par_page": true
+ },
+ "24": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p24-douglas-de-noel_MB9gZQaDCm.jpg"
+  ],
+  "hauteur_mm": 120
+ },
+ "25": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p25-rondelle_gOCBqncSXO.jpg"
+  ],
+  "hauteur_mm": 90
+ },
+ "26": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p26-deux-ecorces_KLo0v3Rkqp.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "27": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p27-bourgeon_nVw14uTYQD.jpg"
+  ],
+  "hauteur_mm": 80
+ },
+ "28": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p28-graine-ecaille-cone-coupe_N21ElIS6D9.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "30": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p30-quatre-cercles.png"
+  ],
+  "hauteur_mm": 110
+ },
+ "31": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p31-de-la-graine-au-jeune-arbre_tCz9T70mZJ.jpg"
+  ],
+  "hauteur_mm": 70
+ },
+ "32": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p32-plant-herbe-chevreuil_s7adFM8l8e.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "33": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p33-plantation-en-rangs_DoNSA95pcl.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "34": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p34-douglas-adulte-personne_ks8TfIY16B.jpg"
+  ],
+  "une_par_page": true
+ },
+ "35": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p35-coupe-du-sol-mycorhizes_BhZOWGFoQR.jpg"
+  ],
+  "hauteur_mm": 130
+ },
+ "36": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p36-echelle-des-vies.png"
+  ],
+  "hauteur_mm": 130
+ },
+ "38": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p38-vieux-douglas-amerique_VX4lZ3EMMU.jpg"
+  ],
+  "hauteur_mm": 130
+ },
+ "39": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p39-tronc-brule-vivant_9ZkCll0NYZ.jpg"
+  ],
+  "hauteur_mm": 120
+ },
+ "40-41": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p40-41-deux-immeubles_SyEo5kcUb8.jpg"
+  ],
+  "hauteur_mm": 150
+ },
+ "44": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p44-trois-silhouettes_0eyL3AFTfW.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "45": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p45-sous-les-douglas_xSmDu54jfW.jpg"
+  ],
+  "hauteur_mm": 125
+ },
+ "48": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p48-charpente_LwveF1rswO.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "49": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p49-grimoire-et-carnet_EbV2Bf7uuO.jpg"
+  ],
+  "hauteur_mm": 90
+ },
+ "51": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p51-cinq-blocs.png"
+  ],
+  "hauteur_mm": 55
+ },
+ "52": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p52-graphique-ign.png"
+  ],
+  "hauteur_mm": 75
+ },
+ "54": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p54-fiche-mon-douglas.png"
+  ],
+  "une_par_page": true
+ },
+ "55": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p55-trois-rameaux_VX4lZVjMMU.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "57": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p57-grille-douze-glands.png"
+  ],
+  "hauteur_mm": 45
+ },
+ "58": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p58-carte-douglas-a-voir.png"
+  ],
+  "hauteur_mm": 125
+ },
+ "62": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p62-jacques-bureau_tCz9MalmZJ.jpg"
+  ],
+  "hauteur_mm": 90
+ },
+ "63": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p63-pin-sylvestre_tCz9MCSmZJ.jpg"
+  ],
+  "hauteur_mm": 90
+ },
+ "64": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p64-les-25-dos.png"
+  ],
+  "hauteur_mm": 65
+ }
+}
