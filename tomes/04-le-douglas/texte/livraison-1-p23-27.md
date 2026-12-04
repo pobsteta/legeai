@@ -74,7 +74,7 @@ Cette frontière compte pour les charpentiers. Chez tous les bois, quand on parl
 
 **[Encadré — Chez l'épicéa]** *Pas de cœur coloré chez l'épicéa : sa souche est d'une seule teinte, claire (tome 3, page 25).*
 
-**[Légende]** Une rondelle de douglas : l'écorce, la couronne claire de l'aubier, le cœur rose, la moelle au centre. Les cernes sont larges au centre, plus serrés au bord. Les dates du dossier sont posées comme sur un douglas planté en 1842, l'année du premier douglas de France, et scié en 2025 : c'est un schéma, pas une mesure. La teinte du dessin est forcée ; pas d'échelle.
+**[Légende]** Une rondelle de douglas, dessinée cerne par cerne : l'écorce, la couronne claire de l'aubier, le cœur rose. Elle a cinquante cernes : c'est un douglas de plantation, planté en 1975 et coupé en 2025. Un cerne sur dix est tracé plus fort, avec son année. Chaque date du dossier est posée sur le cerne de son année : comptez. Schéma : la largeur des cernes et celle de l'aubier ne sont pas des mesures.
 
 **[Bulle]** « Date de naissance : comptez vous-même. C'est la seule pièce du dossier qu'il a écrite de sa main. »
 
