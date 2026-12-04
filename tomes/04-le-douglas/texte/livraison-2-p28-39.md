@@ -14,11 +14,19 @@ Le douglas ne fait pas de fruit. Il fait un cône : des écailles de bois autour
 
 La graine est petite, soudée à une aile. Il en faut entre 51 000 et 132 000 pour faire un kilo, selon l'endroit d'où vient l'arbre ; les plus grosses sont celles de Californie (1).
 
-**[Légende]** Une graine dans son aile, grossie cinq fois ; une écaille et sa bractée, vues de dessous ; un cône coupé en long. Règle en centimètres, pièce de 1 €.
+**[Légende]** À gauche, une graine dans son aile, grossie. Au milieu, une écaille vue de dessous, ses deux graines en place, sa bractée derrière : grossie aussi. À droite, un cône coupé en long : la règle et la pièce de 1 € sont à son échelle.
 
 **[Bulle]** « Cent mille au kilo. Un gland en vaut quelques centaines. Je sais lequel remplit un geai. »
 
-**[Bulle — page de droite]** « Une écaille, une languette, deux graines. Tout est rangé. On voit qu'il a voyagé en caisse. »
+**[Bulle]** « Une écaille, une languette, deux graines. Tout est rangé. On voit qu'il a voyagé en caisse. »
+
+**[Bulle]** « Il ne fait pas de fruit : il fait un cône. Les graines sont nues, sous les écailles. »
+
+**[Bulle]** « Une graine, une aile. Le vent s'occupe du reste. »
+
+**[Bulle]** « Les plus grosses sont celles de Californie. Je n'irai pas vérifier. »
+
+**[Bulle]** « Derrière chaque écaille, une languette à trois pointes. On ne s'en lasse pas. »
 
 **(1)** Hermann et Lavender, 1990 [5].
 
@@ -36,13 +44,15 @@ C'est trop peu et trop tard pour qui veut planter des millions d'arbres. Alors o
 
 Les premières graines de verger se vendent au milieu des années 1990. Depuis 2011, la France n'importe plus une seule graine de douglas, et elle en vend à ses voisins (2). Chaque année, 500 à 700 kilos de graines sont semés ; il en sort plus de dix millions de plants (2).
 
-**[Légende]** Un verger à graines : des douglas bas, larges, en lignes espacées.
+**[Légende]** Un verger à graines : des douglas bas, larges, branchus jusqu'au sol, en lignes espacées. Dessin d'après description : la cime coupée et la nacelle sont des suppositions du dessinateur.
 
 **[Bulle]** « Dix millions de plants par an. Je plante quelques milliers de chênes dans l'année, et personne ne me paie. »
 
 **[Bulle]** « Fait-il souche ? Pour l'instant, on la fait pour lui. Je laisse la case ouverte. »
 
-**[Page libre — Citation]** « Non seulement les forêts du Nouveau-Monde furent remplies de ses malheurs, mais il les porta jusque sur les rivages de la France. » — Chateaubriand, *Atala*, prologue (1801)
+**[Bulle]** « Huit vergers, 92 hectares, 1 500 arbres choisis un à un. On l'a pris au sérieux. »
+
+**[Bulle]** « Plus une graine importée depuis 2011. Sur ce point, ses papiers sont en règle. »
 
 **(1)** Hermann et Lavender, 1990 [5].
 **(2)** Sanchez L., Bastien J.-C., INRAE, 2022 [8].
@@ -71,7 +81,7 @@ C'est par la graine qu'un arbre se déplace. Les trois premiers tomes ont dessin
 
 La suite est une courbe : 304 000 hectares fin 1992 (4) ; 404 000 vers 2015 (6) ; 443 000 aujourd'hui, dont 300 000 où il pousse seul (2). On en replante environ 7 000 hectares par an : c'est le deuxième résineux de reboisement, derrière le pin maritime (5).
 
-**[Légende]** Les quatre cercles autour de l'arbre mère, sans échelle. Le quatrième sort de la page : une carte, du fleuve Columbia à l'Europe.
+**[Légende]** Les quatre cercles autour de l'arbre mère, sans échelle. Le quatrième sort de la page : le bateau.
 
 **[Bulle]** « Le troisième cercle, c'est moi. Le quatrième a des voiles. »
 
@@ -96,11 +106,19 @@ La graine germe au printemps. La tigelle se déplie et soulève la graine hors d
 
 La première année, le semis se trouve bien d'une ombre légère. Ensuite, il lui faut la pleine lumière (1). Ce n'est pas le sapin du tome 2, qui attend des dizaines d'années sous ses parents.
 
-**[Légende]** De la graine au jeune arbre : la graine ailée, la plantule coiffée de sa graine, la couronne de cotylédons, un semis de dix ans.
+**[Légende]** De la graine au jeune arbre : la graine ailée ; la plantule qui soulève sa graine ; la couronne de cotylédons ; un jeune douglas. Les quatre dessins ne sont pas à la même échelle.
 
 **[Bulle]** « De l'ombre un an, du soleil ensuite. Il sait ce qu'il veut, et il change d'avis au bon moment. »
 
-**[Bulle — page de droite]** « Un semis sous un grand : la preuve qu'il fait souche. Pas de semis : la preuve de rien. Je cherche encore. »
+**[Bulle]** « Un semis sous un grand : la preuve qu'il fait souche. Pas de semis : la preuve de rien. Je cherche encore. »
+
+**[Bulle]** « La tige se déplie et soulève la graine. Il naît coiffé. »
+
+**[Bulle]** « Une couronne de fines aiguilles : ses toutes premières. »
+
+**[Bulle]** « Le sapin attend des dizaines d'années à l'ombre. Lui, un an. »
+
+**[Bulle]** « Chaque semis que je trouve, je le compte. C'est ma troisième case. »
 
 **(1)** Hermann et Lavender, 1990 [5].
 
@@ -120,11 +138,17 @@ La première année, le semis se trouve bien d'une ombre légère. Ensuite, il l
 
 **Le rougissement.** En moyenne montagne, des plantations de quatre à dix ans roussissent d'un coup au printemps ; jusqu'à la moitié des tiges peuvent y passer (2).
 
-**[Légende]** Un jeune douglas au centre ; autour, ses six dangers : l'herbe haute, le chevreuil, l'hylobe sur une tige rongée, une pousse gelée, un sol craquelé, un plant roux.
+**[Légende]** Un jeune plant dans l'herbe haute, sur une coupe ; un chevreuil broute sa pousse. Deux des six dangers de cette page.
 
 **[Bulle]** « Six dangers. Le chevreuil et l'hylobe sont d'ici. Ils n'ont pas demandé ses papiers avant de mordre. »
 
-**[Bulle — page de droite]** « L'hylobe mangeait de l'épicéa. On lui sert du douglas. Il n'a pas fait la différence. »
+**[Bulle]** « L'hylobe mangeait de l'épicéa. On lui sert du douglas. Il n'a pas fait la différence. »
+
+**[Bulle]** « L'herbe, les trois ou quatre premières années. Le plus petit danger est le plus têtu. »
+
+**[Bulle]** « Le gel de printemps prend la pousse de ceux qui s'ouvrent trop tôt. »
+
+**[Bulle]** « Jusqu'à la moitié des tiges, dans une plantation qui roussit. Je recopie, je ne m'habitue pas. »
 
 **(1)** de Champs J. [7].
 **(2)** Ministère de l'Agriculture, fiche douglas vert, 2025 [3].
@@ -141,11 +165,17 @@ Puis viennent les **éclaircies** : on enlève un arbre sur quelques-uns pour la
 
 Cinquante à soixante-dix ans. Là-bas, à cet âge, un douglas commence sa vie.
 
-**[Légende]** La même plantation à trois âges : cinq ans, les plants dans l'herbe ; vingt-cinq ans, les rangs fermés, le sol nu ; soixante ans, les troncs espacés, la lumière revenue.
+**[Légende]** Une plantation de douglas d'une trentaine d'années, vue de l'intérieur : les rangs, les troncs tous pareils, les branches basses mortes restées en place, le sol nu.
 
 **[Bulle]** « En rang, même âge, même taille. On dirait une file d'attente au guichet. Le mien. »
 
-**[Bulle — page de droite]** « Coupé à soixante ans. Dans son pays, il en vivrait cinq cents. Je note l'écart, je ne juge pas. »
+**[Bulle]** « Coupé à soixante ans. Dans son pays, il en vivrait cinq cents. Je note l'écart, je ne juge pas. »
+
+**[Bulle]** « De 600 à 1 600 arbres par hectare. Au début, cela fait du monde. »
+
+**[Bulle]** « Il ne perd pas seul ses branches basses. On les lui coupe à la scie. »
+
+**[Bulle]** « De 350 à 600 mètres cubes à l'hectare, à la coupe. C'est pour cela qu'il est là. »
 
 **(1)** de Champs J. [7].
 **(2)** CNPF, fiche « Le douglas » [19].
@@ -164,11 +194,17 @@ Et là-bas ? Le plus haut douglas jamais mesuré faisait 100,5 mètres (2). De t
 
 Un douglas donne ses premiers cônes vers douze à quinze ans (2).
 
-**[Légende]** Le grand douglas en entier, une personne debout à son pied. En marge, à la même échelle : Ribeauvillé, Renaison, le record d'Amérique.
+**[Légende]** Un douglas de soixante mètres, une personne debout à son pied. Dessin d'après description : il laissera la place à la photographie du douglas de Ribeauvillé.
 
 **[Bulle]** « Soixante mètres. Je monte en quatre fois, et je ne regarde pas en bas. »
 
-**[Bulle — page de droite]** « Taille : un mètre soixante-dix pour vous, soixante mètres pour lui. Sur une carte d'identité, ça ne rentre pas. »
+**[Bulle]** « Taille : un mètre soixante-dix pour vous, soixante mètres pour lui. Sur une carte d'identité, ça ne rentre pas. »
+
+**[Bulle]** « 60,50 mètres en 2013, mesurés au ruban depuis la cime. Quelqu'un est monté. Pas moi. »
+
+**[Bulle]** « À Renaison, 66,60 mètres. Le record lui échappe de six mètres. »
+
+**[Bulle]** « Là-bas, cent mètres et demi pour le plus haut jamais mesuré. Ici, il est encore jeune. »
 
 **(1)** Petzl / En Quête d'Arbres, 2014 ; Roannais Tourisme ; presse de juin 2025 [17]. Sources non forestières : à doubler.
 **(2)** Hermann et Lavender, 1990 [5].
@@ -212,15 +248,17 @@ Un même champignon peut tenir les racines de plusieurs arbres. Ce qui passe de 
 
 **Cette page ne sert pas à la cueillette.**
 
-**[Légende]** Coupe du sol sous le douglas. À gauche, le pivot et les racines ; une radicelle grossie, dans son manchon, avec une barre d'un millimètre. À droite, les filaments du champignon dans la terre, et, en surface, les champignons que l'auteur aura photographiés sous l'arbre.
+**[Légende]** Coupe du sol sous un douglas : les racines, leurs radicelles gainées d'un manchon clair, et les filaments du champignon dans toute la terre. En médaillon, une radicelle dans son manchon, très grossie. Aucun champignon n'est dessiné en surface : il y faudra les photographies de l'auteur.
 
 **[Bulle]** « Première case : de quoi vit-il sous terre ? Réponse : d'un contrat. Sucre contre eau. Je n'ai pas vu les signatures. »
 
 **[Bulle]** « Quatrième clandestin au dossier. Celui-là, on dirait qu'il l'a fait venir. »
 
-**[Bulle — page de droite]** « Deux mille associés possibles, là-bas. Ici, il a fallu refaire connaissance avec les voisins. »
+**[Bulle]** « Deux mille associés possibles, là-bas. Ici, il a fallu refaire connaissance avec les voisins. »
 
-**[Bulle — page de droite]** « Je cache mes glands dans ce sol-là. Je sais ce qu'il y a dedans : des fils, partout. »
+**[Bulle]** « Je cache mes glands dans ce sol-là. Je sais ce qu'il y a dedans : des fils, partout. »
+
+**[Bulle]** « En pépinière, il s'en passe presque. En forêt, non. Il le paie une fois planté. »
 
 **[Page libre — Citation]** « Bientôt la vase les cimente, les lianes les enchaînent, et des plantes, y prenant racine de toutes parts, achèvent de consolider ces débris. » — Chateaubriand, *Atala*, prologue (1801)
 
@@ -250,7 +288,13 @@ Entre les deux marques, il y a tout ce que l'on ne sait pas encore de lui chez n
 
 **[Bulle]** « Deux marques pour un seul arbre. La première est son âge. La seconde, celui de ses papiers. »
 
-**[Bulle — page de droite]** « Le chêne sourit, le sapin attend. Lui regarde sa barre : elle est presque toute en pointillé. »
+**[Bulle]** « Le chêne sourit, le sapin attend. Lui regarde sa barre : elle est presque toute en pointillé. »
+
+**[Bulle]** « Là-bas, plus de cinq cents ans, parfois plus de mille. »
+
+**[Bulle]** « Ici, le premier date de 1842. Faites le compte : pas deux siècles. »
+
+**[Bulle]** « Sur cette échelle, c'est le seul à avoir deux adresses. »
 
 **(1)** Hermann et Lavender, 1990 [5].
 **(2)** de Champs J. [7].
@@ -265,9 +309,19 @@ En France, un vieux douglas a cent ou cent cinquante ans. Ce sont des arbres de 
 
 Ce qu'un douglas de cet âge porte déjà — une écorce de liège, des branches mortes, des hôtes — se regarde sur l'arbre lui-même. Cette page s'écrira à son pied.
 
-**[Image]** Pleine page : le grand douglas de Ribeauvillé, en entier.
+**[Image]** Un vieux douglas : l'écorce de liège, les grosses branches mortes restées sur le tronc. Dessin d'après description, en attendant le douglas de Ribeauvillé.
 
 **[Bulle]** « Cette page-là, je l'écrirai sous l'arbre. Un contrôleur ne remplit pas une case de loin. »
+
+**[Bulle]** « Cent ans, cent cinquante au plus. Chez nous, c'est cela, un vieux douglas. »
+
+**[Bulle]** « Des arbres de parc, des essais de forestiers. Quelqu'un les a voulus là. »
+
+**[Bulle]** « L'écorce, les branches mortes, les trous : tout se lit sur le tronc, pas dans un livre. »
+
+**[Bulle]** « J'irai. J'ai des ailes : c'est plus simple pour moi que pour l'auteur. »
+
+**[Bulle]** « En attendant, cette page est honnête : elle dit qu'elle attend. »
 
 ---
 
@@ -285,11 +339,17 @@ L'**écureuil de Douglas** coupe les cônes et les met en réserve (2). Il porte
 
 Nous n'avons pas vu cette forêt. Le dessin est fait d'après les descriptions, et il le dit.
 
-**[Légende]** Un vieux douglas d'Amérique, en coupe : le campagnol dans la cime, la chouette sur une grosse branche, l'écureuil et sa réserve de cônes au pied. *Schéma d'après description, sans modèle photographique.*
+**[Légende]** Un vieux douglas d'Amérique : la chouette tachetée sur une grosse branche, un écureuil et sa réserve de cônes au pied, un campagnol tout en haut. *Schéma d'après description, sans modèle photographique.*
 
 **[Bulle]** « Qui loge-t-il ? Là-bas, tout un immeuble. Ici, je frappe aux portes. Réponse page 40. »
 
-**[Bulle — page de droite]** « Un campagnol qui ne descend jamais de son arbre. Je connais des geais moins fidèles. »
+**[Bulle]** « Un campagnol qui ne descend jamais de son arbre. Je connais des geais moins fidèles. »
+
+**[Bulle]** « Soixante-seize mètres de haut, près de deux mètres de large. Des siècles d'âge. »
+
+**[Bulle]** « Quatre cents hectares de vieille forêt pour un couple de chouettes. Elles voient grand. »
+
+**[Bulle]** « Un écureuil qui porte le nom de l'arbre. On ne m'a jamais proposé un chêne. »
 
 **(1)** Hermann et Lavender, 1990 [5].
 **(2)** USDA Forest Service, Fire Effects Information System [6].
@@ -310,13 +370,19 @@ Ce qui manque à cette page, c'est le temps.
 
 **[Bulle]** « Mille quatre cents ans. Le nôtre a l'âge d'un arrière-grand-père. »
 
-**[Bulle — page de droite]** « Comment meurt-il ici ? Case vide. Revenez dans trois siècles : je laisserai le carnet à un neveu. »
+**[Bulle]** « Comment meurt-il ici ? Case vide. Revenez dans trois siècles : je laisserai le carnet à un neveu. »
+
+**[Bulle]** « Un peu plus de 1 400 ans pour le plus vieux connu. »
+
+**[Bulle]** « Là-bas : les champignons des racines, un scolyte, le vent, le feu des cimes. »
+
+**[Bulle]** « Ici, ceux qui meurent meurent jeunes, après des étés secs. Ce n'est pas la même page. »
 
 **(1)** Hermann et Lavender, 1990 [5].
 
 ---
 
-## Source nouvelle (reportée dans le chemin de fer)
+## Sources nouvelles (reportées dans le chemin de fer)
 
 [47] Académie d'agriculture de France, encyclopédie *La forêt et le bois en 100 questions*, fiche 2.12, « Les arbres sont-ils connectés par les réseaux de champignons mycorhiziens ? » : échanges de carbone, d'azote, de phosphore et d'eau (source [2] de *La page des champignons*).
 

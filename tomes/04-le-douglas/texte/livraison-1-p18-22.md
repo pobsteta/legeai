@@ -16,9 +16,17 @@ Par temps sec, les écailles des cônes s'écartent. Entre elles, les languettes
 
 Elles tournent en tombant. La plupart ne vont pas loin.
 
-**[Légende]** Le grand douglas en octobre, depuis le point de vue fixe.
+**[Légende]** Un grand douglas en octobre, entre des hêtres roux et des mélèzes jaunes. Dessin d'après description : il laissera la place à la photographie du douglas de Ribeauvillé.
 
 **[Bulle]** « Un arbre dont on connaît le planteur. Mes chênes à moi n'ont pas de registre : je ne sais plus où je les ai mis. »
+
+**[Bulle]** « Octobre. Les hêtres roussissent, les mélèzes jaunissent. Lui ne change rien. »
+
+**[Bulle]** « Par temps sec, les écailles s'écartent. Les graines glissent. »
+
+**[Bulle]** « Elles tournent en tombant. Jolie façon de quitter la maison. »
+
+**[Bulle]** « Un registre, une date, un nombre de plants. Si ce papier existe, je veux le lire. »
 
 **(1)** Rien de ce paragraphe n'est vérifié. Le registre : à demander à l'ONF (sommier de la forêt, aménagements anciens).
 
@@ -38,13 +46,13 @@ Ce qu'elle contient de vrai tient en une ligne : l'écorce des vieux douglas les
 
 Pour le reste, la vérité est à l'envers. La souris ne se cache pas dans le cône : elle le vide. Dans les forêts de l'Oregon, les souris, les campagnols, les musaraignes et les tamias mangent jusqu'aux deux tiers des graines tombées (4). Une seule souris en avale environ 350 en une nuit (3).
 
-**[Légende]** En haut, un cône de douglas, avec une règle en centimètres et une pièce de 1 €. Au milieu, une bractée détachée, très grossie : ses trois pointes. En bas, la même, retournée, à côté d'une souris vue de dos, pour comparer.
+**[Légende]** À gauche, un cône de douglas : la règle et la pièce de 1 € sont à son échelle. Au milieu, une bractée détachée, très grossie : ses trois pointes. À droite, la souris de l'histoire, sous son écaille : deux pattes et une queue.
 
 **[Bulle]** « Une souris par écaille. J'ai compté les queues : le compte est bon, il n'en manque aucune. »
 
-**[Bulle — page de droite]** « Dans l'histoire, l'arbre sauve la souris. Dans la forêt, la souris mange l'arbre. Je préfère l'histoire, mais j'habite la forêt. »
+**[Bulle]** « Dans l'histoire, l'arbre sauve la souris. Dans la forêt, la souris mange l'arbre. Je préfère l'histoire, mais j'habite la forêt. »
 
-**[Bulle — page de droite]** « Trois cent cinquante graines en une nuit. Moi, avec mes glands, je passe pour un petit mangeur. »
+**[Bulle]** « Trois cent cinquante graines en une nuit. Moi, avec mes glands, je passe pour un petit mangeur. »
 
 **(1)** US National Park Service, « Coast Douglas-fir » [22] ; Royal BC Museum, « Douglas Fir ».
 **(2)** Versions lues : US National Park Service [22] ; université de Washington ; parcs de l'État de Washington ; université du Vermont, qui précise que son récit ne représente les traditions d'aucun peuple ; Save the Redwoods League, où un lecteur demande l'origine sans obtenir de réponse [40].
@@ -65,13 +73,13 @@ Avec la cécidomyie du printemps (page 11), cela fait trois. Trois passagers d'A
 
 **Et ceux d'ici ?** L'écureuil roux épluche-t-il ses cônes comme ceux de l'épicéa ? Le bec-croisé s'y met-il ? En Europe centrale, une étude récente trouve que les petits rongeurs survivent mieux là où il y a plus de douglas (4).
 
-**[Légende]** À gauche, une graine de douglas coupée en deux : la larve du chalcidien à la place de l'amande, avec une barre d'un millimètre. À droite, la punaise américaine sur un cône, grandeur nature.
+**[Légende]** À gauche, très grossie, une graine coupée en deux : une larve a pris la place de l'amande. À droite, grossie aussi, la punaise américaine sur un cône : ses pattes arrière s'élargissent en feuille. Dessins d'après description, non contrôlés sur l'insecte.
 
 **[Bulle]** « J'ai goûté une graine. Je ne dirai rien avant d'avoir une source. »
 
 **[Bulle]** « Cécidomyie, chalcidien, punaise. Trois tampons au dossier, tous du même consulat. »
 
-**[Bulle — page de droite]** « Une graine pleine d'une guêpe, et rien ne se voit du dehors. Les douaniers de 1890 n'avaient aucune chance. »
+**[Bulle]** « Une graine pleine d'une guêpe, et rien ne se voit du dehors. Les douaniers de 1890 n'avaient aucune chance. »
 
 **(1)** Roques A., 2010, « *Megastigmus spermotrophus* Wachtl, 1893 — the Douglas-fir seed chalcid », dans *Alien terrestrial arthropods of Europe*, BioRisk 4 (2) : 980-981 [38] ; INRAE, communication de 2018 sur l'histoire de son introduction (fin du XIXe siècle) [38].
 **(2)** Sanchez L., Bastien J.-C., INRAE, 2022 [8].
@@ -90,11 +98,15 @@ Cent mètres par génération, donc. C'est le vent, et c'est tout : aucun oiseau
 
 Cela suffit-il pour s'installer ? En Europe centrale, le douglas se ressème dans presque toutes les régions où on l'a planté, surtout sur les sols secs, acides et pauvres, jusqu'à deux cents mètres des arbres mères (3). En Allemagne, la question divise : l'agence de protection de la nature le range parmi les arbres exotiques envahissants ; les instituts forestiers le classent parmi les moins envahissants (4). Tous s'accordent sur un point : il prend pied dans des milieux rares, rochers et chênaies sèches (4).
 
-**[Légende]** Un cône ouvert, écailles écartées ; une graine dans son aile, en vol ; au sol, une règle : cent mètres, figurés par dix douglas alignés à l'échelle.
+**[Légende]** Un cône ouvert, écailles écartées, et quatre graines qui tombent en tournant, chacune sous son aile. Règle en centimètres et pièce de 1 €.
 
 **[Bulle]** « Cent mètres. Avec un gland dans le bec, je fais dix fois mieux avant le petit déjeuner. »
 
 **[Bulle]** « Compte-t-il rester ? Je regarde par terre. La réponse a des cotylédons. »
+
+**[Bulle]** « Deux tiers des graines au sol fin octobre. Le reste traîne jusqu'au printemps. »
+
+**[Bulle]** « Les cônes vides restent pendus un an ou plus. Il ne range pas derrière lui. »
 
 **(1)** Hermann et Lavender, 1990 [5].
 **(2)** USDA Forest Service, FEIS [6].
@@ -109,9 +121,19 @@ Fin novembre, le sol sous le douglas se couvre d'aiguilles. Pas de toutes : de c
 
 Elles ressortiront en mai, quand les bourgeons s'ouvriront.
 
-**[Légende]** Le sol sous le douglas : aiguilles tombées, un cône ouvert, des mousses.
+**[Légende]** Le sol sous le douglas : aiguilles tombées, un cône, des mousses, un rameau vert. Règle en centimètres et pièce de 1 €.
 
 **[Bulle]** « Elle passe l'hiver sous ses propres aiguilles. Logée, puis nourrie. »
+
+**[Bulle]** « Fin novembre. Il perd des aiguilles : celles du printemps, les coudées. »
+
+**[Bulle]** « Les larves quittent l'aiguille et descendent dans la litière. »
+
+**[Bulle]** « Elles ressortiront en mai, quand les bourgeons s'ouvriront. Elles ont son calendrier. »
+
+**[Bulle]** « Sous mes pattes, donc, des passagères endormies. Je marche doucement. »
+
+**[Bulle]** « Un automne de passé. Les cônes sont vides, le dossier s'épaissit. »
 
 **(1)** Département de la santé des forêts, 2019 et 2021 [14].
 

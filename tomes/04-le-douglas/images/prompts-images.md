@@ -30,3 +30,22 @@
 Huit figures dessinées en vectoriel par `outils/figures_tome4.py` (non générées) : pages 30, 36, 51, 52, 54, 57, 58, 64.
 
 Restent en cadre « image à produire » : pages 6-7 (carte, cousins), 20 (chalcidien, punaise), 29 (verger), 37 (le doyen, sur place), 42-43 (cinq portraits), 46, 47, 50, 53 (cartes), 56 (bandeau).
+
+## Deuxième passe — 4 décembre 2026, après-midi
+
+Huit images de plus (1 080 crédits ; 6 345 en tout pour le tome). Trois remplacent des images fautives, rangées dans `images/ecartes/`.
+
+| Page | Sujet | Contrôle et réserves |
+|---|---|---|
+| 3 | Le Jacques et le cône (`ks8DyxT16B`) | Bractées à trois pointes : bien. **Cône beaucoup trop gros** par rapport au geai ; la légende le dit. |
+| 20 | Larve dans la graine ; punaise (`1lIpP7Lr4r`) | D'après description, non contrôlé sur l'insecte. |
+| 22 | Sol, aiguilles, cône (`dt3yQt7XSL`) | Cône juste. |
+| 29 | Verger à graines (`u5MnlLiQLD`) | Cime coupée et nacelle : suppositions du dessin, dites en légende. |
+| 31 | De la graine au jeune arbre (`lJf83ycgv9`) | Couronne de cotylédons sans feuille large : corrigé. |
+| 37 | Vieux douglas (`N21FTTM6D9`) | D'après description, en attendant Ribeauvillé. |
+| 42-43 | Cinq portraits (`nVwj8trYQD`) | Recadrée. Insectes non contrôlés ; cinquième cadre vide, comme le texte. |
+| 56 | Trois gestes (`eIiOubRdqL`) | Rien à signaler. |
+
+**Règle et pièce de 1 €** : posées par `outils/echelle_images_tome4.py` sous les dessins dont la taille est sourcée — le cône (8 à 10 cm, calé à 9) pages 4-5, 17, 19, 21, 22, 28, 56 ; les fleurs mâles (environ 2 cm) page 10. Pas d'échelle pour la graine, le bourgeon, la rondelle, les écorces, les galles : aucune dimension sourcée.
+
+**Figures vectorielles ajoutées** (`outils/figures_tome4.py`) : pages 6-7 (cinq régions), 46 (retour après les glaces, schéma), 47 (part de la France), 50 (quatre étiquettes), 53 (Morvan, trois dates). Plus aucun cadre « image à produire ».

@@ -16,11 +16,17 @@ Le froid de l'hiver, il le supporte (1). Ce qu'il craint tombe du ciel ou arrive
 
 Au pied des douglas, après un coup de vent, on trouve des rameaux verts. C'est le moment de regarder de près ce qui d'ordinaire est à trente mètres : les bourgeons pointus, les aiguilles, parfois un cône.
 
-**[Légende]** Le grand douglas en janvier, depuis le point de vue fixe. En regard, le même versant vers 1900, d'après une carte postale du domaine public.
+**[Légende]** Un grand douglas en janvier, une branche verte cassée à son pied. Dessin d'après description : il laissera la place à la photographie du douglas de Ribeauvillé.
 
 **[Bulle]** « Une carte postale de 1900. Je cherche sa tête au-dessus des autres. C'est une photo d'identité, en somme. »
 
-**[Bulle — page de droite]** « Branche cassée, rameau au sol. Pour une fois, le dossier descend jusqu'à moi. »
+**[Bulle]** « Branche cassée, rameau au sol. Pour une fois, le dossier descend jusqu'à moi. »
+
+**[Bulle]** « Le froid, il le supporte. La neige lourde et le vent, moins bien. »
+
+**[Bulle]** « Après un coup de vent, cherchez les rameaux verts au sol. »
+
+**[Bulle]** « Janvier. Les hêtres sont nus : on voit enfin la forme de la montagne. »
 
 **(1)** Ministère de l'Agriculture, fiche de conseils d'utilisation, douglas vert, 2025 [3].
 **(2)** Rien du regard n'est vérifié. La carte postale est à chercher (archives d'Alsace, collections en ligne) ; l'auteur du cliché doit être mort depuis plus de soixante-dix ans.
@@ -39,13 +45,15 @@ Même chez lui, il a perdu sa place. L'Oregon est le premier État pour les arbr
 
 Et en France ? On en voit peu chez les marchands.
 
-**[Légende]** Un douglas décoré dans un salon américain. En médaillon, les trois rameaux : sapin de Fraser, sapin noble, douglas, avec une règle en centimètres.
+**[Légende]** Un jeune douglas décoré, dans un salon américain.
 
 **[Bulle]** « Froissez une aiguille du sapin du salon. Ça sent l'orange ? Vous êtes en Amérique. Ou chez quelqu'un d'original. »
 
 **[Bulle]** « Faux sapin toute l'année, vrai sapin de Noël en décembre. Je note : usage de faux, mais seulement onze mois sur douze. »
 
-**[Bulle — page de droite]** « Sur le podium, jamais sur la plus haute marche. Je ne commente pas : je recopie. »
+**[Bulle]** « Sur le podium, jamais sur la plus haute marche. Je ne commente pas : je recopie. »
+
+**[Bulle]** « En Oregon, le sapin noble lui est passé devant en 2010. Même chez soi, on peut perdre sa place. »
 
 **(1)** USDA, National Agricultural Statistics Service, *Census of Horticultural Specialties 2009*, communiqué du ministère [43].
 **(2)** USDA, *Census of Horticultural Specialties 2014*, présentation du ministère [43]. L'ordre donné est : Fraser, noble, douglas ; les nombres par espèce sont à relever dans le tableau 16 du recensement.
@@ -68,11 +76,13 @@ Cette frontière compte pour les charpentiers. Chez tous les bois, quand on parl
 
 **[Encadré — Chez l'épicéa]** *Pas de cœur coloré chez l'épicéa : sa souche est d'une seule teinte, claire (tome 3, page 25).*
 
-**[Légende]** Une rondelle de douglas légendée : écorce, aubier, cœur, moelle ; une règle en centimètres et une pièce de 1 €. Un cerne grossi : bois clair de printemps, bois sombre d'été.
+**[Légende]** Une rondelle de douglas : l'écorce, la couronne claire de l'aubier, le cœur rose, la moelle au centre. Les cernes sont larges au centre, plus serrés au bord. La teinte du dessin est forcée ; pas d'échelle : c'est une rondelle parmi d'autres.
 
 **[Bulle]** « Date de naissance : comptez vous-même. C'est la seule pièce du dossier qu'il a écrite de sa main. »
 
-**[Bulle — page de droite]** « Rose dedans, clair autour. Les charpentiers gardent le rose. Je garde l'information. »
+**[Bulle]** « Rose dedans, clair autour. Les charpentiers gardent le rose. Je garde l'information. »
+
+**[Bulle]** « Un cerne clair, un cerne sombre : un an. Je compte sur mes plumes, j'en manque vite. »
 
 **(1)** France Bois Forêt et Fédération nationale du bois, fiche « La durabilité du bois : naturelle ou conférée », 2018 [46].
 **(2)** Lignum (Suisse), fiche « Douglas » : durabilité aux champignons moyenne, classe 3 à 4 [46]. Le rapport de l'INRAE écrit : comparable à celle du mélèze [8].
@@ -92,13 +102,15 @@ Dans son pays, cette écorce a un emploi. Les feux qui courent au sol lèchent l
 
 C'est le fond de vrai de l'histoire de la souris (page 19) : l'arbre que le feu ne traverse pas.
 
-**[Légende]** À gauche, l'écorce jeune, avec trois vésicules, dont une percée ; à droite, l'écorce d'un vieux douglas. Les deux à la même échelle, pièce de 1 €. En bas, une vieille écorce en coupe : le liège, puis le bois.
+**[Légende]** À gauche, l'écorce jeune et ses vésicules de résine, dont une percée ; à droite, l'écorce d'un vieux douglas, en côtes de liège. Sans échelle.
 
 **[Bulle]** « Une goutte de résine sur la patte. Je confirme l'odeur. Je ne confirme pas le goût. »
 
 **[Bulle]** « Un manteau contre le feu, dans un pays où il ne brûle pas. Il a gardé ses habitudes de voyage. »
 
-**[Bulle — page de droite]** « Écorce de liège. J'ai essayé d'y cacher un gland. Il tient. Pièce ajoutée au dossier : logeur. »
+**[Bulle]** « Écorce de liège. J'ai essayé d'y cacher un gland. Il tient. Pièce ajoutée au dossier : logeur. »
+
+**[Bulle]** « Deux écorces dans une vie : la lisse à cloques, puis le liège. »
 
 **(1)** Hermann et Lavender, 1990 [5].
 
@@ -110,7 +122,7 @@ Février. Au bout de chaque rameau, un bourgeon pointu, brun-rouge, sec. Il est 
 
 Les cônes vides pendent encore. Les dernières graines tombent (1). Sous la litière, les larves de la cécidomyie attendent mai (2).
 
-**[Légende]** Un bourgeon de douglas, en grand : pointu comme un crayon taillé. Une règle en centimètres.
+**[Légende]** Un bourgeon de douglas, en grand, entre ses deux bourgeons latéraux : pointu comme un crayon taillé.
 
 **[Parole du Jacques]**
 « Un an que je le regarde. Je fais le point.
@@ -131,7 +143,9 @@ Il reste trois cases vides. De quoi vit-il sous terre ? Qui loge-t-il ? Fait-il 
 
 Je tourne la page. Le carnet aussi. »
 
-**[Page libre — Citation]** « Quand tous ces fleuves se sont gonflés des déluges de l'hiver, quand les tempêtes ont abattu des pans entiers de forêts, les arbres déracinés s'assemblent sur les sources. » — Chateaubriand, *Atala*, prologue (1801)
+**[Bulle]** « Février. Le bourgeon est là, pointu, sec. Il attend. »
+
+**[Bulle]** « Les derniers cônes se vident. Le compte de l'année est bon. »
 
 **(1)** Hermann et Lavender, 1990 [5].
 **(2)** Département de la santé des forêts, 2019 [14].

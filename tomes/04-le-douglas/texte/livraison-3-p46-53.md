@@ -20,11 +20,15 @@ Il a donc marché, lui aussi, comme le chêne, le sapin et l'épicéa. Mais là-
 
 Ce n'est donc pas un retour. C'est un cousin éloigné qui s'installe dans une maison que la famille a quittée il y a très longtemps.
 
-**[Légende]** Carte « à la Cassini » du nord-ouest de l'Amérique : les glaces, les refuges, les routes du retour. En cartouche, l'Europe et le lieu des cônes fossiles.
+**[Légende]** Le nord-ouest de l'Amérique, en schéma : au nord, les glaces ; au sud, le refuge ; la flèche, le retour vers la Colombie-Britannique. Positions approchées.
 
 **[Bulle]** « Sa famille a déjà habité ici. Lui, non. Je classe la pièce au dossier, sans conclure. »
 
-**[Bulle — page de droite]** « ILS ONT MARCHÉ. Lui aussi, mais de l'autre côté de l'eau. Pour venir, il a pris le bateau. »
+**[Bulle]** « ILS ONT MARCHÉ. Lui aussi, mais de l'autre côté de l'eau. Pour venir, il a pris le bateau. »
+
+**[Bulle]** « Au temps des glaces, il se tenait au sud. Puis il est remonté, cent mètres par génération. »
+
+**[Bulle]** « Des cônes fossiles en Allemagne. Sa famille est passée par ici, il y a très longtemps. »
 
 **(1)** Gugger et Sugita, 2010 ; Gugger, Sugita et Cavender-Bares, 2010 [10] — lus en résumé.
 **(2)** Kunzmann L., 2014 [9] — lu en résumé.
@@ -45,11 +49,15 @@ Les forestiers cherchent la réponse dans les graines. Depuis 2021, ils plantent
 
 Un douglas planté aujourd'hui sera coupé vers 2090. Personne ne sait quel été il fera.
 
-**[Légende]** La France : en une teinte, les forêts de douglas ; en trait, la limite des 700 millimètres de pluie par an.
+**[Légende]** Les douglas d'Europe en 2021 : la France en porte la moitié.
 
 **[Bulle]** « Planté pour 2090. Moi, je plante des chênes pour 2300. Nous avons le même problème, pas le même calendrier. »
 
-**[Bulle — page de droite]** « Tiendra-t-il les étés qui viennent ? Case vide. Celle-là, je ne la remplirai pas de mon vivant. »
+**[Bulle]** « Tiendra-t-il les étés qui viennent ? Case vide. Celle-là, je ne la remplirai pas de mon vivant. »
+
+**[Bulle]** « 135 millions de mètres cubes sur pied. Il y en avait 123 quelques années plus tôt. »
+
+**[Bulle]** « Des vergers plantés depuis 2021, des graines vers 2035. Les forestiers comptent en décennies. »
 
 **(1)** Ministère de l'Agriculture, fiche douglas vert, 2025 [3].
 **(2)** Sanchez L., Bastien J.-C., INRAE, 2022 [8].
@@ -71,11 +79,17 @@ C'est pour son bois qu'on l'a planté.
 
 Ces arbres-là sont déjà plantés. Ce sont ceux des années 1970 et 1980.
 
-**[Légende]** Des bûcherons de l'Oregon au pied d'un douglas, vers 1900, d'après une photographie du domaine public.
+**[Légende]** Une charpente neuve en douglas : le bois de cœur est rosé.
 
 **[Bulle]** « Profession : charpente. Le dossier ne disait pas tout : bardage, terrasse, poutre. Il cumule. »
 
-**[Bulle — page de droite]** « Deux cent cinquante mille, puis trois millions. Les arbres n'ont pas poussé plus vite : ils sont arrivés à l'âge. »
+**[Bulle]** « Deux cent cinquante mille, puis trois millions. Les arbres n'ont pas poussé plus vite : ils sont arrivés à l'âge. »
+
+**[Bulle]** « Charpente, ossature, bardage, terrasse. On le croise plus souvent couché que debout. »
+
+**[Bulle]** « Deuxième bois scié en France. Pour un étranger, c'est une belle carrière. »
+
+**[Bulle]** « Son cœur tient dehors à peu près comme celui du mélèze. L'aubier, non. »
 
 **(1)** France Douglas et France Bois Forêt [18].
 **(2)** Sanchez L., Bastien J.-C., INRAE, 2022 [8] ; pour la durabilité, voir aussi [46].
@@ -104,7 +118,9 @@ C'est le premier arbre de cette collection devant lequel le grimoire se tait.
 
 **[Bulle]** « Hildegarde ne dit rien. Elle a une excuse : l'Amérique. »
 
-**[Bulle — page de droite]** « Un jardinier, un fleuve, un carnet. C'est comme cela qu'on entre dans un dossier. »
+**[Bulle]** « Un jardinier, un fleuve, un carnet. C'est comme cela qu'on entre dans un dossier. »
+
+**[Bulle]** « Six pieds de large, cent soixante de haut : Douglas dit lui-même qu'il compte bas. »
 
 **(1)** USDA NRCS, Plant Guide, *Pseudotsuga menziesii* [24].
 **(2)** *Journal kept by David Douglas during his travels in North America, 1823-1827*, Royal Horticultural Society, 1914, « Some American Pines », *Pinus Douglasii*, p. 338-339 [23]. Traduction de l'auteur. Texte anglais : « Tree remarkably tall, unusually straight, having the pyramidal form peculiar to the Abies tribe of Pines. » ; « On a low estimation the average size may be given at 6 feet diameter, and 160 high. » Relevé sur une copie numérisée : à collationner.
@@ -125,11 +141,15 @@ Il a pourtant ses arbres à nom propre : à Renaison, le plus haut s'appelle le 
 
 **L'homme.** David Douglas est mort à Hawaï en 1834 (2).
 
-**[Légende]** Carte « à la Cassini » des douglas qui ont un nom ou une fiche : Renaison, Ribeauvillé.
+**[Légende]** Quatre étiquettes pour un seul arbre.
 
 **[Bulle]** « Un nom d'homme pour un arbre. On ne m'a jamais proposé. Il existe pourtant des geais remarquables. »
 
-**[Bulle — page de droite]** « Pas un village à son nom. Les cartes étaient pleines quand il est arrivé. »
+**[Bulle]** « Pas un village à son nom. Les cartes étaient pleines quand il est arrivé. »
+
+**[Bulle]** « Tsuga : un mot japonais dans un nom latin, pour un arbre d'Amérique. Il a voyagé jusque sur le papier. »
+
+**[Bulle]** « À Renaison, le plus haut s'appelle le Douglas Président. Un nom d'homme, puis un titre. »
 
 **(1)** Roannais Tourisme [17].
 **(2)** Oregon Encyclopedia, « David Douglas » [21].
@@ -152,11 +172,13 @@ Cinq découvertes ou essais des quinze dernières années, chacun avec son statu
 
 **Ce qu'on ne sait pas encore.** Un arbre peut-il s'installer pour de bon sur un continent où il n'a ni son passé, ni ses champignons, ni ses habitants ? Il faudra plus de deux siècles pour le dire, et nous n'en avons pas encore deux.
 
-**[Légende]** Cinq blocs datés, chacun avec sa pastille de statut. Schéma redessiné : deux arbres, un champignon entre leurs racines, et un point d'interrogation sur la flèche.
+**[Légende]** Cinq blocs datés, chacun avec sa pastille de statut.
 
 **[Bulle]** « Seize milliards de lettres. Mon carnet en compte quelques milliers. Nous n'avons pas fini, ni lui ni moi. »
 
 **Statuts** : *démontré* — publié et confirmé ; *à l'étude* — publié, travaux en cours ; *en essai* — projet en cours sur le terrain. Rien ici n'est un conseil de santé.
+
+**[Bulle]** « Trois lignées : la côte, les Rocheuses, le Mexique. Le nôtre est de la côte. »
 
 **(1)** Étude de 2015, marqueurs nucléaires [11] — auteurs et revue à compléter.
 **(2)** Département de la santé des forêts, 2019 [14].
@@ -179,6 +201,14 @@ Il gagne donc du terrain et du volume. Chaque année, les douglas de France prod
 **[Légende]** Graphique « sur peau de chèvre » : deux barres pour la surface, deux pour le volume ; à droite, deux colonnes laissées en blanc, « mortalité » et « arbres altérés ».
 
 **[Bulle]** « Il pousse six, on coupe trois. Le reste s'accumule sur pied. Je ne suis pas comptable, mais je sais lire une réserve. »
+
+**[Bulle]** « 404 000 hectares, puis 443 000. Il gagne du terrain. »
+
+**[Bulle]** « 123 millions de mètres cubes, puis 135. Il gagne du volume. »
+
+**[Bulle]** « Six millions de mètres cubes de plus chaque année ; un peu plus de trois récoltés. »
+
+**[Bulle]** « Deux colonnes restent blanches : la mortalité, les arbres altérés. Je ne remplis pas une case sans chiffre. »
 
 **(1)** Ministère de l'Agriculture, fiche de 2019, d'après l'IGN [4].
 **(2)** Ministère de l'Agriculture, fiche de 2025, d'après l'IGN [3].
@@ -209,11 +239,13 @@ En Allemagne, deux institutions publiques ne sont pas d'accord entre elles. L'ag
 
 Le Jacques ne tranche pas. Il note qui parle, et d'où.
 
-**[Légende]** Carte « à la Cassini » : le Morvan, en trois dates, 1905, 1988, aujourd'hui ; la part des résineux en teinte sombre.
+**[Légende]** La part des résineux dans la forêt du Morvan, à trois dates.
 
 **[Bulle]** « Cinq, quarante, soixante-quinze. Je n'ajoute rien. Les chiffres sont assez grands pour parler seuls. »
 
-**[Bulle — page de droite]** « Deux bureaux allemands, deux avis. Je connais ça : c'est un dossier normal. »
+**[Bulle]** « Deux bureaux allemands, deux avis. Je connais ça : c'est un dossier normal. »
+
+**[Bulle]** « De l'eau, un sol profond, pas de calcaire. La liste est courte. »
 
 **(1)** Ministère de l'Agriculture, 2025 [3].
 **(2)** Tschopp, Holderegger et Bollmann, WSL, 2014 [15].

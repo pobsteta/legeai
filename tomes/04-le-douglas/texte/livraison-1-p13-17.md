@@ -16,9 +16,17 @@ De loin, un douglas en été est un cône vert sombre, plus étroit que le sapin
 
 Tout ce qui compte se passe plus bas.
 
-**[Légende]** Le grand douglas en juillet, depuis le point de vue fixe.
+**[Légende]** Un grand douglas en été, vu depuis son pied. Dessin d'après description : il laissera la place à la photographie du douglas de Ribeauvillé.
 
 **[Bulle]** « Dans le vignoble, on cherche le soleil. Lui s'est mis à l'ombre. Chacun son métier. »
+
+**[Bulle]** « Juillet. Sous lui, il fait frais. Je n'ai pas de thermomètre : je le dis comme je le sens. »
+
+**[Bulle]** « Je lève le bec. Je ne vois pas la cime. Je note : très haut. »
+
+**[Bulle]** « Des sapins, des hêtres pour voisins. Je contrôle les papiers de chacun : ceux-là sont d'ici. »
+
+**[Bulle]** « L'été, tout se joue sous terre : l'eau. Tournez la page. »
 
 **(1)** Rien de ce paragraphe n'est vérifié : la position de l'arbre dans le relief, ses voisins, la vue. Le séquoia de 1856 : [17].
 
@@ -38,7 +46,7 @@ On l'a pourtant planté bas. En plaine, il a pris la place du hêtre, du chêne 
 
 Vous reconnaissez l'histoire. C'est celle du tome 3, une génération plus tôt.
 
-**[Légende]** Coupe du sol sous deux douglas, à la même échelle. À gauche, sol profond : le pivot descend, les racines suivent. À droite, sol mince sur roche : les racines s'étalent en galette. Au-dessus, un nuage et une règle de pluie : 700 millimètres.
+**[Légende]** Coupe du sol sous deux jeunes douglas, à la même échelle. À gauche, sol profond : le pivot descend, les racines suivent. À droite, sol mince sur roche : les racines s'étalent en galette.
 
 **[Bulle]** « Sept cents millimètres. Je note. Au tome 3, j'avais noté mille. »
 
@@ -67,11 +75,15 @@ Sur un jeune douglas, vous pouvez lire sa vitesse. Chaque année, il ajoute une 
 
 Le grand douglas de Ribeauvillé a dépassé 60 mètres.
 
-**[Légende]** Un jeune douglas de dix ans, les étages de branches numérotés du bas vers le haut ; un mètre posé contre le tronc ; un enfant à côté.
+**[Légende]** Un jeune douglas d'une dizaine d'années : un étage de branches par an ; un mètre ruban posé contre le tronc.
 
 **[Bulle]** « Trente-quatre mètres en cinquante ans. Un chêne, à cet âge, se demande encore s'il va rester. »
 
 **[Bulle]** « Un étage par an, ou presque. Il lui arrive de tricher d'un étage en été. »
+
+**[Bulle]** « Trente-quatre mètres en cinquante ans, sur les meilleurs sols. Un chêne prend son temps ; lui, non. »
+
+**[Bulle]** « Un étage de branches par an. Comptez les étages : vous avez son âge. »
 
 **(1)** Ministère de l'Agriculture, fiche douglas vert, 2025 [3].
 **(2)** de Champs J., « Douglas fir in France », *Irish Forestry* [7] : 34,1 m à 50 ans en première classe de fertilité.
@@ -96,7 +108,7 @@ Un douglas qui va mal change de couleur, par endroits, et chaque endroit a son s
 
 Sur les cinq signes, un vient d'un insecte arrivé d'Amérique, un d'un champignon, et trois du climat.
 
-**[Légende]** Cinq croquis numérotés : l'aiguille coudée ; l'aiguille vue de dessous, ses lignes de points noirs, avec une barre d'un millimètre ; une jeune plantation rousse sous un ciel d'hiver ; un tronc et sa bande d'écorce morte entre deux bourrelets ; un grand douglas à la cime claire.
+**[Légende]** Une jeune plantation au printemps : parmi les douglas verts, des arbres entièrement roux. C'est le rougissement, le troisième des cinq signes de cette page.
 
 **[Bulle]** « Mourir de soif en février, les pieds dans la glace. Il fallait y penser. »
 
@@ -118,11 +130,19 @@ Ils sont mûrs. Dans son pays, c'est entre la mi-août et la mi-septembre (1).
 
 Aux premiers jours secs de septembre, les écailles vont s'écarter.
 
-**[Légende]** Un cône de l'année, mûr, fermé, pendant à son rameau, avec une règle en centimètres et une pièce de 1 €.
+**[Légende]** Un cône de l'année, mûr, fermé, pendant à son rameau : les bractées à trois pointes dépassent entre les écailles. Règle en centimètres et pièce de 1 €.
 
 **[Bulle]** « Trois pointes par langue. J'ai recompté. »
 
 **[Bulle]** « L'été finit. Au dossier : boit beaucoup, pousse vite, craint les étés qui viennent. Reste à savoir ce qu'il sème. »
+
+**[Bulle]** « Fin août. Les cônes ont fini de grossir. Ils attendent un jour sec. »
+
+**[Bulle]** « Fermé, brun clair, pendu au bout du rameau. Prêt. »
+
+**[Bulle]** « Les langues dépassent déjà. Il n'a pas attendu l'automne pour les tirer. »
+
+**[Bulle]** « Un été de passé. Je referme le carnet d'été, j'ouvre celui d'automne. »
 
 **(1)** Hermann et Lavender, 1990 [5] : cônes mûrs de 8 à 10 cm, bractées qui brunissent ; maturité de la mi-août à la mi-septembre selon la latitude.
 

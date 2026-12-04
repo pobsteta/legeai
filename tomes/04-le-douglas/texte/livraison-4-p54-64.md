@@ -28,7 +28,9 @@
 
 **[Bulle]** « La case “semis” m'intéresse plus que toutes les autres. Envoyez-la-moi, page 62. »
 
-**[Bulle — page de droite]** « Un registre. J'ai enfin obtenu qu'on imprime mes formulaires. »
+**[Bulle]** « Un registre. J'ai enfin obtenu qu'on imprime mes formulaires. »
+
+**[Bulle]** « Photocopiez la fiche avant d'écrire dessus. Je tiens à mes registres. »
 
 ---
 
@@ -52,11 +54,13 @@ Le douglas sent l'agrume. Ne portez rien à la bouche.
 
 Vous venez de refaire la page 19.
 
-**[Légende]** En haut, trois rameaux posés côte à côte, douglas, sapin, épicéa, et une main qui froisse. En bas, une bractée de douglas sur une feuille, et le crayon qui complète la souris.
+**[Légende]** Trois rameaux côte à côte : le douglas, le sapin, l'épicéa. Dessin schématique : fiez-vous à vos doigts et à votre nez.
 
 **[Bulle]** « Les yeux fermés, on ne peut plus tricher avec les noms. Le nez, lui, ne connaît pas le latin. »
 
-**[Bulle — page de droite]** « Dessinez la souris. La mienne a de grandes oreilles : je ne l'ai jamais vue de face. »
+**[Bulle]** « Dessinez la souris. La mienne a de grandes oreilles : je ne l'ai jamais vue de face. »
+
+**[Bulle]** « Deux rameaux suffisent. Avec trois, on se trompe davantage, et l'on apprend plus. »
 
 ---
 
@@ -74,11 +78,15 @@ Vous venez de refaire la page 19.
 
 **Écrivez au Jacques.** Votre fiche de la page 54, la photo d'un semis, un cône rongé, une erreur trouvée dans ce livre : le courrier est page 62.
 
-**[Légende]** Un bandeau : le bourgeon, l'aiguille froissée entre deux doigts, le cône et ses langues.
+**[Légende]** Les trois gestes : le bourgeon pointu, l'aiguille froissée entre deux doigts, le cône et ses langues. La règle et la pièce de 1 € sont à l'échelle du cône.
 
 **[Bulle]** « C'est pointu, c'est mou, ça tire la langue. Si vous n'emportez que ça, emportez ça. »
 
-**[Bulle — page de droite]** « Trois faux noms, quatre passagers. Un dossier de sept lignes : j'en ai vu de plus épais pour moins que ça. »
+**[Bulle]** « Trois faux noms, quatre passagers. Un dossier de sept lignes : j'en ai vu de plus épais pour moins que ça. »
+
+**[Bulle]** « Trois gestes, trois faux noms, quatre passagers. Cela tient dans une poche. »
+
+**[Bulle]** « Recopiez cette page, ne la découpez pas. Un registre ne se déchire pas. »
 
 ---
 
@@ -106,7 +114,7 @@ Et notez ceci dans la marge : de mes quatre arbres, celui-ci est le seul à qui 
 
 **[Bulle]** « Je vous avais dit de garder *pseudo* pour la page 57. Nous y sommes. »
 
-**[Bulle — page de droite]** « Onze lettres. Comptez-en cinq, prenez la suivante. Je ne peux pas faire plus sans tricher. »
+**[Bulle]** « Onze lettres. Comptez-en cinq, prenez la suivante. Je ne peux pas faire plus sans tricher. »
 
 ---
 
@@ -124,11 +132,15 @@ Et notez ceci dans la marge : de mes quatre arbres, celui-ci est le seul à qui 
 
 **Un douglas de parc.** Il n'a pas d'adresse : cherchez dans le parc du château le plus proche, ou dans un jardin public planté avant 1900. Bourgeon pointu, aiguille molle, cône qui tire la langue.
 
-**[Légende]** Carte « à la Cassini » de la France : les lieux de cette page, une étoile pour celui du livre.
+**[Légende]** La France : Ribeauvillé, l'étoile, et Renaison. Positions des communes, non des arbres.
 
 **[Bulle]** « Soixante mètres ici, soixante-six là-bas. Ils se disputent le record à six mètres près. Je les départage au bec. »
 
-**[Bulle — page de droite]** « Le premier douglas de France a une date, pas d'adresse. Dossier incomplet. Je n'aime pas ça. »
+**[Bulle]** « Le premier douglas de France a une date, pas d'adresse. Dossier incomplet. Je n'aime pas ça. »
+
+**[Bulle]** « Un douglas de parc n'a pas d'adresse. Cherchez devant un château : on l'y plantait pour l'ornement. »
+
+**[Bulle]** « Les plantations de 1872, en Beaujolais : les premières en forêt. Je cherche encore l'endroit. »
 
 **(1)** Petzl / En Quête d'Arbres, 2014 ; Roannais Tourisme ; presse de juin 2025 [17] — sources non forestières, à doubler (ONF, association A.R.B.R.E.S.).
 **(2)** de Champs J. [7].
@@ -155,6 +167,14 @@ Et notez ceci dans la marge : de mes quatre arbres, celui-ci est le seul à qui 
 **Vésicule de résine** : la petite cloque pleine de résine de l'écorce jeune.
 
 **[Bulle]** « Seize mots. “Pseudonyme” n'y est pas : celui-là, vous le connaissiez. »
+
+**[Bulle]** « Duramen : le cœur. Aubier : le tour. Les charpentiers gardent le premier. »
+
+**[Bulle]** « Mycorhize : une racine et un champignon qui vivent ensemble. Le mot est rude, la chose est fine. »
+
+**[Bulle]** « Provenance : d'où viennent les graines. Pour lui, longtemps, l'Oregon et l'État de Washington. »
+
+**[Page libre — Image]** Pour mémoire : le cône du douglas, et ses langues à trois pointes. Règle en centimètres et pièce de 1 €.
 
 ---
 
@@ -198,11 +218,11 @@ Les notes, en fin de volume, donnent à chaque chiffre son auteur et son année 
 
 **Pour écrire au Jacques** : pascal.obstetar@ik.me. Les enfants écrivent avec un adulte, qui laisse son adresse.
 
-**[Légende]** Le Jacques à son bureau, une souche de douglas au cœur rose ; un tampon « vu » ; une pile de fiches ; une graine ailée posée sur la première.
+**[Légende]** Le Jacques à son bureau, une souche de douglas au cœur rose : un tampon, une pile de fiches, une graine ailée.
 
 **[Bulle]** « Un semis, une règle, une photo. Vous faites le terrain, je tiens le registre. »
 
-**[Bulle — page de droite]** « N'envoyez pas de punaises. Elles savent entrer toutes seules. »
+**[Bulle]** « N'envoyez pas de punaises. Elles savent entrer toutes seules. »
 
 ---
 
@@ -214,13 +234,17 @@ Les notes, en fin de volume, donnent à chaque chiffre son auteur et son année 
 
 **Colophon.** *Le Geai*, tome 4 : *Le Douglas — Le sapin qui n'en est pas un*. Texte, découpage, photographies et vérification : Pascal Obstetar. Narrateur : le Jacques. Les images de ce livre sont des dessins générés avec un outil d'intelligence artificielle (Magnific) d'après les descriptions de l'auteur et sous sa direction, puis contrôlés sur ses photographies de référence et sur la *Flore forestière française* ; les cartes et graphiques sont dessinés en vectoriel d'après les données citées pages 60-61. Caractères : Caladea, Carlito, Patrick Hand (licence OFL). Format 17,8 × 25,4 cm. Impression à la demande : Amazon KDP. © Pascal Obstetar, tous droits réservés.
 
-**[Légende]** Un cône de pin sylvestre, et un morceau d'écorce.
+**[Légende]** Un rameau de pin sylvestre, son cône, et un morceau d'écorce orangée.
 
 **[Bulle]** « Un sapin, un épicéa, un faux sapin. Il était temps de passer aux pins. »
 
 **[Bulle]** « Celui-là est d'ici. Je range mes tampons. Je garde le carnet. »
 
-**[Bulle — page de droite]** « Le dossier du douglas reste ouvert sur mon bureau. Il manque une case. Écrivez-moi. »
+**[Bulle]** « Le dossier du douglas reste ouvert sur mon bureau. Il manque une case. Écrivez-moi. »
+
+**[Bulle]** « Le prochain est un pin. Un vrai. Je vérifierai quand même. »
+
+**[Bulle]** « Quatre tomes. Le carnet commence à s'user aux coins. »
 
 ---
 
@@ -240,7 +264,13 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 
 **[Bulle]** « Quatre tomes. Un que j'ai planté, un qui se plante seul, un qu'on a planté trop, un qu'on a fait venir. »
 
-**[Bulle — page de droite]** « Vingt et un à venir. Le prochain n'a pas besoin de passeport. »
+**[Bulle]** « Vingt et un à venir. Le prochain n'a pas besoin de passeport. »
+
+**[Bulle]** « Vingt-cinq dos, quatre en couleur. Les autres attendent. »
+
+**[Bulle]** « Trois tomes font un recueil. Il en manque deux pour le suivant. »
+
+**[Bulle]** « Douze arbres, douze arbustes, et deux mal-aimés pour finir. »
 
 ---
 

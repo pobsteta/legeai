@@ -1,5 +1,5 @@
 {
- "_doc": "Images de la maquette du tome 4, par page. Pages absentes : cadre « image à produire ». 39 images générées et 8 figures vectorielles du 4 décembre 2026 ; voir images/prompts-images.md.",
+ "_doc": "Images de la maquette du tome 4, par page. 44 images générées, 13 figures vectorielles, échelles posées par outils/echelle_images_tome4.py ; voir images/prompts-images.md.",
  "1": {
   "fichiers": [
    "tomes/04-le-douglas/images/p01-graine-ailee_LwveEqmswO.jpg"
@@ -14,21 +14,21 @@
  },
  "3": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p03-jacques-cone-grand-douglas_KLo0mQqkqp.jpg"
+   "tomes/04-le-douglas/images/p03-jacques-cone-grand-douglas_ks8DyxT16B.jpg"
   ],
   "hauteur_mm": 125
  },
  "4-5": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p04-05-rameau-bourgeon-cone_5jBctFmKxe.jpg"
+   "tomes/04-le-douglas/images/p04-05-rameau-bourgeon-cone_5jBctFmKxe-echelle.jpg"
   ],
-  "hauteur_mm": 130
+  "hauteur_mm": 140
  },
  "8": {
   "fichiers": [
    "tomes/04-le-douglas/images/p08-douglas-fin-d-hiver_XmRJGeABfo.jpg"
   ],
-  "une_par_page": true
+  "hauteur_mm": 150
  },
  "9": {
   "fichiers": [
@@ -38,9 +38,9 @@
  },
  "10": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p10-fleurs_xSmDCsGjfW.jpg"
+   "tomes/04-le-douglas/images/p10-fleurs_xSmDCsGjfW-echelle.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 110
  },
  "11": {
   "fichiers": [
@@ -58,7 +58,7 @@
   "fichiers": [
    "tomes/04-le-douglas/images/p13-douglas-ete_dt37GmpXSL.jpg"
   ],
-  "une_par_page": true
+  "hauteur_mm": 150
  },
  "14": {
   "fichiers": [
@@ -80,39 +80,39 @@
  },
  "17": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p17-cone-mur_DoNSZEVpcl.jpg"
+   "tomes/04-le-douglas/images/p17-cone-mur_DoNSZEVpcl-echelle.jpg"
   ],
-  "hauteur_mm": 90
+  "hauteur_mm": 100
  },
  "18": {
   "fichiers": [
    "tomes/04-le-douglas/images/p18-douglas-octobre_nVw14D4YQD.jpg"
   ],
-  "une_par_page": true
+  "hauteur_mm": 150
  },
  "19": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p19-cone-bractee-souris_gOCBqNBSXO.jpg"
+   "tomes/04-le-douglas/images/p19-cone-bractee-souris_gOCBqNBSXO-echelle.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 110
  },
  "21": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p21-cone-ouvert-graines_3zjFUVfREY.jpg"
+   "tomes/04-le-douglas/images/p21-cone-ouvert-graines_3zjFUVfREY-echelle.jpg"
   ],
-  "hauteur_mm": 115
+  "hauteur_mm": 120
  },
  "22": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p22-sol-aiguilles-cone_EbV2XsYuuO.jpg"
+   "tomes/04-le-douglas/images/p22-sol-aiguilles-cone_dt3yQt7XSL-echelle.jpg"
   ],
-  "hauteur_mm": 90
+  "hauteur_mm": 105
  },
  "23": {
   "fichiers": [
    "tomes/04-le-douglas/images/p23-douglas-janvier_CqTZdliEEy.jpg"
   ],
-  "une_par_page": true
+  "hauteur_mm": 150
  },
  "24": {
   "fichiers": [
@@ -140,9 +140,9 @@
  },
  "28": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p28-graine-ecaille-cone-coupe_N21ElIS6D9.jpg"
+   "tomes/04-le-douglas/images/p28-graine-ecaille-cone-coupe_N21ElIS6D9-echelle.jpg"
   ],
-  "hauteur_mm": 95
+  "hauteur_mm": 110
  },
  "30": {
   "fichiers": [
@@ -152,7 +152,7 @@
  },
  "31": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p31-de-la-graine-au-jeune-arbre_tCz9T70mZJ.jpg"
+   "tomes/04-le-douglas/images/p31-de-la-graine-au-jeune-arbre_lJf83ycgv9.jpg"
   ],
   "hauteur_mm": 70
  },
@@ -172,7 +172,7 @@
   "fichiers": [
    "tomes/04-le-douglas/images/p34-douglas-adulte-personne_ks8TfIY16B.jpg"
   ],
-  "une_par_page": true
+  "hauteur_mm": 150
  },
  "35": {
   "fichiers": [
@@ -244,7 +244,7 @@
   "fichiers": [
    "tomes/04-le-douglas/images/p54-fiche-mon-douglas.png"
   ],
-  "une_par_page": true
+  "hauteur_mm": 150
  },
  "55": {
   "fichiers": [
@@ -281,5 +281,71 @@
    "tomes/04-le-douglas/images/p64-les-25-dos.png"
   ],
   "hauteur_mm": 65
+ },
+ "6-7": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p06-07-carte-cinq-regions.png"
+  ],
+  "hauteur_mm": 120
+ },
+ "20": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p20-larve-et-punaise_1lIpP7Lr4r.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "29": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p29-verger-a-graines_u5MnlLiQLD.jpg"
+  ],
+  "hauteur_mm": 95
+ },
+ "42-43": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p42-43-cinq-portraits_nVwj8trYQD.jpg"
+  ],
+  "hauteur_mm": 60
+ },
+ "46": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p46-amerique-retour.png"
+  ],
+  "hauteur_mm": 120
+ },
+ "47": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p47-part-de-la-france.png"
+  ],
+  "hauteur_mm": 45
+ },
+ "50": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p50-quatre-etiquettes.png"
+  ],
+  "hauteur_mm": 70
+ },
+ "53": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p53-morvan-trois-dates.png"
+  ],
+  "hauteur_mm": 80
+ },
+ "56": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p56-trois-gestes_eIiOubRdqL-echelle.jpg"
+  ],
+  "hauteur_mm": 80
+ },
+ "37": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p37-vieux-douglas_N21FTTM6D9.jpg"
+  ],
+  "hauteur_mm": 150
+ },
+ "59-libre": {
+  "fichiers": [
+   "tomes/04-le-douglas/images/p17-cone-mur_DoNSZEVpcl-echelle.jpg"
+  ],
+  "hauteur_mm": 150
  }
 }

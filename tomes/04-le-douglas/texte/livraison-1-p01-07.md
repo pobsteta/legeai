@@ -43,6 +43,8 @@ Vous trouverez aussi : la planche pour reconnaître le douglas les yeux fermés 
 
 **[Bulle]** « Lisez dans l'ordre : un dossier, ça se monte pièce par pièce. »
 
+**[Légende]** Le Jacques, son tampon et son carnet : il contrôle les papiers.
+
 ---
 
 ## Page 3 — Ouverture par le Jacques
@@ -75,13 +77,11 @@ Au tome 1, je vous ai raconté ce qui pousse quand j'oublie. Au tome 2, ce qui p
 
 **[Bulle — petite]** « J'ai rouvert mon carnet. Première ligne : nom. J'ai laissé un blanc. »
 
-**[Légende]** Le geai des chênes au pied du grand douglas de la forêt de Ribeauvillé, en septembre, un cône à ses pattes ; le tronc sort de l'image par le haut. Ce douglas a été mesuré à 60,50 m en juin 2013 par des grimpeurs, mètre ruban déroulé depuis la cime (1). Le cône du douglas, long de 8 à 10 cm, pend sous la branche ; entre ses écailles dépassent des bractées à trois pointes (2). Le geai mesure 34 cm (3).
+**[Légende]** Le geai des chênes au pied du grand douglas de la forêt de Ribeauvillé, en septembre, un cône devant lui ; le tronc sort de l'image par le haut. Le dessin grossit le cône : en vrai, il est près de quatre fois plus court qu'un geai. Ce douglas a été mesuré à 60,50 m en juin 2013 par des grimpeurs, mètre ruban déroulé depuis la cime (1). Le cône du douglas, long de 8 à 10 cm, pend sous la branche ; entre ses écailles dépassent des bractées à trois pointes (2). Le geai mesure 34 cm (3).
 
 **(1)** Association En Quête d'Arbres, ascension de juin 2013, publiée en avril 2014 : hauteur 60,50 m, diamètre à 1,30 m : 1,13 m, volume estimé 15,6 m³ [17].
 **(2)** Hermann R. K., Lavender D. P., *Silvics of North America*, 1990 [5].
 **(3)** waldwissen.net (WSL), fiche « Le geai des chênes » (tome 2, source [32]).
-
-**[Citation]** « — Eh ! qu'aimes-tu donc, extraordinaire étranger ? » — Charles Baudelaire, « L'Étranger », *Petits poèmes en prose* (1869)
 
 ---
 
@@ -102,7 +102,7 @@ Vous savez déjà dire : ceci n'est pas un sapin, ceci n'est pas un épicéa. Vo
 
 De loin, un quatrième signe sur les vieux arbres : une écorce de liège, fendue assez profond pour y glisser la main.
 
-**[Légende]** Un rameau de douglas et son cône, avec une règle en centimètres et une pièce de 1 € : le bourgeon pointu au bout du rameau ; les aiguilles molles ; dessous, le cône mûr, qui pend ; à part, une bractée détachée, ses trois pointes bien visibles.
+**[Légende]** Un rameau de douglas et son cône : le bourgeon pointu au bout du rameau ; les aiguilles ; dessous, le cône mûr, qui pend, et ses bractées à trois pointes. Le dessin force le trait : en vrai, les aiguilles sont plus molles et les pointes moins piquantes. Règle en centimètres et pièce de 1 €.
 
 **[Bulle]** « C'est mou, ça sent, ça tire la langue. Trois mots, et vous le tenez. »
 
@@ -120,7 +120,13 @@ De loin, un quatrième signe sur les vieux arbres : une écorce de liège, fendu
 
 ## Pages 6-7 — Qui êtes-vous ?
 
-**[Page libre — Citation]** « — Qui aimes-tu le mieux, homme énigmatique, dis ? ton père, ta mère, ta sœur ou ton frère ? / — Je n'ai ni père, ni mère, ni sœur, ni frère. » — Charles Baudelaire, « L'Étranger », *Petits poèmes en prose* (1869)
+**[Bulle]** « Sapin de Douglas, pin d'Oregon, fausse pruche. Trois noms, trois erreurs. Je note les trois. »
+
+**[Bulle]** « Son nom d'aujourd'hui date de 1950. Avant, les botanistes ont changé d'avis plus d'une fois. »
+
+**[Bulle]** « Le vert de la côte, le bleu des Rocheuses. Chez nous, on plante le vert. »
+
+**[Page libre — Citation]** « — Qui aimes-tu le mieux, homme énigmatique, dis ? ton père, ta mère, ta sœur ou ton frère ? / — Je n'ai ni père, ni mère, ni sœur, ni frère. (…) / — Eh ! qu'aimes-tu donc, extraordinaire étranger ? » — Charles Baudelaire, « L'Étranger », *Petits poèmes en prose* (1869)
 
 **Trois noms, trois faux.** On l'appelle **sapin de Douglas** : ce n'est pas un sapin. Les marchands de bois disent **pin d'Oregon** : ce n'est pas un pin. Les Américains l'ont aussi nommé sapin rouge et épicéa de Douglas (1). Les botanistes n'ont pas fait mieux : ils l'ont rangé avec les pins, puis avec les sapins (2). En 1867, un Français, Élie-Abel Carrière, lui donne enfin un genre à lui — et l'appelle *Pseudotsuga*, la « fausse pruche » (2). La pruche, *Tsuga*, est un autre conifère d'Amérique et d'Asie. Son nom savant dit donc seulement ce qu'il n'est pas.
 
@@ -136,11 +142,9 @@ De loin, un quatrième signe sur les vieux arbres : une écorce de liège, fendu
 
 Il lui faut de l'eau : au moins 700 millimètres de pluie par an, dont 200 en été (5). Retenez ce chiffre : le dossier y reviendra.
 
-**[Légende]** Carte de France en une seule teinte, par départements : là où le douglas est planté. Aucune teinte « chez lui » : il ne l'est nulle part. L'étoile rouge : la forêt de Ribeauvillé.
+**[Légende]** La France, et les cinq régions où le douglas est le plus planté : Bretagne, Normandie, Morvan, Massif central, Vosges. Des noms, pas des surfaces. Aucune n'est « chez lui ». L'étoile rouge : la forêt de Ribeauvillé.
 
 **Les cousins.** Ils sont peu nombreux et loin. En Californie du Sud, le douglas à gros cônes. En Asie, quelques espèces dispersées dans les montagnes du Japon, de Chine et de Taïwan ; les botanistes ne s'accordent pas sur leur nombre (9). Aucun en Europe — aujourd'hui (voir page 46).
-
-**[Légende]** Trois cônes à la même échelle, avec une règle en centimètres : le douglas vert ; le douglas à gros cônes de Californie ; un douglas d'Asie. Tous tirent la langue.
 
 **[Bulle]** « *Pseudo*. Gardez-le pour la page 57 : la lettre est au milieu. »
 

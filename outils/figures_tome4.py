@@ -257,13 +257,107 @@ def fig_collection_dos():
 
 
 
+def fig_carte_cinq_regions():
+    """Pages 6-7 : les régions nommées par la fiche du ministère (source [3]) ; des noms, aucune surface."""
+    deps = fv.geoms(os.path.join(fv.GEO, "departements.geojson"), "code")
+    fig, ax = plt.subplots(figsize=(7.6, 7.6))
+    fv.france_axes(ax)
+    for code, g in deps.items():
+        if not code.startswith("97"):
+            fv.draw_geom(ax, g, facecolor=fv.PAPER_D, edgecolor=fv.PAPER, linewidth=0.4)
+    lab = dict(fontsize=10, color=fv.DARK, va="center", ha="center", fontweight="bold",
+               bbox=dict(boxstyle="round,pad=0.25", facecolor=ORANGE_L, edgecolor=ORANGE, linewidth=0.8, alpha=0.95))
+    for x, y, t in ((-2.9, 48.15, "Bretagne"), (0.1, 49.0, "Normandie"), (4.0, 47.15, "Morvan"), (2.8, 45.4, "Massif central"), (6.3, 48.75, "Vosges")):
+        ax.text(x, y, t, **lab)
+    ax.plot([RIBEAUVILLE[0]], [RIBEAUVILLE[1]], marker="*", ms=17, color=fv.RED, mec=fv.PAPER, mew=0.8, zorder=5)
+    ax.text(RIBEAUVILLE[0] - 0.1, RIBEAUVILLE[1] - 0.5, "Ribeauvillé", fontsize=9, color=fv.RED, ha="center")
+    note = ("Des noms, pas des surfaces : ce sont les régions que cite la fiche du ministère de l'Agriculture (pages 6-7). "
+            "À remplacer par la carte de l'inventaire forestier. " + fv.FOND)
+    ax.text(-5.0, 41.25, "\n".join(textwrap.wrap(note, 118)), va="top", **fv.NOTE)
+    fv.save(fig, "p06-07-carte-cinq-regions", "carte")
+
+
+def fig_amerique_retour():
+    """Page 46 : schéma du retour après les glaces, d'après le seul texte de la page (source [10], lue en résumé)."""
+    from shapely.geometry import box
+    countries = fv.geoms(os.path.join(fv.GEO, "ne_50m_admin_0_countries.geojson"))
+    X0, X1, Y0, Y1 = -140, -108, 38, 60
+    fig, ax = plt.subplots(figsize=(7.6, 7.6))
+    ax.set_xlim(X0, X1); ax.set_ylim(Y0, Y1); ax.set_aspect(1 / math.cos(math.radians(49))); ax.axis("off")
+    win = box(X0, Y0, X1, Y1); land = None
+    for g in countries.values():
+        try:
+            c = g.buffer(0).intersection(win)
+        except Exception:
+            continue
+        if not c.is_empty:
+            land = c if land is None else land.union(c)
+    fv.lignes_d_eau(ax, (X0, X1), (Y0, Y1), n=4, pas=0.22)
+    fv.draw_geom(ax, land, facecolor=fv.PAPER_D, edgecolor=fv.INK, linewidth=0.5)
+    fv.draw_geom(ax, land.intersection(box(X0, 48.6, X1, Y1)), facecolor="#dfe6ea", edgecolor=fv.GREY, linewidth=0.4)
+    lab = dict(va="center", ha="center", bbox=dict(boxstyle="round,pad=0.2", facecolor=fv.PAPER, edgecolor="none", alpha=0.9))
+    ax.text(-122, 56.0, "les glaces", color=fv.GREY, fontsize=13, style="italic", **lab)
+    ax.plot([-122.6], [44.3], marker="o", ms=22, color=ORANGE, alpha=0.85, mec="none")
+    ax.text(-116.6, 44.3, "le refuge,\nau sud des glaces", color=ORANGE, fontsize=9, **lab)
+    ax.add_patch(FancyArrowPatch((-122.8, 45.6), (-125.3, 52.6), connectionstyle="arc3,rad=-0.15",
+                                 arrowstyle="-|>,head_length=7,head_width=3.4", color=ORANGE, lw=2.2, zorder=5))
+    ax.text(-132.5, 50.4, "le retour, à la fonte :\nvers la Colombie-Britannique", color=fv.DARK, fontsize=9, **lab)
+    ax.text(-118.8, 47.4, "État de Washington", color=fv.DARK, fontsize=9, **lab)
+    ax.text(-120.5, 42.4, "Oregon", color=fv.DARK, fontsize=9, **lab)
+    ax.text(X0 + 0.5, Y0 - 0.5, "Schéma d'après le texte de la page 46 : la limite des glaces et le refuge sont placés à la main, positions approchées.\n"
+            "À redessiner d'après l'article d'origine.", va="top", clip_on=False, **fv.NOTE)
+    fv.save(fig, "p46-amerique-retour", "carte")
+
+
+def fig_part_france():
+    fig, ax = plt.subplots(figsize=(10.5, 2.9))
+    ax.barh([0], [420], color=ORANGE, edgecolor="none", height=0.55)
+    ax.barh([0], [410], left=[420], color=ORANGE_L, edgecolor="none", height=0.55)
+    ax.text(210, 0, "France : 420 000 ha", ha="center", va="center", fontsize=12, color=fv.PAPER, fontweight="bold")
+    ax.text(625, 0, "reste de l'Europe : 410 000 ha", ha="center", va="center", fontsize=12, color=fv.DARK)
+    ax.set_xlim(0, 830); ax.set_ylim(-0.6, 0.75); ax.axis("off")
+    ax.text(0, 0.52, "Les douglas d'Europe en 2021 : 830 000 hectares", fontsize=13, color=fv.DARK)
+    fig.text(0.125, 0.02, "Source : note de la page 47 (INRAE, 2022).", **fv.NOTE)
+    fv.save(fig, "p47-part-de-la-france", "graphique")
+
+
+def fig_quatre_etiquettes():
+    fig, ax = plt.subplots(figsize=(10.5, 4.4))
+    ax.set_xlim(0, 105); ax.set_ylim(0, 44); ax.axis("off")
+    cartes = [("sapin de Douglas", "ce n'est pas un sapin"), ("pin d'Oregon", "ce n'est pas un pin"),
+              ("Pseudotsuga", "« fausse pruche » :\nce n'est pas une pruche"), ("un douglas", "un nom d'homme,\navec une minuscule")]
+    for i, (nom, dit) in enumerate(cartes):
+        x = 2 + (i % 2) * 52; y = 24 - (i // 2) * 21
+        ax.add_patch(FancyBboxPatch((x, y), 48, 17, boxstyle="round,pad=0.3,rounding_size=1.5", facecolor=fv.PAPER, edgecolor=fv.DARK, linewidth=1.0))
+        ax.add_patch(Circle((x + 3.5, y + 8.5), 1.1, facecolor="none", edgecolor=fv.DARK, linewidth=0.9))
+        ax.text(x + 26, y + 11.5, nom, ha="center", va="center", fontsize=15, color=ORANGE if i == 3 else fv.INK, fontweight="bold", style="italic" if i == 2 else "normal")
+        ax.text(x + 26, y + 5, dit, ha="center", va="center", fontsize=9.5, color=fv.GREY, style="italic", linespacing=1.15)
+    fv.save(fig, "p50-quatre-etiquettes", "tableau")
+
+
+def fig_morvan_trois_dates():
+    fig, ax = plt.subplots(figsize=(8.4, 4.8))
+    vals = [5, 40, 75]
+    ax.bar([0, 1, 2], vals, width=0.58, color=[ORANGE_L, "#dc9a5e", ORANGE], edgecolor="none")
+    for i, v in enumerate(vals):
+        ax.text(i, v + 2, "%d %%" % v, ha="center", fontsize=12, color=fv.DARK)
+    ax.set_xticks([0, 1, 2]); ax.set_xticklabels(["1905", "1988", "aujourd'hui"], fontsize=11)
+    ax.set_ylim(0, 100); ax.set_yticks([])
+    ax.set_title("La part des résineux dans la forêt du Morvan", fontsize=13, color=fv.DARK, loc="left")
+    for sp in ("top", "right", "left"):
+        ax.spines[sp].set_visible(False)
+    fig.text(0.125, -0.03, "Source : note de la page 53 (INRAE, 2022). Résineux : surtout du douglas.", **fv.NOTE)
+    fv.save(fig, "p53-morvan-trois-dates", "graphique")
+
+
 if __name__ == "__main__":
     seul = set(sys.argv[1:])
     for f in (fig_quatre_cercles, fig_echelle_des_vies, fig_cinq_blocs, fig_graphique_ign, fig_fiche_mon_douglas,
-              fig_grille_enigme, fig_carte_douglas_a_voir, fig_collection_dos):
+              fig_grille_enigme, fig_carte_douglas_a_voir, fig_collection_dos,
+              fig_carte_cinq_regions, fig_amerique_retour, fig_part_france, fig_quatre_etiquettes, fig_morvan_trois_dates):
         if seul and f.__name__ not in seul:
             continue
-        rc = fv.TRAIT_MAIN if f in (fig_echelle_des_vies, fig_graphique_ign, fig_collection_dos) else \
+        rc = fv.TRAIT_MAIN if f in (fig_echelle_des_vies, fig_graphique_ign, fig_collection_dos, fig_part_france, fig_morvan_trois_dates) else \
             (fv.PLUME_RC if f in (fig_fiche_mon_douglas, fig_grille_enigme) else {})
         with plt.rc_context(rc):
             f()

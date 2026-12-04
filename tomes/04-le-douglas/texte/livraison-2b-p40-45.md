@@ -42,15 +42,21 @@ Et les oiseaux ? En hiver, on en voit peu dans les cimes des douglas (3) : il y 
 
 Ce n'est pas un immeuble vide. C'est un immeuble neuf : les locataires n'ont pas eu le temps d'arriver, et ceux qui sont là ont souvent fait le voyage avec lui.
 
-**[Légende]** Deux douglas en coupe, de la racine à la cime, à la même échelle. À gauche, le vieil arbre d'Amérique et ses locataires, *d'après description*. À droite, le douglas de plantation : les étages sans habitant sourcé sont dessinés vides, avec la mention « à louer ».
+**[Légende]** Deux douglas, de la racine à la cime. À gauche, le vieil arbre d'Amérique et ses locataires, *d'après description*. À droite, le douglas de plantation : un seul oiseau, tout en haut. Le reste est « à louer ».
 
 **[Bulle]** « Qui loge-t-il ? Là-bas : tout le monde. Ici : ceux qui sont venus dans ses valises. Je laisse la case ouverte. »
 
 **[Bulle]** « Soixante-cinq études sur cent trois. Je n'ai pas compté moi-même. Pour une fois, on a compté pour moi. »
 
-**[Bulle — page de droite]** « Étage “à louer”. Le chêne a mis des milliers d'années à remplir les siens. Lui n'en a pas eu deux cents. »
+**[Bulle]** « Étage “à louer”. Le chêne a mis des milliers d'années à remplir les siens. Lui n'en a pas eu deux cents. »
 
-**[Bulle — page de droite]** « Je niche ailleurs, je l'avoue. Mais je passe. Un contrôleur doit passer. »
+**[Bulle]** « Je niche ailleurs, je l'avoue. Mais je passe. Un contrôleur doit passer. »
+
+**[Bulle]** « Les plantes du sous-bois sont là, aussi variées qu'ailleurs. C'est aux étages que cela se vide. »
+
+**[Bulle]** « En hiver, peu d'oiseaux dans ses cimes. J'y passe ; je ne m'y attarde pas. »
+
+**[Page libre — Citation]** « Non seulement les forêts du Nouveau-Monde furent remplies de ses malheurs, mais il les porta jusque sur les rivages de la France. » — Chateaubriand, *Atala*, prologue (1801)
 
 **(1)** Hermann et Lavender, 1990 [5].
 **(2)** USDA Forest Service, Fire Effects Information System [6].
@@ -89,7 +95,7 @@ Et lui, de qui dépend-il ? Du vent pour ses graines. Des champignons pour ses r
 
 **Sous lui, le sol.** Il s'acidifie en surface. Mais ses aiguilles tombées se décomposent mieux que celles des autres résineux (7).
 
-**[Légende]** Les cinq à connaître. En haut, très agrandis : la cécidomyie, le chalcidien, l'hylobe, avec leur taille réelle à côté. En bas : une radicelle dans son manchon ; un cadre vide. À droite, le réseau à trois couleurs.
+**[Légende]** De gauche à droite : la cécidomyie ; le chalcidien et sa tarière ; l'hylobe sur une tige ; une radicelle dans son manchon ; le cinquième cadre, vide. Très agrandis, pas à la même échelle. Dessins d'après description, non contrôlés sur l'insecte.
 
 **[Bulle]** « Venus avec lui, adoptés, absents. Trois colonnes. Les douaniers aiment les colonnes. »
 
@@ -121,7 +127,13 @@ Et lui, de qui dépend-il ? Du vent pour ses graines. Des champignons pour ses r
 
 **[Bulle]** « Seul, c'est un monument. À plusieurs, c'est un voisin. En rangs, c'est une récolte. »
 
-**[Bulle — page de droite]** « Trois cent mille hectares où il n'y a que lui. Je cherche un chêne pour y cacher un gland. Je cherche longtemps. »
+**[Bulle]** « Trois cent mille hectares où il n'y a que lui. Je cherche un chêne pour y cacher un gland. Je cherche longtemps. »
+
+**[Bulle]** « Dans un parc, il garde ses branches jusqu'à terre. Personne ne lui en demande compte. »
+
+**[Bulle]** « Mêlé au hêtre et au sapin, il change peu la forêt. C'est ce que disent les naturalistes. »
+
+**[Bulle]** « 443 000 hectares en tout. Dans 300 000, il est seul. »
 
 **(1)** de Champs J. [7].
 **(2)** Tschopp, Holderegger et Bollmann, WSL, 2014 [15].
@@ -149,11 +161,13 @@ Les tomes 1 et 2 ont dit d'où vient le bain de forêt, le *shinrin-yoku* japona
 
 Vingt minutes, sans téléphone. Puis, en repartant, regardez le bout des rameaux bas : des aiguilles coudées, jaunes ou violettes ? Vous savez maintenant qui est dedans.
 
-**[Légende]** Sous les douglas, un matin d'été, vu par un promeneur adossé à un tronc : la lumière en colonnes, le sol brun, quelques cônes.
+**[Légende]** Sous les douglas, un matin d'été, vu par un promeneur adossé à un tronc : la lumière en rayons, le sol brun, quelques cônes.
 
 **[Bulle]** « Un repos, pas un remède. Je l'avais promis au tome 3 : je le redis au tome 4. »
 
-**[Bulle — page de droite]** « Vingt minutes sans bouger. J'ai fermé le dossier. Je l'ai rouvert au bout de trois. »
+**[Bulle]** « Vingt minutes sans bouger. J'ai fermé le dossier. Je l'ai rouvert au bout de trois. »
+
+**[Bulle]** « Froissez une aiguille. Cela monte tout de suite : l'orange. »
 
 **(1)** Li Q., 2010 ; Antonelli M., Barbieri G., Donelli D., 2019 (tome 1, page 45).
 

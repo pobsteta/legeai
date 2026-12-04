@@ -16,9 +16,15 @@ En mars, rien ne distingue un douglas d'un autre arbre toujours vert. Il a gard�
 
 Approchez-vous d'une branche basse. Au bout de chaque rameau, le bourgeon pointu de l'hiver a grossi. Ses écailles brun-rouge s'écartent un peu. Dessous, quelque chose de vert pousse.
 
-**[Légende]** Le grand douglas de la forêt de Ribeauvillé à la fin de l'hiver, depuis le point de vue fixe.
+**[Légende]** Un grand douglas à la fin de l'hiver, à côté d'un hêtre encore nu. Dessin d'après description : il laissera la place à la photographie du douglas de Ribeauvillé.
 
 **[Bulle]** « Les Ribeaupierre ont tenu la forêt des siècles. Lui est arrivé après eux, et il les regarde de haut. »
+
+**[Bulle]** « Des châteaux au-dessus, un séquoia de 1856 à côté. Il a de vieux voisins. »
+
+**[Bulle]** « Fin d'hiver. Le hêtre est nu, lui est vert. Seuls ses bourgeons bougent. »
+
+**[Bulle]** « Un bourgeon pointu, brun-rouge, qui gonfle. C'est par là que l'année commence. »
 
 **(1)** Les Ribeaupierre, seigneurs de Ribeauvillé jusqu'à la mort du dernier d'entre eux en 1673 : Inventaire général du patrimoine, « Châteaux forts de Ribeauvillé : Girsberg, Haut-Ribeaupierre et Saint-Ulrich » [32]. Séquoia planté en 1856 par le brigadier Denny pour la naissance du prince impérial : association En Quête d'Arbres, 2014 [17]. **Carte de Cassini : non consultée.** Date de plantation du douglas : à demander.
 
@@ -34,11 +40,13 @@ Ce moment est le plus risqué de l'année. Une pousse neuve ne supporte pas le g
 
 **[Encadré — Chez l'épicéa]** L'épicéa débourre en moyenne le 10 mai (4). Pour le sapin et pour le douglas, la date reste à relever dans la même source.
 
-**[Légende]** Le même rameau bas à quatre dates : le bourgeon gonflé ; les écailles qui s'écartent ; le pinceau vert tendre ; la pousse étalée. Avec une règle en centimètres et une pièce de 1 €.
+**[Légende]** Le même rameau à quatre moments : le bourgeon fermé ; les écailles qui s'écartent ; le pinceau vert tendre ; la pousse qui s'allonge.
 
 **[Bulle]** « Il attend que les gelées soient passées. On lui a appris : ce sont les forestiers qui ont choisi ses parents. »
 
 **[Bulle]** « Un pinceau vert au bout de chaque branche. Touchez : c'est plus mou qu'une plume. »
+
+**[Bulle]** « Les résineux s'ouvrent après les feuillus. Lui fait comme les autres, pour une fois. »
 
 **(1)** Lebourgeois F. et al., 2008, « Déterminisme de la phénologie des forêts tempérées françaises », *Revue forestière française* LX (3) : 323-343 — réseau RENECOFOR, 1997-2006 : débourrement plus tardif chez les résineux ; six peuplements de douglas suivis.
 **(2)** Ministère de l'Agriculture, fiche douglas vert, 2025 [3].
@@ -59,11 +67,15 @@ Dans son pays, il fleurit de mars à juin selon la latitude et l'altitude (1).
 
 Il ne fleurit pas jeune, ni tous les ans. Un douglas donne rarement des cônes avant quinze ans, et les bonnes années ne reviennent que tous les cinq à sept ans (2). Pour les vergers à graines, c'est un obstacle : on y force la floraison, en cernant l'écorce des arbres et en leur injectant une hormone végétale au printemps (2).
 
-**[Légende]** À gauche, les fleurs mâles sous un rameau. À droite, une fleur femelle, dressée, grossie : entre les écailles, les bractées à trois pointes. Avec une règle en centimètres et une pièce de 1 €.
+**[Légende]** À gauche, les fleurs mâles sous un rameau : la règle et la pièce de 1 € sont à leur échelle. À droite, une fleur femelle, grossie : entre les écailles, les bractées à trois pointes, que le dessin allonge.
 
 **[Bulle]** « La langue, il la tire déjà au berceau. »
 
 **[Bulle]** « Une bonne année sur cinq, ou sur sept. Les autres, il se repose. Les forestiers, non. »
+
+**[Bulle]** « Fleurs mâles, fleurs femelles : les deux sur le même arbre. Je vérifie, branche par branche. »
+
+**[Bulle]** « Premiers cônes vers douze à quinze ans. Avant, il grandit. »
 
 **(1)** Hermann R. K., Lavender D. P., *Silvics of North America*, 1990 [5].
 **(2)** Sanchez L., Bastien J.-C., INRAE, 2022 [8] : annélations et gibbérellines 4/7.
@@ -82,13 +94,13 @@ D'où vient-elle ? D'Amérique, comme lui (1). Le douglas est en Europe depuis 1
 
 Elle ne tue pas. Aucun arbre mort ne lui est attribué ; les plus touchés poussent un peu moins (1)(3). Dans les pires cas, un douglas perd plus des trois quarts de ses aiguilles de l'année (1). Une fois qu'elle est en forêt, on ne sait pas l'en déloger (1)(2).
 
-**[Légende]** Une pousse de l'année en été : parmi les aiguilles droites, trois aiguilles coudées, gonflées à la base, violacées. En médaillon, une aiguille grossie et sa galle, avec une barre d'un millimètre.
+**[Légende]** Une pousse de douglas, grossie : parmi les aiguilles droites, trois aiguilles gonflées et coudées par la galle. Le dessin grossit les galles.
 
 **[Bulle]** « Premier tampon sur le dossier : il ne voyage plus seul. »
 
 **[Bulle]** « Il est ici depuis 1827, elle depuis 2015. Cent quatre-vingt-huit ans de tranquillité, et puis la famille débarque. »
 
-**[Bulle — page de droite]** « L'aiguille qui lui fabrique une chambre. J'ai connu des hôtes moins accueillants. »
+**[Bulle]** « L'aiguille qui lui fabrique une chambre. J'ai connu des hôtes moins accueillants. »
 
 **(1)** Département de la santé des forêts, « La cécidomyie du douglas, état des lieux et risques », octobre 2019 [14] : *Contarinia pseudotsugae*, un complexe de trois espèces ; émergence vers mai, ponte au débourrement, larves dans l'aiguille jusqu'en novembre-décembre, hivernation dans le sol.
 **(2)** DSF Bourgogne-Franche-Comté, avril 2021 [14].
@@ -104,15 +116,19 @@ L'arbre a devant lui la saison qui compte le plus pour lui. Celle de l'eau.
 
 **[Parole du Jacques]** Au printemps, je ne plante rien : je nourris. Et pour nourrir, il faut des chenilles. Sous les chênes, j'en trouve à chaque branche. Ici, j'ai cherché longtemps. On m'a expliqué pourquoi : sur un douglas, il vit moins de sortes d'insectes que sur les arbres du pays (1). Il est arrivé sans ses mangeurs, et ceux d'ici n'ont pas tous appris à le manger. Pour lui, c'est une chance. Pour moi, c'est un garde-manger à moitié vide. Je note au dossier : *locataire discret, reçoit peu*.
 
-**[Légende]** Le Jacques sur une branche de douglas, le bec vide, regardant un chêne voisin.
+**[Légende]** Le Jacques sur une branche de douglas, au printemps : les pousses de l'année sont vert tendre.
 
 **[Bulle]** « Moins d'insectes, moins de chenilles. Moins de chenilles, moins de moi. »
+
+**[Bulle]** « Fin du printemps. La pousse a durci, le vert tendre a foncé. »
+
+**[Bulle]** « Un printemps de passé. Premier tampon au dossier : une mouche. »
 
 **(1)** waldwissen.net (WSL), « Comment les arbres exotiques affectent la biodiversité » : d'après 65 études, moins d'espèces d'insectes sur le douglas et autour de lui que sur les autres essences [16].
 
 ---
 
-## Source nouvelle de cette livraison (reportée dans le chemin de fer)
+## Sources nouvelles de cette livraison (reportées dans le chemin de fer)
 
 [32] Inventaire général du patrimoine culturel (Région Alsace), dossier IA68007141, « Châteaux forts de Ribeauvillé : Girsberg, Haut-Ribeaupierre et Saint-Ulrich » ; lycée Ribeaupierre de Ribeauvillé, « Les Ribeaupierre : éléments historiques » (1673 : mort du dernier Ribeaupierre). À lire et à doubler.
 
