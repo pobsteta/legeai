@@ -260,6 +260,10 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 
 **[Légende]** Les vingt-cinq dos alignés sur une étagère : le vert bouteille du tome 1, le bleu nuit du tome 2, le roux du tome 3, l'orange du tome 4, sorti d'un cran ; les autres attendent leur couleur.
 
+**[Bulle — page de droite]** « Douze arbres, douze arbustes, et pour finir la ronce et le lierre. Personne n'est oublié. »
+
+**[Bulle — page de droite]** « Chacun paraîtra quand il sera prêt. Je connais : je plante des chênes. »
+
 **[Bulle]** « Quatre tomes. Un que j'ai planté, un qui se plante seul, un qu'on a planté trop, un qu'on a fait venir. »
 
 **[Bulle]** « Vingt et un à venir. Le prochain n'a pas besoin de passeport. »
