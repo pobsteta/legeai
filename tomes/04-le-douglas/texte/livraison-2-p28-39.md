@@ -240,6 +240,10 @@ Un même champignon peut tenir les racines de plusieurs arbres. Ce qui passe de 
 
 **[Légende]** Coupe du sol sous un douglas : les racines, leurs radicelles gainées d'un manchon clair, et les filaments du champignon dans toute la terre. En médaillon, une radicelle dans son manchon, très grossie. Aucun champignon n'est dessiné en surface : il y faudra les photographies de l'auteur.
 
+**[Bulle — page de droite]** « Un laccaire posé sur ses racines, à Nancy. Dix ans après, il y était encore. »
+
+**[Bulle — page de droite]** « Le fomès, lui, pourrit les racines. Tous les champignons ne signent pas le contrat. »
+
 **[Bulle]** « Première case : de quoi vit-il sous terre ? Réponse : d'un contrat. Sucre contre eau. Je n'ai pas vu les signatures. »
 
 **[Bulle]** « Quatrième clandestin au dossier. Celui-là, on dirait qu'il l'a fait venir. »
@@ -267,6 +271,10 @@ Un même champignon peut tenir les racines de plusieurs arbres. Ce qui passe de 
 ### Page 36 — L'échelle des vies
 
 **[Légende]** L'échelle des vies des vingt-cinq arbres et arbustes de la collection, en années : le trait marque la première graine, la barre la vie courante, le pointillé le record. Quatre sont en couleur : le chêne, le sapin, l'épicéa, le douglas.
+
+**[Bulle — page de droite]** « Le genêt passe vite, le chêne dure. Lui, chez nous, on ne sait pas encore. »
+
+**[Bulle — page de droite]** « Entre ses deux marques, un grand blanc. C'est ce qu'on ne sait pas encore de lui ici. »
 
 Le douglas porte deux marques, et c'est le seul.
 
