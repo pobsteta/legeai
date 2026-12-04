@@ -133,8 +133,6 @@ Elles ressortiront en mai, quand les bourgeons s'ouvriront.
 
 **[Bulle]** « Sous mes pattes, donc, des passagères endormies. Je marche doucement. »
 
-**[Bulle]** « Un automne de passé. Les cônes sont vides, le dossier s'épaissit. »
-
 **(1)** Département de la santé des forêts, 2019 et 2021 [14].
 
 ---

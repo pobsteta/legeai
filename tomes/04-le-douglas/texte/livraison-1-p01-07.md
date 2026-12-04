@@ -75,8 +75,6 @@ Au tome 1, je vous ai raconté ce qui pousse quand j'oublie. Au tome 2, ce qui p
 
 **[Bulle]** « L'orange, je connais : il en tombe des sacs, au marché. Mais pas des arbres. »
 
-**[Bulle — petite]** « J'ai rouvert mon carnet. Première ligne : nom. J'ai laissé un blanc. »
-
 **[Légende]** Le geai des chênes au pied du grand douglas de la forêt de Ribeauvillé, en septembre, un cône devant lui ; le tronc sort de l'image par le haut. Le dessin grossit le cône : en vrai, il est près de quatre fois plus court qu'un geai. Ce douglas a été mesuré à 60,50 m en juin 2013 par des grimpeurs, mètre ruban déroulé depuis la cime (1). Le cône du douglas, long de 8 à 10 cm, pend sous la branche ; entre ses écailles dépassent des bractées à trois pointes (2). Le geai mesure 34 cm (3).
 
 **(1)** Association En Quête d'Arbres, ascension de juin 2013, publiée en avril 2014 : hauteur 60,50 m, diamètre à 1,30 m : 1,13 m, volume estimé 15,6 m³ [17].

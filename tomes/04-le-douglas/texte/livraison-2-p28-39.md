@@ -26,8 +26,6 @@ La graine est petite, soudée à une aile. Il en faut entre 51 000 et 132 000 po
 
 **[Bulle]** « Les plus grosses sont celles de Californie. Je n'irai pas vérifier. »
 
-**[Bulle]** « Derrière chaque écaille, une languette à trois pointes. On ne s'en lasse pas. »
-
 **(1)** Hermann et Lavender, 1990 [5].
 
 ---
@@ -118,8 +116,6 @@ La première année, le semis se trouve bien d'une ombre légère. Ensuite, il l
 
 **[Bulle]** « Le sapin attend des dizaines d'années à l'ombre. Lui, un an. »
 
-**[Bulle]** « Chaque semis que je trouve, je le compte. C'est ma troisième case. »
-
 **(1)** Hermann et Lavender, 1990 [5].
 
 ---
@@ -138,7 +134,7 @@ La première année, le semis se trouve bien d'une ombre légère. Ensuite, il l
 
 **Le rougissement.** En moyenne montagne, des plantations de quatre à dix ans roussissent d'un coup au printemps ; jusqu'à la moitié des tiges peuvent y passer (2).
 
-**[Légende]** Un jeune plant dans l'herbe haute, sur une coupe ; un chevreuil broute sa pousse. Deux des six dangers de cette page.
+**[Légende]** En haut : un jeune plant dans l'herbe, sur une coupe ; un chevreuil broute sa pousse. En bas, les cinq autres dangers : 1. l'herbe qui l'étouffe ; 2. l'hylobe, très grossi, qui ronge l'écorce ; 3. le gel de printemps, la pousse brunie ; 4. la soif ; 5. le rougissement. Dessins d'après description ; l'insecte n'est pas contrôlé.
 
 **[Bulle]** « Six dangers. Le chevreuil et l'hylobe sont d'ici. Ils n'ont pas demandé ses papiers avant de mordre. »
 
@@ -147,8 +143,6 @@ La première année, le semis se trouve bien d'une ombre légère. Ensuite, il l
 **[Bulle]** « L'herbe, les trois ou quatre premières années. Le plus petit danger est le plus têtu. »
 
 **[Bulle]** « Le gel de printemps prend la pousse de ceux qui s'ouvrent trop tôt. »
-
-**[Bulle]** « Jusqu'à la moitié des tiges, dans une plantation qui roussit. Je recopie, je ne m'habitue pas. »
 
 **(1)** de Champs J. [7].
 **(2)** Ministère de l'Agriculture, fiche douglas vert, 2025 [3].
@@ -174,8 +168,6 @@ Cinquante à soixante-dix ans. Là-bas, à cet âge, un douglas commence sa vie.
 **[Bulle]** « De 600 à 1 600 arbres par hectare. Au début, cela fait du monde. »
 
 **[Bulle]** « Il ne perd pas seul ses branches basses. On les lui coupe à la scie. »
-
-**[Bulle]** « De 350 à 600 mètres cubes à l'hectare, à la coupe. C'est pour cela qu'il est là. »
 
 **(1)** de Champs J. [7].
 **(2)** CNPF, fiche « Le douglas » [19].
@@ -203,8 +195,6 @@ Un douglas donne ses premiers cônes vers douze à quinze ans (2).
 **[Bulle]** « 60,50 mètres en 2013, mesurés au ruban depuis la cime. Quelqu'un est monté. Pas moi. »
 
 **[Bulle]** « À Renaison, 66,60 mètres. Le record lui échappe de six mètres. »
-
-**[Bulle]** « Là-bas, cent mètres et demi pour le plus haut jamais mesuré. Ici, il est encore jeune. »
 
 **(1)** Petzl / En Quête d'Arbres, 2014 ; Roannais Tourisme ; presse de juin 2025 [17]. Sources non forestières : à doubler.
 **(2)** Hermann et Lavender, 1990 [5].
@@ -321,8 +311,6 @@ Ce qu'un douglas de cet âge porte déjà — une écorce de liège, des branche
 
 **[Bulle]** « J'irai. J'ai des ailes : c'est plus simple pour moi que pour l'auteur. »
 
-**[Bulle]** « En attendant, cette page est honnête : elle dit qu'elle attend. »
-
 ---
 
 ### Page 38 — Vieillir, là-bas
@@ -348,8 +336,6 @@ Nous n'avons pas vu cette forêt. Le dessin est fait d'après les descriptions, 
 **[Bulle]** « Soixante-seize mètres de haut, près de deux mètres de large. Des siècles d'âge. »
 
 **[Bulle]** « Quatre cents hectares de vieille forêt pour un couple de chouettes. Elles voient grand. »
-
-**[Bulle]** « Un écureuil qui porte le nom de l'arbre. On ne m'a jamais proposé un chêne. »
 
 **(1)** Hermann et Lavender, 1990 [5].
 **(2)** USDA Forest Service, Fire Effects Information System [6].

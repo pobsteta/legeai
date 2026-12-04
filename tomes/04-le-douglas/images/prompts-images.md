@@ -57,3 +57,6 @@ Huit images de plus (1 080 crédits ; 6 345 en tout pour le tome). Trois remplac
 - **Pages 8, 13, 18, 23** : la vue de saison est seule sur la page de droite, avec sa légende.
 - **Page 50** : figure « quatre étiquettes » retirée de la maquette à la demande de l'auteur (le fichier reste dans `images/`). La page de droite porte deux bulles (`LEGEAI_BULLES_DROITE_SEULES=1`).
 - **Page 25, reprise** : la rondelle générée (`gOCBqncSXO`) avait un nombre de cernes irrégulier (24 à 38 selon le rayon) : aucune série de dates ne pouvait y tomber juste. Elle est remplacée par une rondelle dessinée par `outils/rondelle_dates_tome4.py` : 50 cernes exacts, plantation 1975, coupe 2025, un cerne sur dix renforcé et daté ; dates 1975-76, 1978, 1992, 1999, 2006, 2011, 2013, 2015, 2021, 2025, chacune sur son cerne.
+- **Page 32** : seconde illustration, les cinq autres dangers en cinq vignettes numérotées (`rgtdf9yxtc`, 135 crédits ; 6 615 en tout) : herbe, hylobe (très grossi, non contrôlé), gel de printemps, soif, rougissement. Les chiffres sont posés à la mise en page.
+- **Page 51** : figure « cinq blocs » retirée de la maquette à la demande de l'auteur (elle répétait le texte).
+- **Bulles** : 14 bulles qui débordaient en tête de la page de droite sont retirées (pages 3, 17, 22, 28, 31, 32, 33, 34, 37, 38, 44, 48, 63, 64).

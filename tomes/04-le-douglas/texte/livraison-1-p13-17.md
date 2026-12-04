@@ -140,8 +140,6 @@ Aux premiers jours secs de septembre, les écailles vont s'écarter.
 
 **[Bulle]** « Les langues dépassent déjà. Il n'a pas attendu l'automne pour les tirer. »
 
-**[Bulle]** « Un été de passé. Je referme le carnet d'été, j'ouvre celui d'automne. »
-
 **(1)** Hermann et Lavender, 1990 [5] : cônes mûrs de 8 à 10 cm, bractées qui brunissent ; maturité de la mi-août à la mi-septembre selon la latitude.
 
 ---

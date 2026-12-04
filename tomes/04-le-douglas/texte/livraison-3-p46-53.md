@@ -89,8 +89,6 @@ Ces arbres-là sont déjà plantés. Ce sont ceux des années 1970 et 1980.
 
 **[Bulle]** « Deuxième bois scié en France. Pour un étranger, c'est une belle carrière. »
 
-**[Bulle]** « Son cœur tient dehors à peu près comme celui du mélèze. L'aubier, non. »
-
 **(1)** France Douglas et France Bois Forêt [18].
 **(2)** Sanchez L., Bastien J.-C., INRAE, 2022 [8] ; pour la durabilité, voir aussi [46].
 
@@ -170,13 +168,11 @@ Cinq découvertes ou essais des quinze dernières années, chacun avec son statu
 
 **Ce qu'on ne sait pas encore.** Un arbre peut-il s'installer pour de bon sur un continent où il n'a ni son passé, ni ses champignons, ni ses habitants ? Il faudra plus de deux siècles pour le dire, et nous n'en avons pas encore deux.
 
-**[Légende]** Cinq blocs datés, chacun avec sa pastille de statut.
-
-**[Bulle]** « Seize milliards de lettres. Mon carnet en compte quelques milliers. Nous n'avons pas fini, ni lui ni moi. »
+**[Bulle — page de droite]** « Seize milliards de lettres. Mon carnet en compte quelques milliers. Nous n'avons pas fini, ni lui ni moi. »
 
 **Statuts** : *démontré* — publié et confirmé ; *à l'étude* — publié, travaux en cours ; *en essai* — projet en cours sur le terrain. Rien ici n'est un conseil de santé.
 
-**[Bulle]** « Trois lignées : la côte, les Rocheuses, le Mexique. Le nôtre est de la côte. »
+**[Bulle — page de droite]** « Trois lignées : la côte, les Rocheuses, le Mexique. Le nôtre est de la côte. »
 
 **(1)** Étude de 2015, marqueurs nucléaires [11] — auteurs et revue à compléter.
 **(2)** Département de la santé des forêts, 2019 [14].

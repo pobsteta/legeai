@@ -244,8 +244,6 @@ Les notes, en fin de volume, donnent à chaque chiffre son auteur et son année 
 
 **[Bulle]** « Le prochain est un pin. Un vrai. Je vérifierai quand même. »
 
-**[Bulle]** « Quatre tomes. Le carnet commence à s'user aux coins. »
-
 ---
 
 ### Page 64 — La collection
@@ -269,8 +267,6 @@ Vingt-cinq tomes, chacun construit autour de la saison où l'arbre se remarque. 
 **[Bulle]** « Vingt-cinq dos, quatre en couleur. Les autres attendent. »
 
 **[Bulle]** « Trois tomes font un recueil. Il en manque deux pour le suivant. »
-
-**[Bulle]** « Douze arbres, douze arbustes, et deux mal-aimés pour finir. »
 
 ---
 

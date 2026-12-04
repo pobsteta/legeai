@@ -133,8 +133,6 @@ Et lui, de qui dépend-il ? Du vent pour ses graines. Des champignons pour ses r
 
 **[Bulle]** « Mêlé au hêtre et au sapin, il change peu la forêt. C'est ce que disent les naturalistes. »
 
-**[Bulle]** « 443 000 hectares en tout. Dans 300 000, il est seul. »
-
 **(1)** de Champs J. [7].
 **(2)** Tschopp, Holderegger et Bollmann, WSL, 2014 [15].
 **(3)** waldwissen.net (WSL) [16].

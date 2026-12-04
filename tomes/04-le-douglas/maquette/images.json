@@ -159,8 +159,10 @@
  },
  "32": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p32-plant-herbe-chevreuil_s7adFM8l8e.jpg"
+   "tomes/04-le-douglas/images/p32-plant-herbe-chevreuil_s7adFM8l8e.jpg",
+   "tomes/04-le-douglas/images/p32-cinq-dangers_rgtdf9yxtc.jpg"
   ],
+  "empiler": true,
   "hauteur_mm": 95
  },
  "33": {
@@ -228,12 +230,6 @@
    "tomes/04-le-douglas/images/p49-grimoire-et-carnet_EbV2Bf7uuO.jpg"
   ],
   "hauteur_mm": 90
- },
- "51": {
-  "fichiers": [
-   "tomes/04-le-douglas/images/p51-cinq-blocs.png"
-  ],
-  "hauteur_mm": 55
  },
  "52": {
   "fichiers": [
