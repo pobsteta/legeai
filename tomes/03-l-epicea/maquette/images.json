@@ -2,9 +2,11 @@
  "_doc": "Images de la maquette du tome 3, par page. Pages absentes : cadre « image à produire ». Images générées et figures vectorielles du 3 décembre 2026 ; voir images/prompts-images.md.",
  "1": {
   "fichiers": [
-   "tomes/03-l-epicea/images/p01-graine-ailee_yibRRRHPW9.jpg"
+   "tomes/03-l-epicea/images/p01-graine-ailee_yibRRRHPW9-peau.jpg"
   ],
-  "hauteur_mm": 70
+  "hauteur_mm": 110,
+  "source": "tomes/03-l-epicea/images/p01-graine-ailee_yibRRRHPW9.jpg",
+  "note": "fond peau de chèvre posé par outils/fond_page_titre.py (règle du chemin de fer type)"
  },
  "3": {
   "fichiers": [

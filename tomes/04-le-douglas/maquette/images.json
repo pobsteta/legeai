@@ -2,9 +2,11 @@
  "_doc": "Images de la maquette du tome 4, par page. 44 images générées, 13 figures vectorielles, échelles posées par outils/echelle_images_tome4.py ; voir images/prompts-images.md.",
  "1": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p01-graine-ailee_LwveEqmswO.jpg"
+   "tomes/04-le-douglas/images/p01-graine-ailee_LwveEqmswO-peau.jpg"
   ],
-  "hauteur_mm": 70
+  "hauteur_mm": 110,
+  "source": "tomes/04-le-douglas/images/p01-graine-ailee_LwveEqmswO.jpg",
+  "note": "fond peau de chèvre posé par outils/fond_page_titre.py (règle du chemin de fer type)"
  },
  "2": {
   "fichiers": [

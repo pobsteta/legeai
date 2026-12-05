@@ -105,10 +105,11 @@
  },
  "1": {
   "fichiers": [
-   "tomes/02-le-sapin/images/p01-graine-ailee-gravure_YMUiyCaWeC.jpg"
+   "tomes/02-le-sapin/images/p01-graine-ailee-gravure_YMUiyCaWeC-peau.jpg"
   ],
   "hauteur_mm": 110,
-  "note": "même gabarit que le tome 1 : gravure en portrait sur papier ancien, pleine page ; d'après la photo de l'auteur ovR4LHZ829"
+  "note": "fond peau de chèvre posé par outils/fond_page_titre.py (règle du chemin de fer type)",
+  "source": "tomes/02-le-sapin/images/p01-graine-ailee-gravure_YMUiyCaWeC.jpg"
  },
  "3": {
   "fichiers": [

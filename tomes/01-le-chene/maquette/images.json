@@ -2,9 +2,11 @@
  "_doc": "Images placées dans la maquette illustrée, par page (clé = numéro de page tel qu'écrit dans le markdown : '28' ou '4-5'). Chemins relatifs à la racine du dépôt. Une entrée est une liste de fichiers, ou un objet {fichiers, note, hauteur_mm, empiler, une_par_page}, ou {zones:[...]} quand la page a plusieurs emplacements d'image dans l'ordre du texte. Les pages absentes reçoivent un cadre gris « image à produire ». Générations Magnific du 9 novembre 2026 (2 k, copies locales 1 024 px, identifiants dans generation-ids.json) ; figures de données dessinées par outils/figures_vectorielles.py.",
  "1": {
   "fichiers": [
-   "tomes/01-le-chene/images/p01-gland-germe_TdlylfPVNR.jpg"
+   "tomes/01-le-chene/images/p01-gland-germe_TdlylfPVNR-peau.jpg"
   ],
-  "hauteur_mm": 110
+  "hauteur_mm": 110,
+  "source": "tomes/01-le-chene/images/p01-gland-germe_TdlylfPVNR.jpg",
+  "note": "fond peau de chèvre posé par outils/fond_page_titre.py (règle du chemin de fer type)"
  },
  "3": {
   "fichiers": [
