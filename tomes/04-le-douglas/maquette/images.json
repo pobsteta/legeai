@@ -16,13 +16,13 @@
  },
  "3": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p03-jacques-cone-grand-douglas_ks8DyxT16B.jpg"
+   "tomes/04-le-douglas/images/p03-jacques-cone-grand-douglas_BhZW6PwoQR.jpg"
   ],
   "hauteur_mm": 125
  },
  "4-5": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p04-05-rameau-bourgeon-cone_5jBctFmKxe-echelle.jpg"
+   "tomes/04-le-douglas/images/p04-05-rameau-bourgeon-cone_rgtEXebxtc-echelle.jpg"
   ],
   "hauteur_mm": 140
  },
@@ -94,19 +94,19 @@
  },
  "19": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p19-cone-bractee-souris_gOCBqNBSXO-echelle.jpg"
+   "tomes/04-le-douglas/images/p19-cone-bractee-souris_LwvF887swO-echelle.jpg"
   ],
   "hauteur_mm": 110
  },
  "21": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p21-cone-ouvert-graines_3zjFUVfREY-echelle.jpg"
+   "tomes/04-le-douglas/images/p21-cone-ouvert-graines_yibjuQePW9-echelle.jpg"
   ],
   "hauteur_mm": 120
  },
  "22": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p22-sol-aiguilles-cone_dt3yQt7XSL-echelle.jpg"
+   "tomes/04-le-douglas/images/p22-sol-aiguilles-cone_bxXhDTD5Y2-echelle.jpg"
   ],
   "hauteur_mm": 105
  },
@@ -143,7 +143,7 @@
  },
  "28": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p28-graine-ecaille-cone-coupe_N21ElIS6D9-echelle.jpg"
+   "tomes/04-le-douglas/images/p28-graine-ecaille-cone-coupe_vQWpAYsa47-echelle.jpg"
   ],
   "hauteur_mm": 110
  },
@@ -289,9 +289,10 @@
  },
  "20": {
   "fichiers": [
-   "tomes/04-le-douglas/images/p20-larve-et-punaise-vertical_79F1v0LJAL.jpg"
+   "tomes/04-le-douglas/images/p20-cecidomyie_CqTXYx8EEy.jpg"
   ],
-  "hauteur_mm": 230
+  "hauteur_mm": 230,
+  "note": "d'après la note du DSF d'octobre 2019 (texte et description des symptômes), pas d'après ses photos"
  },
  "29": {
   "fichiers": [

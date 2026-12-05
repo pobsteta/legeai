@@ -70,3 +70,21 @@ Huit images de plus (1 080 crédits ; 6 345 en tout pour le tome). Trois remplac
 - **Pages 60-61** : les deux bulles de la page de droite sont remplacées par une citation, seule sur sa page : Montaigne, *Essais*, III, 12 (« De la physionomie »), lue le 4 décembre 2026 dans une transcription en orthographe d'origine (archives de l'École alsacienne) et recoupée sur la traduction de Cotton. À relire sur une édition.
 - **Page 25, fond réaliste (5 décembre 2026)** : la rondelle garde ses 50 cernes exacts mais prend l'aspect d'une vraie tranche, d'après deux photos montrées par l'auteur (exemples seulement, rien n'en est copié) : aubier crème, cœur brun-rouge, chaque cerne clair puis sombre, liseré orangé à la limite du cœur, écorce épaisse et crevassée, ombre légère. Toujours calculée par `outils/rondelle_dates_tome4.py`.
 - **Page 20, cône corrigé (5 décembre 2026)** : sur l'ancienne image, le cône sous la punaise avait des bractées en étoile, dressées. Refaite en format vertical (`79F1v0LJAL`, d'après `1lIpP7Lr4r`, 135 crédits) d'après une photo de cône montrée par l'auteur, décrite en mots dans la commande (la photo n'est pas envoyée au générateur) : écailles arrondies, bractées en trident couchées vers le bas. Les pattes arrière de la punaise restent exagérées.
+
+## Cônes repris d'après les images montrées par l'auteur — 5 décembre 2026
+
+L'auteur a montré une planche de photos et de gravures de cônes de douglas. Elles ont servi de modèle décrit en mots dans les commandes (aucune n'est envoyée au générateur) : cône ovoïde allongé, écailles larges, minces et arrondies, bractée en trident couchée vers la pointe du cône.
+
+| Page | Nouvelle image | D'après | Contrôle |
+|---|---|---|---|
+| 3 | `BhZW6PwoQR` | `ks8DyxT16B` | Cône plus petit, écailles arrondies ; **bractées encore peu visibles** (deux essais). |
+| 4-5 | `rgtEXebxtc` | `5jBctFmKxe` | Bon : tridents couchés, bourgeon pointu. Échelle recalée (475 px pour 9 cm). |
+| 19 | `LwvF887swO` | `gOCBqNBSXO` | Bon ; bractée et souris inchangées. |
+| 21 | `yibjuQePW9` | `3zjFUVfREY` | Bon : cône ouvert, tridents clairs. Échelle recalée (415 px). |
+| 22 | `bxXhDTD5Y2` | `dt3yQt7XSL` | Bon au second essai (le premier donnait des lanières à une pointe). |
+| 28 | `vQWpAYsa47` | `N21ElIS6D9` | Coupe en long : axe, écailles, graines à la base, bractées. |
+| 17, 56 | inchangées | — | Déjà conformes. |
+
+**Page 20** : la larve du chalcidien et la punaise sont remplacées, à la demande de l'auteur, par la cécidomyie du douglas (`CqTXYx8EEy`) : adulte, larve dans l'aiguille, galles. Dessin d'après le texte et la fiche de symptômes de la note du DSF d'octobre 2019 (source [14]) ; ses photographies (G. San Martin et autres) ne sont ni copiées ni envoyées au générateur. Anciennes images dans `images/ecartes/`.
+
+Coût de cette passe : 9 images, 1 215 crédits.

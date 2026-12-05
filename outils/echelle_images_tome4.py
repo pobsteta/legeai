@@ -44,11 +44,11 @@ def bande(nom, px_cm, n_cm=None, mm=False, avec_piece=True, ref=600):
 import glob
 def f(prefixe):
     return [p for p in sorted(glob.glob(str(I / (prefixe + "*.jpg")))) if not p.endswith("-echelle.jpg")][0].split("/")[-1]
-bande(f("p04-05-"), 51.0, 8, ref=600)      # cône : 460 px pour 9 cm
+bande(f("p04-05-"), 52.8, 8, ref=600)      # cône : 475 px pour 9 cm
 bande(f("p17-"), 64.0, 8, ref=800)         # cône : 580 px pour 9 cm
 bande(f("p19-"), 71.0, 8, ref=1024)        # cône de gauche : 640 px pour 9 cm ; la bractée et la souris sont grossies
-bande(f("p21-"), 37.0, 8, ref=600)         # cône ouvert : 335 px pour 9 cm
-bande(f("p22-"), 77.0, 8, ref=1024)        # cône couché : environ 690 px pour 9 cm
-bande(f("p28-"), 72.0, 8, ref=1024)        # cône coupé, à droite : 650 px pour 9 cm ; graine et écaille sont grossies
+bande(f("p21-"), 46.0, 8, ref=600)         # cône ouvert : 415 px pour 9 cm
+bande(f("p22-"), 78.5, 8, ref=1024)        # cône couché : environ 707 px pour 9 cm
+bande(f("p28-"), 72.5, 8, ref=1024)        # cône coupé, à droite : 653 px pour 9 cm ; graine et écaille sont grossies
 bande(f("p10-"), 75.0, 8, ref=1024)        # fleurs mâles : environ 150 px pour 2 cm ; la fleur femelle est grossie
 bande(f("p56-"), 40.0, 10, ref=1024)       # cône : 360 px pour 9 cm

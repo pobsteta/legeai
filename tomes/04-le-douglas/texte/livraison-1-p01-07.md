@@ -75,7 +75,7 @@ Au tome 1, je vous ai raconté ce qui pousse quand j'oublie. Au tome 2, ce qui p
 
 **[Bulle]** « L'orange, je connais : il en tombe des sacs, au marché. Mais pas des arbres. »
 
-**[Légende]** Le geai des chênes au pied du grand douglas de la forêt de Ribeauvillé, en septembre, un cône devant lui ; le tronc sort de l'image par le haut. Le dessin grossit le cône : en vrai, il est près de quatre fois plus court qu'un geai. Ce douglas a été mesuré à 60,50 m en juin 2013 par des grimpeurs, mètre ruban déroulé depuis la cime (1). Le cône du douglas, long de 8 à 10 cm, pend sous la branche ; entre ses écailles dépassent des bractées à trois pointes (2). Le geai mesure 34 cm (3).
+**[Légende]** Le geai des chênes au pied du grand douglas de la forêt de Ribeauvillé, en septembre, un cône devant lui ; le tronc sort de l'image par le haut. Le dessin grossit encore le cône, et montre mal ses bractées : en vrai, il est près de quatre fois plus court qu'un geai. Ce douglas a été mesuré à 60,50 m en juin 2013 par des grimpeurs, mètre ruban déroulé depuis la cime (1). Le cône du douglas, long de 8 à 10 cm, pend sous la branche ; entre ses écailles dépassent des bractées à trois pointes (2). Le geai mesure 34 cm (3).
 
 **(1)** Association En Quête d'Arbres, ascension de juin 2013, publiée en avril 2014 : hauteur 60,50 m, diamètre à 1,30 m : 1,13 m, volume estimé 15,6 m³ [17].
 **(2)** Hermann R. K., Lavender D. P., *Silvics of North America*, 1990 [5].
@@ -100,7 +100,7 @@ Vous savez déjà dire : ceci n'est pas un sapin, ceci n'est pas un épicéa. Vo
 
 De loin, un quatrième signe sur les vieux arbres : une écorce de liège, fendue assez profond pour y glisser la main.
 
-**[Légende]** Un rameau de douglas et son cône : le bourgeon pointu au bout du rameau ; les aiguilles ; dessous, le cône mûr, qui pend, et ses bractées à trois pointes. Le dessin force le trait : en vrai, les aiguilles sont plus molles et les pointes moins piquantes. Règle en centimètres et pièce de 1 €.
+**[Légende]** Un rameau de douglas et son cône : le bourgeon pointu au bout du rameau ; les aiguilles ; dessous, le cône mûr, qui pend, et ses bractées à trois pointes. En vrai, les aiguilles sont plus molles que sur le dessin. Règle en centimètres et pièce de 1 €.
 
 **[Bulle]** « C'est mou, ça sent, ça tire la langue. Trois mots, et vous le tenez. »
 
