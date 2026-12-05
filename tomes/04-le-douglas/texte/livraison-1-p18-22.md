@@ -73,7 +73,7 @@ Avec la cécidomyie du printemps (page 11), cela fait trois. Trois passagers d'A
 
 **Et ceux d'ici ?** L'écureuil roux épluche-t-il ses cônes comme ceux de l'épicéa ? Le bec-croisé s'y met-il ? En Europe centrale, une étude récente trouve que les petits rongeurs survivent mieux là où il y a plus de douglas (4).
 
-**[Légende]** À gauche, très grossie, une graine coupée en deux : une larve a pris la place de l'amande. À droite, grossie aussi, la punaise américaine sur un cône : ses pattes arrière s'élargissent en feuille. Dessins d'après description, non contrôlés sur l'insecte.
+**[Légende]** En haut, très grossie, une graine coupée en deux : une larve a pris la place de l'amande. En bas, grossie aussi, la punaise américaine sur un cône de douglas : ses pattes arrière s'élargissent en feuille ; sous chaque écaille du cône, la bractée à trois pointes, couchée vers le bas. Dessins d'après description, non contrôlés sur l'insecte.
 
 **[Bulle]** « J'ai goûté une graine. Je ne dirai rien avant d'avoir une source. »
 
